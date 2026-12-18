@@ -29,3 +29,34 @@ const authorSources={"Stephen King":"https://stephenking.com/bibliography/","Mic
 const works=Object.entries(data).flatMap(([author,books])=>books.map(([year,title,note])=>({id:author+'::'+title,author,title,year,note:note||'',verification:'provisional'})));
 const editions=works.filter(w=>meta[w.title]).map(w=>({id:w.id+'::original-candidate',workId:w.id,role:'original-candidate',publisher:meta[w.title].publisher||null,format:meta[w.title].format||null,date:meta[w.title].date||null,isbn:null,cover:null,source:meta[w.title].source||authorSources[w.author]||null,verification:'provisional'}));
 const editionsFor=workId=>editions.filter(e=>e.workId===workId);
+
+// Source-reviewed early Crichton publications; conflicting dates remain documented.
+const crichtonSource='https://sf-encyclopedia.com/entry/crichton_michael';
+const crichtonPublisher='https://www.blackstonepublishing.com/blogs/news/blackstone-to-publish-8-michael-crichton-novels';
+for(const [title,year,publisher,format] of [
+['Odds On',1966,'Signet / New American Library','Mass market paperback'],
+['Scratch One',1967,'Signet / New American Library','Mass market paperback'],
+['Easy Go',1968,'Signet / New American Library','Mass market paperback'],
+['Zero Cool',1969,'Signet / New American Library','Mass market paperback'],
+['The Venom Business',1969,'World Publishing Company','Hardcover'],
+['Drug of Choice',1970,'Signet / New American Library','Mass market paperback'],
+['Grave Descend',1970,'Signet / New American Library','Mass market paperback'],
+['Binary',1972,'Alfred A. Knopf','Hardcover'],
+['The Andromeda Strain',1969,'Alfred A. Knopf','Hardcover'],
+['The Terminal Man',1972,'Alfred A. Knopf','Hardcover'],
+['Eaters of the Dead',1976,'Alfred A. Knopf','Hardcover'],
+['Jurassic Park',1990,'Alfred A. Knopf','Hardcover'],
+['The Lost World',1995,'Alfred A. Knopf','Hardcover']]){
+const work=works.find(w=>w.author==='Michael Crichton'&&w.title===title);
+if(!work)continue;
+const record={id:work.id+'::original-candidate',workId:work.id,role:'original-candidate',publisher,format,date:null,year,isbn:null,cover:null,source:crichtonSource,verification:'provisional'};
+const i=editions.findIndex(e=>e.id===record.id);if(i<0)editions.push(record);else editions[i]=record;
+work.year=year;work.sources=[crichtonSource,crichtonPublisher];
+}
+for(const [title,year,publisher,editionTitle] of [['Easy Go',1974,'Bantam Books','The Last Tomb'],['Drug of Choice',1972,'Sphere Books','Overkill']]){
+const work=works.find(w=>w.author==='Michael Crichton'&&w.title===title);
+editions.push({id:work.id+'::'+year+'::'+editionTitle,workId:work.id,role:'alternate-title',title:editionTitle,year,publisher,format:'Paperback',date:null,isbn:null,cover:null,source:crichtonSource,verification:'provisional'});
+}
+for(const [title,note] of [['Scratch One','As John Lange; 1967 supported by publisher and SFE; official author site lists 1969.'],['Easy Go','As John Lange; 1968 supported by publisher and SFE; official author site lists 1967. Also titled The Last Tomb.']]){
+const b=data['Michael Crichton'].find(b=>b[1]===title);b[2]=note;works.find(w=>w.author==='Michael Crichton'&&w.title===title).note=note;
+}
