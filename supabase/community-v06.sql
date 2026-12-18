@@ -16,5 +16,11 @@ alter table public.shared_shelves enable row level security;
 revoke all on public.shared_shelves from public, anon, authenticated;
 grant select, insert, update, delete on public.shared_shelves to authenticated;
 create policy shared_shelf_owner on public.shared_shelves for all to authenticated using ((select auth.uid()) = user_id) with check ((select auth.uid()) = user_id);
--- Public shelf access will be added only after field-level exposure and isolation tests.
+-- Only the explicitly published snapshot is readable by visitors.
+grant select (user_id, book_ids) on public.shared_shelves to anon;
+grant select (user_id) on public.collector_profiles to anon;
+create policy shared_shelf_public_read on public.shared_shelves for select to anon, authenticated using (
+ exists (select 1 from public.collector_profiles p where p.user_id = shared_shelves.user_id and p.profile_public and p.shelf_public)
+);
+alter table public.collector_profiles add constraint shelf_requires_public_profile check (not shelf_public or profile_public);
 commit;
