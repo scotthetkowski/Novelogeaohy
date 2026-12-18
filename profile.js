@@ -1,0 +1,116 @@
+function collectorProfile(client, account) {
+  const dialog = $('collector');
+  const form = $('profileForm');
+  const fields = form.elements;
+  const message = $('profileMessage');
+  const photo = $('portrait');
+  let revision = 0;
+
+  function portrait(url) {
+    photo.hidden = !url;
+    if (url) photo.src = url;
+    else photo.removeAttribute('src');
+  }
+
+  function clear() {
+    revision++;
+    dialog.close();
+    form.reset();
+    form.hidden = true;
+    portrait(null);
+    message.textContent = $('membership').textContent = $('statistics').textContent = '';
+  }
+  dialog.oncancel = () => clear();
+  $('dismissProfile').onclick = clear;
+  $('removePhoto').onclick = () => {
+    fields.picture.value = '';
+    portrait(null);
+  };
+
+  $('profileOpen').onclick = async () => {
+    const user = account();
+    if (!user) return;
+    clear();
+    const request = revision;
+    const counts = Object.entries(data).map(([author, books]) =>
+      books.filter(book => owned.has(key(author, book))).length);
+    const total = Object.values(data).flat().length;
+    $('statistics').textContent = counts.reduce((a,b) => a+b, 0) + ' of ' + total +
+      ' catalog books owned · ' + counts.filter(Boolean).length + ' authors collected';
+    $('membership').textContent = 'Member since ' + new Date(user.created_at)
+      .toLocaleDateString(undefined, {dateStyle:'long'});
+    dialog.showModal();
+    message.textContent = 'Loading profile…';
+    try {
+      const {data: row, error} = await client.from('collector_profiles')
+        .select('username,display_name,bio,favorite_authors,avatar').eq('user_id', user.id).maybeSingle();
+      if (request !== revision) return;
+      if (error) throw error;
+      for (const field of ['username','display_name','bio','favorite_authors'])
+        fields[field].value = row?.[field] || '';
+      portrait(row?.avatar);
+      fields.editor.disabled = false;
+      form.hidden = false;
+      message.textContent = '';
+    } catch {
+      if (request === revision) message.textContent = 'Profile unavailable. Close and reopen to retry.';
+    }
+  };
+
+  fields.picture.onchange = async () => {
+    const file = fields.picture.files[0];
+    if (!file) return;
+    const request = revision;
+    fields.editor.disabled = true;
+    try {
+      if (file.size > 10000000 || !/^image\/(jpeg|png|webp)$/.test(file.type)) throw Error();
+      const bitmap = await createImageBitmap(file);
+      const canvas = document.createElement('canvas');
+      canvas.width = canvas.height = 192;
+      const {width, height} = bitmap;
+      const side = Math.min(width, height);
+      canvas.getContext('2d').drawImage(bitmap,(width-side)/2,(height-side)/2,side,side,0,0,192,192);
+      bitmap.close();
+      if (request !== revision) return;
+      portrait(canvas.toDataURL('image/jpeg',0.8));
+      message.textContent = '';
+    } catch {
+      if (request === revision) message.textContent = 'Choose a JPEG, PNG or WebP up to 10 MB.';
+    } finally {
+      if (request === revision) {
+        fields.picture.value = '';
+        fields.editor.disabled = false;
+      }
+    }
+  };
+
+  form.onsubmit = async event => {
+    event.preventDefault();
+    const user = account();
+    if (!user) return;
+    const request = revision;
+    const row = {user_id:user.id, avatar:photo.getAttribute('src')};
+    for (const field of ['username','display_name','bio','favorite_authors'])
+      row[field] = fields[field].value.trim();
+    row.username = row.username.toLowerCase();
+    if (!row.display_name) {
+      message.textContent = 'Enter a display name.';
+      return;
+    }
+    fields.editor.disabled = true;
+    message.textContent = 'Saving…';
+    try {
+      const {error} = await client.from('collector_profiles').upsert(row,{onConflict:'user_id'});
+      if (request !== revision) return;
+      if (error) throw error;
+      fields.username.value = row.username;
+      message.textContent = 'Private profile saved.';
+    } catch (error) {
+      if (request === revision) message.textContent = error.code === '23505'
+        ? 'Username or display name unavailable.' : 'Could not save. Please try again.';
+    } finally {
+      if (request === revision) fields.editor.disabled = false;
+    }
+  };
+  return clear;
+}
