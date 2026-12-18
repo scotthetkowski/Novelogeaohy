@@ -60,3 +60,14 @@ editions.push({id:work.id+'::'+year+'::'+editionTitle,workId:work.id,role:'alter
 for(const [title,note] of [['Scratch One','As John Lange; 1967 supported by publisher and SFE; official author site lists 1969.'],['Easy Go','As John Lange; 1968 supported by publisher and SFE; official author site lists 1967. Also titled The Last Tomb.']]){
 const b=data['Michael Crichton'].find(b=>b[1]===title);b[2]=note;works.find(w=>w.author==='Michael Crichton'&&w.title===title).note=note;
 }
+
+ // Edition-specific identifiers, with source and date confidence kept separate.
+for(const [title,year,isbn,pages,source,date] of [
+['Congo',1980,'0394513924',348,'https://en.wikipedia.org/wiki/Congo_(novel)','1980-11-12'],
+['Sphere',1987,'0394561104',385,'https://openlibrary.org/books/OL2741255M/Sphere','1987-05-12'],
+['Jurassic Park',1990,'0394588169',448,'https://www.abebooks.com/book-search/isbn/0394588169/first-edition/','1990-11-20'],
+['The Lost World',1995,'0679419462',393,'https://openlibrary.org/books/OL33896389M/The_Lost_World','1995-09-20']]){
+const work=works.find(w=>w.author==='Michael Crichton'&&w.title===title);
+const e=editions.find(e=>e.workId===work.id&&e.role==='original-candidate');
+if(e)Object.assign(e,{year,isbn,pages,source,date,dateVerification:'provisional',verification:'provisional',printingNote:'ISBN identifies the edition, not necessarily the first printing.'});
+}
