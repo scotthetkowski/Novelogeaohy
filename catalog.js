@@ -103,3 +103,10 @@ const w=works.find(w=>w.author==='Michael Crichton'&&w.title===title);if(!w)cont
 }
 {
 const w=works.find(w=>w.author==='Michael Crichton'&&w.title==='Jurassic Park');if(w){const e=editions.find(e=>e.workId===w.id&&e.role==='original-candidate');if(e){e.role='subsequent';e.printingNote='First US trade edition, preceded by signed Franklin Library edition.';}editions.push({id:w.id+'::franklin-1990',workId:w.id,role:'original-candidate',year:1990,publisher:'Franklin Library',format:'Signed hardcover',pages:400,source:'https://www.fedpo.com/BookGuide.php/Last/Crichton/Michael',verification:'provisional',printingNote:'Collector guide identifies this as preceding the Knopf trade edition.'});}}
+
+/* Unified chronological author bibliography. Screenplays and estate sequels are explicitly identified. */
+for(const [year,title,note] of [[1973,"Westworld","Screenplay"],[1996,"Twister","Screenplay; with Anne-Marie Martin"],[2019,"The Andromeda Evolution","Estate-authorized sequel by Daniel H. Wilson"]]){
+ if(!data["Michael Crichton"].some(b=>b[1]===title)){data["Michael Crichton"].push([year,title,note]);works.push({id:"Michael Crichton::"+title,author:"Michael Crichton",title,year,note});}
+}
+data["Michael Crichton"].find(b=>b[1]==="Dealing")[0]=1971;
+data["Michael Crichton"].sort((a,b)=>a[0]-b[0]);
