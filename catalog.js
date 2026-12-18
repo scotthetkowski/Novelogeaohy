@@ -89,3 +89,17 @@ const i=editions.findIndex(e=>e.id===id);if(i<0)editions.push(record);else editi
 const work=works.find(w=>w.author==='Michael Crichton'&&w.title==='Eaters of the Dead');
 if(work)editions.push({id:work.id+'::1999::13th-warrior',workId:work.id,role:'alternate-title',title:'The 13th Warrior',year:1999,publisher:'Ballantine Books',format:'Paperback',isbn:null,source:'https://sf-encyclopedia.com/entry/crichton_michael',verification:'provisional'});
 }
+
+for(const [title,isbn,pages,date,source] of [
+['The Andromeda Strain','0394415256',295,'1969-05-12','https://www.fedpo.com/BookGuide.php/Last/Crichton/Michael'],
+['The Terminal Man','0394447689',247,'1972-04-12','https://en.wikipedia.org/wiki/The_Terminal_Man'],
+['The Great Train Robbery','0394494016',266,'1975-05','https://bestsellers.lib.virginia.edu/submissions/184.html'],
+['Eaters of the Dead','0394494008',288,'1976-03','https://en.wikipedia.org/wiki/Eaters_of_the_Dead']]){
+const w=works.find(w=>w.author==='Michael Crichton'&&w.title===title);if(!w)continue;const id=w.id+'::original-candidate';let e=editions.find(e=>e.id===id);if(!e){e={id,workId:w.id,role:'original-candidate'};editions.push(e)}Object.assign(e,{publisher:'Alfred A. Knopf',format:'Hardcover',isbn,pages,date,source,verification:'provisional',printingNote:title==='The Andromeda Strain'?'First-edition guide records 295 pages; other sources report 350. First edition stated on copyright page.':title==='The Terminal Man'||title==='The Great Train Robbery'?'First edition stated on copyright page (FEDPO collector guide).':'ISBN alone does not identify first printing.'});
+}
+for(const [title,year,publisher,isbn,editionTitle] of [
+['The Andromeda Strain',1969,'Jonathan Cape','0224617907'],['The Andromeda Strain',1970,'Corgi','0552084409'],['The Andromeda Strain',1976,'Corgi','0552100994'],['The Andromeda Strain',1980,'Triad','0586050450'],['The Terminal Man',1972,'Jonathan Cape','0224007777'],['The Terminal Man',1974,'Corgi','0552095443'],['Binary',1972,'Heinemann','0434402559'],['Binary',1974,'Pan Books','0330237446'],['Zero Cool',1972,'Sphere','0722154054'],['Easy Go',1972,'Sphere','0722154070'],['Drug of Choice',1972,'Sphere','0722154062','Overkill'],['The Great Train Robbery',1975,'Jonathan Cape','0224011898'],['Eaters of the Dead',1976,'Jonathan Cape','0224013068'],['Eaters of the Dead',1978,'Triad','0586044981'],['Congo',1981,'Allen Lane','0713914165'],['Congo',1981,'Penguin','014005863X']]){
+const w=works.find(w=>w.author==='Michael Crichton'&&w.title===title);if(!w)continue;const e=editions.find(e=>e.workId===w.id&&(e.isbn===isbn||(editionTitle&&e.title===editionTitle&&e.year===year)));const record={id:w.id+'::'+isbn,workId:w.id,role:editionTitle?'alternate-title':'subsequent',title:editionTitle||title,year,publisher,isbn,source:'https://obnb.uk/a00113643-michael-crichton',verification:'provisional'};if(e)Object.assign(e,record);else editions.push(record);
+}
+{
+const w=works.find(w=>w.author==='Michael Crichton'&&w.title==='Jurassic Park');if(w){const e=editions.find(e=>e.workId===w.id&&e.role==='original-candidate');if(e){e.role='subsequent';e.printingNote='First US trade edition, preceded by signed Franklin Library edition.';}editions.push({id:w.id+'::franklin-1990',workId:w.id,role:'original-candidate',year:1990,publisher:'Franklin Library',format:'Signed hardcover',pages:400,source:'https://www.fedpo.com/BookGuide.php/Last/Crichton/Michael',verification:'provisional',printingNote:'Collector guide identifies this as preceding the Knopf trade edition.'});}}
