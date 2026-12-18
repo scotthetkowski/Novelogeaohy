@@ -71,3 +71,21 @@ const work=works.find(w=>w.author==='Michael Crichton'&&w.title===title);
 const e=editions.find(e=>e.workId===work.id&&e.role==='original-candidate');
 if(e)Object.assign(e,{year,isbn,pages,source,date,dateVerification:'provisional',verification:'provisional',printingNote:'ISBN identifies the edition, not necessarily the first printing.'});
 }
+
+ // US hardcover candidates, with pagination omitted where sources disagree.
+for(const [title,year,publisher,isbn,pages,source] of [
+['Rising Sun',1992,'Alfred A. Knopf','0394589424',null,'https://www.publishersweekly.com/pw/authorpage/michael-crichton.html'],
+['Disclosure',1994,'Alfred A. Knopf','0679419454',597,'https://en.wikipedia.org/wiki/Disclosure_(novel)'],
+['Airframe',1996,'Alfred A. Knopf','0679446486',352,'https://en.wikipedia.org/wiki/Airframe_(novel)'],
+['Timeline',1999,'Alfred A. Knopf','0679444815',464,'https://www.publishersweekly.com/pw/authorpage/michael-crichton.html'],
+['Prey',2002,'HarperCollins','0066214122',367,'https://highschoolbioethics.georgetown.edu/bibliographies/webfictionbooks.pdf'],
+['State of Fear',2004,'HarperCollins','9780066214139',null,'https://www.publishersweekly.com/pw/authorpage/michael-crichton.html'],
+['Next',2006,'HarperCollins','0060872985',431,'https://highschoolbioethics.georgetown.edu/bibliographies/webfictionbooks.pdf']]){
+const work=works.find(w=>w.author==='Michael Crichton'&&w.title===title);if(!work)continue;
+const id=work.id+'::original-candidate',record={id,workId:work.id,role:'original-candidate',year,publisher,format:'Hardcover',isbn,pages,date:null,cover:null,source,verification:'provisional',printingNote:'US edition candidate; ISBN does not establish first printing.'};
+const i=editions.findIndex(e=>e.id===id);if(i<0)editions.push(record);else editions[i]=record;
+}
+{
+const work=works.find(w=>w.author==='Michael Crichton'&&w.title==='Eaters of the Dead');
+if(work)editions.push({id:work.id+'::1999::13th-warrior',workId:work.id,role:'alternate-title',title:'The 13th Warrior',year:1999,publisher:'Ballantine Books',format:'Paperback',isbn:null,source:'https://sf-encyclopedia.com/entry/crichton_michael',verification:'provisional'});
+}
