@@ -1976,3 +1976,14 @@ for(const [title,role,year,publisher,format,isbn,source] of [
  const workId="Stephen King::"+title;
  if(!editions.some(e=>e.workId===workId&&e.role===role)) editions.push({id:workId+"::"+role,workId,role,year,publisher,format,isbn,source,date:null,cover:null,verification:"provisional"});
 }
+
+// Original digital releases and publisher-documented print editions.
+for(const [title,year,publisher,format,isbn,date,source,pages] of [
+["UR",2009,"Amazon","Kindle ebook",null,"2009-02-12","https://stephenking.com/works/novel/",null],
+["Guns",2013,"Amazon","Kindle Single",null,null,"https://stephenking.com/bibliography/",null],
+["The Dark Man",2013,"Cemetery Dance Publications","Limited edition",null,null,"https://stephenking.com/bibliography/",null],
+["Never Flinch",2025,"Scribner","Hardcover","9781668089330","2025-05-27","https://www.simonandschuster.com/books/Never-Flinch/Stephen-King/9781668089330",448]
+]){
+ const workId="Stephen King::"+title;
+ if(!editions.some(e=>e.workId===workId&&e.role==="original-candidate")) editions.push({id:workId+"::original-candidate",workId,role:"original-candidate",year,publisher,format,isbn,date,source,pages,cover:null,verification:"provisional"});
+}
