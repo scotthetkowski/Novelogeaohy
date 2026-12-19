@@ -3610,5 +3610,13 @@ for(const [title,year,publisher,format,isbn,date,source,pages] of [
   add(t,"original-candidate",year,publisher,format,source,country);
   bookDescriptions[id(t)]=desc;additionalGenreTags[id(t)]=genres;
  }
+
+ // Edition-specific cover scans confirmed by their source captions.
+ const galleryCover=(file,label)=>({cover:"https://sf-encyclopedia.com/gal/clute/"+file,coverSource:"https://sf-encyclopedia.com/gallery.php?id="+file,coverLabel:label,coverVerification:"source-captioned"});
+ upd("Tiger! Tiger!",{...galleryCover("Bester-TigerTiger.jpg","1956 Sidgwick and Jackson hardcover; Clute Science Fiction Library")});
+ Object.assign(stars,{...galleryCover("Bester-Stars.jpg","1957 Signet paperback, Richard Powers cover; Clute Science Fiction Library"),catalogNumber:"Signet S1389"});
+ upd("An Alfred Bester Omnibus",{...galleryCover("Bester-Omnibus.jpg","1967 Sidgwick and Jackson hardcover; Brian Ameringen collection")});
+ const demolishedPaperback=editions.find(e=>e.workId===id("The Demolished Man")&&e.role==="first-paperback"&&e.year===1954);
+ if(demolishedPaperback)Object.assign(demolishedPaperback,{cover:"https://www.isfdb.org/wiki/images/9/92/THDMLSHDMN1954.jpg",coverSource:"https://guides.lib.virginia.edu/blogs/uvareads",coverLabel:"1954 Signet paperback; edition identified by UVA Library",coverVerification:"source-captioned"});
  data[a].sort((x,y)=>x[0]-y[0]);
 }
