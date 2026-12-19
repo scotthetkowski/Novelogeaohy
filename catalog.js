@@ -421,3 +421,226 @@ for(const [title,year,publisher,format,isbn,source] of [
  const workId="Michael Crichton::"+title;
  editions.push({id:workId+"::first-paperback",workId,role:"first-paperback",year,publisher,format,isbn,source,verification:"provisional"});
 }
+
+// Paperback-era author profiles and selected bibliographies. Existing keys remain unchanged.
+const authorProfiles={
+  "Ingo Swann": {
+    "years": "1933–2013",
+    "location": "Telluride, Colorado, USA",
+    "bio": "An artist, Army veteran and former United Nations employee, Swann became a participant in Cold War research into purported psychic abilities at Stanford Research Institute. His 1978 novel Star Fire draws on that unusual background. A later independent review found remote viewing too inconsistent for intelligence use.",
+    "collector": "Star Fire is a particularly interesting find: the Dell paperback features cover art by John Berkey, and a Souvenir Press hardcover also appeared in 1978. Swann also published fiction under the pseudonyms Defence Eakens and Hero Haubold.",
+    "links": [
+      [
+        "University of West Georgia — archival biography",
+        "https://www.uwgperspective.com/around/stories/swann.html"
+      ],
+      [
+        "The Encyclopedia of Science Fiction",
+        "https://sf-encyclopedia.com/entry/swann_ingo"
+      ],
+      [
+        "Bibliography and pen names",
+        "https://psi-encyclopedia.spr.ac.uk/articles/ingo-swann/"
+      ],
+      [
+        "CIA — history and assessment of remote viewing",
+        "https://www.cia.gov/stories/story/ask-molly-did-cia-really-study-psychic-powers/"
+      ]
+    ]
+  },
+  "Arthur Herzog III": {
+    "years": "1927–2010",
+    "location": "New York, USA",
+    "bio": "A journalist and novelist whose speculative disaster stories explored ecological catastrophe, earthquakes, climate change and genetic engineering. The Swarm and Orca reached film audiences, while books such as Earthsound and IQ 83 remain appealing finds for vintage thriller collectors.",
+    "collector": "His novels are a natural starting point for collectors of science-based disaster fiction. Orca and The Craving are both documented in paperback editions from their original publication era.",
+    "links": [
+      [
+        "The Encyclopedia of Science Fiction",
+        "https://sf-encyclopedia.com/entry/herzog_arthur"
+      ],
+      [
+        "New York State Literary Tree — biography",
+        "https://nyslittree.org/authors/arthur-herzog-iii/"
+      ]
+    ]
+  }
+};
+const bookDescriptions={
+  "Ingo Swann::Star Fire": "A rock musician develops extraordinary psychic abilities and becomes the target of competing Cold War powers.",
+  "Ingo Swann::Purple Fables: Quartet": "Four supernatural and philosophical stories about belief, institutions and human perception.",
+  "Ingo Swann::The Windy Song": "A story of reincarnation and memory, written in 1976 and published after Swann’s death."
+};
+{
+ const author="Ingo Swann", bibliography=[
+ [
+  1971,
+  "Bigger than Life",
+  "As Defence Eakens; adult fiction",
+  "Olympia Press imprint",
+  null,
+  null
+ ],
+ [
+  1971,
+  "Honeymoon Perversion",
+  "As Defence Eakens; adult fiction",
+  "Olympia Press imprint",
+  null,
+  null
+ ],
+ [
+  1971,
+  "Golden Balls",
+  "As Hero Haubold; adult fiction",
+  "Olympia Press imprint",
+  null,
+  null
+ ],
+ [
+  1975,
+  "To Kiss Earth Good-Bye",
+  "Memoir",
+  "Hawthorn Books",
+  "Hardcover",
+  null
+ ],
+ [
+  1975,
+  "Cosmic Art",
+  "Nonfiction; editor",
+  "Hawthorn Books",
+  null,
+  null
+ ],
+ [
+  1978,
+  "Star Fire",
+  "",
+  "Dell Books",
+  "Mass market paperback",
+  "0440182190",
+  "https://openlibrary.org/books/OL7518217M/Star_fire",
+  "https://covers.openlibrary.org/b/olid/OL7518217M-M.jpg?default=false",
+  "https://sf-encyclopedia.com/entry/swann_ingo",
+  "Cover credited to John Berkey. A Souvenir Press hardcover was also issued in 1978."
+ ],
+ [
+  1980,
+  "What Will Happen to You When the Soviets Take Over",
+  "Nonfiction; editor",
+  "Starform",
+  null,
+  null
+ ],
+ [
+  1987,
+  "The Natural ESP",
+  "Nonfiction",
+  "Bantam",
+  null,
+  null
+ ],
+ [
+  1991,
+  "Everybody’s Guide to Natural ESP",
+  "Nonfiction",
+  "Tarcher",
+  null,
+  null
+ ],
+ [
+  1993,
+  "Your Nostradamus Factor",
+  "Nonfiction",
+  "Simon & Schuster",
+  null,
+  null
+ ],
+ [
+  1994,
+  "Purple Fables: Quartet",
+  "Collection of four fables",
+  "Hampton Roads",
+  "Paperback",
+  null,
+  "https://books.google.com/books?id=wHwAAAAACAAJ"
+ ],
+ [
+  1996,
+  "The Great Apparitions of Mary",
+  "Nonfiction",
+  "Crossroad",
+  null,
+  null
+ ],
+ [
+  1998,
+  "Penetration: The Question of Extraterrestrial and Human Telepathy",
+  "Nonfiction",
+  "Ingo Swann Books",
+  null,
+  null
+ ],
+ [
+  1999,
+  "Psychic Sexuality",
+  "Nonfiction",
+  "Ingo Swann Books",
+  null,
+  null
+ ],
+ [
+  2000,
+  "Secrets of Power, Volume I",
+  "Nonfiction",
+  "Ingo Swann Books",
+  null,
+  null
+ ],
+ [
+  2002,
+  "Secrets of Power, Volume II",
+  "Nonfiction",
+  "Ingo Swann Books",
+  null,
+  null
+ ],
+ [
+  2003,
+  "Reality Boxes and Other Black Holes in Human Consciousness",
+  "Nonfiction",
+  "Ingo Swann Books",
+  null,
+  null
+ ],
+ [
+  2003,
+  "The Wisdom Category",
+  "Nonfiction",
+  "Ingo Swann Books",
+  null,
+  null
+ ],
+ [
+  2020,
+  "The Windy Song",
+  "Written in 1976; published posthumously in 2020",
+  "Swann-Ryder Productions",
+  "Paperback",
+  "9781949214802",
+  "https://centerlane-rv.org/books/windy-song",
+  null,
+  null,
+  "Manuscript completed in 1976; the estate published it in 2020. No 1976 published edition is documented."
+ ]
+];
+ data[author]=bibliography.map(([year,title,note])=>[year,title,note]);
+ for(const [year,title,note,publisher,format,isbn,source,cover,coverSource,printingNote] of bibliography){
+ const workId=author+"::"+title;
+ const reference=source||"https://psi-encyclopedia.spr.ac.uk/articles/ingo-swann/";
+ works.push({id:workId,author,title,year,note,verification:"source-reviewed",sources:[reference]});
+ editions.push({id:workId+"::original-candidate",workId,role:"original-candidate",year,publisher,format,isbn,source:reference,cover:cover||null,coverSource:coverSource||null,printingNote:printingNote||null,verification:"source-reviewed",...(title==="Star Fire"?{country:"US",coverLabel:"Dell 1978 edition image (Open Library)"}:{})});
+ }
+ editions.push({id:author+"::Star Fire::first-hardcover",workId:author+"::Star Fire",role:"first-hardcover",year:1978,publisher:"Souvenir Press",format:"Hardcover",country:"UK",isbn:"028562346X",source:"https://openlibrary.org/books/OL9460338M/Star_Fire",verification:"source-reviewed"});
+ editions.push({id:author+"::Star Fire::uk-paperback",workId:author+"::Star Fire",role:"additional-standard",year:1978,publisher:"Sphere",format:"Paperback",country:"UK",isbn:"0722183038",source:"https://obnb.uk/p8776186-star-fire",verification:"source-reviewed"});
+}
