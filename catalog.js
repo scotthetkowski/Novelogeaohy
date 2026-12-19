@@ -110,3 +110,45 @@ for(const [year,title,note] of [[1973,"Westworld","Screenplay"],[1996,"Twister",
 }
 data["Michael Crichton"].find(b=>b[1]==="Dealing")[0]=1971;
 data["Michael Crichton"].sort((a,b)=>a[0]-b[0]);
+
+/* Crichton reference bibliography: book publication, not film release dates.
+   Keep original title keys so existing bookshelf records continue to work. */
+{
+ const a="Michael Crichton";
+ const source="https://sf-encyclopedia.com/entry/crichton_michael";
+ const official="https://michaelcrichton.com/works/";
+ const publisher2026="https://www.blackstonepublishing.com/products/book-fxy7";
+ const records=[
+ ["A Case of Need",1968,"Signet / New American Library","Mass market paperback",source],
+ ["Westworld",1974,"Bantam Books","Mass market paperback",source],
+ ["Twister",1996,"Ballantine Books","Paperback",source],
+ ["Pirate Latitudes",2009,"HarperCollins","Hardcover",source],
+ ["Micro",2011,"HarperCollins","Hardcover",source],
+ ["Dragon Teeth",2017,"HarperCollins","Hardcover",source],
+ ["Eruption",2024,"Little, Brown and Company","Hardcover",source],
+ ["A Murder in Hollywood",2026,"Blackstone Publishing","Hardcover",publisher2026,"9798212514309"]
+ ];
+ for(const [title,year,publisher,format,url,isbn] of records){
+  const b=data[a].find(b=>b[1]===title); if(!b)continue;b[0]=year;
+  const w=works.find(w=>w.id===a+"::"+title);if(w)w.year=year;
+  const id=a+"::"+title+"::original-candidate";
+  let e=editions.find(e=>e.id===id);
+  if(!e){e={id,workId:a+"::"+title,role:"original-candidate"};editions.push(e)}
+  Object.assign(e,{year,publisher,format,source:url,isbn:isbn||null,verification:"source-reviewed"});
+ }
+ // The SFE lists a Signet paperback; a World hardcover is also reported.
+ const ac=editionsFor(a+"::A Case of Need").find(e=>e.role==="original-candidate");
+ ac.format="Paperback (first-edition format disputed)";ac.verification="provisional";
+ ac.printingNote="SFE lists Signet paperback; World Publishing hardcover is also reported. Priority not established.";
+ const notes={"Scratch One":"As John Lange","Easy Go":"As John Lange; also The Last Tomb","Westworld":"Published screenplay / film tie-in","Twister":"Screenplay; with Anne-Marie Martin","The Andromeda Evolution":"Related novel by Daniel H. Wilson; not authored by Crichton","A Murder in Hollywood":"As John Lange; posthumous","Pirate Latitudes":"Posthumous","Dragon Teeth":"Posthumous","Micro":"Posthumous; completed by Richard Preston","Eruption":"Posthumous; completed by James Patterson"};
+ for(const [title,note] of Object.entries(notes)){const b=data[a].find(b=>b[1]===title);if(b)b[2]=note;const w=works.find(w=>w.id===a+"::"+title);if(w)w.note=note}
+ for(const [title,page] of [["Odds On","Odds_On"],["Scratch One","Scratch_One"],["The Venom Business","The_Venom_Business"]]){
+  const e=editionsFor(a+"::"+title).find(e=>e.role==="original-candidate");
+  if(e){e.coverArticle=page;e.coverSource="https://en.wikipedia.org/wiki/"+page;}
+ }
+ // Trade edition is separately identified, not substituted for the signed first.
+ const jp=editionsFor(a+"::Jurassic Park").find(e=>e.role==="original-candidate");
+ if(jp)jp.printingNote="Signed Franklin Library edition precedes the Knopf trade edition.";
+ data[a].sort((x,y)=>x[0]-y[0]);
+ for(const b of data[a]){const w=works.find(w=>w.id===a+"::"+b[1]);if(w)w.year=b[0]}
+}
