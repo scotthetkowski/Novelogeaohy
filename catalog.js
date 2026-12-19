@@ -206,3 +206,9 @@ data["Michael Crichton"].sort((a,b)=>a[0]-b[0]);
  for(let i=editions.length-1;i>=0;i--){if(editions[i].role==="signed-limited"||editions[i].publisher==="Franklin Library")editions.splice(i,1);}
  for(const e of editions){if(e.role==="original-candidate"&&e.workId.startsWith("Michael Crichton::")){if((e.printingNote||"").includes("Signed Franklin Library"))e.printingNote=null;if(e.coverLabel==="First trade cover (source)")e.coverLabel="First standard hardcover (source)";}}
 }
+
+// Early standard US paperback records; priority and artwork still under review.
+for(const [title,year,publisher,isbn] of [["Jurassic Park",1991,"Ballantine Books","0345370775"],["Sphere",1988,"Ballantine Books",null],["Rising Sun",1992,"Ballantine Books",null],["The Lost World",1996,"Ballantine Books",null],["Airframe",1997,"Ballantine Books",null]]){
+ const workId="Michael Crichton::"+title;
+ editions.push({id:workId+"::first-paperback",workId,role:"first-paperback",year,publisher,format:"Mass market paperback",isbn,source:"https://freshfiction.com/book.php?id=24536",verification:"provisional"});
+}
