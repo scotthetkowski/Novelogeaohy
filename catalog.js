@@ -198,3 +198,11 @@ data["Michael Crichton"].sort((a,b)=>a[0]-b[0]);
  // The earlier provisional dispute was superseded by the hardcover record.
  Object.assign(get("A Case of Need"),{publisher:"NAL / World Publishing Company",format:"Hardcover",verification:"source-reviewed"});
 }
+
+// Standard retail editions only.
+{
+ const jp=editionsFor("Michael Crichton::Jurassic Park").find(e=>e.role==="first-trade");
+ if(jp){jp.role="original-candidate";jp.coverLabel="First standard hardcover";jp.printingNote=null;}
+ for(let i=editions.length-1;i>=0;i--){if(editions[i].role==="signed-limited"||editions[i].publisher==="Franklin Library")editions.splice(i,1);}
+ for(const e of editions){if(e.role==="original-candidate"&&e.workId.startsWith("Michael Crichton::")){if((e.printingNote||"").includes("Signed Franklin Library"))e.printingNote=null;if(e.coverLabel==="First trade cover (source)")e.coverLabel="First standard hardcover (source)";}}
+}
