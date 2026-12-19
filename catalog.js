@@ -1716,6 +1716,187 @@ const researchedEditions=[
     "format": "Mass market paperback",
     "year": 1996,
     "publisher": "Fawcett"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Christine",
+    "isbn": "0451128370",
+    "source": "https://www.abebooks.com/9780451128379/Christine-Stephen-King-0451128370/plp",
+    "year": 1983,
+    "publisher": "Signet",
+    "format": "Mass market paperback",
+    "role": "first-paperback"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Pet Sematary",
+    "isbn": "0451162072",
+    "source": "https://books.google.com/books/about/Pet_Sematary.html?id=xmSDPwAACAAJ",
+    "year": 1984,
+    "publisher": "Signet",
+    "format": "Mass market paperback",
+    "role": "first-paperback"
+  },
+  {
+    "author": "Stephen King",
+    "title": "It",
+    "isbn": "0451169514",
+    "source": "https://books.google.com/books/about/It.html?hl=en&id=6OdGIvGys90C&output=html_text",
+    "year": 1987,
+    "publisher": "Signet",
+    "format": "Mass market paperback",
+    "role": "first-paperback"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Misery",
+    "isbn": "0451169522",
+    "source": "https://books.google.com/books/about/Misery.html?id=0ovrrHwi2JMC",
+    "year": 1988,
+    "publisher": "Signet",
+    "format": "Mass market paperback",
+    "role": "first-paperback"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Skeleton Crew",
+    "isbn": "0451142934",
+    "source": "https://www.goodreads.com/work/editions/1814-skeleton-crew?page=1",
+    "year": 1986,
+    "publisher": "Signet",
+    "format": "Mass market paperback",
+    "role": "first-paperback"
+  },
+  {
+    "author": "Stephen King",
+    "title": "The Tommyknockers",
+    "isbn": "0451156609",
+    "source": "https://www.goodreads.com/work/editions/150226-the-tommyknockers?page=1",
+    "year": 1988,
+    "publisher": "Signet",
+    "format": "Mass market paperback",
+    "role": "first-paperback"
+  },
+  {
+    "author": "Stephen King",
+    "title": "The Dark Half",
+    "isbn": "0451167317",
+    "source": "https://www.goodreads.com/work/editions/1316297-the-dark-half?page=2",
+    "year": 1990,
+    "publisher": "Signet",
+    "format": "Mass market paperback",
+    "role": "first-paperback"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Needful Things",
+    "isbn": "0451172817",
+    "source": "https://iucat.iu.edu/iuc/2880499",
+    "year": 1992,
+    "publisher": "Signet",
+    "format": "Mass market paperback",
+    "role": "first-paperback"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Gerald's Game",
+    "isbn": "0451176464",
+    "source": "https://books.google.com/books/about/Gerald_s_Game.html?id=vs1hRbgdnMwC",
+    "year": 1993,
+    "publisher": "Signet",
+    "format": "Mass market paperback",
+    "role": "first-paperback"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Dolores Claiborne",
+    "isbn": "0451177096",
+    "source": "https://www.abebooks.com/products/isbn/9780451177094?cm_sp=bdp-_-ISBN13-_-PLP",
+    "year": 1993,
+    "publisher": "Berkley",
+    "format": "Mass market paperback",
+    "role": "first-paperback"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Danse Macabre",
+    "isbn": "0425053458",
+    "source": "https://www.abebooks.com/first-edition/Danse-Macabre-Stephen-King-Berkley-Publishing/32391278211/bd",
+    "year": 1982,
+    "publisher": "Berkley",
+    "format": "Paperback",
+    "role": "first-paperback"
+  },
+  {
+    "author": "Stephen King",
+    "title": "The Running Man",
+    "isbn": "9780451115089",
+    "source": "https://en.wikipedia.org/wiki/The_Running_Man_%28novel%29",
+    "art": "The_Running_Man_(novel)"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Danse Macabre",
+    "isbn": "0896960765",
+    "source": "https://stephen-king-collection.weebly.com/danse-macabre.html"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Harmful Intent",
+    "isbn": "0399134816",
+    "source": "https://catalog.library.tamu.edu/Record/in00000891455/Description",
+    "art": "Harmful_Intent"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Blindsight",
+    "isbn": "9780399136450",
+    "source": "https://www.publishersweekly.com/978-0-399-13645-0"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Acceptable Risk",
+    "isbn": null,
+    "source": "https://en.wikipedia.org/wiki/Acceptable_Risk_%28novel%29",
+    "art": "Acceptable_Risk_(novel)"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Chromosome 6",
+    "isbn": "039914207X",
+    "source": "https://books.google.com/books?id=3idy8mHn9jsC"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Chromosome 6",
+    "isbn": "9780425161241",
+    "source": "https://www.penguinrandomhouseretail.com/book/?isbn=9780425161241",
+    "role": "first-paperback",
+    "year": 1998,
+    "publisher": "Berkley",
+    "format": "Mass market paperback"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Toxin",
+    "isbn": "0399143165",
+    "source": "https://www.rarebookcellar.com/pages/books/130590/robin-cook/toxin"
+  },
+  {
+    "author": "John Saul",
+    "title": "Second Child",
+    "isbn": "9780553058772",
+    "source": "https://www.allbookstores.com/Second-Child-John-Saul/9780553058772",
+    "format": "Hardcover",
+    "publisher": "Bantam"
+  },
+  {
+    "author": "John Saul",
+    "title": "Darkness",
+    "isbn": "9780553073737",
+    "source": "https://www.publishersweekly.com/9780553073737",
+    "format": "Hardcover",
+    "publisher": "Bantam Books"
   }
 ];
 for(const row of researchedEditions){
