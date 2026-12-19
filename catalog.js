@@ -3515,3 +3515,30 @@ for(const [title,year,publisher,format,isbn,date,source,pages] of [
  editions.push({id:workId+"::"+role+(role==="additional-standard"||role==="alternate-title"?"::"+year+"::"+publisher+"::"+(editionTitle||title):""),workId,role,year,publisher,format,title:editionTitle||undefined,source:reference,country,catalogNumber:catalogNumber||undefined,note:note||undefined,isbn:null,cover:null,verification:role==="first-paperback"&&reference!=="https://isfdb.stoecker.eu/cgi-bin/pl.cgi?11582="&&reference!=="https://www.nocloo.com/frank-herbert-first-edition-books-identification-points/"?"provisional":"source-reviewed"});
  }
 }
+
+ 
+// Existing-catalog completion pass: source-backed US edition metadata.
+{
+ const updates=[
+ ["Arthur Hailey::In High Places",{format:"Hardcover",pages:415,source:"https://www.mainstreetfinebooks.com/pages/books/51438/arthur-hailey/in-high-places"}],
+ ["Arthur Hailey::Hotel",{format:"Hardcover",source:"https://www.goodreads.com/work/editions/2727285-hotel?expanded=true",coverArticle:"Hotel (Hailey novel)",coverSource:"https://en.wikipedia.org/wiki/Hotel_(Hailey_novel)",coverLabel:"Source-captioned first-edition cover; visual verification pending",coverVerification:"source-captioned"}],
+ ["Arthur Hailey::Strong Medicine",{format:"Hardcover",isbn:"0385180144",source:"https://www.abebooks.com/first-edition/STRONG-MEDICINE-Hailey-Arthur-Doubleday-Garden/5635591426/bd"}],
+ ["Arthur Hailey::Detective",{format:"Hardcover",isbn:"0517700255",source:"https://www.abebooks.com/first-edition/Detective-Arthur-Hailey-Crown-July-1997/32319054433/bd",coverArticle:"Detective (novel)",coverSource:"https://en.wikipedia.org/wiki/Detective_(novel)",coverLabel:"Source-captioned first-edition cover; visual verification pending",coverVerification:"source-captioned"}],
+ ["Robert Byrne::The Tunnel",{format:"Hardcover",isbn:"0151913854",pages:214,source:"https://www.abebooks.com/first-edition/Tunnel-Byrne-Robert-Harcourt-Brace-Jovanovich/150443936/bd",printingNote:"Source documents a second printing of the 1977 US edition; first-printing jacket remains unverified."}],
+ ["Robert Byrne::Always a Catholic",{format:"Mass Market Paperback",isbn:"0523411669",source:"https://www.abebooks.com/9780523411668/Always-Catholic-Byrne-Robert-0523411669/plp",printingNote:"Seller reports a stated first printing; another 1981 paperback ISBN is also documented. Priority remains under review."}],
+ ["Robert Byrne::The Dam",{pages:302,source:"https://www.copyrightencyclopedia.com/the-fifth-and-far-finer-than-the-first-four-637-best-things/",printingNote:"Copyright registration records a first edition from Atheneum; binding remains unconfirmed."}]
+ ];
+ for(const [id,fields] of updates){
+  const e=editions.find(e=>e.workId===id&&e.role==="original-candidate");
+  if(!e)continue;
+  for(const [k,v] of Object.entries(fields))if(k==="source"||!e[k])e[k]=v;
+  e.editionSource=fields.source;
+ }
+ const descriptions={
+  "Arthur Hailey::In High Places":"A Canadian prime minister faces domestic political pressures and an international crisis during the Cold War.",
+  "Arthur Hailey::Hotel":"Over several days, the staff and guests of an independent New Orleans hotel confront personal crises and a threat to its future.",
+  "Arthur Hailey::Strong Medicine":"A pharmaceutical executive navigates the conflict between commercial ambition, medical innovation and patient safety.",
+  "Arthur Hailey::Detective":"A Miami homicide detective revisits a murder investigation after a condemned prisoner challenges the accepted account of the crime."
+ };
+ for(const [id,description] of Object.entries(descriptions))if(!bookDescriptions[id])bookDescriptions[id]=description;
+}
