@@ -59,6 +59,10 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 
 
 /* A quiet reference-library introduction and author profiles. */
+.home-intro{padding:8px 21px 4px}
+.home-intro h2{margin-top:0}
+.home-intro .intro:last-child{margin-bottom:0}
+@media(max-width:480px){.home-intro{padding-inline:13px}}
 .intro{font-size:15px;line-height:1.5;margin:0 0 10px}
 .featured{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
 .featured button{font-weight:bold;padding:6px 10px;font-size:14px}
@@ -90,6 +94,15 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 .recent-author,.directory-author{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:7px 0;border-top:1px solid #cbd4df}
 .directory-group{margin-bottom:18px}.directory-group:last-child{margin-bottom:0}.directory-group h3{font:bold 19px Arial,Helvetica,sans-serif;margin:0 0 4px}
 .directory-author a,.recent-author a{font-weight:bold}
+.recent-author{align-items:center;gap:8px}
+.recent-author a{display:grid;grid-template-columns:40px 1fr;align-items:center;gap:12px}
+.recent-author a span:last-child{grid-column:2}
+.recent-author .portrait-print{width:40px;border-width:2px;margin:1px 0}
+.recent-author .muted{white-space:nowrap}
+@media(max-width:480px){
+  .recent-author a{grid-template-columns:32px 1fr;gap:8px}
+  .recent-author .portrait-print{width:32px}
+}
 .book-filters{display:flex;flex-wrap:wrap;align-items:end;gap:10px;margin-bottom:14px}
 .book-filters label{font-size:12px;font-weight:bold;display:flex;flex-direction:column;gap:4px;min-width:100px;max-width:100%}
 .book-filters select,.book-filters button{padding:7px;font-size:13px;max-width:210px}
@@ -270,11 +283,13 @@ header{border-bottom-width:0}
 </dialog>
 <script src="./profile.js"></script>
 <dialog id="authDialog"><h2>Welcome to Novelography</h2><form id="authForm"><label>Email<input id="email" type="email" required autocomplete="email"></label><label>Password<input id="password" type="password" minlength="8" required autocomplete="current-password"></label><div class="tools"><button type="submit" value="login">Sign in</button><button type="submit" value="signup">Register</button><button type="button" id="resetPassword">Reset password</button><button type="button" id="closeAuth">Close</button></div></form><p id="authStatus" role="status"></p></dialog><section id="homePage" hidden>
+<div class="home-intro">
 <h2>Discover overlooked authors.</h2>
 <p class="intro">Novelography is an independent literary reference dedicated to rediscovering the golden age of American mass-market paperbacks, from 1939 to 1999. It celebrates an era when affordable fiction filled bookstore shelves, newsstands and drugstore racks, introducing generations of readers to new worlds, unforgettable stories and remarkable authors.</p>
 <p class="intro">Explore the works of familiar favorites alongside forgotten writers, overlooked novels and paperback originals that never received a hardcover debut. Browse chronological author bibliographies, original publication dates, publishers, edition formats and vintage cover art, with particular attention to first editions and notable paperback printings.</p>
 <p class="intro">Whether you are a collector, an avid reader or simply searching for your next great used-book discovery, Novelography is designed to make exploring literary history a little easier. Browse by author, genre or publication decade, and use My Bookshelf to keep track of your own collection.</p>
 <p class="intro">The catalog is a growing work in progress. While its focus is the paperback era, author bibliographies may include earlier and later works for completeness. The goal is simple: to help great books find their way back into the hands of readers.</p>
+</div>
 <div class="panel" id="homeFeature"></div>
 <div class="panel" id="homeRecent"></div>
 </section>
@@ -305,8 +320,8 @@ header{border-bottom-width:0}
 <div class="tools" id="collectionTools"><label class="checklabel" id="missingLabel"><input type="checkbox" id="missing"> Missing Only</label><button id="print">Print Checklist</button><button id="export">Export Collection</button><button id="import">Import Backup</button><input id="file" type="file" accept="application/json" hidden></div>
 <div id="progress" hidden></div><div id="list"></div>
 </section><footer>A growing reference for collectors of classic paperback-era fiction and its overlooked authors.</footer></main><dialog id="detail"><div id="info"></div><button onclick="document.getElementById('detail').close()">Close</button></dialog><script>
-</script><script src="./catalog.js?v=20261219-catalog-audit-3"></script>
-<script src="./covers.js"></script><script>
+</script><script src="./catalog.js?v=herzog-heat-1"></script>
+<script src="./covers.js?v=herzog-heat-1"></script><script>
 let owned=new Set(),storageOK=true;try{owned=new Set(JSON.parse(localStorage.getItem('novelography-owned-v1')||'[]'))}catch(e){storageOK=false}let mine=false;const collapsed=new Set(),revealMissing=new Set();const surname=a=>a.replace(/\s+(III|II|IV|Jr\.?|Sr\.?)$/i,'').split(' ').pop();const key=(a,b)=>a+'::'+b[1];function save(){if(window.accountSave){window.accountSave();return}try{localStorage.setItem('novelography-owned-v1',JSON.stringify([...owned]))}catch(e){storageOK=false}}let active=null,page='home';const kind=b=>/related novel by|estate-authorized sequel/i.test(b[2]||'')?'related':/nonfiction|memoir|screenplay|collection|essay|poem/i.test(b[2]||'')?'other':/#\d/.test(b[2]||'')?'series':'standalone';function sourceLink(url,label){const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}function isbnValid(isbn){const v=String(isbn||'').replace(/[^0-9X]/gi,'');if(v.length===10)return [...v].reduce((n,c,i)=>n+(c.toUpperCase()==='X'?10:Number(c))*(10-i),0)%11===0;if(v.length===13)return [...v].reduce((n,c,i)=>n+Number(c)*(i%2?3:1),0)%10===0;return false}const $=id=>document.getElementById(id);function el(tag,txt,cls){let e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;return e}
 const profiles=typeof authorProfiles!=='undefined'?authorProfiles:{};
 const allRows=Object.entries(data).flatMap(([a,bs])=>bs.map(b=>({a,b})));
@@ -353,7 +368,7 @@ const knownGenres={
  'Hank Searls::Jaws: The Revenge':{'Horror':['Animal Attacks','Creature Features'],'Novelization':[]},
  'Arthur Herzog III::The Swarm':{'Disaster Thriller':['Ecological'],'Horror':['Animal Attacks','Creature Features'],'Science Fiction':['Biological']},
  'Arthur Herzog III::Earthsound':{'Disaster Thriller':['Earthquakes','Natural Disasters'],'Thriller':[]},
- 'Arthur Herzog III::The Heat':{'Disaster Thriller':['Climate','Ecological'],'Science Fiction':['Climate']},
+ 'Arthur Herzog III::Heat':{'Disaster Thriller':['Climate','Ecological'],'Science Fiction':['Climate']},
  'Arthur Herzog III::Orca':{'Horror':['Animal Attacks'],'Thriller':['Maritime'],'Novelization':[]},
  'Arthur Herzog III::IQ 83':{'Science Fiction':['Genetic Engineering'],'Disaster Thriller':['Biological'],'Science Thriller':['Genetic Engineering']},
  'Arthur Herzog III::Make Us Happy':{'Science Fiction':['Dystopian']},
@@ -411,25 +426,36 @@ const authorPortraits={
   'Robert Byrne':['byrne','BobByrne_cue.jpg','Ken Smith, 2011',204,-47,-9,'by-sa'],
   'Robin Cook':['cook','Robin_Cook.JPG','Peterson, 2008',169,-49,-6,'by-sa']
 };
-function addAuthorPortrait(target,name){
-  if(!authorPortraits[name])return;
-  const [id,file,credit,size,x,y,license]=authorPortraits[name];
-  const figure=el('figure','','author-portrait'),print=el('span','','portrait-print');
-  const img=el('img',''),caption=el('figcaption','');
-  img.alt='Photograph of '+name;
+function portraitPrint(name,thumbnail=false){
+  const [id,,,size,x,y]=authorPortraits[name];
+  const print=el('span','','portrait-print'),img=el('img','');
+  img.alt=thumbnail?'':'Photograph of '+name;
   img.decoding='async';
-  img.onerror=()=>figure.remove();
+  if(thumbnail)img.loading='lazy';
+  img.onerror=()=>{(print.closest('figure')||print).remove()};
   print.style.cssText='--size:'+size+'%;--x:'+x+'%;--y:'+y+'%';
   print.append(img);
+  img.src='portraits/'+id+'.jpg';
+  return print;
+}
+function addAuthorPortrait(target,name){
+  if(!authorPortraits[name])return;
+  const [,file,credit,,,,license]=authorPortraits[name];
+  const figure=el('figure','','author-portrait'),caption=el('figcaption','');
   const commons=!file.startsWith('https://');
   const source=commons?'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file):file;
   caption.append(sourceLink(source,credit),' · Cropped and toned');
   if(license)caption.append(' · ',license!=='PD'?sourceLink('https://creativecommons.org/licenses/'+license+'/3.0/','CC '+license.toUpperCase()+' 3.0'):'Public domain');
-  figure.append(print,caption);
+  figure.append(portraitPrint(name),caption);
   target.append(figure);
-  img.src='portraits/'+id+'.jpg';
 }
-function renderHome(){const names=Object.keys(profiles),feature=$('homeFeature'),recent=$('homeRecent');feature.replaceChildren();recent.replaceChildren();if(!names.length){feature.hidden=true;recent.hidden=true;return};const pick=names[Math.floor(Date.now()/86400000)%names.length],info=profiles[pick];feature.hidden=false;feature.append(el('h3','Featured Author'));const title=el('h2','');title.append(routeLink(pick,authorURL(pick)));feature.append(title);addAuthorPortrait(feature,pick);feature.append(el('p',info.years,'muted'),el('p',info.bio));const others=names.slice().reverse().filter(n=>n!==pick).slice(0,10);recent.hidden=!others.length;recent.append(el('h3','Recent Author Profiles'));for(const name of others){const line=el('div','','recent-author');line.append(routeLink(name,authorURL(name)),el('span',profiles[name].years,'muted'));recent.append(line)}}
+function renderHome(){const names=Object.keys(profiles),feature=$('homeFeature'),recent=$('homeRecent');feature.replaceChildren();recent.replaceChildren();if(!names.length){feature.hidden=true;recent.hidden=true;return};const pick=names[Math.floor(Date.now()/86400000)%names.length],info=profiles[pick];feature.hidden=false;feature.append(el('h3','Featured Author'));const title=el('h2','');title.append(routeLink(pick,authorURL(pick)));feature.append(title);addAuthorPortrait(feature,pick);feature.append(el('p',info.years,'muted'),el('p',info.bio));const others=names.slice().reverse().filter(n=>n!==pick).slice(0,10);recent.hidden=!others.length;recent.append(el('h3','Recent Author Profiles'));for(const name of others){const line=el('div','','recent-author');
+  const link=routeLink(name,authorURL(name));
+  link.replaceChildren(el('span',name));
+  if(authorPortraits[name])link.prepend(portraitPrint(name,true));
+  line.append(link,el('span',profiles[name].years,'muted'));
+  recent.append(line);
+}}
 function renderAuthors(){const target=$('authors');target.replaceChildren();let letter='',section=null;const q=$('authorSearch').value.trim().toLowerCase();for(const a of Object.keys(data).sort((x,y)=>surname(x).localeCompare(surname(y))||x.localeCompare(y))){const haystack=(a+' '+data[a].map(b=>b[2]||'').join(' ')+' '+(profiles[a]?.bio||'')+' '+(profiles[a]?.collector||'')).toLowerCase();if(q&&!haystack.includes(q))continue;const l=surname(a)[0].toUpperCase();if(l!==letter){letter=l;section=el('section','','directory-group');section.append(el('h3',l));target.append(section)}const line=el('div','','directory-author');line.append(routeLink(a,authorURL(a)),el('span',data[a].length+' works','muted'));section.append(line)}if(!target.childNodes.length)target.append(el('p','No matching authors.'))}
 function compareBookOrder(x,y,order){const title=(a,b)=>a.b[1].localeCompare(b.b[1],undefined,{sensitivity:'base',ignorePunctuation:true});return order==='az'||order==='za'?(order==='az'?1:-1)*title(x,y)||x.b[0]-y.b[0]||x.a.localeCompare(y.a):(order==='desc'?-1:1)*(x.b[0]-y.b[0])||title(x,y)||x.a.localeCompare(y.a)}
 function render(){
@@ -440,12 +466,12 @@ function render(){
  $('backAuthors').hidden=!authorPage;
  $('bibliographyFilters').hidden=!authorPage;$('missingLabel').hidden=mine;$('export').hidden=!mine;$('import').hidden=!mine;$('print').hidden=booksPage;$('collectionTools').hidden=false;
  let q=booksPage?$('q').value.trim().toLowerCase():'';
- let rows=allRows.filter(({a,b})=>booksPage?true:mine?owned.has(key(a,b)):a===active);
+ let rows=allRows.filter(({a,b})=>booksPage?true:mine?owned.has(shelfId(key(a,b))):a===active);
  if(booksPage){const f=Object.fromEntries(filterIds.map(id=>[id,$(id).value]));f.q=q;rows=rows.filter(row=>matchesBook(row,f))}
  if(authorPage&&$('category').value!=='all')rows=rows.filter(({b})=>$('category').value==='fiction'?(!/nonfiction|memoir|screenplay|essay|poem|related novel by/i.test(b[2]||'')):kind(b)===$('category').value);
- const scope=mine?allRows.filter(({a})=>data[a].some(b=>owned.has(key(a,b)))):rows;
- const total=scope.length,have=scope.filter(({a,b})=>owned.has(key(a,b))).length;
- if($('missing').checked&&!mine)rows=rows.filter(({a,b})=>!owned.has(key(a,b)));
+ const scope=mine?allRows.filter(({a})=>data[a].some(b=>owned.has(shelfId(key(a,b))))):rows;
+ const total=scope.length,have=scope.filter(({a,b})=>owned.has(shelfId(key(a,b)))).length;
+ if($('missing').checked&&!mine)rows=rows.filter(({a,b})=>!owned.has(shelfId(key(a,b))));
  $('progress').hidden=!(mine||(authorPage&&have>0));$('progress').replaceChildren(el('div',have+' / '+total+' owned · '+(total?Math.round(have/total*100):0)+'% complete','muted'));
  const track=el('div','','progress'),fill=el('div','');fill.style.width=(total?have/total*100:0)+'%';track.append(fill);$('progress').append(track);if(!storageOK)$('progress').append(el('p','Browser storage unavailable. Export your collection before closing.','muted'));
  const order=$('sort').value;const compareBooks=(x,y)=>compareBookOrder(x,y,order);rows.sort(compareBooks);
@@ -455,7 +481,7 @@ function render(){
  $('count').textContent=$('missing').checked&&!mine?rows.length+' missing of '+total+' works':booksPage?rows.length+' of '+allRows.length+' works':rows.length+(mine?' owned ':' ')+(rows.length===1?'work':'works');
  $('list').replaceChildren();if(!rows.length)$('list').append(el('p',mine?'Your bookshelf is empty. Mark books as Owned to add them.':$('missing').checked&&total?'Collection Complete!':booksPage?'No documented matches yet. Try removing a filter; some edition and genre records are still incomplete.':'No matching books.'));
  let destination=$('list'),groups=new Map();
- if(mine){const names=[...new Set(scope.map(x=>x.a))].sort((a,b)=>surname(a).localeCompare(surname(b))||a.localeCompare(b));rows=[];for(let a of names){const all=scope.filter(x=>x.a===a),n=all.filter(x=>owned.has(key(a,x.b))).length;const section=el('section','','author-group'),heading=el('div','','shelf-heading'),link=routeLink(a,authorURL(a)),head=el('button',n+'/'+all.length+' Owned '+(collapsed.has(a)?'▸':'▾'),'group-head');head.setAttribute('aria-expanded',String(!collapsed.has(a)));head.onclick=()=>{collapsed.has(a)?collapsed.delete(a):collapsed.add(a);render()};heading.append(link,head);section.append(heading);const body=el('div','');body.hidden=collapsed.has(a);const toggle=el('button',revealMissing.has(a)?'Hide Missing Books':'Show Missing Books ('+(all.length-n)+')','group-toggle');toggle.onclick=()=>{revealMissing.has(a)?revealMissing.delete(a):revealMissing.add(a);render()};body.append(toggle);section.append(body);$('list').append(section);groups.set(a,body);rows.push(...all.filter(x=>revealMissing.has(a)||owned.has(key(a,x.b))).sort(compareBooks))}}
+ if(mine){const names=[...new Set(scope.map(x=>x.a))].sort((a,b)=>surname(a).localeCompare(surname(b))||a.localeCompare(b));rows=[];for(let a of names){const all=scope.filter(x=>x.a===a),n=all.filter(x=>owned.has(shelfId(key(a,x.b)))).length;const section=el('section','','author-group'),heading=el('div','','shelf-heading'),link=routeLink(a,authorURL(a)),head=el('button',n+'/'+all.length+' Owned '+(collapsed.has(a)?'▸':'▾'),'group-head');head.setAttribute('aria-expanded',String(!collapsed.has(a)));head.onclick=()=>{collapsed.has(a)?collapsed.delete(a):collapsed.add(a);render()};heading.append(link,head);section.append(heading);const body=el('div','');body.hidden=collapsed.has(a);const toggle=el('button',revealMissing.has(a)?'Hide Missing Books':'Show Missing Books ('+(all.length-n)+')','group-toggle');toggle.onclick=()=>{revealMissing.has(a)?revealMissing.delete(a):revealMissing.add(a);render()};body.append(toggle);section.append(body);$('list').append(section);groups.set(a,body);rows.push(...all.filter(x=>revealMissing.has(a)||owned.has(shelfId(key(a,x.b)))).sort(compareBooks))}}
 for(let {a,b} of rows){
   const r=el('div','','book'),c=el('div',''),recordList=editionsFor(key(a,b));
   const original=recordList.find(e=>e.role==='original-candidate');
@@ -519,8 +545,8 @@ for(let {a,b} of rows){
   if(pb&&pb.verification==='provisional'){sources.append(el('p','Early paperback edition documented by the linked source; first-edition priority and artwork are not yet confirmed.'));hasSources=true}
   if(hasSources)c.append(sources);
   r.append(coverWrap,c);
-  const cb=el('input','');cb.type='checkbox';cb.className='owned';cb.checked=owned.has(key(a,b));cb.setAttribute('aria-label','Own '+b[1]);
-  cb.onchange=()=>{if(cb.checked)owned.add(key(a,b));else owned.delete(key(a,b));save();render()};
+  const cb=el('input','');cb.type='checkbox';cb.className='owned';cb.checked=owned.has(shelfId(key(a,b)));cb.setAttribute('aria-label','Own '+b[1]);
+  cb.onchange=()=>{if(cb.checked)owned.add(shelfId(key(a,b)));else owned.delete(shelfId(key(a,b)));save();render()};
   const label=el('label','','checklabel');label.append(cb,document.createTextNode('Owned'));r.append(label);
   (groups.get(a)||destination).append(r)
 }}$('missing').onchange=render;$('print').onclick=()=>window.print();$('export').onclick=()=>{let url=URL.createObjectURL(new Blob([JSON.stringify({version:1,owned:[...owned]},null,2)],{type:'application/json'}));let a=el('a','');a.href=url;a.download='novelography-collection.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};$('import').onclick=()=>$('file').click();$('file').onchange=async()=>{try{let d=JSON.parse(await $('file').files[0].text());if(d.version!==1||!Array.isArray(d.owned)||!d.owned.every(x=>typeof x==='string'))throw Error();owned=new Set([...owned,...d.owned]);save();render();alert('Collection merged successfully.')}catch(e){alert('Invalid backup file.')} $('file').value=''};

@@ -748,7 +748,7 @@ const bookCovers = {
       "source": "https://covers.openlibrary.org/b/isbn/0451072553-M.jpg?default=false"
     }
   ],
-  "Arthur Herzog III::The Heat": [
+  "Arthur Herzog III::Heat": [
     {
       "file": "arthur-herzog-iii-the-heat.jpg",
       "source": "https://pictures.abebooks.com/inventory/31242192019._SL300_.jpg"
