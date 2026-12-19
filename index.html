@@ -59,17 +59,19 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 
 
 /* A quiet reference-library introduction and author profiles. */
-.intro{font-size:15px;line-height:1.5;margin:0 0 10px;max-width:720px}
+.intro{font-size:15px;line-height:1.5;margin:0 0 10px}
 .featured{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
 .featured button{font-weight:bold;padding:6px 10px;font-size:14px}
 .featured button[aria-pressed="true"]{background:#263f65;color:#fff;border-color:#263f65}
 .author-profile{border-top:1px solid #cbd4df;border-bottom:1px solid #cbd4df;padding:12px 0;margin:10px 0 14px;max-width:100%;font-size:14px;line-height:1.55}
 .author-profile p{margin:5px 0 8px}
-.author-portrait{float:left;width:112px;max-width:35%;margin:0 14px 8px 0;font-size:10px;line-height:1.35;overflow-wrap:anywhere}
-.author-portrait img{display:block;width:100%;height:auto;border:1px solid currentColor;margin-bottom:4px}
-.author-portrait figcaption{opacity:.85}
+.author-portrait{float:left;width:142px;max-width:35%;margin:0 14px 8px 0;font-size:10px;line-height:1.35;overflow-wrap:anywhere}
+.portrait-print{display:block;position:relative;aspect-ratio:4/5;overflow:hidden;border:5px solid #faf2de;outline:1px solid #b7aa8f;box-shadow:1px 2px 4px #32220c29;margin:2px 1px 7px;background:#e6d6b8}
+.portrait-print img{position:absolute;max-width:none;width:var(--size);height:auto;left:var(--x);top:var(--y);filter:grayscale(1) sepia(.36) contrast(1.08)}
+.portrait-print:after{content:"";position:absolute;inset:0;background:radial-gradient(#291c1028 .55px,transparent .8px) 0 0/3px 3px;box-shadow:inset 0 0 16px #351d1126;pointer-events:none}
+.author-portrait figcaption{font:11px/1.35 Georgia,serif}
 .author-profile,#homeFeature{display:flow-root}
-@media(max-width:480px){.author-portrait{width:88px;margin-right:10px}}
+@media(max-width:480px){.author-portrait{width:104px;margin-right:10px}}
 .author-profile .author-dates{color:#555e6b;font-weight:bold;margin-top:0}
 .book-description{font-size:13px;line-height:1.45;margin:7px 0 4px;max-width:560px}
 @media print{.featured,.intro{display:none!important}.author-profile{border:0}}
@@ -394,11 +396,39 @@ function updateBookFilters(){const params=new URLSearchParams(location.search);i
 fillOptions('decade',[...new Set(allRows.map(({b})=>Math.floor(b[0]/10)*10))].sort((a,b)=>a-b).map(y=>[String(y),y+'s']));
 fillOptions('genre',[...new Set(allRows.flatMap(({a,b})=>Object.keys(genresOf(a,b))))].sort().map(s=>[s,s]));
 fillOptions('publisher',[...new Set(allRows.flatMap(({a,b})=>catalogEditions(a,b).map(e=>e.publisher)).filter(Boolean))].sort((a,b)=>a.localeCompare(b)).map(s=>[s,s]));
+const fictionSource=slug=>'https://www.fantasticfiction.com/'+slug.split('-').pop()[0]+'/'+slug+'/';
 const authorPortraits={
-'Frank Herbert':{image:'https://upload.wikimedia.org/wikipedia/commons/1/1f/Frank_Herbert_headshot_%28cropped%29.jpg',source:'https://commons.wikimedia.org/wiki/File:Frank_Herbert_headshot_(cropped).jpg',credit:'Robert E. Nylund, 1978 (cropped); public domain'},
-'Michael Crichton':{image:'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/MichaelCrichton.jpg/330px-MichaelCrichton.jpg',source:'https://commons.wikimedia.org/wiki/File:MichaelCrichton.jpg',credit:'Jon Chase / Harvard News Office, 2002',license:'https://creativecommons.org/licenses/by/3.0/'}
+  'Alfred Bester':['bester',fictionSource('alfred-bester'),'Fantastic Fiction',105,-3,0],
+  'John Saul':['saul',fictionSource('john-saul'),'Fantastic Fiction',115,-8,0],
+  'Arthur Herzog III':['herzog',fictionSource('arthur-herzog'),'Fantastic Fiction',125,-3,0],
+  'Arthur Hailey':['hailey',fictionSource('arthur-hailey'),'Fantastic Fiction',108,-4,0],
+  'Thomas N. Scortia':['scortia',fictionSource('thomas-n-scortia'),'Fantastic Fiction',100,0,-3],
+  'Hank Searls':['searls','https://sites.williams.edu/searchablesealit/s/searls-hank/','Searchable Sea Literature, Williams College',105,-3,0],
+  'Ingo Swann':['swann','https://psi-encyclopedia.spr.ac.uk/articles/ingo-swann/','Psi Encyclopedia',196,-48,0],
+  'Frank Herbert':['herbert','Frank_Herbert_headshot_(cropped).jpg','Robert E. Nylund, 1978',100,0,-3,'PD'],
+  'Stephen King':['king','Portrait_photograph_of_Stephen_King_by_Alex_Gotfryd,_c._1974.jpg','Alex Gotfryd, c. 1974',158,-20,0,'PD'],
+  'Michael Crichton':['crichton','MichaelCrichton.jpg','Jon Chase / Harvard News Office, 2002',235,-29,-5,'by'],
+  'Robert Byrne':['byrne','BobByrne_cue.jpg','Ken Smith, 2011',204,-47,-9,'by-sa'],
+  'Robin Cook':['cook','Robin_Cook.JPG','Peterson, 2008',169,-49,-6,'by-sa']
 };
-function addAuthorPortrait(target,name){const p=authorPortraits[name];if(!p)return;const figure=el('figure','','author-portrait'),img=el('img',''),caption=el('figcaption','');img.alt='Photograph of '+name;img.decoding='async';img.onerror=()=>figure.remove();caption.append(sourceLink(p.source,p.credit));if(p.license)caption.append(document.createTextNode(' · '),sourceLink(p.license,'CC BY 3.0'));figure.append(img,caption);target.append(figure);img.src=p.image}
+function addAuthorPortrait(target,name){
+  if(!authorPortraits[name])return;
+  const [id,file,credit,size,x,y,license]=authorPortraits[name];
+  const figure=el('figure','','author-portrait'),print=el('span','','portrait-print');
+  const img=el('img',''),caption=el('figcaption','');
+  img.alt='Photograph of '+name;
+  img.decoding='async';
+  img.onerror=()=>figure.remove();
+  print.style.cssText='--size:'+size+'%;--x:'+x+'%;--y:'+y+'%';
+  print.append(img);
+  const commons=!file.startsWith('https://');
+  const source=commons?'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file):file;
+  caption.append(sourceLink(source,credit),' · Cropped and toned');
+  if(license)caption.append(' · ',license!=='PD'?sourceLink('https://creativecommons.org/licenses/'+license+'/3.0/','CC '+license.toUpperCase()+' 3.0'):'Public domain');
+  figure.append(print,caption);
+  target.append(figure);
+  img.src='portraits/'+id+'.jpg';
+}
 function renderHome(){const names=Object.keys(profiles),feature=$('homeFeature'),recent=$('homeRecent');feature.replaceChildren();recent.replaceChildren();if(!names.length){feature.hidden=true;recent.hidden=true;return};const pick=names[Math.floor(Date.now()/86400000)%names.length],info=profiles[pick];feature.hidden=false;feature.append(el('h3','Featured Author'));const title=el('h2','');title.append(routeLink(pick,authorURL(pick)));feature.append(title);addAuthorPortrait(feature,pick);feature.append(el('p',info.years,'muted'),el('p',info.bio));const others=names.slice().reverse().filter(n=>n!==pick).slice(0,10);recent.hidden=!others.length;recent.append(el('h3','Recent Author Profiles'));for(const name of others){const line=el('div','','recent-author');line.append(routeLink(name,authorURL(name)),el('span',profiles[name].years,'muted'));recent.append(line)}}
 function renderAuthors(){const target=$('authors');target.replaceChildren();let letter='',section=null;const q=$('authorSearch').value.trim().toLowerCase();for(const a of Object.keys(data).sort((x,y)=>surname(x).localeCompare(surname(y))||x.localeCompare(y))){const haystack=(a+' '+data[a].map(b=>b[2]||'').join(' ')+' '+(profiles[a]?.bio||'')+' '+(profiles[a]?.collector||'')).toLowerCase();if(q&&!haystack.includes(q))continue;const l=surname(a)[0].toUpperCase();if(l!==letter){letter=l;section=el('section','','directory-group');section.append(el('h3',l));target.append(section)}const line=el('div','','directory-author');line.append(routeLink(a,authorURL(a)),el('span',data[a].length+' works','muted'));section.append(line)}if(!target.childNodes.length)target.append(el('p','No matching authors.'))}
 function compareBookOrder(x,y,order){const title=(a,b)=>a.b[1].localeCompare(b.b[1],undefined,{sensitivity:'base',ignorePunctuation:true});return order==='az'||order==='za'?(order==='az'?1:-1)*title(x,y)||x.b[0]-y.b[0]||x.a.localeCompare(y.a):(order==='desc'?-1:1)*(x.b[0]-y.b[0])||title(x,y)||x.a.localeCompare(y.a)}
