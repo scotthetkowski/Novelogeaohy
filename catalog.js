@@ -983,3 +983,116 @@ authorProfiles["Hank Searls"]={
 ]){const workId=author+"::"+title;editions.push({id:workId+"::first-paperback",workId,role:"first-paperback",year,publisher,format,isbn,source,cover:cover||(isbn?"https://covers.openlibrary.org/b/isbn/"+isbn+"-M.jpg?default=false":null),coverLabel:"Edition image candidate",verification:"provisional"});}
  for(const [title,description] of Object.entries({"The Big X":"A test pilot confronts the risks of an experimental high-speed rocket aircraft.","The Crowded Sky":"Two aircraft on converging flights form the basis of an aviation disaster novel.","The Astronaut":"A comic novel about an unlikely man sent into the space program.","The Pilgrim Project":"A Cold War race to land a man on the Moon, adapted into the film Countdown.","The Penetrators":"A Cold War aviation technothriller published under the name Anthony Gray.","The Hero Ship":"A wartime naval adventure inspired by the author's service in the Pacific.","Overboard":"A married couple's sea voyage becomes a story of survival and strained relationships.","Firewind":"A devastating wildfire threatens a Southern California community.","Sounding":"A novel that explores human cruelty and survival through the perspective of an aging sperm whale.","Blood Song":"A historical thriller that links family ties to the California Gold Rush.","Kataki":"A historical thriller inspired by George H. W. Bush's wartime aviation experiences.","Altitude Zero":"A co-pilot faces a desperate crisis when a man takes control of her passenger plane."}))bookDescriptions[author+"::"+title]=description;
 }
+
+authorProfiles["Thomas Page"]={
+  "years": "Born 1942",
+  "location": "Washington, D.C., USA",
+  "bio": "Thomas Walker Page IV was born July 16, 1942. A publisher biography describes him as raised in North Carolina, educated at Elon College and the University of North Carolina, and a graduate of Columbia University's film program. His varied early employment included radio, advertising, fossil preparation and script work.",
+  "collector": "Four genre novels from 1973 to 1981 are documented here. Page combined disaster fiction, creature horror and speculative science. His first novel was adapted as the 1975 film Bug, while The Spirit later resurfaced in the Paperbacks from Hell reissue series. The original editions were hardcovers; vintage mass market editions are recorded separately.",
+  "links": [
+    [
+      "The Encyclopedia of Science Fiction",
+      "https://sf-encyclopedia.com/entry/page_thomas"
+    ],
+    [
+      "Publisher biography and hardcover record",
+      "https://www.abebooks.com/9780399111846/Hephaestus-plague-Page-Thomas-0399111840/plp"
+    ],
+    [
+      "1980 Charter Books advertisement",
+      "https://fanac.org/fanzines/Algol/starship_38_v17n2_porter_1980-sp.pdf#page=39"
+    ],
+    [
+      "Valancourt Books — The Man Who Would Not Die",
+      "https://www.valancourtbooks.com/the-man-who-would-not-die-1981.html"
+    ]
+  ]
+};
+{
+ const author="Thomas Page", bibliography=[
+  [
+    1973,
+    "The Hephaestus Plague",
+    "",
+    "G. P. Putnam's Sons",
+    "0399111840",
+    "https://www.abebooks.com/9780399111846/Hephaestus-plague-Page-Thomas-0399111840/plp",
+    "Fire-producing subterranean insects emerge after an earthquake, and a scientist becomes obsessed with their strange abilities."
+  ],
+  [
+    1977,
+    "The Spirit",
+    "",
+    "Rawson Associates",
+    "9780892560325",
+    "https://bookscouter.com/author/page-thomas",
+    "An encounter with a mysterious creature in the Canadian wilderness leads to a terrifying pursuit of Bigfoot."
+  ],
+  [
+    1978,
+    "Sigmet Active",
+    "",
+    "Times Books",
+    "9780812907742",
+    "https://bookscouter.com/author/page-thomas",
+    "An experiment unleashes a violent, seemingly purposeful storm in this weather-disaster thriller."
+  ],
+  [
+    1981,
+    "The Man Who Would Not Die",
+    "",
+    "Seaview Books",
+    "9780872237162",
+    "https://bookscouter.com/author/page-thomas",
+    "A computerized life-support machine repeatedly revives a plane-crash victim, with disturbing supernatural consequences."
+  ]
+];
+ data[author]=bibliography.map(([year,title,note])=>[year,title,note]);
+ for(const [year,title,note,publisher,isbn,source,description] of bibliography){
+  const workId=author+"::"+title;
+  works.push({id:workId,author,title,year,note,verification:"source-reviewed",sources:["https://sf-encyclopedia.com/entry/page_thomas",source]});
+  editions.push({id:workId+"::original-candidate",workId,role:"original-candidate",year,publisher,format:"Hardcover",isbn,source,cover:"https://covers.openlibrary.org/b/isbn/"+isbn+"-M.jpg?default=false",coverSource:source,coverLabel:"Edition image candidate",verification:"source-reviewed"});
+  bookDescriptions[workId]=description;
+ }
+ for(const [title,year,publisher,isbn,source,cover,printingNote] of [
+  [
+    "The Hephaestus Plague",
+    1975,
+    "Bantam Books",
+    null,
+    "https://postmarkedfromthestars.com/products/the-hephaestus-plague-thomas-page-1975-bantam-books-paperback",
+    null,
+    "Bantam Q4943; first printing not confirmed."
+  ],
+  [
+    "The Spirit",
+    1978,
+    "Ballantine Books",
+    "0345276396",
+    "https://openlibrary.org/books/OL9523013M/The_Spirit",
+    "https://covers.openlibrary.org/b/olid/OL9523013M-M.jpg?default=false",
+    null
+  ],
+  [
+    "Sigmet Active",
+    1980,
+    "Charter Books",
+    null,
+    "https://fanac.org/fanzines/Algol/starship_38_v17n2_porter_1980-sp.pdf#page=39",
+    null,
+    "A contemporary publisher advertisement announces March 1980; some modern listings repeat the 1978 hardcover date."
+  ],
+  [
+    "The Man Who Would Not Die",
+    1982,
+    "Signet",
+    "9780451117632",
+    "https://bookscouter.com/author/page-thomas",
+    null,
+    null
+  ]
+]){
+  const workId=author+"::"+title;
+  editions.push({id:workId+"::first-paperback",workId,role:"first-paperback",year,publisher,format:"Mass market paperback",isbn,source,cover:cover||(isbn?"https://covers.openlibrary.org/b/isbn/"+isbn+"-M.jpg?default=false":null),coverLabel:"Edition image candidate",printingNote,verification:"provisional"});
+ }
+}
