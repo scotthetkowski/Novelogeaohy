@@ -1159,3 +1159,18 @@ for(const [title,role,cover,coverSource,coverLabel] of [
  const e=editions.find(e=>e.workId==="Thomas Page::"+title&&e.role===role);
  if(e)Object.assign(e,{cover,coverSource,coverLabel});
 }
+
+// Early US paperback edition candidates for Arthur Herzog III; first printings remain provisional.
+for(const [title,year,publisher,isbn,source] of [
+  ["The Swarm",1975,"Signet","0451063511","https://www.abebooks.com/first-edition/SWARM-Herzog-Arthur-Signet-New-York/32255881846/bd"],
+  ["Earthsound",1976,"Signet","0451072553","https://www.abebooks.com/9780451072559/Earthsound-Herzog-Arthur-0451072553/plp"],
+  ["The Heat",1978,"Signet","0451081153","https://www.abebooks.com/9780451081155/Heat-Arthur-Herzog-0451081153/plp"],
+  ["IQ 83",1980,"Berkley","0425044335","https://www.abebooks.com/9780425044339/IQ-83-Arthur-Herzog-0425044335/plp"]
+]){
+  const workId="Arthur Herzog III::"+title;
+  if(!editions.some(e=>e.workId===workId&&e.role==="first-paperback"))editions.push({id:workId+"::first-paperback",workId,role:"first-paperback",year,publisher,format:"Mass market paperback",isbn,source,country:"US",verification:"provisional",cover:"https://covers.openlibrary.org/b/isbn/"+isbn+"-M.jpg?default=false",coverLabel:"ISBN-matched edition image candidate"});
+}
+{
+ const e=editions.find(e=>e.workId==="Arthur Herzog III::Orca"&&e.role==="original-candidate");
+ if(e)Object.assign(e,{year:1977,format:"Mass market paperback",isbn:"067181138X",source:"https://www.abebooks.com/9780671811389/Orca-Arthur-Herzog-067181138X/plp",cover:"https://covers.openlibrary.org/b/isbn/067181138X-M.jpg?default=false",coverLabel:"ISBN-matched 1977 edition image candidate",verification:"provisional"});
+}
