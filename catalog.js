@@ -3680,3 +3680,28 @@ for(const [title,year,publisher,format,isbn,date,source,pages] of [
  ])pb("John Saul",t,date,isbn,"Ballantine Books","Mass Market Paperback","https://www.penguinrandomhouse.com/books/"+slug+"/",pages);
  patch("Ingo Swann","The Natural ESP",{format:"Paperback",publisher:"Bantam New Age Books",isbn:"055334417X",pages:216,source:"https://ctlgs.org/c/books/edition/4004/natural-esp-the-esp-core-and-its-raw-characteristics/",verification:"source-reviewed",country:"US"});
 }
+
+
+// Frank Herbert: edition-specific cover references and paperback identification points.
+{
+ const guide="https://www.nocloo.com/frank-herbert-first-edition-books-identification-points/";
+ const original=t=>editions.find(e=>e.workId==="Frank Herbert::"+t&&e.role==="original-candidate");
+ for(const [t,file,folder,label] of [
+ ["Dune","Herbert-Dune.jpg","","1965 Chilton hardcover; John Schoenherr jacket"],
+ ["Dune Messiah","126583.jpg","currey/","1969 Putnam hardcover; Jack Gaughan jacket"],
+ ["God Emperor of Dune","HerbertF-GodEmp.jpg","knott/","1981 Putnam hardcover; Brad Holland jacket"],
+ ["Heretics of Dune","Herbert-HereticsDune.jpg","langford/","1984 Victor Gollancz hardcover; Jim Burns jacket"]
+ ]){const e=original(t);if(e&&!e.cover)Object.assign(e,{cover:"https://sf-encyclopedia.com/gal/"+folder+file,coverSource:"https://sf-encyclopedia.com/gallery.php?id="+file,coverLabel:label,coverVerification:"source-captioned"})}
+ for(const [t,number,note] of [
+ ["The Book of Frank Herbert","DAW UQ 1039","January 1973 first printing; DAW SF Books No. 39."],
+ ["Destination: Void","Berkley Medallion F1249","June 1966 printing."],
+ ["The Green Brain","Ace F-379","No printing statement on copyright page."],
+ ["The Eyes of Heisenberg","Berkley Medallion F1283","November 1966 printing."],
+ ["The Heaven Makers","Avon 5379","November 1968 first Avon printing."],
+ ["The Santaroga Barrier","Berkley Medallion S1615","October 1968 printing."]
+ ]){const e=original(t);if(e)Object.assign(e,{catalogNumber:number,printingNote:note,source:guide})}
+ const dune=original("Dune");if(dune)Object.assign(dune,{printingNote:"First Edition stated; blue boards with white lettering; first-state jacket priced $5.95. No ISBN issued.",source:guide});
+ const dragon=original("The Dragon in the Sea");if(dragon)Object.assign(dragon,{printingNote:"First edition stated on copyright page; also issued as 21st Century Sub and Under Pressure.",source:guide});
+ const hell=original("Hellstrom's Hive");if(hell)Object.assign(hell,{printingNote:"Science Fiction Book Club issue; earliest identified printing has code 42P on page 277.",source:guide});
+ const god=original("God Emperor of Dune");if(god)Object.assign(god,{printingNote:"Standard trade jacket priced $12.95; signed limited edition is not cataloged here.",source:guide});
+}
