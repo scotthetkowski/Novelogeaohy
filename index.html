@@ -272,12 +272,15 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 <h2>Books</h2>
 <input id="q" type="search" placeholder="Search titles, authors or publishers…" aria-label="Search books">
 <div class="book-filters">
-<label>Decade<select id="decade"><option value="">All Decades</option></select></label>
-<label>Genre (Where Known)<select id="genre"><option value="">All Genres</option></select></label>
-<label>Publisher<select id="publisher"><option value="">All Publishers</option></select></label>
-<label>Format<select id="format"><option value="">All Formats</option><option value="mass">Mass Market Paperback</option><option value="trade">Trade Paperback</option><option value="hardcover">Hardcover</option><option value="paperback">Paperback (Type Unconfirmed)</option></select></label>
+<label>First Publication Decade<select id="decade"><option value="">All Decades</option></select></label>
+<label>Genre<select id="genre"><option value="">All Genres</option></select></label>
+<label>Subgenre<select id="subgenre"><option value="">All Subgenres</option></select></label>
+<label>Edition Publisher<select id="publisher"><option value="">All Publishers</option></select></label>
+<label>Edition Format<select id="format"><option value="">All Formats</option><option value="mass">Mass Market Paperback</option><option value="trade">Trade Paperback</option><option value="hardcover">Hardcover</option><option value="paperback">Paperback (Type Unconfirmed)</option></select></label>
+<label>Publication Type<select id="publicationType"><option value="">All Publication Types</option><option value="originalMass">Mass Market Paperback Originals</option><option value="originalPaperback">All Paperback Originals</option></select></label>
 <button id="clearFilters" type="button">Clear Filters</button>
 </div>
+<p id="filterNote" class="muted" style="font-size:12px;margin:0 0 8px">Filters use documented editions and known genres. Paperback originals indicate a paperback first edition, not necessarily the absence of later hardcovers.</p>
 </section>
 <section class="panel" id="catalogPage" hidden>
 <a href="?view=authors" id="backAuthors" class="back-link">All Authors</a>
@@ -287,14 +290,14 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 <div class="tools" id="collectionTools"><label class="checklabel" id="missingLabel"><input type="checkbox" id="missing"> Missing Only</label><button id="print">Print Checklist</button><button id="export">Export Collection</button><button id="import">Import Backup</button><input id="file" type="file" accept="application/json" hidden></div>
 <div id="progress" hidden></div><div id="list"></div>
 </section><footer>A growing reference for collectors of classic paperback-era fiction and its overlooked authors.</footer></main><dialog id="detail"><div id="info"></div><button onclick="document.getElementById('detail').close()">Close</button></dialog><script>
-</script><script src="./catalog.js?v=20261219-6"></script><script>
+</script><script src="./catalog.js?v=20261219-7"></script><script>
 let owned=new Set(),storageOK=true;try{owned=new Set(JSON.parse(localStorage.getItem('novelography-owned-v1')||'[]'))}catch(e){storageOK=false}let mine=false;const collapsed=new Set(),revealMissing=new Set();const surname=a=>a.replace(/\s+(III|II|IV|Jr\.?|Sr\.?)$/i,'').split(' ').pop();const key=(a,b)=>a+'::'+b[1];function save(){if(window.accountSave){window.accountSave();return}try{localStorage.setItem('novelography-owned-v1',JSON.stringify([...owned]))}catch(e){storageOK=false}}let active=null,page='home';const coverCache=new Map();const kind=b=>/related novel by|estate-authorized sequel/i.test(b[2]||'')?'related':/nonfiction|memoir|screenplay|collection|essay|poem/i.test(b[2]||'')?'other':/#\d/.test(b[2]||'')?'series':'standalone';function sourceLink(url,label){const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}function isbnValid(isbn){const v=String(isbn||'').replace(/[^0-9X]/gi,'');if(v.length===10)return [...v].reduce((n,c,i)=>n+(c.toUpperCase()==='X'?10:Number(c))*(10-i),0)%11===0;if(v.length===13)return [...v].reduce((n,c,i)=>n+Number(c)*(i%2?3:1),0)%10===0;return false}function articleCover(page){if(!coverCache.has(page)){const url='https://en.wikipedia.org/w/api.php?action=query&redirects=1&prop=pageimages&piprop=thumbnail&pithumbsize=320&pilicense=any&format=json&origin=*&titles='+encodeURIComponent(page);coverCache.set(page,fetch(url).then(r=>r.json()).then(j=>Object.values(j.query?.pages||{})[0]?.thumbnail?.source||null).catch(()=>null))}return coverCache.get(page)}const $=id=>document.getElementById(id);function el(tag,txt,cls){let e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;return e}
 const profiles=typeof authorProfiles!=='undefined'?authorProfiles:{};
 const allRows=Object.entries(data).flatMap(([a,bs])=>bs.map(b=>({a,b})));
 const authorURL=name=>'?author='+encodeURIComponent(name);
 function themeHref(href){const url=new URL(href,location.href);if(document.documentElement.dataset.theme)url.searchParams.set('theme',document.documentElement.dataset.theme);else url.searchParams.delete('theme');url.searchParams.delete('font');return url.pathname+url.search+url.hash;}
 function routeLink(label,href){const link=el('a',label);link.href=themeHref(href);link.onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate(href)};return link}
-function applyRoute(){const params=new URLSearchParams(location.search);applyPreviewTheme(params.get('theme'));$('themePreview').value=document.documentElement.dataset.theme||'';for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);$('backAuthors').href=themeHref('?view=authors');const author=params.get('author'),view=params.get('view');active=author&&Object.hasOwn(data,author)?author:null;page=active?'author':params.has('q')?'books':['home','authors','books','bookshelf'].includes(view)?view:'home';mine=page==='bookshelf';$('q').value=page==='books'?(params.get('q')||'').slice(0,200):'';$('authorSearch').value='';$('category').value='all';$('missing').checked=false;for(const id of ['decade','genre','publisher','format'])$(id).value='';render()}
+function applyRoute(){const params=new URLSearchParams(location.search);applyPreviewTheme(params.get('theme'));$('themePreview').value=document.documentElement.dataset.theme||'';for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);$('backAuthors').href=themeHref('?view=authors');const author=params.get('author'),view=params.get('view');active=author&&Object.hasOwn(data,author)?author:null;page=active?'author':params.has('q')?'books':['home','authors','books','bookshelf'].includes(view)?view:'home';mine=page==='bookshelf';$('q').value=page==='books'?(params.get('q')||'').slice(0,200):'';$('authorSearch').value='';$('category').value='all';$('missing').checked=false;for(const id of ['decade','genre','publisher','format','publicationType'])setFilterValue(id,page==='books'?params.get(id):'');refreshSubgenres(page==='books'?params.get('subgenre'):'');render()}
 function navigate(href){history.pushState({},'',themeHref(href));applyRoute();window.scrollTo(0,0)}
 window.addEventListener('popstate',applyRoute);
 for(const link of $('siteNav').querySelectorAll('a'))link.onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate(link.getAttribute('href'))};
@@ -309,18 +312,74 @@ $('themePreview').onchange=e=>{
 };
 $('backAuthors').onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate('?view=authors')};
 function formatKey(format){const f=format||'';return /mass.market/i.test(f)?'mass':/trade paperback/i.test(f)?'trade':/hardcover|hardback/i.test(f)?'hardcover':/paperback/i.test(f)?'paperback':''}
+// Each work may belong to multiple genres and each genre may have several subgenres.
 const knownGenres={
- 'Thomas Page::The Hephaestus Plague':'Science Fiction','Thomas Page::The Spirit':'Horror','Thomas Page::Sigmet Active':'Disaster Thriller','Thomas Page::The Man Who Would Not Die':'Horror',
- 'Ingo Swann::Star Fire':'Science Fiction','Ingo Swann::Purple Fables: Quartet':'Supernatural Fiction','Ingo Swann::The Windy Song':'Supernatural Fiction',
- 'Hank Searls::The Big X':'Science Fiction','Hank Searls::The Astronaut':'Science Fiction','Hank Searls::The Pilgrim Project':'Science Fiction','Hank Searls::The Crowded Sky':'Disaster Thriller','Hank Searls::Firewind':'Disaster Thriller','Hank Searls::Overboard':'Adventure','Hank Searls::The Hero Ship':'Adventure','Hank Searls::Altitude Zero':'Thriller','Hank Searls::Blood Song':'Historical Fiction','Hank Searls::Kataki':'Historical Fiction','Hank Searls::The Adventures of Mike Blair':'Mystery','Hank Searls::The Complete Cases of Mike Blair':'Mystery',
- 'Arthur Herzog III::The Swarm':'Disaster Thriller','Arthur Herzog III::Earthsound':'Disaster Thriller','Arthur Herzog III::Heat':'Disaster Thriller','Arthur Herzog III::IQ 83':'Science Fiction',
- 'Michael Crichton::The Andromeda Strain':'Science Fiction','Michael Crichton::Jurassic Park':'Science Fiction','Michael Crichton::The Lost World':'Science Fiction','Michael Crichton::Sphere':'Science Fiction','Michael Crichton::Timeline':'Science Fiction'
+ 'Thomas Page::The Hephaestus Plague':{'Science Fiction':['Biological'],'Horror':['Creature Features','Animal Attacks'],'Disaster Thriller':['Ecological']},
+ 'Thomas Page::The Spirit':{'Horror':['Creature Features','Supernatural']},
+ 'Thomas Page::Sigmet Active':{'Disaster Thriller':['Weather & Storms','Technological'],'Science Fiction':['Speculative Technology']},
+ 'Thomas Page::The Man Who Would Not Die':{'Horror':[]},
+ 'Ingo Swann::Star Fire':{'Science Fiction':[]},
+ 'Ingo Swann::Purple Fables: Quartet':{'Fantasy':['Supernatural']},
+ 'Ingo Swann::The Windy Song':{'Fantasy':['Supernatural']},
+ 'Hank Searls::The Big X':{'Science Fiction':[],'Thriller':['Aviation']},
+ 'Hank Searls::The Astronaut':{'Science Fiction':['Spaceflight']},
+ 'Hank Searls::The Pilgrim Project':{'Science Fiction':['Spaceflight']},
+ 'Hank Searls::The Crowded Sky':{'Disaster Thriller':['Aviation'],'Thriller':['Aviation']},
+ 'Hank Searls::Firewind':{'Disaster Thriller':['Wildfires'],'Thriller':[]},
+ 'Hank Searls::Overboard':{'Adventure':['Maritime','Survival'],'Thriller':['Maritime']},
+ 'Hank Searls::The Hero Ship':{'Adventure':['Maritime']},
+ 'Hank Searls::Altitude Zero':{'Thriller':['Aviation']},
+ 'Hank Searls::Blood Song':{'Historical Fiction':[]},
+ 'Hank Searls::Kataki':{'Historical Fiction':[]},
+ 'Hank Searls::The Adventures of Mike Blair':{'Mystery':[]},
+ 'Hank Searls::The Complete Cases of Mike Blair':{'Mystery':[]},
+ 'Hank Searls::Jaws 2':{'Horror':['Animal Attacks','Creature Features'],'Novelization':[]},
+ 'Hank Searls::Jaws: The Revenge':{'Horror':['Animal Attacks','Creature Features'],'Novelization':[]},
+ 'Arthur Herzog III::The Swarm':{'Disaster Thriller':['Ecological'],'Horror':['Animal Attacks','Creature Features'],'Science Fiction':['Biological']},
+ 'Arthur Herzog III::Earthsound':{'Disaster Thriller':['Earthquakes','Natural Disasters'],'Thriller':[]},
+ 'Arthur Herzog III::The Heat':{'Disaster Thriller':['Climate','Ecological'],'Science Fiction':['Climate']},
+ 'Arthur Herzog III::Orca':{'Horror':['Animal Attacks'],'Thriller':['Maritime'],'Novelization':[]},
+ 'Arthur Herzog III::IQ 83':{'Science Fiction':['Genetic Engineering'],'Disaster Thriller':['Biological'],'Science Thriller':['Genetic Engineering']},
+ 'Arthur Herzog III::Make Us Happy':{'Science Fiction':['Dystopian']},
+ 'Arthur Herzog III::Glad to Be Here':{'Science Fiction':['Dystopian']},
+ 'Michael Crichton::The Andromeda Strain':{'Science Fiction':['Biological'],'Science Thriller':['Biological','Medical'],'Disaster Thriller':['Biological']},
+ 'Michael Crichton::Jurassic Park':{'Science Fiction':['Genetic Engineering'],'Science Thriller':['Genetic Engineering'],'Horror':['Creature Features']},
+ 'Michael Crichton::The Lost World':{'Science Fiction':['Genetic Engineering'],'Science Thriller':['Genetic Engineering'],'Adventure':['Lost Worlds']},
+ 'Michael Crichton::Sphere':{'Science Fiction':[],'Science Thriller':[],'Adventure':['Underwater Exploration']},
+ 'Michael Crichton::Timeline':{'Science Fiction':['Time Travel'],'Adventure':[]},
+ 'Michael Crichton::A Case of Need':{'Mystery':[],'Science Thriller':['Medical']},
+ 'Michael Crichton::The Terminal Man':{'Science Fiction':['Speculative Technology'],'Science Thriller':['Medical','Technological']},
+ 'Michael Crichton::Congo':{'Adventure':['Lost Worlds'],'Science Thriller':[]},
+ 'Michael Crichton::Prey':{'Science Fiction':['Speculative Technology'],'Science Thriller':['Technological']},
+ 'Michael Crichton::Airframe':{'Thriller':['Aviation','Technological']},
+ 'Michael Crichton::Eruption':{'Disaster Thriller':['Volcanoes','Natural Disasters']},
+ 'John Saul::Cry for the Strangers':{'Horror':['Small-Town Horror','Supernatural']},
+ 'John Saul::Creature':{'Horror':['Small-Town Horror'],'Science Thriller':['Medical']},
+ 'Stephen King::The Stand':{'Horror':[],'Science Fiction':['Post-Apocalyptic'],'Disaster Thriller':['Biological']},
+ 'Stephen King::Cujo':{'Horror':['Animal Attacks','Small-Town Horror']},
+ 'Stephen King::It':{'Horror':['Small-Town Horror','Supernatural','Creature Features']},
+ 'Stephen King::The Shining':{'Horror':['Supernatural']},
+ 'Robin Cook::Coma':{'Science Thriller':['Medical'],'Thriller':[]},
+ 'Robin Cook::Outbreak':{'Science Thriller':['Medical','Biological'],'Disaster Thriller':['Biological']},
+ 'Robin Cook::Mutation':{'Science Thriller':['Medical','Genetic Engineering']}
 };
-function genreOf(a,b){return knownGenres[key(a,b)]||(/nonfiction|memoir/i.test(b[2]||'')?'Nonfiction':/film novelization/i.test(b[2]||'')?'Novelization':'Unclassified')}
+function genresOf(a,b){return knownGenres[key(a,b)]||(/nonfiction|memoir/i.test(b[2]||'')?{'Nonfiction':[]}:/film novelization/i.test(b[2]||'')?{'Novelization':[]}:{'Unclassified':[]})}
+function catalogEditions(a,b){return editionsFor(key(a,b)).filter(e=>['original-candidate','first-paperback','first-hardcover','additional-standard'].includes(e.role))}
+function paperbackOriginal(a,b,type){const records=catalogEditions(a,b),original=records.find(e=>e.role==='original-candidate');if(!original)return false;const format=formatKey(original.format);if(type==='originalMass'?format!=='mass':!['mass','trade','paperback'].includes(format))return false;
+// A same-year hardcover is ambiguous when edition chronology is not established.
+return !records.some(e=>e.role==='first-hardcover'&&(!e.year||e.year<=b[0]));}
+function matchesBook({a,b},f){const editionList=catalogEditions(a,b),genres=genresOf(a,b);
+ const terms=(a+' '+b.join(' ')+' '+Object.entries(genres).flat().join(' ')+' '+editionList.map(e=>[e.title,e.isbn,e.publisher].filter(Boolean).join(' ')).join(' ')).toLowerCase();
+ return (!f.q||terms.includes(f.q.toLowerCase()))&&(!f.decade||Math.floor(b[0]/10)*10===Number(f.decade))&&(!f.genre||Object.hasOwn(genres,f.genre))&&(!f.subgenre||(f.genre?(genres[f.genre]||[]):Object.values(genres).flat()).includes(f.subgenre))&&(!f.publicationType||paperbackOriginal(a,b,f.publicationType))&&(!(f.publisher||f.format)||editionList.some(e=>(!f.publisher||e.publisher===f.publisher)&&(!f.format||formatKey(e.format)===f.format)));
+}
+const filterIds=['decade','genre','subgenre','publisher','format','publicationType'];
 function fillOptions(id,values){const sel=$(id);for(const [v,label] of values){const opt=el('option',label);opt.value=v;sel.append(opt)}}
+function setFilterValue(id,value){const select=$(id);select.value=[...select.options].some(o=>o.value===value)?value:''}
+function refreshSubgenres(preferred){const selected=$('genre').value,sel=$('subgenre');sel.replaceChildren(el('option','All Subgenres'));sel.options[0].value='';const subgenres=[...new Set(allRows.flatMap(({a,b})=>selected?genresOf(a,b)[selected]||[]:Object.values(genresOf(a,b)).flat()))].sort();fillOptions('subgenre',subgenres.map(s=>[s,s]));setFilterValue('subgenre',preferred)}
+function updateBookFilters(){const params=new URLSearchParams(location.search);if(page==='books'){params.set('view','books');for(const id of ['q',...filterIds]){const value=$(id).value.trim();if(value)params.set(id,value);else params.delete(id)}history.replaceState({},'',location.pathname+'?'+params.toString()+location.hash)}render()}
 fillOptions('decade',[...new Set(allRows.map(({b})=>Math.floor(b[0]/10)*10))].sort((a,b)=>a-b).map(y=>[String(y),y+'s']));
-fillOptions('genre',[...new Set(allRows.map(({a,b})=>genreOf(a,b)))].sort().map(s=>[s,s]));
-fillOptions('publisher',[...new Set(allRows.flatMap(({a,b})=>editionsFor(key(a,b)).filter(e=>['original-candidate','first-paperback','first-hardcover','additional-standard'].includes(e.role)).map(e=>e.publisher)).filter(Boolean))].sort((a,b)=>a.localeCompare(b)).map(s=>[s,s]));
+fillOptions('genre',[...new Set(allRows.flatMap(({a,b})=>Object.keys(genresOf(a,b))))].sort().map(s=>[s,s]));
+fillOptions('publisher',[...new Set(allRows.flatMap(({a,b})=>catalogEditions(a,b).map(e=>e.publisher)).filter(Boolean))].sort((a,b)=>a.localeCompare(b)).map(s=>[s,s]));
 function renderHome(){const names=Object.keys(profiles),feature=$('homeFeature'),recent=$('homeRecent');feature.replaceChildren();recent.replaceChildren();if(!names.length){feature.hidden=true;recent.hidden=true;return};const pick=names[Math.floor(Date.now()/86400000)%names.length],info=profiles[pick];feature.hidden=false;feature.append(el('h3','Featured Author'));const title=el('h2','');title.append(routeLink(pick,authorURL(pick)));feature.append(title,el('p',info.years,'muted'),el('p',info.bio));const others=names.slice().reverse().filter(n=>n!==pick).slice(0,3);recent.hidden=!others.length;recent.append(el('h3','Recent Author Profiles'));for(const name of others){const line=el('div','','recent-author');line.append(routeLink(name,authorURL(name)),el('span',profiles[name].years,'muted'));recent.append(line)}}
 function renderAuthors(){const target=$('authors');target.replaceChildren();let letter='',section=null;const q=$('authorSearch').value.trim().toLowerCase();for(const a of Object.keys(data).sort((x,y)=>surname(x).localeCompare(surname(y))||x.localeCompare(y))){const haystack=(a+' '+data[a].map(b=>b[2]||'').join(' ')+' '+(profiles[a]?.bio||'')+' '+(profiles[a]?.collector||'')).toLowerCase();if(q&&!haystack.includes(q))continue;const l=surname(a)[0].toUpperCase();if(l!==letter){letter=l;section=el('section','','directory-group');section.append(el('h3',l));target.append(section)}const line=el('div','','directory-author');line.append(routeLink(a,authorURL(a)),el('span',data[a].length+' works','muted'));section.append(line)}if(!target.childNodes.length)target.append(el('p','No matching authors.'))}
 function render(){
@@ -332,11 +391,7 @@ function render(){
  $('bibliographyFilters').hidden=!authorPage;$('missingLabel').hidden=mine;$('export').hidden=!mine;$('import').hidden=!mine;$('print').hidden=booksPage;$('collectionTools').hidden=false;
  let q=booksPage?$('q').value.trim().toLowerCase():'';
  let rows=allRows.filter(({a,b})=>booksPage?true:mine?owned.has(key(a,b)):a===active);
- if(booksPage){const decade=$('decade').value,genre=$('genre').value,publisher=$('publisher').value,format=$('format').value;rows=rows.filter(({a,b})=>{
-  const editionList=editionsFor(key(a,b)).filter(e=>['original-candidate','first-paperback','first-hardcover','additional-standard'].includes(e.role));
-  const terms=(a+' '+b.join(' ')+' '+editionList.map(e=>[e.title,e.isbn,e.publisher].filter(Boolean).join(' ')).join(' ')).toLowerCase();
-  return (!q||terms.includes(q))&&(!decade||Math.floor(b[0]/10)*10===Number(decade))&&(!genre||genreOf(a,b)===genre)&&(!publisher||editionList.some(e=>e.publisher===publisher&&(!format||formatKey(e.format)===format)))&&(!format||editionList.some(e=>formatKey(e.format)===format));
- })}
+ if(booksPage){const f=Object.fromEntries(filterIds.map(id=>[id,$(id).value]));f.q=q;rows=rows.filter(row=>matchesBook(row,f))}
  if(authorPage&&$('category').value!=='all')rows=rows.filter(({b})=>$('category').value==='fiction'?(!/nonfiction|memoir|screenplay|essay|poem|related novel by/i.test(b[2]||'')):kind(b)===$('category').value);
  const scope=mine?allRows.filter(({a})=>data[a].some(b=>owned.has(key(a,b)))):rows;
  const total=scope.length,have=scope.filter(({a,b})=>owned.has(key(a,b))).length;
@@ -347,8 +402,8 @@ function render(){
  $('heading').textContent=mine?'My Bookshelf':authorPage?active:'Book Results';
  const profile=$('authorProfile'),authorInfo=authorPage?profiles[active]:null;
  profile.replaceChildren();profile.hidden=!authorInfo;if(authorInfo){profile.append(el('p',authorInfo.years+' · '+authorInfo.location,'author-dates'));profile.append(el('p',authorInfo.bio));profile.append(el('p',authorInfo.collector));const refs=el('details','','book-source');refs.append(el('summary','Author References'));for(const [label,url] of authorInfo.links){const p=el('p','');p.append(sourceLink(url,label));refs.append(p)}profile.append(refs)}
- $('count').textContent=$('missing').checked&&!mine?rows.length+' missing of '+total+' works':rows.length+(mine?' owned ':' ')+(rows.length===1?'work':'works');
- $('list').replaceChildren();if(!rows.length)$('list').append(el('p',mine?'Your bookshelf is empty. Mark books as Owned to add them.':$('missing').checked&&total?'Collection Complete!':'No matching books.'));
+ $('count').textContent=$('missing').checked&&!mine?rows.length+' missing of '+total+' works':booksPage?rows.length+' of '+allRows.length+' works':rows.length+(mine?' owned ':' ')+(rows.length===1?'work':'works');
+ $('list').replaceChildren();if(!rows.length)$('list').append(el('p',mine?'Your bookshelf is empty. Mark books as Owned to add them.':$('missing').checked&&total?'Collection Complete!':booksPage?'No documented matches yet. Try removing a filter; some edition and genre records are still incomplete.':'No matching books.'));
  let destination=$('list'),groups=new Map();
  if(mine){const names=[...new Set(scope.map(x=>x.a))].sort((a,b)=>surname(a).localeCompare(surname(b))||a.localeCompare(b));rows=[];for(let a of names){const all=scope.filter(x=>x.a===a),n=all.filter(x=>owned.has(key(a,x.b))).length;const section=el('section','','author-group'),heading=el('div','','shelf-heading'),link=routeLink(a,authorURL(a)),head=el('button',n+'/'+all.length+' Owned '+(collapsed.has(a)?'▸':'▾'),'group-head');head.setAttribute('aria-expanded',String(!collapsed.has(a)));head.onclick=()=>{collapsed.has(a)?collapsed.delete(a):collapsed.add(a);render()};heading.append(link,head);section.append(heading);const body=el('div','');body.hidden=collapsed.has(a);const toggle=el('button',revealMissing.has(a)?'Hide Missing Books':'Show Missing Books ('+(all.length-n)+')','group-toggle');toggle.onclick=()=>{revealMissing.has(a)?revealMissing.delete(a):revealMissing.add(a);render()};body.append(toggle);section.append(body);$('list').append(section);groups.set(a,body);rows.push(...all.filter(x=>revealMissing.has(a)||owned.has(key(a,x.b))).sort((x,y)=>direction*(x.b[0]-y.b[0])))}}
 for(let {a,b} of rows){
@@ -377,7 +432,7 @@ for(let {a,b} of rows){
   if(pb?.cover||pb?.coverArticle)addCover(pb,false);
   if(hc?.cover||hc?.coverArticle)addCover(hc,false);
   c.append(el('h3',b[1],'inline-book-title'));
-  if(booksPage){const by=el('p','','book-context');by.append(routeLink(a,authorURL(a)));c.append(by)}
+  if(booksPage){const by=el('p','','book-context');by.append(routeLink(a,authorURL(a)));c.append(by);const tags=genresOf(a,b),labels=Object.entries(tags).filter(([g])=>g!=='Unclassified').map(([g,subs])=>g+(subs.length?' — '+subs.join(', '):''));if(labels.length)c.append(el('p',labels.join(' · '),'book-context'))}
   const context=(b[2]||'').split(/;\s*/).filter(s=>/^(As |With |Also titled |Alternate title|Nonfiction|Memoir|Screenplay|Collection|Essay|Novella|Related novel|Estate-authorized|Film novelization|attribution and edition unverified)/i.test(s)).map(s=>s.trim()).join(' · ');
   function addEdition(record,isOriginal){
     const row=el('div','','edition-line');
@@ -423,9 +478,9 @@ for(let {a,b} of rows){
   const label=el('label','','checklabel');label.append(cb,document.createTextNode('Owned'));r.append(label);
   (groups.get(a)||destination).append(r)
 }}$('missing').onchange=render;$('print').onclick=()=>window.print();$('export').onclick=()=>{let url=URL.createObjectURL(new Blob([JSON.stringify({version:1,owned:[...owned]},null,2)],{type:'application/json'}));let a=el('a','');a.href=url;a.download='novelography-collection.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};$('import').onclick=()=>$('file').click();$('file').onchange=async()=>{try{let d=JSON.parse(await $('file').files[0].text());if(d.version!==1||!Array.isArray(d.owned)||!d.owned.every(x=>typeof x==='string'))throw Error();owned=new Set([...owned,...d.owned]);save();render();alert('Collection merged successfully.')}catch(e){alert('Invalid backup file.')} $('file').value=''};
-$('q').oninput=render;$('authorSearch').oninput=renderAuthors;$('sort').onchange=render;$('category').onchange=render;
-for(const id of ['decade','genre','publisher','format'])$(id).onchange=render;
-$('clearFilters').onclick=()=>{$('q').value='';for(const id of ['decade','genre','publisher','format'])$(id).value='';$('missing').checked=false;render()};
+$('q').oninput=updateBookFilters;$('authorSearch').oninput=renderAuthors;$('sort').onchange=render;$('category').onchange=render;
+for(const id of filterIds)$(id).onchange=()=>{if(id==='genre')refreshSubgenres('');updateBookFilters()};
+$('clearFilters').onclick=()=>{$('q').value='';for(const id of filterIds)$(id).value='';refreshSubgenres('');$('missing').checked=false;updateBookFilters()};
 applyRoute();</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
 (()=>{
 const status=$('accountStatus'), msg=$('authStatus'), dialog=$('authDialog');
