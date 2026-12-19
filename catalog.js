@@ -1096,3 +1096,66 @@ authorProfiles["Thomas Page"]={
   editions.push({id:workId+"::first-paperback",workId,role:"first-paperback",year,publisher,format:"Mass market paperback",isbn,source,cover:cover||(isbn?"https://covers.openlibrary.org/b/isbn/"+isbn+"-M.jpg?default=false":null),coverLabel:"Edition image candidate",printingNote,verification:"provisional"});
  }
 }
+
+// Edition-specific vintage cover references for Thomas Page.
+for(const [title,role,cover,coverSource,coverLabel] of [
+  [
+    "The Hephaestus Plague",
+    "original-candidate",
+    "https://pictures.abebooks.com/inventory/32384154379._SL300_.jpg",
+    "https://www.abebooks.com/first-edition/Hephaestus-Plague-Thomas-Page-First-Edition/32384154379/bd",
+    "Seller-reported 1973 hardcover photo"
+  ],
+  [
+    "The Hephaestus Plague",
+    "first-paperback",
+    "https://pictures.abebooks.com/inventory/32302250121._SL300_.jpg",
+    "https://www.abebooks.com/servlet/BookDetailsPL?bi=32302250121",
+    "Seller-reported 1975 Bantam cover"
+  ],
+  [
+    "The Spirit",
+    "original-candidate",
+    "https://i.ebayimg.com/images/g/a88AAOSwpyBmrXOU/s-l1200.jpg",
+    "https://www.ebay.com/itm/235680046006",
+    "Seller-reported 1977 hardcover photo"
+  ],
+  [
+    "The Spirit",
+    "first-paperback",
+    "https://pictures.abebooks.com/isbn/9780345276391-es.jpg",
+    "https://www.iberlibro.com/9780345276391/Spirit-Page-Thomas-0345276396/plp",
+    "ISBN-matched 1978 Ballantine cover candidate"
+  ],
+  [
+    "Sigmet Active",
+    "original-candidate",
+    "https://covers.openlibrary.org/b/id/8289001-L.jpg",
+    "https://openlibrary.org/books/OL4741601M",
+    "1978 library catalog cover candidate"
+  ],
+  [
+    "Sigmet Active",
+    "first-paperback",
+    "https://i.ebayimg.com/images/g/L2QAAOSwjPlmpWae/s-l1600.webp",
+    "https://www.ebay.co.uk/itm/186596535971",
+    "Seller-reported Charter paperback cover; date from contemporary publisher advertisement"
+  ],
+  [
+    "The Man Who Would Not Die",
+    "original-candidate",
+    "https://covers.openlibrary.org/b/id/12845816-L.jpg",
+    "https://openlibrary.org/books/OL3786352M",
+    "1981 library catalog cover candidate"
+  ],
+  [
+    "The Man Who Would Not Die",
+    "first-paperback",
+    "https://images.pangobooks.com/images/d6312f97-05f9-4d77-9e34-92f8e935acc4?crop=1%3A1&quality=85&width=800",
+    "https://pangobooks.com/titles/the-man-who-would-not-die",
+    "Seller-reported 1982 Signet paperback cover"
+  ]
+]){
+ const e=editions.find(e=>e.workId==="Thomas Page::"+title&&e.role===role);
+ if(e)Object.assign(e,{cover,coverSource,coverLabel});
+}
