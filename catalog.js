@@ -1235,3 +1235,509 @@ const additionalGenreTags={
  "Stephen King::Later":{"Mystery":[],"Horror":["Supernatural"]}
 };
 for(const b of data["John Saul"])if(!additionalGenreTags["John Saul::"+b[1]])additionalGenreTags["John Saul::"+b[1]]={"Horror":[]};
+
+// Edition research pass: source-linked ISBNs and vintage cover candidates. An ISBN match is not proof of a first-printing jacket.
+{
+const researchedEditions=[
+  {
+    "author": "Arthur Herzog III",
+    "title": "The Swarm",
+    "isbn": "0671217097",
+    "source": "https://en.wikipedia.org/wiki/Arthur_Herzog"
+  },
+  {
+    "author": "Arthur Herzog III",
+    "title": "Earthsound",
+    "isbn": "0671219936",
+    "source": "https://en.wikipedia.org/wiki/Arthur_Herzog"
+  },
+  {
+    "author": "Arthur Herzog III",
+    "title": "The Heat",
+    "isbn": "0671225324",
+    "source": "https://en.wikipedia.org/wiki/Arthur_Herzog"
+  },
+  {
+    "author": "Arthur Herzog III",
+    "title": "IQ 83",
+    "isbn": "0671229060",
+    "source": "https://en.wikipedia.org/wiki/Arthur_Herzog"
+  },
+  {
+    "author": "Arthur Herzog III",
+    "title": "Glad to Be Here",
+    "isbn": "0690018185",
+    "source": "https://en.wikipedia.org/wiki/Arthur_Herzog"
+  },
+  {
+    "author": "Arthur Herzog III",
+    "title": "Make Us Happy",
+    "isbn": "0690014600",
+    "source": "https://www.lwcurrey.com/pages/books/175250/arthur-herzog/make-us-happy",
+    "cover": "https://lwcurrey.cdn.bibliopolis.com/pictures/175250.jpg?auto=webp&fit=bounds&height=1000&v=1725808612&width=768"
+  },
+  {
+    "author": "Arthur Herzog III",
+    "title": "Aries Rising",
+    "isbn": "0399900888",
+    "source": "https://www.bookstellyouwhy.com/pages/books/31003/arthur-herzog/aries-rising-1st-edition-1st-printing"
+  },
+  {
+    "author": "Arthur Herzog III",
+    "title": "The Craving",
+    "isbn": "0440110149",
+    "source": "https://www.abebooks.com/9780440110149/Craving-Herzog-Arthur-III-0440110149/plp"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Carrie",
+    "isbn": "0385086954",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-"
+  },
+  {
+    "author": "Stephen King",
+    "title": "'Salem's Lot",
+    "isbn": "9780385007511",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-",
+    "art": "'Salem's_Lot"
+  },
+  {
+    "author": "Stephen King",
+    "title": "The Shining",
+    "isbn": "9780385121675",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-",
+    "art": "The_Shining_(novel)"
+  },
+  {
+    "author": "Stephen King",
+    "title": "The Stand",
+    "isbn": "0385121687",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Night Shift",
+    "isbn": "0385129912",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-"
+  },
+  {
+    "author": "Stephen King",
+    "title": "The Dead Zone",
+    "isbn": "0670260770",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Firestarter",
+    "isbn": "0670315419",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Cujo",
+    "isbn": "0670451932",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Different Seasons",
+    "isbn": "9780670272662",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-",
+    "art": "Different_Seasons"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Christine",
+    "isbn": "9780670220267",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-",
+    "art": "Christine_(King_novel)"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Pet Sematary",
+    "isbn": "9780385182447",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-",
+    "art": "Pet_Sematary"
+  },
+  {
+    "author": "Stephen King",
+    "title": "The Talisman",
+    "isbn": "9780670691999",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Thinner",
+    "isbn": "9780453004688",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-",
+    "art": "Thinner_(novel)"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Skeleton Crew",
+    "isbn": "9780399130397",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-",
+    "art": "Skeleton_Crew_(short_story_collection)"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Misery",
+    "isbn": "9780670813643",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-",
+    "art": "Misery_(novel)"
+  },
+  {
+    "author": "Stephen King",
+    "title": "The Tommyknockers",
+    "isbn": "9780399133145",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-"
+  },
+  {
+    "author": "Stephen King",
+    "title": "The Dark Half",
+    "isbn": "9780670829828",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Needful Things",
+    "isbn": "9780670839537",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Nightmares & Dreamscapes",
+    "isbn": "9780670851089",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Insomnia",
+    "isbn": "0670855030",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Rose Madder",
+    "isbn": "0670858692",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Desperation",
+    "isbn": "9780670868360",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-"
+  },
+  {
+    "author": "Stephen King",
+    "title": "The Regulators",
+    "isbn": "9780525941903",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-",
+    "art": "The_Regulators_(novel)"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Bag of Bones",
+    "isbn": "0684853507",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Hearts in Atlantis",
+    "isbn": "0684853515",
+    "source": "https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-"
+  },
+  {
+    "author": "Stephen King",
+    "title": "It",
+    "isbn": "0670813028",
+    "source": "https://stephenkingtruevalue.com/books/it/us-first-edition"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Gerald's Game",
+    "isbn": "9780670846504",
+    "source": "https://bestsellers.lib.virginia.edu/submissions/387.html"
+  },
+  {
+    "author": "Stephen King",
+    "title": "Dolores Claiborne",
+    "isbn": "9780670844524",
+    "source": "https://ctlgs.org/c/books/edition/660958/dolores-claiborne/"
+  },
+  {
+    "author": "Stephen King",
+    "title": "The Girl Who Loved Tom Gordon",
+    "isbn": "9780684867625",
+    "source": "https://bestsellers.lib.virginia.edu/submissions/379.html"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Coma",
+    "isbn": "0316155101",
+    "source": "https://en.wikipedia.org/wiki/Coma_%28novel%29",
+    "art": "Coma_(novel)"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Sphinx",
+    "isbn": "0399123288",
+    "source": "https://www.abebooks.com/9780399123283/SPHINX-Cook-Robin-0399123288/plp",
+    "art": "Sphinx_(novel)"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Brain",
+    "isbn": "0399125639",
+    "source": "https://books.google.com/books/about/Brain.html?id=-xeZ0QEACAAJ"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Fever",
+    "isbn": null,
+    "source": "https://en.wikipedia.org/wiki/Fever_%28Cook_novel%29",
+    "art": "Fever_(Cook_novel)"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Godplayer",
+    "isbn": "039912764X",
+    "source": "https://www.rarebookcellar.com/pages/books/115484/robin-cook/godplayer"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Mindbend",
+    "isbn": "0399129669",
+    "source": "https://www.abaa.org/book/257046023"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Outbreak",
+    "isbn": "0399131876",
+    "source": "https://catalog.library.tamu.edu/Record/in00000432292/Description"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Mortal Fear",
+    "isbn": "0399133186",
+    "source": "https://www.bookstores.com/books/mortal-fear-robin-cook/9780399133183"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Mutation",
+    "isbn": "9780399134029",
+    "source": "https://www.publishersweekly.com/9780399134029"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Vital Signs",
+    "isbn": "9780399135750",
+    "source": "https://www.publishersweekly.com/9780399135750"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Terminal",
+    "isbn": "0399137718",
+    "source": "https://www.bookstellyouwhy.com/pages/books/30353/robin-cook/terminal-1st-edition-1st-printing"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Fatal Cure",
+    "isbn": "9780399138799",
+    "source": "https://www.publishersweekly.com/978-0-399-13879-9"
+  },
+  {
+    "author": "John Saul",
+    "title": "Suffer the Children",
+    "isbn": null,
+    "source": "https://www.ebay.com/itm/136406859249",
+    "cover": "https://i.ebayimg.com/images/g/zGAAAeSwy0Vot3ps/s-l1600.webp"
+  },
+  {
+    "author": "John Saul",
+    "title": "Cry for the Strangers",
+    "isbn": "0440118697",
+    "source": "https://www.abebooks.com/9780440118695/Cry-Strangers-John-Saul-0440118697/plp",
+    "format": "Mass market paperback",
+    "publisher": "Dell"
+  },
+  {
+    "author": "John Saul",
+    "title": "Sleepwalk",
+    "isbn": "9780553288346",
+    "source": "https://www.penguinrandomhouse.com/books/160950/sleepwalk-by-john-saul/",
+    "format": "Mass market paperback",
+    "publisher": "Bantam"
+  },
+  {
+    "author": "John Saul",
+    "title": "Shadows",
+    "isbn": "9780553074741",
+    "source": "https://www.publishersweekly.com/9780553074741",
+    "format": "Hardcover",
+    "publisher": "Bantam Books"
+  },
+  {
+    "author": "John Saul",
+    "title": "Guardian",
+    "isbn": "9780449908624",
+    "source": "https://www.publishersweekly.com/9780449908624",
+    "format": "Hardcover",
+    "publisher": "Fawcett Books"
+  },
+  {
+    "author": "John Saul",
+    "title": "The Homing",
+    "isbn": "9780449908631",
+    "source": "https://www.publishersweekly.com/9780449223796",
+    "format": "Hardcover",
+    "publisher": "Fawcett Books"
+  },
+  {
+    "author": "John Saul",
+    "title": "Black Lightning",
+    "isbn": "9780449908648",
+    "source": "https://www.goodreads.com/work/editions/1832524-black-lightning",
+    "format": "Hardcover",
+    "publisher": "Fawcett Books"
+  },
+  {
+    "author": "John Saul",
+    "title": "The Presence",
+    "isbn": "0449910555",
+    "source": "https://www.bookstellyouwhy.com/pages/books/31224/john-saul/the-presence-1st-edition-1st-printing",
+    "format": "Hardcover",
+    "publisher": "Fawcett Columbine"
+  },
+  {
+    "author": "John Saul",
+    "title": "The Right Hand of Evil",
+    "isbn": "9780345433169",
+    "source": "https://www.publishersweekly.com/9780345433169",
+    "format": "Hardcover",
+    "publisher": "Ballantine Books"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Brain",
+    "isbn": "9780451157973",
+    "source": "https://www.penguinrandomhouse.com/books/301821/brain-by-robin-cook/",
+    "role": "first-paperback",
+    "format": "Mass market paperback",
+    "year": 1982,
+    "publisher": "Signet"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Fever",
+    "isbn": "0451119932",
+    "source": "https://www.kaliber38.de/autoren/robin_cook/robin_cook_fever.htm",
+    "role": "first-paperback",
+    "format": "Mass market paperback",
+    "year": 1983,
+    "publisher": "Signet"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Godplayer",
+    "isbn": "0451157281",
+    "source": "https://cir.nii.ac.jp/crid/1970586434818129055",
+    "role": "first-paperback",
+    "format": "Mass market paperback",
+    "year": 1984,
+    "publisher": "Signet"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Mindbend",
+    "isbn": "0451141083",
+    "source": "https://catalog.library.tamu.edu/Record/in00000396567/Description",
+    "role": "first-paperback",
+    "format": "Mass market paperback",
+    "year": 1986,
+    "publisher": "Signet"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Outbreak",
+    "isbn": "9780425106877",
+    "source": "https://www.penguinrandomhouse.com/books/334619/outbreak-by-robin-cook/",
+    "role": "first-paperback",
+    "format": "Mass market paperback",
+    "year": 1988,
+    "publisher": "Berkley"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Mortal Fear",
+    "isbn": "9780425113882",
+    "source": "https://www.goodreads.com/work/editions/517490-mortal-fear?expanded=true",
+    "role": "first-paperback",
+    "format": "Mass market paperback",
+    "year": 1989,
+    "publisher": "Berkley"
+  },
+  {
+    "author": "Robin Cook",
+    "title": "Blindsight",
+    "isbn": "9780425136195",
+    "source": "https://www.penguinrandomhouse.com/books/334975/blindsight-by-robin-cook/paperback/",
+    "role": "first-paperback",
+    "format": "Mass market paperback",
+    "year": 1993,
+    "publisher": "Berkley"
+  },
+  {
+    "author": "John Saul",
+    "title": "Second Child",
+    "isbn": "0553287303",
+    "source": "https://catalog.freelibrary.org/Record/203889",
+    "role": "first-paperback",
+    "format": "Mass market paperback",
+    "year": 1991,
+    "publisher": "Bantam"
+  },
+  {
+    "author": "John Saul",
+    "title": "The Homing",
+    "isbn": "9780449223796",
+    "source": "https://www.publishersweekly.com/9780449223796",
+    "role": "first-paperback",
+    "format": "Mass market paperback",
+    "year": 1995,
+    "publisher": "Fawcett"
+  },
+  {
+    "author": "John Saul",
+    "title": "Black Lightning",
+    "isbn": "9780449225042",
+    "source": "https://www.goodreads.com/work/editions/1832524-black-lightning",
+    "role": "first-paperback",
+    "format": "Mass market paperback",
+    "year": 1996,
+    "publisher": "Fawcett"
+  }
+];
+for(const row of researchedEditions){
+ const workId=row.author+"::"+row.title, role=row.role||"original-candidate";
+ const work=data[row.author]?.find(b=>b[1]===row.title); if(!work)continue;
+ let e=editions.find(e=>e.workId===workId&&e.role===role);
+ if(!e){if(!row.year||!row.format||!row.publisher)continue;e={id:workId+"::"+role,workId,role,year:row.year,format:row.format,publisher:row.publisher,isbn:null,cover:null,verification:"provisional"};editions.push(e);}
+ if(!e.year)e.year=row.year||work[0];
+ if(row.isbn)e.isbn=row.isbn;
+ if(row.format)e.format=row.format;
+ if(row.publisher)e.publisher=row.publisher;
+ if(!e.source||role==="first-paperback"||row.format)e.source=row.source;
+ e.editionSource=row.source;
+ if(!e.cover&&!e.coverArticle){
+  if(row.cover){e.cover=row.cover;e.coverSource=row.source;e.coverLabel="Seller-documented first edition cover";e.coverVerification="seller-reported";}
+  else if(row.art){e.coverArticle=row.art;e.coverSource="https://en.wikipedia.org/wiki/"+encodeURIComponent(row.art);e.coverLabel="Source-captioned first-edition cover";e.coverVerification="source-captioned";}
+  else if(row.isbn){e.cover="https://covers.openlibrary.org/b/isbn/"+row.isbn+"-M.jpg?default=false";e.coverSource=row.source;e.coverLabel="ISBN-matched edition image candidate; printing artwork not confirmed";e.coverVerification="candidate";}
+ }
+}
+for(const e of editions){
+ if(e.isbn&&/^([0-9]{9}[0-9X]|[0-9]{13})$/.test(e.isbn)&&!e.cover&&!e.coverArticle){
+  e.cover="https://covers.openlibrary.org/b/isbn/"+e.isbn+"-M.jpg?default=false";e.coverSource=e.source;e.coverLabel="ISBN-matched edition image candidate; printing artwork not confirmed";e.coverVerification="candidate";
+ }
+}
+}
