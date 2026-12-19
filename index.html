@@ -59,10 +59,11 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 
 
 /* A quiet reference-library introduction and author profiles. */
-.home-intro{padding:8px 21px 4px}
+.home-intro{padding:8px 12px 4px}
+.home-intro .intro{text-align:justify;hyphens:auto}
 .home-intro h2{margin-top:0}
 .home-intro .intro:last-child{margin-bottom:0}
-@media(max-width:480px){.home-intro{padding-inline:13px}}
+@media(max-width:480px){.home-intro{padding-inline:6px}}
 .intro{font-size:15px;line-height:1.5;margin:0 0 10px}
 .featured{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
 .featured button{font-weight:bold;padding:6px 10px;font-size:14px}
@@ -71,6 +72,9 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 .author-profile p{margin:5px 0 8px}
 .author-portrait{float:left;width:142px;max-width:35%;margin:0 14px 8px 0;font-size:10px;line-height:1.35;overflow-wrap:anywhere}
 .portrait-print{display:block;position:relative;aspect-ratio:4/5;overflow:hidden;border:5px solid #faf2de;outline:1px solid #b7aa8f;box-shadow:1px 2px 4px #32220c29;margin:2px 1px 7px;background:#e6d6b8}
+.portrait-print.unavailable{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#57452f;text-align:center;font:italic 15px/1.15 Georgia,serif}
+.unavailable::before{content:"";width:55%;aspect-ratio:1;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%236e593d' stroke-width='3' stroke-linecap='round'%3E%3Crect x='5' y='9' width='38' height='30' rx='2'/%3E%3Ccircle cx='31' cy='18' r='3'/%3E%3Cpath d='M6 33l11-12 9 10 5-5 11 11M3 3l42 42'/%3E%3C/svg%3E")}
+.recent-author .unavailable::before{width:78%}
 .portrait-print img{position:absolute;max-width:none;width:var(--size);height:auto;left:var(--x);top:var(--y);filter:grayscale(1) sepia(.36) contrast(1.08)}
 .portrait-print:after{content:"";position:absolute;inset:0;background:radial-gradient(#291c1028 .55px,transparent .8px) 0 0/3px 3px;box-shadow:inset 0 0 16px #351d1126;pointer-events:none}
 .author-portrait figcaption{font:11px/1.35 Georgia,serif}
@@ -283,7 +287,7 @@ header{border-bottom-width:0}
 </dialog>
 <script src="./profile.js"></script>
 <dialog id="authDialog"><h2>Welcome to Novelography</h2><form id="authForm"><label>Email<input id="email" type="email" required autocomplete="email"></label><label>Password<input id="password" type="password" minlength="8" required autocomplete="current-password"></label><div class="tools"><button type="submit" value="login">Sign in</button><button type="submit" value="signup">Register</button><button type="button" id="resetPassword">Reset password</button><button type="button" id="closeAuth">Close</button></div></form><p id="authStatus" role="status"></p></dialog><section id="homePage" hidden>
-<div class="home-intro">
+<div class="home-intro" lang="en">
 <h2>Discover overlooked authors.</h2>
 <p class="intro">Novelography is an independent literary reference dedicated to rediscovering the golden age of American mass-market paperbacks, from 1939 to 1999. It celebrates an era when affordable fiction filled bookstore shelves, newsstands and drugstore racks, introducing generations of readers to new worlds, unforgettable stories and remarkable authors.</p>
 <p class="intro">Explore the works of familiar favorites alongside forgotten writers, overlooked novels and paperback originals that never received a hardcover debut. Browse chronological author bibliographies, original publication dates, publishers, edition formats and vintage cover art, with particular attention to first editions and notable paperback printings.</p>
@@ -427,6 +431,14 @@ const authorPortraits={
   'Robin Cook':['cook','Robin_Cook.JPG','Peterson, 2008',169,-49,-6,'by-sa']
 };
 function portraitPrint(name,thumbnail=false){
+  if(!authorPortraits[name]){
+    const label='Image not available';
+    const placeholder=el('span',thumbnail?'':label,'portrait-print unavailable');
+    placeholder.title=label;
+    placeholder.setAttribute('role','img');
+    placeholder.setAttribute('aria-label',label);
+    return placeholder;
+  }
   const [id,,,size,x,y]=authorPortraits[name];
   const print=el('span','','portrait-print'),img=el('img','');
   img.alt=thumbnail?'':'Photograph of '+name;
@@ -439,7 +451,12 @@ function portraitPrint(name,thumbnail=false){
   return print;
 }
 function addAuthorPortrait(target,name){
-  if(!authorPortraits[name])return;
+  if(!authorPortraits[name]){
+    const frame=el('figure','','author-portrait');
+    frame.append(portraitPrint(name));
+    target.append(frame);
+    return;
+  }
   const [,file,credit,,,,license]=authorPortraits[name];
   const figure=el('figure','','author-portrait'),caption=el('figcaption','');
   const commons=!file.startsWith('https://');
@@ -452,7 +469,7 @@ function addAuthorPortrait(target,name){
 function renderHome(){const names=Object.keys(profiles),feature=$('homeFeature'),recent=$('homeRecent');feature.replaceChildren();recent.replaceChildren();if(!names.length){feature.hidden=true;recent.hidden=true;return};const pick=names[Math.floor(Date.now()/86400000)%names.length],info=profiles[pick];feature.hidden=false;feature.append(el('h3','Featured Author'));const title=el('h2','');title.append(routeLink(pick,authorURL(pick)));feature.append(title);addAuthorPortrait(feature,pick);feature.append(el('p',info.years,'muted'),el('p',info.bio));const others=names.slice().reverse().filter(n=>n!==pick).slice(0,10);recent.hidden=!others.length;recent.append(el('h3','Recent Author Profiles'));for(const name of others){const line=el('div','','recent-author');
   const link=routeLink(name,authorURL(name));
   link.replaceChildren(el('span',name));
-  if(authorPortraits[name])link.prepend(portraitPrint(name,true));
+  link.prepend(portraitPrint(name,true));
   line.append(link,el('span',profiles[name].years,'muted'));
   recent.append(line);
 }}
