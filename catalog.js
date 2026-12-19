@@ -1922,3 +1922,46 @@ for(const e of editions){
  }
 }
 }
+
+// Visual cover audit: reject interior scans and bare boards; use edition-specific jacket or paperback images.
+for(const [id,cover,coverSource,coverLabel,coverVerification] of [
+  [
+    "Arthur Herzog III::Earthsound::original-candidate",
+    "https://pictures.abebooks.com/isbn/9780671219932-us.jpg",
+    "https://www.abebooks.com/9780671219932/Earthsound-Arthur-Herzog-0671219936/plp",
+    "Visually checked dust jacket; ISBN-matched 1975 edition, printing unconfirmed",
+    "visual-checked"
+  ],
+  [
+    "Arthur Herzog III::The Heat::original-candidate",
+    "https://pictures.abebooks.com/inventory/31242192019._SL300_.jpg",
+    "https://www.abebooks.com/first-edition/Heat-Arthur-Herzog-Simon-Schuster/31242192019/bd",
+    "Visually checked dust jacket; seller documents first printing",
+    "seller-reported"
+  ],
+  [
+    "Arthur Herzog III::Orca::original-candidate",
+    "https://i.ebayimg.com/images/g/EAIAAeSwFytrIb-M/s-l500.webp",
+    "https://www.ebay.com/itm/377736512085",
+    "Visually checked Pocket Books cover; seller documents 1977 edition",
+    "seller-reported"
+  ],
+  [
+    "Arthur Herzog III::The Swarm::first-paperback",
+    "https://pictures.abebooks.com/isbn/9780451063519-us.jpg",
+    "https://www.abebooks.com/9780451063519/Swarm-Herzog-Arthur-0451063511/plp",
+    "Visually checked Signet 1975 edition artwork; first printing unconfirmed",
+    "visual-checked"
+  ],
+  [
+    "John Saul::The God Project::original-candidate",
+    null,
+    "https://www.goodreads.com/work/editions/893232-the-god-project",
+    "Prior image showed bare boards, not dust jacket; replacement pending",
+    "rejected"
+  ]
+]){
+ const e=editions.find(item=>item.id===id);if(!e)continue;
+ Object.assign(e,{cover,coverSource,coverLabel,coverVerification});delete e.coverArticle;
+ if(!cover)e.coverRejected=true;
+}
