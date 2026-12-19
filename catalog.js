@@ -207,8 +207,217 @@ data["Michael Crichton"].sort((a,b)=>a[0]-b[0]);
  for(const e of editions){if(e.role==="original-candidate"&&e.workId.startsWith("Michael Crichton::")){if((e.printingNote||"").includes("Signed Franklin Library"))e.printingNote=null;if(e.coverLabel==="First trade cover (source)")e.coverLabel="First standard hardcover (source)";}}
 }
 
-// Early standard US paperback records; priority and artwork still under review.
-for(const [title,year,publisher,isbn] of [["Jurassic Park",1991,"Ballantine Books","0345370775"],["Sphere",1988,"Ballantine Books",null],["Rising Sun",1992,"Ballantine Books",null],["The Lost World",1996,"Ballantine Books",null],["Airframe",1997,"Ballantine Books",null]]){
+// Early standard US paperback records; first-edition priority and cover art remain under review.
+for(const [title,year,publisher,format,isbn,source] of [
+ [
+  "A Case of Need",
+  1969,
+  "Signet",
+  "Mass market paperback",
+  null,
+  "https://books.google.com/books/about/A_Case_of_Need.html?id=cg93WbGEOh8C"
+ ],
+ [
+  "The Andromeda Strain",
+  1970,
+  "Dell Books",
+  "Mass market paperback",
+  null,
+  "https://websites.umich.edu/johnloyd/books/details/9835.html"
+ ],
+ [
+  "The Venom Business",
+  1970,
+  "Signet",
+  "Mass market paperback",
+  "0451042387",
+  "https://www.abebooks.com/9780451042385/Venom-Business-Crichton-Michael-Writing-0451042387/plp"
+ ],
+ [
+  "Five Patients",
+  1971,
+  "Bantam Books",
+  "Mass market paperback",
+  null,
+  "https://www.ebay.com/itm/860230314300"
+ ],
+ [
+  "Dealing",
+  1972,
+  "Bantam Books",
+  "Mass market paperback",
+  null,
+  "https://www.zvab.com/DEALING-Berkeley-to-Boston-Forty-Brick-Lost-Bag/32201583782/bd"
+ ],
+ [
+  "Binary",
+  1973,
+  "Bantam Books",
+  "Mass market paperback",
+  null,
+  "https://www.abebooks.com/first-edition/Binary-First-PB-Edition-pseudonym-Michael/31717586766/bd"
+ ],
+ [
+  "The Terminal Man",
+  1973,
+  "Bantam Books",
+  "Mass market paperback",
+  null,
+  "https://books.google.com/books/about/The_Terminal_Man.html?id=N_npAAAAMAAJ"
+ ],
+ [
+  "The Great Train Robbery",
+  1976,
+  "Bantam Books",
+  "Mass market paperback",
+  "0553024248",
+  "https://www.bibliotheek.nl/catalogus/titel.750062835.html/the-great-train-robbery/"
+ ],
+ [
+  "Eaters of the Dead",
+  1977,
+  "Bantam Books",
+  "Mass market paperback",
+  null,
+  "https://search.worldcat.org/title/2907225"
+ ],
+ [
+  "Congo",
+  1981,
+  "Avon Books",
+  "Mass market paperback",
+  "038056176X",
+  "https://www.abebooks.com/9780380561766/Congo-Crichton-Michael-038056176X/plp"
+ ],
+ [
+  "Electronic Life",
+  1984,
+  "Ballantine Books",
+  "Paperback",
+  "0345317394",
+  "https://www.goodreads.com/work/editions/332143-electronic-life"
+ ],
+ [
+  "Travels",
+  1989,
+  "Ballantine Books",
+  "Mass market paperback",
+  "0345359321",
+  "https://www.goodreads.com/work/editions/856508-travels"
+ ],
+ [
+  "Disclosure",
+  1994,
+  "Ballantine Books",
+  "Mass market paperback",
+  "0345391055",
+  "https://www.abebooks.com/first-edition/Disclosure-Chichton-Michael-Ballantine-BooksA-Division/5560785774/bd"
+ ],
+ [
+  "Timeline",
+  2000,
+  "Ballantine Books",
+  "Mass market paperback",
+  "0345417623",
+  "https://bestsellers.lib.virginia.edu/submissions/314.html"
+ ],
+ [
+  "Prey",
+  2003,
+  "HarperTorch",
+  "Mass market paperback",
+  "0061015725",
+  "https://www.publishersweekly.com/pw/print/20031215/33670-paperback-bestsellers.html"
+ ],
+ [
+  "State of Fear",
+  2005,
+  "Avon",
+  "Mass market paperback",
+  null,
+  "https://www.goodreads.com/work/editions/1749610-state-of-fear?page=1"
+ ],
+ [
+  "Next",
+  2007,
+  "Harper",
+  "Mass market paperback",
+  "0060873167",
+  "https://www.fireflybookstore.com/next-220189/"
+ ],
+ [
+  "Pirate Latitudes",
+  2010,
+  "Harper",
+  "Mass market paperback",
+  "9780061929380",
+  "https://theobdb.com/books/um9bRwFYXJ/pirate-latitudes/editions"
+ ],
+ [
+  "Micro",
+  2012,
+  "Harper",
+  "Mass market paperback",
+  "0060873175",
+  "https://www.thriftbooks.com/w/micro-by-michael-crichton-richard---preston/253123/"
+ ],
+ [
+  "Dragon Teeth",
+  2018,
+  "Harper Paperbacks",
+  "Trade paperback",
+  "9780062473387",
+  "https://hudsonbooksellers.com/book/9780062473387"
+ ],
+ [
+  "Eruption",
+  2025,
+  "Little, Brown and Company",
+  "Trade paperback",
+  "9781538743157",
+  "https://www.jamespatterson.com/titles/james-patterson/eruption/9781538743157/"
+ ],
+ [
+  "Sphere",
+  1988,
+  "Ballantine Books",
+  "Mass market paperback",
+  null,
+  "https://www.booksamillion.com/product/A19036112110?id=9866406243493"
+ ],
+ [
+  "Rising Sun",
+  1992,
+  "Ballantine Books",
+  "Mass market paperback",
+  "0345380371",
+  "https://www.fictiondb.com/book/rising-sun~michael-crichton~58557.htm"
+ ],
+ [
+  "Jurassic Park",
+  1991,
+  "Ballantine Books",
+  "Mass market paperback",
+  "0345370775",
+  "https://library.usi.edu/record/168178?ln=en"
+ ],
+ [
+  "The Lost World",
+  1996,
+  "Ballantine Books",
+  "Mass market paperback",
+  null,
+  "https://postmarkedfromthestars.com/products/the-lost-world-michael-crichton-1996-ballantine-books-paperback"
+ ],
+ [
+  "Airframe",
+  1997,
+  "Ballantine Books",
+  "Mass market paperback",
+  null,
+  "https://www.ecrater.com/p/29526918/airframe-by-michael-crichton-1997-r22a6"
+ ]
+]){
  const workId="Michael Crichton::"+title;
- editions.push({id:workId+"::first-paperback",workId,role:"first-paperback",year,publisher,format:"Mass market paperback",isbn,source:"https://freshfiction.com/book.php?id=24536",verification:"provisional"});
+ editions.push({id:workId+"::first-paperback",workId,role:"first-paperback",year,publisher,format,isbn,source,verification:"provisional"});
 }
