@@ -2821,3 +2821,697 @@ for(const [title,year,publisher,format,isbn,date,source,pages] of [
    editions.push({id:workId+"::first-paperback",workId,role:"first-paperback",year,publisher,format,isbn,source,title:title||undefined,country:"US",cover:null,verification:"provisional"});
  }
 }
+
+// Frank Herbert: book-length fiction and collections, one entry per work.
+{
+ const author="Frank Herbert", source="https://sf-encyclopedia.com/entry/herbert_frank", rows=[
+  [
+    1956,
+    "The Dragon in the Sea",
+    "Also titled 21st Century Sub and Under Pressure; originally serialized as Under Pressure.",
+    "Doubleday",
+    "Hardcover",
+    {
+      "Science Fiction": [
+        "Near Future"
+      ],
+      "Thriller": [
+        "Technological"
+      ]
+    },
+    "A submarine crew faces a dangerous mission and psychological strain.",
+    "https://www.nocloo.com/frank-herbert-first-edition-books-identification-points/"
+  ],
+  [
+    1965,
+    "Dune",
+    "Dune #1; originally serialized as Dune World and The Prophet of Dune.",
+    "Chilton Books",
+    "Hardcover",
+    {
+      "Science Fiction": [
+        "Space Opera"
+      ]
+    }
+  ],
+  [
+    1966,
+    "Destination: Void",
+    "Pandora #1; expanded from Do I Wake or Dream?; revised in 1978.",
+    "Berkley",
+    "Mass market paperback",
+    {
+      "Science Fiction": [
+        "Artificial Intelligence",
+        "Spaceflight"
+      ]
+    }
+  ],
+  [
+    1966,
+    "The Eyes of Heisenberg",
+    "Originally serialized as Heisenberg's Eyes.",
+    "Berkley Medallion",
+    "Mass market paperback",
+    {
+      "Science Fiction": [
+        "Genetic Engineering"
+      ]
+    }
+  ],
+  [
+    1966,
+    "The Green Brain",
+    "Expanded from Greenslaves.",
+    "Ace Books",
+    "Mass market paperback",
+    {
+      "Science Fiction": [
+        "Ecological"
+      ],
+      "Thriller": [
+        "Biological"
+      ]
+    },
+    "An insect-control campaign in Brazil encounters a new form of collective intelligence."
+  ],
+  [
+    1968,
+    "The Heaven Makers",
+    "Revised in 1977.",
+    "Avon Books",
+    "Mass market paperback",
+    {
+      "Science Fiction": []
+    }
+  ],
+  [
+    1968,
+    "The Santaroga Barrier",
+    "Paperback original.",
+    "Berkley",
+    "Mass market paperback",
+    {
+      "Science Fiction": [],
+      "Thriller": [
+        "Psychological"
+      ]
+    },
+    "An isolated community conceals an unusual source of its collective behavior."
+  ],
+  [
+    1969,
+    "Dune Messiah",
+    "Dune #2.",
+    "G. P. Putnam's Sons",
+    "Hardcover",
+    {
+      "Science Fiction": [
+        "Space Opera"
+      ]
+    }
+  ],
+  [
+    1970,
+    "The Worlds of Frank Herbert",
+    "Collection of short fiction; expanded US edition in 1971.",
+    "New English Library",
+    "Mass market paperback",
+    {
+      "Science Fiction": []
+    }
+  ],
+  [
+    1970,
+    "Whipping Star",
+    "ConSentiency #1; revised in 1977.",
+    "G. P. Putnam's Sons",
+    "Hardcover",
+    {
+      "Science Fiction": []
+    }
+  ],
+  [
+    1972,
+    "The God Makers",
+    "Also styled The Godmakers; revised and expanded from earlier stories.",
+    "G. P. Putnam's Sons",
+    "Hardcover",
+    {
+      "Science Fiction": []
+    }
+  ],
+  [
+    1972,
+    "Soul Catcher",
+    "Standalone novel.",
+    "G. P. Putnam's Sons",
+    "Hardcover",
+    {
+      "General Fiction": [],
+      "Thriller": [
+        "Psychological"
+      ]
+    }
+  ],
+  [
+    1973,
+    "The Book of Frank Herbert",
+    "Collection of short fiction; expanded in 1981.",
+    "DAW Books",
+    "Mass market paperback",
+    {
+      "Science Fiction": []
+    }
+  ],
+  [
+    1973,
+    "Hellstrom's Hive",
+    "Serialized as Project 40; original hardcover issued by the Science Fiction Book Club.",
+    "Nelson Doubleday",
+    "Hardcover",
+    {
+      "Science Fiction": [
+        "Genetic Engineering"
+      ],
+      "Thriller": [
+        "Biological"
+      ]
+    },
+    "An investigation uncovers a secret human colony organized on insect-hive principles."
+  ],
+  [
+    1975,
+    "The Best of Frank Herbert",
+    "Collection of short fiction and excerpts, edited by Angus Wells; split into two paperback volumes in 1977.",
+    "Sidgwick & Jackson",
+    "Hardcover",
+    {
+      "Science Fiction": []
+    }
+  ],
+  [
+    1976,
+    "Children of Dune",
+    "Dune #3.",
+    "G. P. Putnam's Sons",
+    "Hardcover",
+    {
+      "Science Fiction": [
+        "Space Opera"
+      ]
+    }
+  ],
+  [
+    1977,
+    "The Dosadi Experiment",
+    "ConSentiency #2.",
+    "G. P. Putnam's Sons",
+    "Hardcover",
+    {
+      "Science Fiction": []
+    }
+  ],
+  [
+    1979,
+    "The Jesus Incident",
+    "Pandora #2; with Bill Ransom.",
+    "Berkley/Putnam",
+    "Hardcover",
+    {
+      "Science Fiction": []
+    }
+  ],
+  [
+    1980,
+    "Direct Descent",
+    "Illustrated novella; based in part on Pack Rat Planet.",
+    "Ace Books",
+    "Paperback",
+    {
+      "Science Fiction": []
+    }
+  ],
+  [
+    1980,
+    "The Priests of Psi",
+    "Collection of short fiction.",
+    "Victor Gollancz",
+    "Hardcover",
+    {
+      "Science Fiction": []
+    }
+  ],
+  [
+    1981,
+    "God Emperor of Dune",
+    "Dune #4.",
+    "G. P. Putnam's Sons",
+    "Hardcover",
+    {
+      "Science Fiction": [
+        "Space Opera"
+      ]
+    }
+  ],
+  [
+    1982,
+    "The White Plague",
+    "Standalone novel.",
+    "G. P. Putnam's Sons",
+    "Hardcover",
+    {
+      "Science Fiction": [],
+      "Disaster Thriller": [
+        "Biological"
+      ],
+      "Thriller": [
+        "Medical"
+      ]
+    },
+    "A deliberately unleashed disease precipitates a global catastrophe."
+  ],
+  [
+    1983,
+    "The Lazarus Effect",
+    "Pandora #3; with Bill Ransom.",
+    "G. P. Putnam's Sons",
+    "Hardcover",
+    {
+      "Science Fiction": []
+    }
+  ],
+  [
+    1984,
+    "Heretics of Dune",
+    "Dune #5.",
+    "Victor Gollancz",
+    "Hardcover",
+    {
+      "Science Fiction": [
+        "Space Opera"
+      ]
+    }
+  ],
+  [
+    1985,
+    "Chapterhouse: Dune",
+    "Dune #6; UK title Chapter House Dune.",
+    "Victor Gollancz",
+    "Hardcover",
+    {
+      "Science Fiction": [
+        "Space Opera"
+      ]
+    }
+  ],
+  [
+    1985,
+    "Eye",
+    "Collection of short fiction.",
+    "Berkley",
+    "Paperback",
+    {
+      "Science Fiction": []
+    }
+  ],
+  [
+    1986,
+    "Man of Two Worlds",
+    "With Brian Herbert.",
+    "G. P. Putnam's Sons",
+    "Hardcover",
+    {
+      "Science Fiction": []
+    }
+  ],
+  [
+    1988,
+    "The Ascension Factor",
+    "Pandora #4; with Bill Ransom; published posthumously.",
+    "Ace/Putnam",
+    "Hardcover",
+    {
+      "Science Fiction": []
+    }
+  ],
+  [
+    2012,
+    "High-Opp",
+    "Published posthumously; written circa 1960.",
+    "WordFire Press",
+    "Paperback",
+    {
+      "Science Fiction": [
+        "Dystopian"
+      ]
+    }
+  ],
+  [
+    2013,
+    "A Game of Authors",
+    "Published posthumously; written circa 1960.",
+    "WordFire Press",
+    "Paperback",
+    {
+      "General Fiction": []
+    }
+  ],
+  [
+    2013,
+    "Angel's Fall",
+    "Published posthumously; written circa 1960.",
+    "WordFire Press",
+    "Paperback",
+    {
+      "General Fiction": []
+    }
+  ],
+  [
+    2014,
+    "A Thorn in the Bush",
+    "Published posthumously; written circa 1960.",
+    "WordFire Press",
+    "Paperback",
+    {
+      "General Fiction": []
+    }
+  ],
+  [
+    2014,
+    "The Collected Stories of Frank Herbert",
+    "Posthumous collection of short fiction.",
+    "Tor",
+    "Hardcover",
+    {
+      "Science Fiction": []
+    }
+  ],
+  [
+    2016,
+    "Unpublished Stories",
+    "Posthumous collection of short fiction.",
+    "WordFire Press",
+    "Paperback",
+    {
+      "Science Fiction": []
+    }
+  ]
+], paperbackEditions=[
+  [
+    "The Dragon in the Sea",
+    "first-paperback",
+    1956,
+    "Avon Books",
+    "Mass market paperback",
+    "21st Century Sub",
+    "https://www.nocloo.com/frank-herbert-first-edition-books-identification-points/",
+    "US",
+    "Avon T-146"
+  ],
+  [
+    "The Dragon in the Sea",
+    "alternate-title",
+    1974,
+    "Ballantine Books",
+    "Mass market paperback",
+    "Under Pressure",
+    "https://www.nocloo.com/frank-herbert-first-edition-books-identification-points/",
+    "US",
+    "Ballantine 23835"
+  ],
+  [
+    "Dune",
+    "first-paperback",
+    1967,
+    "Ace Books",
+    "Mass market paperback",
+    null,
+    "https://isfdb.stoecker.eu/cgi-bin/pl.cgi?11582=",
+    "US",
+    "Ace N-3"
+  ],
+  [
+    "Dune",
+    "additional-standard",
+    1968,
+    "New English Library",
+    "Mass market paperback",
+    null,
+    "https://ddcomics.org/2025/09/27/write-up-on-frank-herbert-dune-analog-magazine-revision-2/",
+    "UK"
+  ],
+  [
+    "Dune",
+    "additional-standard",
+    1977,
+    "Berkley",
+    "Mass market paperback",
+    null,
+    "https://www.oreilly.com/tim/herbert/biblio.html",
+    "US"
+  ],
+  [
+    "Dune",
+    "additional-standard",
+    1978,
+    "Berkley",
+    "Paperback",
+    "The Illustrated Dune",
+    "https://sf-encyclopedia.com/entry/herbert_frank",
+    "US"
+  ],
+  [
+    "Destination: Void",
+    "additional-standard",
+    1978,
+    "Berkley",
+    "Mass market paperback",
+    null,
+    "https://sf-encyclopedia.com/entry/herbert_frank",
+    "US"
+  ],
+  [
+    "The Eyes of Heisenberg",
+    "first-hardcover",
+    1975,
+    "New English Library",
+    "Hardcover",
+    null,
+    "https://www.nocloo.com/frank-herbert-first-edition-books-identification-points/",
+    "UK"
+  ],
+  [
+    "The Heaven Makers",
+    "additional-standard",
+    1977,
+    "Ballantine Books",
+    "Mass market paperback",
+    null,
+    "https://www.nocloo.com/frank-herbert-first-edition-books-identification-points/",
+    "US",
+    "Ballantine 25304"
+  ],
+  [
+    "The Santaroga Barrier",
+    "first-hardcover",
+    1970,
+    "Rapp & Whiting",
+    "Hardcover",
+    null,
+    "https://www.nocloo.com/frank-herbert-first-edition-books-identification-points/",
+    "UK"
+  ],
+  [
+    "Dune Messiah",
+    "first-paperback",
+    1970,
+    "Berkley Medallion",
+    "Mass market paperback",
+    null,
+    "https://ddcomics.org/2025/09/27/write-up-on-frank-herbert-dune-analog-magazine-revision-2/",
+    "US"
+  ],
+  [
+    "Dune Messiah",
+    "additional-standard",
+    1972,
+    "New English Library",
+    "Mass market paperback",
+    null,
+    "https://ddcomics.org/2025/09/27/write-up-on-frank-herbert-dune-analog-magazine-revision-2/",
+    "UK"
+  ],
+  [
+    "Dune Messiah",
+    "additional-standard",
+    1975,
+    "Berkley Medallion",
+    "Mass market paperback",
+    null,
+    "https://www.nocloo.com/frank-herbert-first-edition-books-identification-points/",
+    "US",
+    "Berkley D2952"
+  ],
+  [
+    "The Worlds of Frank Herbert",
+    "additional-standard",
+    1971,
+    "Ace Books",
+    "Mass market paperback",
+    null,
+    "https://www.nocloo.com/frank-herbert-first-edition-books-identification-points/",
+    "US",
+    "Ace 90925"
+  ],
+  [
+    "Whipping Star",
+    "first-paperback",
+    1970,
+    "Berkley",
+    "Mass market paperback",
+    null,
+    "https://www.oreilly.com/tim/herbert/biblio.html",
+    "US"
+  ],
+  [
+    "Whipping Star",
+    "additional-standard",
+    1977,
+    "Berkley Medallion",
+    "Mass market paperback",
+    null,
+    "https://www.nocloo.com/frank-herbert-first-edition-books-identification-points/",
+    "US"
+  ],
+  [
+    "The God Makers",
+    "first-paperback",
+    1973,
+    "Berkley",
+    "Mass market paperback",
+    "The Godmakers",
+    "https://www.oreilly.com/tim/herbert/biblio.html",
+    "US"
+  ],
+  [
+    "Soul Catcher",
+    "first-paperback",
+    1973,
+    "Bantam Books",
+    "Mass market paperback",
+    null,
+    "https://www.oreilly.com/tim/herbert/biblio.html",
+    "US"
+  ],
+  [
+    "Hellstrom's Hive",
+    "first-paperback",
+    1973,
+    "Bantam Books",
+    "Mass market paperback",
+    null,
+    "https://www.oreilly.com/tim/herbert/biblio.html",
+    "US"
+  ],
+  [
+    "The Book of Frank Herbert",
+    "additional-standard",
+    1981,
+    "Berkley",
+    "Mass market paperback",
+    null,
+    "https://sf-encyclopedia.com/entry/herbert_frank",
+    "US"
+  ],
+  [
+    "The Best of Frank Herbert",
+    "additional-standard",
+    1977,
+    "Sphere Books",
+    "Mass market paperback",
+    "The Best of Frank Herbert: 1952-1964",
+    "https://sf-encyclopedia.com/entry/herbert_frank",
+    "UK",
+    null,
+    "First half of original collection; not a complete reprint."
+  ],
+  [
+    "The Best of Frank Herbert",
+    "additional-standard",
+    1977,
+    "Sphere Books",
+    "Mass market paperback",
+    "The Best of Frank Herbert 1965-1970",
+    "https://sf-encyclopedia.com/entry/herbert_frank",
+    "UK",
+    null,
+    "Second half of original collection; not a complete reprint."
+  ],
+  [
+    "Children of Dune",
+    "first-paperback",
+    1977,
+    "Berkley",
+    "Mass market paperback",
+    null,
+    "https://gwern.net/doc/fiction/science-fiction/frank-herbert/1988-touponce-frankherbert.pdf#page=149",
+    "US"
+  ],
+  [
+    "The Dosadi Experiment",
+    "first-paperback",
+    1978,
+    "Berkley",
+    "Mass market paperback",
+    null,
+    "https://gwern.net/doc/fiction/science-fiction/frank-herbert/1988-touponce-frankherbert.pdf#page=149",
+    "US"
+  ],
+  [
+    "God Emperor of Dune",
+    "first-paperback",
+    1982,
+    "Berkley",
+    "Mass market paperback",
+    null,
+    "https://gwern.net/doc/fiction/science-fiction/frank-herbert/1988-touponce-frankherbert.pdf#page=149",
+    "US"
+  ],
+  [
+    "The White Plague",
+    "first-paperback",
+    1983,
+    "Berkley",
+    "Mass market paperback",
+    null,
+    "https://gwern.net/doc/fiction/science-fiction/frank-herbert/1988-touponce-frankherbert.pdf#page=149",
+    "US"
+  ],
+  [
+    "Heretics of Dune",
+    "first-paperback",
+    1985,
+    "Berkley",
+    "Mass market paperback",
+    null,
+    "https://gwern.net/doc/fiction/science-fiction/frank-herbert/1988-touponce-frankherbert.pdf#page=149",
+    "US"
+  ]
+];
+ if(data[author]) throw new Error("Author already exists: "+author);
+ authorProfiles[author]={"years":"1920–1986","location":"Tacoma, Washington, USA","bio":"A former newspaper reporter and editor, Herbert wrote science fiction exploring ecology, human behavior, technology and social systems. His six original Dune novels are only part of his bibliography.","collector":"Look for paperback originals The Green Brain, Destination: Void, The Eyes of Heisenberg, The Heaven Makers and The Santaroga Barrier. The Dragon in the Sea was also issued as 21st Century Sub and Under Pressure. The catalog keeps later Dune novels by other authors separate.","links":[["Encyclopedia of Science Fiction","https://sf-encyclopedia.com/entry/herbert_frank"],["First edition identification guide","https://www.nocloo.com/frank-herbert-first-edition-books-identification-points/"],["Timothy O'Reilly bibliography","https://www.oreilly.com/tim/herbert/biblio.html"]]};
+ authorSources[author]=source;
+ data[author]=rows.map(([year,title,note])=>[year,title,note]);
+ for(const [year,title,note,publisher,format,genres,description,editionSource] of rows){
+ const id=author+"::"+title, reference=editionSource||source;
+ works.push({id,author,title,year,note,verification:"source-reviewed",sources:[...new Set([source,reference])]});
+ editions.push({id:id+"::original-candidate",workId:id,role:"original-candidate",year,publisher,format,isbn:null,cover:null,source:reference,verification:"source-reviewed"});
+ additionalGenreTags[id]=genres;
+ if(description)bookDescriptions[id]=description;
+ }
+ for(const [title,role,year,publisher,format,editionTitle,reference,country,catalogNumber,note] of paperbackEditions){
+ const workId=author+"::"+title;
+ editions.push({id:workId+"::"+role+(role==="additional-standard"||role==="alternate-title"?"::"+year+"::"+publisher+"::"+(editionTitle||title):""),workId,role,year,publisher,format,title:editionTitle||undefined,source:reference,country,catalogNumber:catalogNumber||undefined,note:note||undefined,isbn:null,cover:null,verification:role==="first-paperback"&&reference!=="https://isfdb.stoecker.eu/cgi-bin/pl.cgi?11582="&&reference!=="https://www.nocloo.com/frank-herbert-first-edition-books-identification-points/"?"provisional":"source-reviewed"});
+ }
+}
