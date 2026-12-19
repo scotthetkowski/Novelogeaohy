@@ -85,7 +85,7 @@ let owned=new Set(),storageOK=true;try{owned=new Set(JSON.parse(localStorage.get
   const original=recordList.find(e=>e.role==='original-candidate');
   const pb=recordList.find(e=>e.role==='first-paperback');
   const coverWrap=el('div','','cover-wrap');
-  const formatName=e=>{const f=e?.format||'';if(/mass.market paperback/i.test(f))return 'Mass market paperback';if(/trade paperback/i.test(f))return 'Trade paperback';if(/hardcover|hardback/i.test(f))return 'Hardcover';if(/paperback/i.test(f))return 'Paperback (type unconfirmed)';return 'Format unconfirmed'};
+  const formatName=e=>{const f=e?.format||'';if(/mass.market paperback/i.test(f))return 'Mass Market Paperback';if(/trade paperback/i.test(f))return 'Trade Paperback';if(/hardcover|hardback/i.test(f))return 'Hardcover';if(/paperback/i.test(f))return 'Paperback (Type Unconfirmed)';return 'Format Unconfirmed'};
   function addCover(record,isOriginal){
     const wrap=el('div',''),cover=el('div','Cover unavailable','cover');
     wrap.append(cover);coverWrap.append(wrap);
@@ -110,7 +110,7 @@ let owned=new Set(),storageOK=true;try{owned=new Set(JSON.parse(localStorage.get
     const editionYear=record?.year||Number(String(record?.date||'').slice(0,4))||null;
     const year=isOriginal?b[0]:editionYear;
     if(year)row.append(el('strong',String(year),'edition-year'));
-    const details=[record?formatName(record):'Edition details pending',record?.publisher,!isOriginal&&record?.verification==='provisional'?'unverified':null].filter(Boolean).join(' · ');
+    const details=[record?formatName(record):'Edition Details Pending',record?.publisher,!isOriginal&&record?.verification==='provisional'?'Unverified':null].filter(Boolean).join(' · ');
     row.append(document.createTextNode((year?' · ':'')+details));
     c.append(row);
   }
