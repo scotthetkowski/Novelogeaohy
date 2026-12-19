@@ -3573,11 +3573,11 @@ for(const [title,year,publisher,format,isbn,date,source,pages] of [
  upd("Who He?",{...meta(guide,"US"),...img("tn_whoHe.jpg"),printingNote:"Original hardcover; jacket by H. Lawrence Hoffman."});
  upd("Tiger! Tiger!",{...meta(guide,"UK"),printingNote:"First book edition; US text revised and retitled The Stars My Destination."});
  upd("Starburst",{...meta(sfe,"US"),...article("Starburst (Alfred Bester)","https://en.wikipedia.org/wiki/Starburst_(Alfred_Bester)"),pages:160,catalogNumber:"Signet S1524",printingNote:"May 1958 first printing; cover by Richard M. Powers."});
- upd("The Dark Side of the Earth",{...meta(guide,"US"),catalogNumber:"Signet D2474",printingNote:"May 1964 first printing."});
+ upd("The Dark Side of the Earth",{...meta(guide,"US"),catalogNumber:"Signet D2474",pages:160,printingNote:"May 1964 first printing."});
  upd("The Computer Connection",{...meta(guide,"US"),...img("tn_computer.jpg"),isbn:"0399114815",pages:183});
- upd("The Light Fantastic: The Great Short Stories of Alfred Bester, Volume I",{...meta(guide,"US"),printingNote:"Richard Powers jacket; also collected in Starlight."});
+ upd("The Light Fantastic: The Great Short Stories of Alfred Bester, Volume I",{...meta(guide,"US"),pages:254,printingNote:"Richard Powers jacket; also collected in Starlight."});
  upd("Star Light, Star Bright: The Great Short Stories of Alfred Bester, Volume II",{...meta(guide,"US"),cover:"https://sf-encyclopedia.com/gal/clute/Bester-StarLight.jpg",coverSource:"https://sf-encyclopedia.com/gallery.php?id=Bester-StarLight.jpg",coverLabel:"1976 Berkley hardcover, Richard Powers jacket; Clute Science Fiction Library",coverVerification:"source-captioned"});
- upd("Golem100",{...meta(sfe,"US"),printingNote:"Jacket by Rowena Morrill."});
+ upd("Golem100",{...meta("https://www.parigibooks.com/pages/books/12213/alfred-bester/golem-100","US"),...article("Golem100","https://en.wikipedia.org/wiki/Golem100"),isbn:"0671253212",printingNote:"Jacket by Rowena Morrill."});
  upd("The Deceivers",{...meta("https://en.wikipedia.org/wiki/The_Deceivers_(Bester_novel)","US"),...img("tn_deceivers.jpg"),publisher:"Wallaby Books / Simon & Schuster",isbn:"0671434322",pages:272,printingNote:"Paperback original; cover by Michael Whelan. Exact paperback size pending confirmation."});
  upd("Tender Loving Rage",{...meta(sfe,"US"),...img("tn_tenderRage.jpg"),printingNote:"SFE identifies the 1991 Tafford edition as hardcover; another source describes a paperback. Binding priority and ISBN need further verification."});
  upd("Virtual Unrealities: The Short Fiction of Alfred Bester",{...meta("https://www.penguinrandomhouse.com/books/13156/virtual-unrealities-by-alfred-bester/","US"),format:"Trade paperback",isbn:"9780679767831",pages:384,printingNote:"Publisher lists a 5-3/16 × 8 inch paperback."});
