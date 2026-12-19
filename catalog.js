@@ -1965,3 +1965,14 @@ for(const [id,cover,coverSource,coverLabel,coverVerification] of [
  Object.assign(e,{cover,coverSource,coverLabel,coverVerification});delete e.coverArticle;
  if(!cover)e.coverRejected=true;
 }
+
+// Original limited editions and subsequent trade editions, kept distinct.
+for(const [title,role,year,publisher,format,isbn,source] of [
+["Cycle of the Werewolf","original-candidate",1983,"The Land of Enchantment","Hardcover","0960382828","https://stephenking.com/works/limited/cycle-of-the-werewolf.html"],
+["Cycle of the Werewolf","first-paperback",1985,"Signet / New American Library","Trade paperback","0451821114","https://studylib.net/doc/28486009/justin-brooks---stephen-king-a-primary-bibliography--2013-"],
+["The Eyes of the Dragon","original-candidate",1984,"Philtrum Press","Limited hardcover",null,"https://en.wikipedia.org/wiki/The_Eyes_of_the_Dragon"],
+["The Eyes of the Dragon","first-trade",1987,"Viking","Hardcover","9780670814589","https://stephenking.com/other/identifying_first_editions.pdf"]
+]){
+ const workId="Stephen King::"+title;
+ if(!editions.some(e=>e.workId===workId&&e.role===role)) editions.push({id:workId+"::"+role,workId,role,year,publisher,format,isbn,source,date:null,cover:null,verification:"provisional"});
+}
