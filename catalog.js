@@ -173,3 +173,28 @@ data["Michael Crichton"].sort((a,b)=>a[0]-b[0]);
  if(limited){limited.source="https://www.fedpo.com/BookGuide.php/Last/Crichton";limited.coverSource="https://www.abebooks.com/signed-first-edition/Jurassic-Park-Crichton-Michael-Franklin-Library/32218221321/bd";limited.printingNote="Signed leatherbound first edition; issued before the trade edition."}
  if(trade){trade.role="first-trade";trade.source="https://www.baumanrarebooks.com/rare-books/crichton-michael/jurassic-park/111872.aspx";trade.coverSource=trade.source;trade.coverLabel="First trade cover (edition candidate)";}
 }
+
+/* Complete book-level Crichton checklist, including nonfiction and related works. */
+{
+ const a="Michael Crichton";
+ const get=title=>editionsFor(a+"::"+title).find(e=>e.role==="original-candidate");
+ for(const [title,year,publisher,format,isbn,pages,coverArticle,source,date,printingNote] of [["Five Patients",1970,"Alfred A. Knopf","Hardcover","0394425081",231,"Five_Patients","https://en.wikipedia.org/wiki/Five_Patients","1970-06"],["Dealing",1971,"Alfred A. Knopf","Hardcover","039442168X",222,"Dealing:_or_the_Berkeley-to-Boston_Forty-Brick_Lost-Bag_Blues","https://openlibrary.org/books/OL5701382M/Dealing",null,"Serialized beginning December 1970; first book edition 1971."],["Jasper Johns",1977,"Harry N. Abrams","Hardcover","0810911612",248,"Jasper_Johns_(book)","https://en.wikipedia.org/wiki/Jasper_Johns_(book)","1977-01"],["Electronic Life",1983,"Alfred A. Knopf","Hardcover","0394534069",209,"Electronic_Life","https://en.wikipedia.org/wiki/Electronic_Life","1983-08-12"],["Travels",1988,"Alfred A. Knopf","Hardcover","0394562364",377,"Travels_(book)","https://en.wikipedia.org/wiki/Travels_(book)"],["The Andromeda Evolution",2019,"HarperCollins","Hardcover","0062473271",384,"The_Andromeda_Evolution","https://www.rarebookcellar.com/pages/books/165288/michael-crichton-daniel-h-wilson/the-andromeda-evolution","2019-11-12","Related work written by Daniel H. Wilson."]]){
+  let e=get(title);
+  if(!e){e={id:a+"::"+title+"::original-candidate",workId:a+"::"+title,role:"original-candidate"};editions.push(e)}
+  Object.assign(e,{year,publisher,format,isbn,pages,coverArticle,source,date:date||null,printingNote:printingNote||null,coverSource:"https://en.wikipedia.org/wiki/"+encodeURIComponent(coverArticle),coverLabel:"Source-captioned first-edition cover",verification:"source-reviewed"});
+ }
+ Object.assign(get("Westworld"),{isbn:"0553084410",pages:107,date:"1974-03",source:"https://www.laureatefinebooks.com/pages/books/133/michael-crichton/westworld",coverSource:"https://openlibrary.org/books/OL7817078M/Westworld",cover:"https://covers.openlibrary.org/b/olid/OL7817078M-M.jpg?default=false",coverLabel:"1974 edition image (unverified)",printingNote:"Bantam Q8441; March 1974 book publication, following the 1973 film."});
+ Object.assign(get("Twister"),{isbn:"0345409701",source:"https://www.abebooks.com/first-edition/Twister-Michael-Crichton-Anne-Marie-Martin-Ballantine/32430213186/bd",cover:"https://i.etsystatic.com/5976775/r/il/091898/6401263983/il_1080xN.6401263983_a4lv.jpg",coverSource:"https://www.etsy.com/listing/1796308734/twister-by-michael-crichton-anne-marie",coverLabel:"1996 edition seller photo"});
+ Object.assign(get("Jurassic Park"),{source:"https://www.fedpo.com/BookDetail.php/Jurassic-Park",cover:"https://pictures.abebooks.com/inventory/31064605998.jpg",coverSource:"https://www.barnebys.com/auctions/lot/jurassic-park-signed-1st-franklin-library-michael-crichton-fiction-and-literature-FKVpIli_oY6",coverLabel:"Signed Franklin edition photo"});
+ const jp=editionsFor(a+"::Jurassic Park").find(e=>e.role==="first-trade");
+ Object.assign(jp,{coverArticle:"Jurassic_Park_(novel)",coverSource:"https://en.wikipedia.org/wiki/Jurassic_Park_(novel)",coverLabel:"First trade cover",pages:399,source:"https://www.fedpo.com/BookDetail.php/Jurassic-Park",date:null});
+ Object.assign(get("A Murder in Hollywood"),{date:"2026-05-05",pages:244,cover:"https://www.blackstonepublishing.com/cdn/shop/files/fxy7-Square-cover.jpg?v=1778778525&width=3000",coverSource:"https://www.blackstonepublishing.com/products/book-fxy7",coverLabel:"Publisher artwork (not hardcover photo)",printingNote:"Written in 1973; first published May 5, 2026."});
+ // Distinguish the first US trade jackets from signed/limited issues.
+ for(const title of ["Disclosure","The Lost World","Airframe"]){
+  const e=get(title);e.coverLabel="First trade cover (source)";e.printingNote="Signed Franklin Library edition also exists; trade jacket shown.";
+  const id=a+"::"+title+"::franklin";
+  if(!editions.some(x=>x.id===id))editions.push({id,workId:a+"::"+title,role:"signed-limited",publisher:"Franklin Library",format:"Signed hardcover",year:title==="Disclosure"?1993:title==="The Lost World"?1995:1996,source:"https://artunderwraps.com/Michael-Crichton.html",verification:"source-reviewed"});
+ }
+ // The earlier provisional dispute was superseded by the hardcover record.
+ Object.assign(get("A Case of Need"),{publisher:"NAL / World Publishing Company",format:"Hardcover",verification:"source-reviewed"});
+}
