@@ -3542,3 +3542,73 @@ for(const [title,year,publisher,format,isbn,date,source,pages] of [
  };
  for(const [id,description] of Object.entries(descriptions))if(!bookDescriptions[id])bookDescriptions[id]=description;
 }
+
+
+// Alfred Bester: focused completion pass (edition-specific references).
+{
+ const a="Alfred Bester", id=t=>a+"::"+t, sfe="https://sf-encyclopedia.com/entry/bester_alfred", guide="https://www.nocloo.com/alfred-bester-guide-to-first-edition-books-identification-points/", loa="https://sciencefiction.loa.org/biographies/bester_other.php", bio="https://sciencefiction.loa.org/biographies/bester.php", gallery="https://bearalley.blogspot.com/2011/08/alfred-bester-cover-gallery.html?m=0", bib="https://fanac.org/conpubs/Readercon/Readercon%208/Readercon%208%20Souvenir%20Book.pdf#page=52", thumb="https://sciencefiction.loa.org/images/content/thumbnails/";
+ Object.assign(authorProfiles[a],{bio:"Born December 18, 1913, in New York City, Bester began publishing science fiction in 1939 before working in comics, radio, television and magazine journalism. He returned to science fiction in the early 1950s, combining fast-moving plots with psychological speculation and experimental typography. The Demolished Man won the inaugural Hugo Award for Best Novel in 1953. His work helped pave the way for the New Wave and cyberpunk. He died September 30, 1987, in Doylestown, Pennsylvania, and was inducted into the Science Fiction Hall of Fame in 2001.",collector:"Watch for the 1953 Shasta hardcover of The Demolished Man and its 1954 Signet paperback; the 1956 British Tiger! Tiger! hardcover and the revised 1957 Signet paperback The Stars My Destination (SI389); and the 1956 Berkley paperback The Rat Race (G-19), a retitling of Who He? Starburst and The Dark Side of the Earth debuted as Signet paperbacks. The 1976 Starlight book-club omnibus combines the two 1976 short-fiction volumes and is not listed as a separate original work. Pre-ISBN books may have publisher catalog numbers instead.",links:[["Encyclopedia of Science Fiction",sfe],["Library of America biography and author photograph",bio],["Library of America illustrated bibliography",loa],["First edition identification guide",guide],["Readercon bibliography",bib],["Vintage paperback cover gallery",gallery]]});
+ const descriptions={
+ "The Demolished Man":"In a future where telepathic investigators make murder nearly impossible, a wealthy industrialist attempts to outwit an investigator who can read minds.",
+ "Who He?":"A television writer wakes after a blackout to discover that someone is threatening his career and personal life, in a satire of early television.",
+ "Tiger! Tiger!":"Left to die in space, Gully Foyle pursues revenge in a society transformed by human teleportation.",
+ "Starburst":"Eleven early stories explore androids, time travel, fate and extraordinary mental abilities, including Fondly Fahrenheit.",
+ "The Dark Side of the Earth":"A collection of speculative short fiction including The Men Who Murdered Mohammed and The Flowered Thundermug.",
+ "The Computer Connection":"A group of immortals faces a crisis involving a powerful computer and the consequences of extraordinary intelligence.",
+ "The Light Fantastic: The Great Short Stories of Alfred Bester, Volume I":"The first of two 1976 volumes collecting Bester's short science fiction.",
+ "Star Light, Star Bright: The Great Short Stories of Alfred Bester, Volume II":"The companion volume of short fiction, bringing together further examples of Bester's experimental storytelling.",
+ "Golem100":"In a futuristic New York, a series of disturbing events draws investigators into a mystery involving psychology and the supernatural.",
+ "The Deceivers":"A man with an extraordinary ability to recognize patterns attempts to rescue his kidnapped partner and avert a wider catastrophe.",
+ "Tender Loving Rage":"A model, an advertising executive and a scientist become entangled in a suspenseful story set against the world of late-1950s advertising.",
+ "Virtual Unrealities: The Short Fiction of Alfred Bester":"A posthumous selection of seventeen stories and fragments, introduced by Robert Silverberg.",
+ "Psychoshop":"A strange shop offers access to hidden aspects of personality in a novel begun by Bester and completed by Roger Zelazny."
+ };
+ for(const [t,d] of Object.entries(descriptions))bookDescriptions[id(t)]=d;
+ const orig=t=>editions.find(e=>e.workId===id(t)&&e.role==="original-candidate");
+ const upd=(t,fields)=>Object.assign(orig(t),fields);
+ const img=(name)=>({cover:thumb+name,coverSource:loa,coverLabel:"Edition cover pictured in the Library of America bibliography",coverVerification:"source-captioned"});
+ const article=(name,url)=>({coverArticle:name,coverSource:url,coverLabel:"Source-captioned first-edition cover; live image verification pending",coverVerification:"source-captioned"});
+ const meta=(source,country)=>({source,country,verification:"source-reviewed"});
+ upd("The Demolished Man",{...meta(guide,"US"),...img("tn_demolished.jpg"),printingNote:"First edition stated on copyright page; jacket by Martin Herbstman."});
+ upd("Who He?",{...meta(guide,"US"),...img("tn_whoHe.jpg"),printingNote:"Original hardcover; jacket by H. Lawrence Hoffman."});
+ upd("Tiger! Tiger!",{...meta(guide,"UK"),printingNote:"First book edition; US text revised and retitled The Stars My Destination."});
+ upd("Starburst",{...meta(sfe,"US"),...article("Starburst (Alfred Bester)","https://en.wikipedia.org/wiki/Starburst_(Alfred_Bester)"),pages:160,catalogNumber:"Signet S1524",printingNote:"May 1958 first printing; cover by Richard M. Powers."});
+ upd("The Dark Side of the Earth",{...meta(guide,"US"),catalogNumber:"Signet D2474",printingNote:"May 1964 first printing."});
+ upd("The Computer Connection",{...meta(guide,"US"),...img("tn_computer.jpg"),isbn:"0399114815",pages:183});
+ upd("The Light Fantastic: The Great Short Stories of Alfred Bester, Volume I",{...meta(guide,"US"),printingNote:"Richard Powers jacket; also collected in Starlight."});
+ upd("Star Light, Star Bright: The Great Short Stories of Alfred Bester, Volume II",{...meta(guide,"US"),cover:"https://sf-encyclopedia.com/gal/clute/Bester-StarLight.jpg",coverSource:"https://sf-encyclopedia.com/gallery.php?id=Bester-StarLight.jpg",coverLabel:"1976 Berkley hardcover, Richard Powers jacket; Clute Science Fiction Library",coverVerification:"source-captioned"});
+ upd("Golem100",{...meta(sfe,"US"),printingNote:"Jacket by Rowena Morrill."});
+ upd("The Deceivers",{...meta("https://en.wikipedia.org/wiki/The_Deceivers_(Bester_novel)","US"),...img("tn_deceivers.jpg"),publisher:"Wallaby Books / Simon & Schuster",isbn:"0671434322",pages:272,printingNote:"Paperback original; cover by Michael Whelan. Exact paperback size pending confirmation."});
+ upd("Tender Loving Rage",{...meta(sfe,"US"),...img("tn_tenderRage.jpg"),printingNote:"SFE identifies the 1991 Tafford edition as hardcover; another source describes a paperback. Binding priority and ISBN need further verification."});
+ upd("Virtual Unrealities: The Short Fiction of Alfred Bester",{...meta("https://www.penguinrandomhouse.com/books/13156/virtual-unrealities-by-alfred-bester/","US"),format:"Trade paperback",isbn:"9780679767831",pages:384,printingNote:"Publisher lists a 5-3/16 × 8 inch paperback."});
+ upd("Psychoshop",{...meta("https://en.wikipedia.org/wiki/Psychoshop","US"),...img("tn_psychoshop.jpg"),isbn:"0679767827",pages:207});
+ const add=(t,role,year,publisher,format,source,country,extra={})=>{
+  const workId=id(t), existing=editions.find(e=>e.workId===workId&&e.role===role&&e.year===year&&e.publisher===publisher);
+  if(existing){Object.assign(existing,{format,source,country,...extra});return}
+  editions.push({id:workId+"::"+role+"::"+year+"::"+publisher,workId,role,year,publisher,format,source,country,isbn:null,cover:null,verification:"source-reviewed",...extra});
+ };
+ add("The Demolished Man","first-paperback",1954,"New American Library / Signet","Mass market paperback","https://www.jwkbooks.com/pages/books/30347/alfred-bester/the-demolished-man","US",{printingNote:"First paperback edition; cover by Stanley Meltzoff."});
+ const rat=editions.find(e=>e.workId===id("Who He?")&&e.role==="first-paperback");
+ Object.assign(rat,{format:"Mass market paperback",source:guide,catalogNumber:"Berkley G-19",verification:"source-reviewed"});
+ const stars=editions.find(e=>e.workId===id("Tiger! Tiger!")&&e.role==="first-paperback");
+ Object.assign(stars,{...img("tnStarsDestination.jpg"),source:guide,catalogNumber:"Signet S1389",verification:"source-reviewed"});
+ add("Tiger! Tiger!","additional-standard",1996,"Vintage Books","Paperback",sfe,"US",{title:"The Stars My Destination",printingNote:"Re-edited text by Alex and Phyllis Eisenstein."});
+ add("The Computer Connection","first-paperback",1976,"Methuen","Paperback",gallery,"UK",{title:"Extro",isbn:"041334570X",verification:"provisional"});
+ add("Golem100","first-paperback",1981,"Pan Books","Paperback",gallery,"UK",{isbn:"0330262580",verification:"provisional"});
+ add("The Light Fantastic: The Great Short Stories of Alfred Bester, Volume I","first-paperback",1979,"Fontana","Paperback",gallery,"UK",{isbn:"0006152813",verification:"provisional"});
+ add("Star Light, Star Bright: The Great Short Stories of Alfred Bester, Volume II","first-paperback",1979,"Fontana","Paperback",gallery,"UK",{isbn:"0006154069",verification:"provisional"});
+ add("Starburst","additional-standard",1968,"Sphere Books","Paperback",gallery,"UK",{isbn:"0722116071"});
+ add("The Dark Side of the Earth","additional-standard",1969,"Pan Books","Paperback",gallery,"UK",{isbn:"0330023934"});
+ add("The Deceivers","first-hardcover",1984,"Severn House","Hardcover",bib,"UK",{verification:"provisional"});
+ for(const [year,t,note,publisher,format,source,country,desc,genres] of [
+ [1966,"The Life and Death of a Satellite","Nonfiction","Little, Brown","Hardcover",bib,"US","A nonfiction book about artificial satellites and their life cycles.",{"Nonfiction":["Science"]}],
+ [1967,"An Alfred Bester Omnibus","Collection; reprints two novels and The Dark Side of the Earth","Sidgwick & Jackson","Hardcover",guide,"UK","An omnibus containing The Demolished Man, Tiger! Tiger! and The Dark Side of the Earth.",{"Science Fiction":[]}],
+ [2000,"Redemolished","Collection of short fiction and nonfiction; published posthumously","iBooks","Paperback",sfe,"US","A companion to Virtual Unrealities, gathering additional stories, essays and previously unpublished material.",{"Science Fiction":[]}]
+ ]){
+  if(data[a].some(b=>b[1]===t))continue;
+  data[a].push([year,t,note]);works.push({id:id(t),author:a,title:t,year,note,verification:"source-reviewed",sources:[source]});
+  add(t,"original-candidate",year,publisher,format,source,country);
+  bookDescriptions[id(t)]=desc;additionalGenreTags[id(t)]=genres;
+ }
+ data[a].sort((x,y)=>x[0]-y[0]);
+}
