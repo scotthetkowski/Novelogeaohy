@@ -644,3 +644,342 @@ const bookDescriptions={
  editions.push({id:author+"::Star Fire::first-hardcover",workId:author+"::Star Fire",role:"first-hardcover",year:1978,publisher:"Souvenir Press",format:"Hardcover",country:"UK",isbn:"028562346X",source:"https://openlibrary.org/books/OL9460338M/Star_Fire",verification:"source-reviewed"});
  editions.push({id:author+"::Star Fire::uk-paperback",workId:author+"::Star Fire",role:"additional-standard",year:1978,publisher:"Sphere",format:"Paperback",country:"UK",isbn:"0722183038",source:"https://obnb.uk/p8776186-star-fire",verification:"source-reviewed"});
 }
+
+// Hank Searls: paperback-era aviation, sea stories and crime fiction.
+authorProfiles["Hank Searls"]={
+  "years": "1922–2017",
+  "location": "San Francisco, California, USA",
+  "bio": "Henry Hunt Searls Jr. graduated from the U.S. Naval Academy in 1944 and served in the Navy until 1954. While flying reconnaissance missions over Newfoundland, he began writing detective and aviation stories. His experience at sea and in the air informed his later novels about flight, ocean survival and disaster. He also worked in television, writing for The Fugitive.",
+  "collector": "Searls wrote space-race thrillers, crime paperbacks under the name Lee Costigan and The Penetrators under Anthony Gray. He wrote the paperback novelizations of Jaws 2 and Jaws: The Revenge; The Crowded Sky and The Pilgrim Project also reached the screen. For collectors of 1960s aerospace fiction, his early paperbacks are particularly interesting.",
+  "links": [
+    [
+      "Williams College — Searchable Sea Literature biography",
+      "https://sites.williams.edu/searchablesealit/s/searls-hank/"
+    ],
+    [
+      "The Encyclopedia of Science Fiction",
+      "https://sf-encyclopedia.com/entry/searls_hank"
+    ],
+    [
+      "March 1962 Ellery Queen paperback directory",
+      "https://electronicsandbooks.com/edt/manual/Old%20Pulp%20Magazines/%21%20new/Ellery%20Queen%27s%20Mystery%20Magazine%20-%20March%201962.pdf#page=103"
+    ],
+    [
+      "British National Bibliography",
+      "https://obnb.uk/a00406272-hank-searls"
+    ]
+  ]
+};
+{
+ const author="Hank Searls", bibliography=[
+ [
+  1959,
+  "Never Kill a Cop",
+  "As Lee Costigan",
+  "Pocket Books",
+  "Mass market paperback",
+  null,
+  "https://www.iberlibro.com/primera-edicion/Never-Kill-Cop-Costigan-Lee-Pocket/30763863689/bd"
+ ],
+ [
+  1959,
+  "The Big X",
+  "",
+  "Harper & Brothers",
+  "Hardcover",
+  null,
+  "https://sf-encyclopedia.com/entry/searls_hank"
+ ],
+ [
+  1960,
+  "The Crowded Sky",
+  "",
+  "Harper & Brothers",
+  "Hardcover",
+  null,
+  "https://www.kirkusreviews.com/book-reviews/a/hank-searls-2/the-crowded-sky/"
+ ],
+ [
+  1960,
+  "The Astronaut",
+  "",
+  "Pocket Books",
+  "Mass market paperback",
+  null,
+  "https://sf-encyclopedia.com/gallery.php?id=Searls-Astronaut.jpg",
+  "https://sf-encyclopedia.com/gal/clute/Searls-Astronaut.jpg",
+  "SFE dates the pictured Pocket edition to 1960; other bibliographies date a Pocket edition to 1962. Priority needs checking."
+ ],
+ [
+  1962,
+  "The New Breed",
+  "As Lee Costigan",
+  "Fawcett Gold Medal",
+  "Mass market paperback",
+  null,
+  "https://electronicsandbooks.com/edt/manual/Old%20Pulp%20Magazines/%21%20new/Ellery%20Queen%27s%20Mystery%20Magazine%20-%20March%201962.pdf#page=103",
+  null,
+  "The March 1962 Ellery Queen's Mystery Magazine paperback directory identifies this as an original paperback."
+ ],
+ [
+  1964,
+  "The Hard Sell",
+  "As Lee Costigan",
+  "Tower Books",
+  "Paperback",
+  null,
+  "https://oliye.net/opac/index.php?classid=&ctpag=25&forder=&formaction=search&ftitle=%D8%A8%D8%AD%D8%AB+%D8%A8%D8%A7%D9%84%D9%85%D8%A4%D9%84%D9%81&inxlibid=&inxlibname=&ipage=%7Bipage%7D&mtlng=en&mttyp=&q=Lee&qt=300"
+ ],
+ [
+  1964,
+  "The Pilgrim Project",
+  "",
+  "McGraw-Hill",
+  "Hardcover",
+  null,
+  "https://sf-encyclopedia.com/entry/searls_hank"
+ ],
+ [
+  1965,
+  "The Penetrators",
+  "As Anthony Gray",
+  "Dell Books",
+  "Mass market paperback",
+  null,
+  "https://sf-encyclopedia.com/entry/searls_hank",
+  null,
+  "Original paperback jacket credited to Dean Ellis by SFE."
+ ],
+ [
+  1967,
+  "The Deceivers",
+  "As Lee Costigan; attribution and edition unverified",
+  null,
+  null,
+  null,
+  "https://en.wikipedia.org/wiki/Hank_Searls",
+  null,
+  "Listed under this pen name in a secondary bibliography; independent edition evidence has not yet been located."
+ ],
+ [
+  1969,
+  "The Hero Ship",
+  "",
+  "World Publishing Company",
+  "Hardcover",
+  null,
+  "https://sites.williams.edu/searchablesealit/s/searls-hank/"
+ ],
+ [
+  1969,
+  "The Lost Prince: Young Joe, the Forgotten Kennedy",
+  "Nonfiction",
+  "World Publishing Company",
+  "Hardcover",
+  null,
+  "https://sites.williams.edu/searchablesealit/s/searls-hank/"
+ ],
+ [
+  1971,
+  "Pentagon",
+  "",
+  "Bernard Geis Associates",
+  "Hardcover",
+  null,
+  "https://dondammassa.com/ck_sfs.htm"
+ ],
+ [
+  1977,
+  "Overboard",
+  "",
+  "W. W. Norton",
+  "Hardcover",
+  null,
+  "https://www.bookstellyouwhy.com/pages/books/107056/hank-searls/overboard-1st-edition-1st-printing"
+ ],
+ [
+  1978,
+  "Jaws 2",
+  "Film novelization",
+  "Bantam Books",
+  "Mass market paperback",
+  "0553117084",
+  "https://www.goodreads.com/work/editions/401191-jaws-2"
+ ],
+ [
+  1981,
+  "Firewind",
+  "",
+  "Doubleday",
+  "Hardcover",
+  "038517084X",
+  "https://www.fictiondb.com/book/firewind~hank-searls~189271.htm"
+ ],
+ [
+  1982,
+  "Sounding",
+  "",
+  "Random House",
+  "Hardcover",
+  "0394524713",
+  "https://sf-encyclopedia.com/entry/searls_hank"
+ ],
+ [
+  1984,
+  "Blood Song",
+  "",
+  "Villard Books",
+  "Hardcover",
+  "0394535863",
+  "https://www.fictiondb.com/book/blood-song~hank-searls~170344.htm"
+ ],
+ [
+  1987,
+  "Jaws: The Revenge",
+  "Film novelization",
+  "Berkley Books",
+  "Mass market paperback",
+  "0425105466",
+  "https://sf-encyclopedia.com/entry/searls_hank"
+ ],
+ [
+  1987,
+  "Kataki",
+  "",
+  "McGraw-Hill",
+  "Hardcover",
+  "9780070560314",
+  "https://www.publishersweekly.com/978-0-07-056031-4"
+ ],
+ [
+  1988,
+  "The Adventures of Mike Blair",
+  "Collection",
+  "Mysterious Press",
+  null,
+  null,
+  "https://openlibrary.org/works/OL4453765W/The_adventures_of_Mike_Blair?edition=key%3A%2Fbooks%2FOL2402908M",
+  "https://covers.openlibrary.org/b/olid/OL2402908M-M.jpg?default=false"
+ ],
+ [
+  1991,
+  "Altitude Zero",
+  "",
+  "W. W. Norton",
+  "Hardcover",
+  "0393029891",
+  "https://www.fictiondb.com/book/altitude-zero~hank-searls~170343.htm"
+ ],
+ [
+  2020,
+  "The Complete Cases of Mike Blair",
+  "Collection; posthumous",
+  "Steeger Properties",
+  "Trade paperback",
+  "9781618275585",
+  "https://www.thriftbooks.com/w/the-complete-cases-of-mike-blair_hank-searls/27411195/"
+ ]
+];
+ data[author]=bibliography.map(([year,title,note])=>[year,title,note]);
+ for(const [year,title,note,publisher,format,isbn,source,cover,printingNote] of bibliography){const workId=author+"::"+title,verification=title==="The Deceivers"?"provisional":"source-reviewed";works.push({id:workId,author,title,year,note,verification,sources:[source]});editions.push({id:workId+"::original-candidate",workId,role:"original-candidate",year,publisher,format,isbn,source,cover:cover||null,coverSource:cover?source:null,coverLabel:cover?"Source-reported edition image":null,printingNote:printingNote||null,verification});}
+ for(const [title,year,publisher,format,isbn,source,cover] of [
+ [
+  "The Big X",
+  1960,
+  "Dell Books",
+  "Mass market paperback",
+  null,
+  "https://www.ebay.com/itm/257805355919"
+ ],
+ [
+  "The Crowded Sky",
+  1960,
+  "Dell Books",
+  "Mass market paperback",
+  null,
+  "https://openlibrary.org/books/OL47767239M/The_Crowded_Sky"
+ ],
+ [
+  "The Pilgrim Project",
+  1965,
+  "Fawcett Crest",
+  "Mass market paperback",
+  null,
+  "https://books.google.com/books/about/The_Pilgrim_Project.html?id=iHZk0QEACAAJ"
+ ],
+ [
+  "The Hero Ship",
+  1970,
+  "Signet",
+  "Mass market paperback",
+  null,
+  "https://www.alibris.com/The-Hero-Ship-Hank-Searls/book/2881607"
+ ],
+ [
+  "The Lost Prince: Young Joe, the Forgotten Kennedy",
+  1977,
+  "Ballantine Books",
+  "Paperback",
+  null,
+  "https://openlibrary.org/books/OL10682907M/The_Lost_Prince",
+  "https://covers.openlibrary.org/b/olid/OL10682907M-M.jpg?default=false"
+ ],
+ [
+  "Pentagon",
+  1972,
+  "Warner Paperback Library",
+  "Mass market paperback",
+  null,
+  "https://postmarkedfromthestars.com/products/pentagon-hank-searls-1972-warner-paperback-library"
+ ],
+ [
+  "Overboard",
+  1978,
+  "Pocket Books",
+  "Mass market paperback",
+  null,
+  "https://www.ebay.com/itm/168928295953"
+ ],
+ [
+  "Firewind",
+  1982,
+  "Berkley",
+  "Mass market paperback",
+  "0425053989",
+  "https://www.fictiondb.com/book/firewind~hank-searls~189271.htm"
+ ],
+ [
+  "Sounding",
+  1982,
+  "Ballantine Books",
+  "Paperback",
+  "0345298667",
+  "https://thebookendaz.com/sounding/"
+ ],
+ [
+  "Blood Song",
+  1985,
+  "Ballantine Books",
+  "Paperback",
+  "0345306635",
+  "https://www.fictiondb.com/book/blood-song~hank-searls~170344.htm"
+ ],
+ [
+  "Kataki",
+  1988,
+  "Berkley",
+  "Mass market paperback",
+  "0425112527",
+  "https://www.fictiondb.com/book/kataki~hank-searls~83033.htm"
+ ],
+ [
+  "Altitude Zero",
+  1993,
+  "Jove",
+  "Mass market paperback",
+  "0515112704",
+  "https://www.fictiondb.com/book/altitude-zero~hank-searls~170343.htm"
+ ]
+]){const workId=author+"::"+title;editions.push({id:workId+"::first-paperback",workId,role:"first-paperback",year,publisher,format,isbn,source,cover:cover||(isbn?"https://covers.openlibrary.org/b/isbn/"+isbn+"-M.jpg?default=false":null),coverLabel:"Edition image candidate",verification:"provisional"});}
+ for(const [title,description] of Object.entries({"The Big X":"A test pilot confronts the risks of an experimental high-speed rocket aircraft.","The Crowded Sky":"Two aircraft on converging flights form the basis of an aviation disaster novel.","The Astronaut":"A comic novel about an unlikely man sent into the space program.","The Pilgrim Project":"A Cold War race to land a man on the Moon, adapted into the film Countdown.","The Penetrators":"A Cold War aviation technothriller published under the name Anthony Gray.","The Hero Ship":"A wartime naval adventure inspired by the author's service in the Pacific.","Overboard":"A married couple's sea voyage becomes a story of survival and strained relationships.","Firewind":"A devastating wildfire threatens a Southern California community.","Sounding":"A novel that explores human cruelty and survival through the perspective of an aging sperm whale.","Blood Song":"A historical thriller that links family ties to the California Gold Rush.","Kataki":"A historical thriller inspired by George H. W. Bush's wartime aviation experiences.","Altitude Zero":"A co-pilot faces a desperate crisis when a man takes control of her passenger plane."}))bookDescriptions[author+"::"+title]=description;
+}
