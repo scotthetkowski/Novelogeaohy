@@ -293,7 +293,7 @@ header{border-bottom-width:0}
 <div class="tools" id="collectionTools"><label class="checklabel" id="missingLabel"><input type="checkbox" id="missing"> Missing Only</label><button id="print">Print Checklist</button><button id="export">Export Collection</button><button id="import">Import Backup</button><input id="file" type="file" accept="application/json" hidden></div>
 <div id="progress" hidden></div><div id="list"></div>
 </section><footer>A growing reference for collectors of classic paperback-era fiction and its overlooked authors.</footer></main><dialog id="detail"><div id="info"></div><button onclick="document.getElementById('detail').close()">Close</button></dialog><script>
-</script><script src="./catalog.js?v=20261219-11"></script><script>
+</script><script src="./catalog.js?v=20261219-12"></script><script>
 let owned=new Set(),storageOK=true;try{owned=new Set(JSON.parse(localStorage.getItem('novelography-owned-v1')||'[]'))}catch(e){storageOK=false}let mine=false;const collapsed=new Set(),revealMissing=new Set();const surname=a=>a.replace(/\s+(III|II|IV|Jr\.?|Sr\.?)$/i,'').split(' ').pop();const key=(a,b)=>a+'::'+b[1];function save(){if(window.accountSave){window.accountSave();return}try{localStorage.setItem('novelography-owned-v1',JSON.stringify([...owned]))}catch(e){storageOK=false}}let active=null,page='home';const coverCache=new Map();const kind=b=>/related novel by|estate-authorized sequel/i.test(b[2]||'')?'related':/nonfiction|memoir|screenplay|collection|essay|poem/i.test(b[2]||'')?'other':/#\d/.test(b[2]||'')?'series':'standalone';function sourceLink(url,label){const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}function isbnValid(isbn){const v=String(isbn||'').replace(/[^0-9X]/gi,'');if(v.length===10)return [...v].reduce((n,c,i)=>n+(c.toUpperCase()==='X'?10:Number(c))*(10-i),0)%11===0;if(v.length===13)return [...v].reduce((n,c,i)=>n+Number(c)*(i%2?3:1),0)%10===0;return false}function articleCover(page){if(!coverCache.has(page)){const url='https://en.wikipedia.org/w/api.php?action=query&redirects=1&prop=pageimages&piprop=thumbnail&pithumbsize=320&pilicense=any&format=json&origin=*&titles='+encodeURIComponent(page);coverCache.set(page,fetch(url).then(r=>r.json()).then(j=>Object.values(j.query?.pages||{})[0]?.thumbnail?.source||null).catch(()=>null))}return coverCache.get(page)}const $=id=>document.getElementById(id);function el(tag,txt,cls){let e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;return e}
 const profiles=typeof authorProfiles!=='undefined'?authorProfiles:{};
 const allRows=Object.entries(data).flatMap(([a,bs])=>bs.map(b=>({a,b})));
@@ -367,7 +367,7 @@ const knownGenres={
  'Robin Cook::Mutation':{'Science Thriller':['Medical','Genetic Engineering']}
 };
 function genresOf(a,b){return knownGenres[key(a,b)]||(typeof additionalGenreTags!=='undefined'?additionalGenreTags[key(a,b)]:null)||(/nonfiction|memoir/i.test(b[2]||'')?{'Nonfiction':[]}:/film novelization/i.test(b[2]||'')?{'Novelization':[]}:{'Unclassified':[]})}
-function catalogEditions(a,b){return editionsFor(key(a,b)).filter(e=>['original-candidate','first-paperback','first-hardcover','additional-standard'].includes(e.role))}
+function catalogEditions(a,b){return editionsFor(key(a,b)).filter(e=>['original-candidate','first-paperback','first-hardcover','additional-standard','alternate-title'].includes(e.role))}
 function paperbackOriginal(a,b,type){const records=catalogEditions(a,b),original=records.find(e=>e.role==='original-candidate');if(!original)return false;const format=formatKey(original.format);if(type==='originalMass'?format!=='mass':!['mass','trade','paperback'].includes(format))return false;
 // A same-year hardcover is ambiguous when edition chronology is not established.
 return !records.some(e=>e.role==='first-hardcover'&&(!e.year||e.year<=b[0]));}
@@ -416,8 +416,9 @@ for(let {a,b} of rows){
   const pb=recordList.find(e=>e.role==='first-paperback');
   const hc=recordList.find(e=>e.role==='first-hardcover');
   const other=recordList.filter(e=>e.role==='additional-standard');
+  const alternate=recordList.filter(e=>e.role==='alternate-title');
   const coverWrap=el('div','','cover-wrap');
-  const formatName=e=>{const f=e?.format||'';if(/mass.market paperback/i.test(f))return 'Mass Market Paperback';if(/trade paperback/i.test(f))return 'Trade Paperback';if(/hardcover|hardback/i.test(f))return 'Hardcover';if(/paperback/i.test(f))return 'Paperback (Type Unconfirmed)';return 'Format Unconfirmed'};
+  const formatName=e=>{const f=e?.format||'';if(/large print/i.test(f))return 'Large Print';if(/mass.market paperback/i.test(f))return 'Mass Market Paperback';if(/trade paperback/i.test(f))return 'Trade Paperback';if(/hardcover|hardback/i.test(f))return 'Hardcover';if(/paperback/i.test(f))return 'Paperback (Type Unconfirmed)';return 'Format Unconfirmed'};
   function addCover(record,isOriginal){
     const wrap=el('div',''),cover=el('div',record?.coverRejected?'Cover pending verification':'Cover unavailable','cover');
     wrap.append(cover);coverWrap.append(wrap);
@@ -443,7 +444,7 @@ for(let {a,b} of rows){
     const editionYear=record?.year||Number(String(record?.date||'').slice(0,4))||null;
     const year=isOriginal?b[0]:editionYear;
     if(year)row.append(el('strong',String(year),'edition-year'));
-    const details=[record?formatName(record):'Edition Details Pending',record?.publisher,record?.country,!isOriginal&&record?.verification==='provisional'?'Unverified':null].filter(Boolean).join(' · ');
+    const details=[record?.title&&record.title!==b[1]?record.title:null,record?formatName(record):'Edition Details Pending',record?.publisher,record?.country,!isOriginal&&record?.verification==='provisional'?'Unverified':null].filter(Boolean).join(' · ');
     row.append(document.createTextNode((year?' · ':'')+details));
     c.append(row);
   }
@@ -451,6 +452,7 @@ for(let {a,b} of rows){
   if(pb)addEdition(pb,false);
   if(hc)addEdition(hc,false);
   for(const e of other)addEdition(e,false);
+  for(const e of alternate)addEdition(e,false);
   const bookDescription=typeof bookDescriptions!=='undefined'?bookDescriptions[key(a,b)]:null;
   if(bookDescription)c.append(el('p',bookDescription,'book-description'));
   if(context)c.append(el('p',context,'book-context'));
@@ -472,7 +474,8 @@ for(let {a,b} of rows){
   addSource(pb?.source,'Paperback edition reference');
   if(pb?.coverSource&&pb.coverSource!==pb.source)addSource(pb.coverSource,'Paperback cover reference');
   addSource(hc?.source,'Hardcover edition reference');
-  for(const e of other)addSource(e.source,e.publisher+' edition reference');
+  for(const e of other)addSource(e.source,(e.publisher||'Additional')+' edition reference');
+  for(const e of alternate)addSource(e.source,'Alternate title: '+e.title);
   if(pb?.coverLabel){sources.append(el('p','Paperback cover: '+pb.coverLabel));hasSources=true}
   if(pb&&pb.verification==='provisional'){sources.append(el('p','Early paperback edition documented by the linked source; first-edition priority and artwork are not yet confirmed.'));hasSources=true}
   if(hasSources)c.append(sources);
