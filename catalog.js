@@ -1987,3 +1987,18 @@ for(const [title,year,publisher,format,isbn,date,source,pages] of [
  const workId="Stephen King::"+title;
  if(!editions.some(e=>e.workId===workId&&e.role==="original-candidate")) editions.push({id:workId+"::original-candidate",workId,role:"original-candidate",year,publisher,format,isbn,date,source,pages,cover:null,verification:"provisional"});
 }
+
+// Herzog publication chronology; preserve legacy bookshelf identifiers.
+{
+ const author="Arthur Herzog III";
+ const town=works.find(w=>w.id===author+"::The Village That Moved to Mexico");
+ const t=data[author].find(b=>b[1]==="The Village That Moved to Mexico");
+ town.title=t[1]="The Town That Moved to Mexico";town.year=t[0]=2004;
+ town.note=t[2]="2012 ebook also cataloged as The Village That Moved to Mexico.";
+ editions.push({id:town.id+"::original-candidate",workId:town.id,role:"original-candidate",year:2004,date:"2004-04-18",publisher:"iUniverse",format:"Trade paperback",isbn:"9780595309542",cover:null,source:"https://www.fictiondb.com/book/the-town-that-moved-to-mexico~arthur-herzog~142095.htm",verification:"provisional"});
+ editions.push({id:town.id+"::2012-ebook",workId:town.id,role:"reprint",year:2012,publisher:"Leslie Mandel Enterprises",format:"Ebook",isbn:null,cover:null,source:"https://sf-encyclopedia.com/entry/herzog_arthur",verification:"provisional"});
+ const ls=works.find(w=>w.id===author+"::L*S*I*T*T");
+ const b=data[author].find(b=>b[1]===ls.title);ls.year=b[0]=1983;ls.note=b[2]="1983 reported by bibliographies; original publisher and format unconfirmed. Also reported as Takeover.";
+ editions.push({id:ls.id+"::original-candidate",workId:ls.id,role:"original-candidate",year:1983,publisher:null,format:null,isbn:null,cover:null,source:"https://www.fantasticfiction.com/h/arthur-herzog/",verification:"provisional"});
+ data[author].sort((a,b)=>a[0]-b[0]);
+}
