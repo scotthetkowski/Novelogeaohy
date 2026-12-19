@@ -2008,3 +2008,816 @@ for(const [title,year,publisher,format,isbn,date,source,pages] of [
  const e=editions.find(e=>e.id==="Michael Crichton::The Andromeda Strain::first-paperback");
  Object.assign(e,{isbn:"0440101999",pages:291,date:"1970-06",editionSource:"https://openlibrary.org/books/OL24200180M/The_Andromeda_Strain",cover:"https://covers.openlibrary.org/b/olid/OL24200180M-M.jpg?default=false",coverSource:"https://openlibrary.org/books/OL24200180M/The_Andromeda_Strain",coverLabel:"1970 Dell edition image candidate; artwork not visually verified",coverVerification:"candidate"});
 }
+
+// Wishlist expansion: researched book-length fiction and original edition candidates.
+// Titles and source links are retained even when binding or cover still needs verification.
+{
+ const additions=[
+  {
+    "author": "Thomas N. Scortia",
+    "source": "https://sf-encyclopedia.com/entry/scortia_thomas_n",
+    "profile": {
+      "years": "1926–1986",
+      "location": "Alton, Illinois, USA",
+      "bio": "A chemist who worked in aerospace propulsion before turning to writing full-time. His technical background informed both his speculative fiction and the disaster novels he wrote with Frank M. Robinson.",
+      "collector": "Start with The Glass Inferno or The Prometheus Crisis. The former was one of the two novels adapted into The Towering Inferno. The five Robinson collaborations are cataloged here once under Scortia, rather than as separate titles.",
+      "links": [
+        [
+          "The Encyclopedia of Science Fiction",
+          "https://sf-encyclopedia.com/entry/scortia_thomas_n"
+        ],
+        [
+          "Open Library bibliography",
+          "https://openlibrary.org/authors/OL1194313A/Thomas_N._Scortia"
+        ]
+      ]
+    },
+    "books": [
+      [
+        1961,
+        "What Mad Oracle?",
+        "Full title: What Mad Oracle?: A Novel of the World as It Is.",
+        "Regency Books",
+        "Paperback",
+        {
+          "Science Fiction": [
+            "Speculative Technology"
+          ]
+        }
+      ],
+      [
+        1972,
+        "Artery of Fire",
+        "Magazine version appeared in 1960; SFE checklist gives 1962, but its text and contemporary 1972 publisher newsletter support the 1972 book edition.",
+        "Doubleday",
+        "Hardcover",
+        {
+          "Science Fiction": [
+            "Climate",
+            "Hard Science Fiction"
+          ]
+        },
+        "https://openlibrary.org/authors/OL1194313A/Thomas_N._Scortia"
+      ],
+      [
+        1974,
+        "Earthwreck!",
+        "",
+        "Fawcett Gold Medal",
+        "Mass market paperback",
+        {
+          "Science Fiction": [
+            "Spaceflight",
+            "Post-Apocalyptic"
+          ]
+        }
+      ],
+      [
+        1974,
+        "The Glass Inferno",
+        "With Frank M. Robinson",
+        "Doubleday",
+        "Hardcover",
+        {
+          "Disaster Thriller": [
+            "Technological"
+          ],
+          "Thriller": [
+            "Technological"
+          ]
+        },
+        "https://openlibrary.org/books/OL5424657M/The_glass_inferno",
+        "0385051476",
+        "Fire breaks out in a high-rise building, testing its safety systems and the people trapped inside."
+      ],
+      [
+        1975,
+        "The Prometheus Crisis",
+        "With Frank M. Robinson",
+        "Doubleday",
+        "Hardcover",
+        {
+          "Disaster Thriller": [
+            "Technological"
+          ],
+          "Thriller": [
+            "Technological"
+          ]
+        },
+        null,
+        null,
+        "A large nuclear power facility faces a potentially catastrophic failure."
+      ],
+      [
+        1975,
+        "Caution! Inflammable!",
+        "Collection of short fiction",
+        "Doubleday",
+        "Hardcover",
+        {
+          "Science Fiction": []
+        }
+      ],
+      [
+        1978,
+        "The Nightmare Factor",
+        "With Frank M. Robinson",
+        "Doubleday",
+        "Hardcover",
+        {
+          "Science Thriller": [
+            "Biological",
+            "Medical"
+          ],
+          "Disaster Thriller": [
+            "Biological"
+          ]
+        },
+        null,
+        null,
+        "A public-health crisis pushes a physician into a dangerous investigation."
+      ],
+      [
+        1980,
+        "The Gold Crew",
+        "With Frank M. Robinson",
+        "Warner Books",
+        "Hardcover",
+        {
+          "Thriller": [
+            "Technological",
+            "Maritime"
+          ]
+        }
+      ],
+      [
+        1981,
+        "The Best of Thomas N. Scortia",
+        "Collection; edited by George Zebrowski",
+        "Doubleday",
+        "Hardcover",
+        {
+          "Science Fiction": []
+        }
+      ],
+      [
+        1987,
+        "Blow Out!",
+        "With Frank M. Robinson; completed after Scortia's death.",
+        "Franklin Watts",
+        "Hardcover",
+        {
+          "Disaster Thriller": [
+            "Technological"
+          ],
+          "Thriller": [
+            "Technological"
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "author": "Arthur Hailey",
+    "source": "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/hailey-arthur",
+    "profile": {
+      "years": "1920–2004",
+      "location": "Luton, England, UK",
+      "bio": "A former RAF flight lieutenant and television dramatist, Hailey built a career around meticulously researched novels about institutions and industries, from hospitals and airports to banks and power utilities.",
+      "collector": "Airport and Overload are especially good entry points for disaster-thriller readers. Flight into Danger and The Final Diagnosis have appeared under other English titles, so check those aliases when buying.",
+      "links": [
+        [
+          "Publisher biography",
+          "https://www.penguinrandomhouse.com/authors/11516/arthur-hailey/"
+        ],
+        [
+          "Bibliography",
+          "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/hailey-arthur"
+        ],
+        [
+          "British National Bibliography",
+          "https://obnb.uk/a00095942-arthur-hailey"
+        ]
+      ]
+    },
+    "books": [
+      [
+        1958,
+        "Flight into Danger",
+        "With John Castle; also titled Runway Zero Eight (Runway Zero-Eight).",
+        "Souvenir Press",
+        "Hardcover",
+        {
+          "Disaster Thriller": [
+            "Aviation"
+          ],
+          "Thriller": [
+            "Aviation"
+          ]
+        },
+        "https://www.abebooks.com/first-edition/Flight-Danger-Castle-John-Hailey-Arthur/30989461888/bd",
+        null,
+        "A passenger must take responsibility for an airliner when its pilots are incapacitated."
+      ],
+      [
+        1959,
+        "The Final Diagnosis",
+        "Also titled The Young Doctors",
+        "Doubleday",
+        "Hardcover",
+        {
+          "Medical Fiction": []
+        },
+        "https://www.abebooks.com/servlet/SearchResults?an=Arthur+Hailey&ds=30&dym=off&fe=on&pics=on&rollup=off&sortby=1",
+        null,
+        "The pressures and conflicts of a hospital pathology department come into focus."
+      ],
+      [
+        1962,
+        "In High Places",
+        "",
+        "Doubleday",
+        null,
+        {
+          "General Fiction": [],
+          "Thriller": [
+            "Political"
+          ]
+        }
+      ],
+      [
+        1965,
+        "Hotel",
+        "",
+        "Doubleday",
+        null,
+        {
+          "General Fiction": []
+        }
+      ],
+      [
+        1968,
+        "Airport",
+        "",
+        "Doubleday",
+        "Hardcover",
+        {
+          "Disaster Thriller": [
+            "Aviation"
+          ],
+          "Thriller": [
+            "Aviation"
+          ]
+        },
+        "https://bestsellers.lib.virginia.edu/submissions/292.html",
+        null,
+        "An airport staff battles severe weather and a mounting aviation emergency."
+      ],
+      [
+        1971,
+        "Wheels",
+        "",
+        "Doubleday",
+        "Hardcover",
+        {
+          "General Fiction": []
+        },
+        "https://www.abebooks.com/servlet/SearchResults?an=Arthur+Hailey&bi=0&bx=off&cm_sp=pan-_-srp-_-ptms&ds=30&pics=on&pt=book%2Cms&recentlyadded=all&sortby=1"
+      ],
+      [
+        1975,
+        "The Moneychangers",
+        "",
+        "Doubleday",
+        "Hardcover",
+        {
+          "Thriller": [
+            "Financial"
+          ]
+        },
+        "https://www.abebooks.com/servlet/SearchResults?an=Arthur+Hailey&bsi=30&ds=30&dym=off&pics=on&pt=book&rollup=off&sortby=1"
+      ],
+      [
+        1979,
+        "Overload",
+        "1979 book publication; copyright also lists 1978.",
+        "Doubleday",
+        "Hardcover",
+        {
+          "Disaster Thriller": [
+            "Technological"
+          ],
+          "Thriller": [
+            "Technological"
+          ]
+        },
+        "https://openlibrary.org/books/OL4548624M/Overload?show_page_status=1",
+        "0385021046",
+        "A California utility struggles with mounting electricity demand, threatened blackouts and corporate pressures."
+      ],
+      [
+        1984,
+        "Strong Medicine",
+        "",
+        "Doubleday",
+        null,
+        {
+          "Medical Fiction": [],
+          "Thriller": [
+            "Pharmaceutical"
+          ]
+        }
+      ],
+      [
+        1990,
+        "The Evening News",
+        "",
+        "Doubleday",
+        "Hardcover",
+        {
+          "Thriller": []
+        },
+        "https://www.abebooks.com/servlet/SearchResults?an=Arthur+Hailey&bsi=30&ds=30&dym=off&pics=on&pt=book&rollup=off&sortby=1",
+        "0385237081"
+      ],
+      [
+        1997,
+        "Detective",
+        "",
+        "Crown",
+        null,
+        {
+          "Mystery": [],
+          "Thriller": []
+        }
+      ]
+    ]
+  },
+  {
+    "author": "Robert Byrne",
+    "source": "https://www.byrne.org/novels/",
+    "profile": {
+      "years": "1930–2016",
+      "location": "Dubuque, Iowa, USA",
+      "bio": "Trained as a civil engineer, Byrne spent years editing a construction-industry journal. Alongside his seven novels he wrote extensively about billiards, earning a place in the Billiard Congress of America Hall of Fame.",
+      "collector": "The Tunnel, The Dam, Skyscraper and Thrill are natural fits for engineering-disaster fans. Mannequin was also issued under the title Death Train.",
+      "links": [
+        [
+          "Author's novel bibliography",
+          "https://www.byrne.org/novels/"
+        ],
+        [
+          "Author biography",
+          "https://www.byrne.org/bio.html"
+        ],
+        [
+          "Publisher biography",
+          "https://www.simonandschuster.com/authors/Robert-Byrne/18246722"
+        ]
+      ]
+    },
+    "books": [
+      [
+        1970,
+        "Memories of a Non-Jewish Childhood",
+        "Also titled Once a Catholic",
+        "Lyle Stuart",
+        "Hardcover",
+        {
+          "General Fiction": []
+        }
+      ],
+      [
+        1977,
+        "The Tunnel",
+        "",
+        "Harcourt Brace Jovanovich",
+        null,
+        {
+          "Disaster Thriller": [
+            "Technological"
+          ],
+          "Thriller": [
+            "Technological"
+          ]
+        },
+        "https://www.byrne.org/works.html",
+        null,
+        "A disaster in an undersea railway tunnel turns an engineering achievement into a survival ordeal."
+      ],
+      [
+        1981,
+        "The Dam",
+        "",
+        "Atheneum",
+        null,
+        {
+          "Disaster Thriller": [
+            "Technological"
+          ],
+          "Thriller": [
+            "Technological"
+          ]
+        },
+        null,
+        null,
+        "A massive dam in California comes under threat after seismic disturbances."
+      ],
+      [
+        1981,
+        "Always a Catholic",
+        "",
+        "Pinnacle Books",
+        null,
+        {
+          "General Fiction": []
+        }
+      ],
+      [
+        1984,
+        "Skyscraper",
+        "",
+        "Atheneum",
+        "Hardcover",
+        {
+          "Disaster Thriller": [
+            "Technological"
+          ],
+          "Thriller": [
+            "Technological"
+          ]
+        },
+        "https://www.abebooks.com/first-edition/SKYSCRAPER-Byrne-Robert-New-York-Atheneum/30904684221/bd",
+        null,
+        "An engineer investigates structural problems at a Manhattan high-rise."
+      ],
+      [
+        1988,
+        "Mannequin",
+        "Also titled Death Train",
+        "Atheneum",
+        "Hardcover",
+        {
+          "Disaster Thriller": [
+            "Technological"
+          ],
+          "Thriller": []
+        },
+        "https://www.abaa.org/book/866288311",
+        null,
+        "A runaway freight train carrying dangerous cargo threatens communities in its path."
+      ],
+      [
+        1995,
+        "Thrill",
+        "",
+        "Carroll & Graf",
+        "Hardcover",
+        {
+          "Disaster Thriller": [
+            "Technological"
+          ],
+          "Thriller": [
+            "Technological"
+          ]
+        },
+        "https://www.betterworldbooks.com/product/detail/thrill-9780786701995",
+        "0786701994",
+        "An amusement ride becomes the focus of a deadly emergency."
+      ]
+    ]
+  },
+  {
+    "author": "Alfred Bester",
+    "source": "https://sf-encyclopedia.com/entry/bester_alfred",
+    "profile": {
+      "years": "1913–1987",
+      "location": "New York, USA",
+      "bio": "A science-fiction writer who also worked in comics and radio. Bester became known for his inventive use of typography, telepathy and unconventional narrative structure.",
+      "collector": "The Stars My Destination first appeared in book form in Britain as Tiger! Tiger! in 1956. The American Signet version followed in 1957 with textual revisions. Look also for The Rat Race and Extro, which are alternate titles of earlier novels.",
+      "links": [
+        [
+          "The Encyclopedia of Science Fiction",
+          "https://sf-encyclopedia.com/entry/bester_alfred"
+        ]
+      ]
+    },
+    "books": [
+      [
+        1953,
+        "The Demolished Man",
+        "Serialized in Galaxy in 1952.",
+        "Shasta Publishers",
+        "Hardcover",
+        {
+          "Science Fiction": [
+            "Telepathy"
+          ],
+          "Mystery": []
+        },
+        null,
+        null,
+        "A detective who can read minds investigates a murder in a telepathic society."
+      ],
+      [
+        1953,
+        "Who He?",
+        "Also titled The Rat Race",
+        "The Dial Press",
+        "Hardcover",
+        {
+          "General Fiction": []
+        }
+      ],
+      [
+        1956,
+        "Tiger! Tiger!",
+        "Also titled The Stars My Destination (revised American edition, 1957).",
+        "Sidgwick & Jackson",
+        "Hardcover",
+        {
+          "Science Fiction": [
+            "Spaceflight",
+            "Adventure"
+          ]
+        },
+        null,
+        null,
+        "An abandoned man pursues revenge in a future transformed by teleportation."
+      ],
+      [
+        1958,
+        "Starburst",
+        "Collection of short fiction",
+        "New American Library / Signet",
+        "Mass market paperback",
+        {
+          "Science Fiction": []
+        }
+      ],
+      [
+        1964,
+        "The Dark Side of the Earth",
+        "Collection of short fiction",
+        "New American Library / Signet",
+        "Mass market paperback",
+        {
+          "Science Fiction": []
+        }
+      ],
+      [
+        1975,
+        "The Computer Connection",
+        "Also titled Extro; serialized as The Indian Giver.",
+        "Berkley Publishing",
+        "Hardcover",
+        {
+          "Science Fiction": []
+        }
+      ],
+      [
+        1976,
+        "The Light Fantastic: The Great Short Stories of Alfred Bester, Volume I",
+        "Collection of short fiction",
+        "Berkley Publishing",
+        "Hardcover",
+        {
+          "Science Fiction": []
+        }
+      ],
+      [
+        1976,
+        "Star Light, Star Bright: The Great Short Stories of Alfred Bester, Volume II",
+        "Collection of short fiction",
+        "Berkley Publishing",
+        "Hardcover",
+        {
+          "Science Fiction": []
+        }
+      ],
+      [
+        1980,
+        "Golem100",
+        "Title also styled Golem¹⁰⁰",
+        "Simon & Schuster",
+        "Hardcover",
+        {
+          "Science Fiction": []
+        }
+      ],
+      [
+        1981,
+        "The Deceivers",
+        "",
+        "Simon & Schuster",
+        "Paperback",
+        {
+          "Science Fiction": []
+        }
+      ],
+      [
+        1991,
+        "Tender Loving Rage",
+        "Published posthumously",
+        "Tafford Publishing",
+        "Hardcover",
+        {
+          "General Fiction": []
+        }
+      ],
+      [
+        1997,
+        "Virtual Unrealities: The Short Fiction of Alfred Bester",
+        "Collection of short fiction",
+        "Vintage Books",
+        "Paperback",
+        {
+          "Science Fiction": []
+        }
+      ],
+      [
+        1998,
+        "Psychoshop",
+        "With Roger Zelazny; published posthumously",
+        "Vintage Books",
+        "Paperback",
+        {
+          "Science Fiction": []
+        }
+      ]
+    ]
+  }
+];
+ for(const {author,source,profile,books} of additions){
+   if(data[author])throw new Error("Author already exists: "+author);
+   authorProfiles[author]=profile;
+   authorSources[author]=source;
+   data[author]=books.map(([year,title,note])=>[year,title,note]);
+   for(const [year,title,note,publisher,format,genres,editionSource,isbn,description] of books){
+     const id=author+"::"+title, reference=editionSource||source;
+     works.push({id,author,title,year,note,verification:"source-reviewed",sources:[...new Set([source,reference])]});
+     editions.push({id:id+"::original-candidate",workId:id,role:"original-candidate",year,publisher,format:format||null,isbn:isbn||null,cover:null,source:reference,verification:"provisional"});
+     additionalGenreTags[id]=genres;
+     if(description)bookDescriptions[id]=description;
+   }
+ }
+ const saul=data["John Saul"].find(b=>b[1]==="The God Project"), saulWork=works.find(w=>w.id==="John Saul::The God Project");
+ saul[2]=[saul[2],"Also titled All Fall Down"].filter(Boolean).join("; ");
+ saulWork.note=saul[2];
+ for(const [author,workTitle,title,year,publisher,format,isbn,source,country] of [
+  [
+    "John Saul",
+    "The God Project",
+    "All Fall Down",
+    1983,
+    "Corgi",
+    "Paperback",
+    "055212298X",
+    "https://obnb.uk/p9422484-all-fall-down",
+    "UK"
+  ],
+  [
+    "Arthur Hailey",
+    "Flight into Danger",
+    "Runway Zero Eight",
+    1959,
+    "Doubleday",
+    null,
+    null,
+    "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/hailey-arthur",
+    "US"
+  ],
+  [
+    "Arthur Hailey",
+    "The Final Diagnosis",
+    "The Young Doctors",
+    1962,
+    "Corgi / Transworld",
+    "Paperback",
+    null,
+    "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/hailey-arthur",
+    "UK"
+  ],
+  [
+    "Robert Byrne",
+    "Memories of a Non-Jewish Childhood",
+    "Once a Catholic",
+    1981,
+    null,
+    "Paperback",
+    null,
+    "https://www.byrne.org/novels/",
+    "US"
+  ],
+  [
+    "Robert Byrne",
+    "Mannequin",
+    "Death Train",
+    1990,
+    "Ulverscroft",
+    "Large print",
+    null,
+    "https://www.byrne.org/novels/",
+    "UK"
+  ],
+  [
+    "Alfred Bester",
+    "The Computer Connection",
+    "Extro",
+    1975,
+    "Eyre Methuen",
+    "Hardcover",
+    null,
+    "https://sf-encyclopedia.com/entry/bester_alfred",
+    "UK"
+  ]
+]){
+   const workId=author+"::"+workTitle;
+   editions.push({id:workId+"::alternate-title::"+title,workId,role:"alternate-title",title,year,publisher,format,isbn,source,country,cover:null,verification:"source-reviewed"});
+ }
+ for(const [author,workTitle,year,publisher,format,isbn,source,title] of [
+  [
+    "Thomas N. Scortia",
+    "The Glass Inferno",
+    1974,
+    "Pocket Books",
+    "Paperback",
+    null,
+    "https://en.wikipedia.org/wiki/The_Glass_Inferno",
+    null
+  ],
+  [
+    "Thomas N. Scortia",
+    "The Prometheus Crisis",
+    1976,
+    "Bantam",
+    "Mass market paperback",
+    "0553027700",
+    "https://www.abebooks.com/9780553027709/Prometheus-Crisis-Scortia-Thomas-Robinson-0553027700/plp",
+    null
+  ],
+  [
+    "Thomas N. Scortia",
+    "The Nightmare Factor",
+    1979,
+    "Bantam",
+    "Paperback",
+    null,
+    "https://www.ziesings.com/pages/books/60171/thomas-n-scortia-frank-m-robinson/the-nightmare-factor",
+    null
+  ],
+  [
+    "Thomas N. Scortia",
+    "The Gold Crew",
+    1981,
+    "Warner Books",
+    "Mass market paperback",
+    "0446835226",
+    "https://www.abebooks.com/first-edition/GOLD-CREW-Scortia-Thomas-Frank-Robinson/31296839886/bd",
+    null
+  ],
+  [
+    "Arthur Hailey",
+    "Overload",
+    1979,
+    "Bantam",
+    "Paperback",
+    "0553130285",
+    "https://openlibrary.org/books/OL24934763M/Overload",
+    null
+  ],
+  [
+    "Robert Byrne",
+    "Memories of a Non-Jewish Childhood",
+    1972,
+    "New American Library",
+    "Paperback",
+    null,
+    "https://www.byrne.org/novels/",
+    null
+  ],
+  [
+    "Alfred Bester",
+    "Tiger! Tiger!",
+    1957,
+    "New American Library / Signet",
+    "Mass market paperback",
+    null,
+    "https://sf-encyclopedia.com/entry/bester_alfred",
+    "The Stars My Destination"
+  ],
+  [
+    "Alfred Bester",
+    "Who He?",
+    1956,
+    "Berkley Books",
+    "Paperback",
+    null,
+    "https://sf-encyclopedia.com/entry/bester_alfred",
+    "The Rat Race"
+  ]
+]){
+   const workId=author+"::"+workTitle;
+   editions.push({id:workId+"::first-paperback",workId,role:"first-paperback",year,publisher,format,isbn,source,title:title||undefined,country:"US",cover:null,verification:"provisional"});
+ }
+}
