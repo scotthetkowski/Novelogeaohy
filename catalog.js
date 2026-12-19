@@ -3620,3 +3620,63 @@ for(const [title,year,publisher,format,isbn,date,source,pages] of [
  if(demolishedPaperback)Object.assign(demolishedPaperback,{cover:"https://www.isfdb.org/wiki/images/9/92/THDMLSHDMN1954.jpg",coverSource:"https://guides.lib.virginia.edu/blogs/uvareads",coverLabel:"1954 Signet paperback; edition identified by UVA Library",coverVerification:"source-captioned"});
  data[a].sort((x,y)=>x[0]-y[0]);
 }
+
+
+// Existing-catalog research: documented formats and dated publisher paperback records.
+{
+ const retail="https://www.penguinrandomhouseretail.com/author/?authorid=5610";
+ const dealer="https://www.rookebooks.com/1995-2019-11vols-a-collection-of-novels-by-robin-cook";
+ const patch=(a,t,fields)=>{const e=editions.find(e=>e.workId===a+"::"+t&&e.role==="original-candidate");if(e)Object.assign(e,fields)};
+ const pb=(a,t,date,isbn,publisher,format,source,pages)=>{
+  const workId=a+"::"+t,year=Number(date.slice(0,4));
+  if(!works.some(w=>w.id===workId))return;
+  const same=editions.find(e=>e.workId===workId&&e.isbn&&e.isbn.replace(/-/g,"")===isbn);
+  if(same){if(!same.date)same.date=date;if(!same.pages&&pages)same.pages=pages;return}
+  const role=editions.some(e=>e.workId===workId&&e.role==="first-paperback")?"additional-standard":"first-paperback";
+  editions.push({id:workId+"::"+role+"::"+isbn,workId,role,year,date,isbn,publisher,format,source,country:"US",pages:pages||null,cover:null,verification:"provisional",printingNote:"Publisher-documented paperback edition; earliest paperback printing and original artwork not independently confirmed."});
+ };
+ for(const t of ["Cure","Death Benefit","Nano","Host","Charlatans","Genesis"])patch("Robin Cook",t,{format:"Hardcover",source:dealer,verification:"source-reviewed"});
+ for(const [t,date,isbn,pages,source] of [
+ ["Bleed","2026-12-01","9798217184125",null,retail],
+ ["Spasm","2025-12-09","9798217044931",352,"https://www.penguinrandomhouse.com/books/778475/spasm-by-robin-cook/hardcover/"]
+ ])patch("Robin Cook",t,{format:"Hardcover",date,isbn,pages,source,verification:"source-reviewed",country:"US"});
+ for(const [t,date,isbn,format] of [
+ ["Bellevue","2025-09-09","9780593718841","Trade Paperback"],
+ ["Manner of Death","2024-09-17","9780593713921","Trade Paperback"],
+ ["Night Shift","2023-09-26","9780593717189","Paperback"],
+ ["Viral","2022-06-28","9780593328316","Mass Market Paperback"],
+ ["Genesis","2020-08-04","9780525542179","Mass Market Paperback"],
+ ["Pandemic","2019-08-27","9780525535355","Mass Market Paperback"],
+ ["Charlatans","2018-08-07","9780735212503","Mass Market Paperback"],
+ ["Host","2016-07-05","9780425279687","Mass Market Paperback"],
+ ["Cell","2014-12-02","9780425273852","Mass Market Paperback"],
+ ["Nano","2013-07-02","9780425261347","Mass Market Paperback"],
+ ["Death Benefit","2012-08-07","9780425250365","Mass Market Paperback"],
+ ["Cure","2011-07-26","9780425242605","Mass Market Paperback"],
+ ["Intervention","2010-06-29","9780425235386","Mass Market Paperback"],
+ ["Foreign Body","2009-07-28","9780425228951","Mass Market Paperback"],
+ ["Critical","2008-08-26","9780425222881","Mass Market Paperback"],
+ ["Invasion","2007-11-06","9780425219577","Mass Market Paperback"],
+ ["Seizure","2004-10-05","9780425197943","Mass Market Paperback"],
+ ["Shock","2002-09-03","9780425182864","Mass Market Paperback"],
+ ["Fever","2000-01-01","9780425174203","Mass Market Paperback"],
+ ["Chromosome 6","1998-04-01","9780425161241","Mass Market Paperback"],
+ ["Acceptable Risk","1996-02-01","9780425151860","Mass Market Paperback"],
+ ["Terminal","1996-02-01","9780425155066","Mass Market Paperback"],
+ ["Blindsight","1993-02-01","9780425136195","Mass Market Paperback"],
+ ["Vital Signs","1992-02-01","9780425131763","Mass Market Paperback"]
+ ])pb("Robin Cook",t,date,isbn,"G. P. Putnam's Sons",format,retail);
+ for(const [t,date,isbn,pages,source] of [
+ ["The Manhattan Hunt Club","2001-07-31","0345433300",313,"https://en.wikipedia.org/wiki/The_Manhattan_Hunt_Club"],
+ ["Midnight Voices","2002-05-28",null,341,"https://www.copyrightencyclopedia.com/the-manhattan-hunt-club-hellfire-the-god-project/"],
+ ["Black Creek Crossing","2004-03-16","0345433327",358,"https://en.wikipedia.org/wiki/Black_Creek_Crossing"],
+ ["Perfect Nightmare","2005-08-23","9780345486042",365,"https://en.wikipedia.org/wiki/Perfect_Nightmare_(novel)"]
+ ])patch("John Saul",t,{format:"Hardcover",date,isbn,pages,source,verification:"provisional",country:"US"});
+ for(const [t,date,isbn,pages,slug] of [
+ ["Nightshade","2001-05-29","9780449005903",416,"160944/nightshade-by-john-saul"],
+ ["The Manhattan Hunt Club","2002-04-30","9780449006528",384,"160956/the-manhattan-hunt-club-by-john-saul"],
+ ["Midnight Voices","2003-03-04","9780449006535",384,"160942/midnight-voices-by-john-saul"],
+ ["Perfect Nightmare","2006-04-25","9780345467324",384,"160945/perfect-nightmare-by-john-saul"]
+ ])pb("John Saul",t,date,isbn,"Ballantine Books","Mass Market Paperback","https://www.penguinrandomhouse.com/books/"+slug+"/",pages);
+ patch("Ingo Swann","The Natural ESP",{format:"Paperback",publisher:"Bantam New Age Books",isbn:"055334417X",pages:216,source:"https://ctlgs.org/c/books/edition/4004/natural-esp-the-esp-core-and-its-raw-characteristics/",verification:"source-reviewed",country:"US"});
+}
