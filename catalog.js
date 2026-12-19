@@ -2002,3 +2002,9 @@ for(const [title,year,publisher,format,isbn,date,source,pages] of [
  editions.push({id:ls.id+"::original-candidate",workId:ls.id,role:"original-candidate",year:1983,publisher:null,format:null,isbn:null,cover:null,source:"https://www.fantasticfiction.com/h/arthur-herzog/",verification:"provisional"});
  data[author].sort((a,b)=>a[0]-b[0]);
 }
+
+// Edition-specific image candidate, not visually certified.
+{
+ const e=editions.find(e=>e.id==="Michael Crichton::The Andromeda Strain::first-paperback");
+ Object.assign(e,{isbn:"0440101999",pages:291,date:"1970-06",editionSource:"https://openlibrary.org/books/OL24200180M/The_Andromeda_Strain",cover:"https://covers.openlibrary.org/b/olid/OL24200180M-M.jpg?default=false",coverSource:"https://openlibrary.org/books/OL24200180M/The_Andromeda_Strain",coverLabel:"1970 Dell edition image candidate; artwork not visually verified",coverVerification:"candidate"});
+}
