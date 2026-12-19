@@ -219,7 +219,13 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
   :root[data-font] h2,
   :root[data-font] h3 {font-family:var(--preview-heading)}
 }
-</style><header><h1>novelography.</h1><p>Forgotten books and authors of the paperback era.</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><a href="?view=home" data-view="home">Home</a><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=bookshelf" data-view="bookshelf">My Bookshelf</a></nav><main><section class="panel account-compact" id="account" hidden><div class="bar"><strong>My account</strong><button id="accountOpen">Sign in / Register</button><button id="profileOpen" hidden>My profile</button><button id="logout" hidden>Sign out</button></div><p id="accountStatus" class="muted" role="status">Guest mode · Your collection stays on this device.</p><button id="retrySync" hidden>Retry sync</button><button id="mergeGuest" hidden>Merge guest collection</button></section>
+
+/* Visible, optional typography comparison control. */
+.font-preview-control{display:flex;align-items:center;gap:8px;margin-left:auto;padding:5px 0 5px 14px;font-size:12px;font-weight:bold}
+.font-preview-control select{max-width:190px;padding:5px 7px;font-size:12px}
+@media(max-width:600px){.font-preview-control{margin-left:0;padding-left:10px}}
+@media print{.font-preview-control{display:none}}
+</style><header><h1>novelography.</h1><p>Forgotten books and authors of the paperback era.</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><a href="?view=home" data-view="home">Home</a><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=bookshelf" data-view="bookshelf">My Bookshelf</a><label class="font-preview-control" for="fontPreview">Font Preview <select id="fontPreview" aria-label="Font preview"><option value="">Original (Georgia / Arial)</option><option value="verdana">Verdana</option><option value="tahoma">Tahoma</option><option value="serif">Georgia</option><option value="pulp">Oswald</option><option value="library">Libre Baskerville</option><option value="typeset">Crimson Pro</option><option value="archive">IBM Plex</option><option value="typewriter">Special Elite</option></select></label></nav><main><section class="panel account-compact" id="account" hidden><div class="bar"><strong>My account</strong><button id="accountOpen">Sign in / Register</button><button id="profileOpen" hidden>My profile</button><button id="logout" hidden>Sign out</button></div><p id="accountStatus" class="muted" role="status">Guest mode · Your collection stays on this device.</p><button id="retrySync" hidden>Retry sync</button><button id="mergeGuest" hidden>Merge guest collection</button></section>
 <dialog id="collector" aria-labelledby="profileTitle">
 <div class="bar"><strong>Private · Only you</strong><button id="dismissProfile">Close</button></div>
 <h2 id="profileTitle">Collector profile</h2>
@@ -274,12 +280,21 @@ let owned=new Set(),storageOK=true;try{owned=new Set(JSON.parse(localStorage.get
 const profiles=typeof authorProfiles!=='undefined'?authorProfiles:{};
 const allRows=Object.entries(data).flatMap(([a,bs])=>bs.map(b=>({a,b})));
 const authorURL=name=>'?author='+encodeURIComponent(name);
-function themeHref(href){const url=new URL(href,location.href);if(document.documentElement.dataset.theme==='stormy')url.searchParams.set('theme','stormy');if(document.documentElement.dataset.font)url.searchParams.set('font',document.documentElement.dataset.font);return url.pathname+url.search+url.hash;}
+function themeHref(href){const url=new URL(href,location.href);if(document.documentElement.dataset.theme==='stormy')url.searchParams.set('theme','stormy');if(document.documentElement.dataset.font)url.searchParams.set('font',document.documentElement.dataset.font);else url.searchParams.delete('font');return url.pathname+url.search+url.hash;}
 function routeLink(label,href){const link=el('a',label);link.href=themeHref(href);link.onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate(href)};return link}
-function applyRoute(){const params=new URLSearchParams(location.search);if(params.get('theme')==='stormy')document.documentElement.dataset.theme='stormy';else delete document.documentElement.dataset.theme;applyPreviewFont(params.get('font'));for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);$('backAuthors').href=themeHref('?view=authors');const author=params.get('author'),view=params.get('view');active=author&&Object.hasOwn(data,author)?author:null;page=active?'author':params.has('q')?'books':['home','authors','books','bookshelf'].includes(view)?view:'home';mine=page==='bookshelf';$('q').value=page==='books'?(params.get('q')||'').slice(0,200):'';$('authorSearch').value='';$('category').value='all';$('missing').checked=false;for(const id of ['decade','genre','publisher','format'])$(id).value='';render()}
+function applyRoute(){const params=new URLSearchParams(location.search);if(params.get('theme')==='stormy')document.documentElement.dataset.theme='stormy';else delete document.documentElement.dataset.theme;applyPreviewFont(params.get('font'));$('fontPreview').value=document.documentElement.dataset.font||'';for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);$('backAuthors').href=themeHref('?view=authors');const author=params.get('author'),view=params.get('view');active=author&&Object.hasOwn(data,author)?author:null;page=active?'author':params.has('q')?'books':['home','authors','books','bookshelf'].includes(view)?view:'home';mine=page==='bookshelf';$('q').value=page==='books'?(params.get('q')||'').slice(0,200):'';$('authorSearch').value='';$('category').value='all';$('missing').checked=false;for(const id of ['decade','genre','publisher','format'])$(id).value='';render()}
 function navigate(href){history.pushState({},'',themeHref(href));applyRoute();window.scrollTo(0,0)}
 window.addEventListener('popstate',applyRoute);
 for(const link of $('siteNav').querySelectorAll('a'))link.onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate(link.getAttribute('href'))};
+$('fontPreview').onchange=e=>{
+ const url=new URL(location.href),font=e.target.value;
+ if(font)url.searchParams.set('font',font);else url.searchParams.delete('font');
+ history.replaceState({},'',url.pathname+url.search+url.hash);
+ applyPreviewFont(font);
+ for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);
+ $('backAuthors').href=themeHref('?view=authors');
+ render();
+};
 $('backAuthors').onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate('?view=authors')};
 function formatKey(format){const f=format||'';return /mass.market/i.test(f)?'mass':/trade paperback/i.test(f)?'trade':/hardcover|hardback/i.test(f)?'hardcover':/paperback/i.test(f)?'paperback':''}
 const knownGenres={
