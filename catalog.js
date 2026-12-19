@@ -152,3 +152,24 @@ data["Michael Crichton"].sort((a,b)=>a[0]-b[0]);
  data[a].sort((x,y)=>x[0]-y[0]);
  for(const b of data[a]){const w=works.find(w=>w.id===a+"::"+b[1]);if(w)w.year=b[0]}
 }
+
+/* Source-captioned first-edition artwork. Images are reference thumbnails, not
+   authentication of an individual copy. Wikipedia articles explicitly caption
+   these lead images as first-edition covers. */
+{
+ const author="Michael Crichton";
+ for(const [title,page,publisher,format,isbn,source,note] of [["Odds On","Odds_On","Signet / New American Library","Mass market paperback",null,"https://www.royalbooks.com/pages/books/159526/michael-crichton-john-lange/odds-on-first-edition","Signet P3068"],["Scratch One","Scratch_One"],["Easy Go","Easy_Go_(novel)"],["A Case of Need","A_Case_of_Need","World Publishing Company","Hardcover",null,"https://www.jwkbooks.com/pages/books/28512/jeffery-hudson-michael-crichton/a-case-of-need","First printing stated; $5.95 jacket price."],["Zero Cool","Zero_Cool"],["The Venom Business","The_Venom_Business"],["Drug of Choice","Drug_of_Choice",null,null,"045104116X"],["Grave Descend","Grave_Descend",null,null,null,"https://www.abebooks.com/first-edition/Grave-Descend-John-Lange-Michael-Crichton/31746269079/bd","Signet T4214; April 1970 first printing."],["Binary","Binary_(novel)",null,null,"0394479874","https://www.jwkbooks.com/pages/books/8241/john-lange-michael-crichton/binary"],["The Andromeda Strain","The_Andromeda_Strain",null,null,null,"https://www.fedpo.com/BookDetail.php/Andromeda-Strain","First edition stated on copyright page; $5.95 jacket price."],["The Terminal Man","The_Terminal_Man"],["The Great Train Robbery","The_Great_Train_Robbery_(novel)"],["Eaters of the Dead","Eaters_of_the_Dead"],["Congo","Congo_(novel)"],["Sphere","Sphere_(novel)"],["Rising Sun","Rising_Sun_(Crichton_novel)"],["Disclosure","Disclosure_(novel)"],["The Lost World","The_Lost_World_(Crichton_novel)"],["Airframe","Airframe_(novel)"],["Timeline","Timeline_(novel)"],["Prey","Prey_(novel)"],["State of Fear","State_of_Fear"],["Next","Next_(Crichton_novel)"],["Pirate Latitudes","Pirate_Latitudes",null,null,"9780061929373"],["Micro","Micro_(novel)",null,null,"9780060873028"],["Dragon Teeth","Dragon_Teeth",null,null,"9780062473356"],["Eruption","Eruption_(novel)",null,null,"0316565075"]]){
+   const e=editionsFor(author+"::"+title).find(e=>e.role==="original-candidate");
+   if(!e)continue;
+   e.coverArticle=page;e.coverSource="https://en.wikipedia.org/wiki/"+encodeURIComponent(page);
+   e.coverLabel="First-edition cover (source)";
+   if(publisher)e.publisher=publisher;if(format)e.format=format;if(isbn)e.isbn=isbn;
+   if(source)e.source=source;if(note)e.printingNote=note;
+   e.coverVerification="source-captioned";
+ }
+ const jp=editionsFor(author+"::Jurassic Park");
+ const limited=jp.find(e=>e.role==="original-candidate");
+ const trade=jp.find(e=>e.publisher==="Alfred A. Knopf");
+ if(limited){limited.source="https://www.fedpo.com/BookGuide.php/Last/Crichton";limited.coverSource="https://www.abebooks.com/signed-first-edition/Jurassic-Park-Crichton-Michael-Franklin-Library/32218221321/bd";limited.printingNote="Signed leatherbound first edition; issued before the trade edition."}
+ if(trade){trade.role="first-trade";trade.source="https://www.baumanrarebooks.com/rare-books/crichton-michael/jurassic-park/111872.aspx";trade.coverSource=trade.source;trade.coverLabel="First trade cover (edition candidate)";}
+}
