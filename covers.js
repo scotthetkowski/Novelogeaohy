@@ -7416,8 +7416,8 @@ Object.assign(bookCovers, {
    "file": "arthur-c-clarke-prelude-to-space-hardcover.jpg",
    "format": "hardcover",
    "label": "Hardcover",
-   "year": 1953,
-   "source": "https://pictures.abebooks.com/inventory/4386049754._SL300_.jpg"
+   "year": 1954,
+   "source": "https://pictures.abebooks.com/inventory/31538106194._SL300_.jpg"
   }
  ],
  "Arthur C. Clarke::The Sands of Mars": [
@@ -7425,8 +7425,8 @@ Object.assign(bookCovers, {
    "file": "arthur-c-clarke-the-sands-of-mars-hardcover.jpg",
    "format": "hardcover",
    "label": "Hardcover",
-   "year": 1951,
-   "source": "https://pictures.abebooks.com/inventory/31156934643._SL300_.jpg"
+   "year": 1952,
+   "source": "https://pictures.abebooks.com/inventory/32535300857._SL300_.jpg"
   },
   {
    "file": "arthur-c-clarke-the-sands-of-mars-paperback.jpg",
@@ -7570,7 +7570,7 @@ Object.assign(bookCovers, {
    "format": "paperback",
    "label": "Mass Market",
    "year": 1958,
-   "source": "https://pictures.abebooks.com/inventory/32369214661._SL300_.jpg"
+   "source": "https://d3525k1ryd2155.cloudfront.net/h/913/112/1398112913.0.l.jpg"
   }
  ],
  "Arthur C. Clarke::The Other Side of the Sky": [
@@ -7606,6 +7606,13 @@ Object.assign(bookCovers, {
   }
  ],
  "Arthur C. Clarke::Tales of Ten Worlds": [
+  {
+   "file": "arthur-c-clarke-tales-of-ten-worlds-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1962,
+   "source": "https://lornebair.cdn.bibliopolis.com/pictures/52317.jpg"
+  },
   {
    "file": "arthur-c-clarke-tales-of-ten-worlds-paperback.jpg",
    "format": "paperback",
@@ -7646,13 +7653,6 @@ Object.assign(bookCovers, {
    "label": "Hardcover",
    "year": 1967,
    "source": "https://lwcurrey.cdn.bibliopolis.com/pictures/140796.jpg?width=320&height=427&fit=bounds&auto=webp&v=1682008037"
-  },
-  {
-   "file": "arthur-c-clarke-the-nine-billion-names-of-god-paperback.jpg",
-   "format": "paperback",
-   "label": "Mass Market",
-   "year": 1974,
-   "source": "https://i.ebayimg.com/images/g/fYMAAOSwiClmb5Bq/s-l1600.jpg"
   }
  ],
  "Arthur C. Clarke::2001: A Space Odyssey": [
@@ -7693,7 +7693,7 @@ Object.assign(bookCovers, {
    "format": "hardcover",
    "label": "Hardcover",
    "year": 1973,
-   "source": "https://www.rookebooks.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/d/s/dsc_0018_1_26.jpg"
+   "source": "https://pictures.abebooks.com/inventory/32529663637._SL300_.jpg"
   },
   {
    "file": "arthur-c-clarke-rendezvous-with-rama-paperback.jpg",
@@ -7717,8 +7717,8 @@ Object.assign(bookCovers, {
    "file": "arthur-c-clarke-imperial-earth-hardcover.jpg",
    "format": "hardcover",
    "label": "Hardcover",
-   "year": 1975,
-   "source": "https://robertgavora.cdn.bibliopolis.com/pictures/49591.jpg?auto=webp&v=1621033982"
+   "year": 1976,
+   "source": "https://pictures.abebooks.com/inventory/30547762017._SL300_.jpg"
   },
   {
    "file": "arthur-c-clarke-imperial-earth-paperback.jpg",
@@ -7734,10 +7734,17 @@ Object.assign(bookCovers, {
    "format": "hardcover",
    "label": "Hardcover",
    "year": 1979,
-   "source": "https://bopcapbooks.co.uk/cdn/shop/files/Fountains_Of_Paradise_Clarke_S_grande.jpg?v=1785523420"
+   "source": "https://pictures.abebooks.com/inventory/31384913036._SL300_.jpg"
   }
  ],
  "Arthur C. Clarke::2010: Odyssey Two": [
+  {
+   "file": "arthur-c-clarke-2010-odyssey-two-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1982,
+   "source": "https://images.pangobooks.com/images/f8639bc6-6de5-47e8-98e9-f0da88f6db2b"
+  },
   {
    "file": "arthur-c-clarke-2010-odyssey-two-paperback.jpg",
    "format": "paperback",
@@ -7822,13 +7829,6 @@ Object.assign(bookCovers, {
  ],
  "Arthur C. Clarke::Tales from Planet Earth": [
   {
-   "file": "arthur-c-clarke-tales-from-planet-earth-hardcover.jpg",
-   "format": "hardcover",
-   "label": "Hardcover",
-   "year": 1989,
-   "source": "https://pictures.abebooks.com/isbn/9780712634809-us-300.jpg"
-  },
-  {
    "file": "arthur-c-clarke-tales-from-planet-earth-paperback.jpg",
    "format": "paperback",
    "label": "Trade",
@@ -7883,7 +7883,7 @@ Object.assign(bookCovers, {
    "format": "hardcover",
    "label": "Hardcover",
    "year": 1991,
-   "source": "https://pictures.abebooks.com/isbn/9780575051690-us-300.jpg"
+   "source": "https://images.pangobooks.com/images/e11b4545-4f59-42b0-bb9c-b05c70a831ca"
   },
   {
    "file": "arthur-c-clarke-the-garden-of-rama-paperback.jpg",
@@ -7898,8 +7898,8 @@ Object.assign(bookCovers, {
    "file": "arthur-c-clarke-rama-revealed-hardcover.jpg",
    "format": "hardcover",
    "label": "Hardcover",
-   "year": 1993,
-   "source": "https://pictures.abebooks.com/isbn/9780575055773-us-300.jpg"
+   "year": 1994,
+   "source": "https://pictures.abebooks.com/isbn/9780553095364-us.jpg"
   },
   {
    "file": "arthur-c-clarke-rama-revealed-paperback.jpg",
@@ -7915,7 +7915,7 @@ Object.assign(bookCovers, {
    "format": "hardcover",
    "label": "Hardcover",
    "year": 1993,
-   "source": "https://pictures.abebooks.com/isbn/9780575056169-us-300.jpg"
+   "source": "https://pictures.abebooks.com/isbn/9780553095579-us._SL300_.jpg"
   },
   {
    "file": "arthur-c-clarke-the-hammer-of-god-paperback.jpg",
@@ -7931,7 +7931,7 @@ Object.assign(bookCovers, {
    "format": "hardcover",
    "label": "Hardcover",
    "year": 1996,
-   "source": "https://pictures.abebooks.com/isbn/9780575061163-us-300.jpg"
+   "source": "https://pictures.abebooks.com/isbn/9780553097085-us._SL300_.jpg"
   },
   {
    "file": "arthur-c-clarke-richter-10-paperback.jpg",
@@ -7959,6 +7959,13 @@ Object.assign(bookCovers, {
  ],
  "Arthur C. Clarke::The Trigger": [
   {
+   "file": "arthur-c-clarke-the-trigger-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1999,
+   "source": "https://pictures.abebooks.com/isbn/9780553104585-us.jpg"
+  },
+  {
    "file": "arthur-c-clarke-the-trigger-paperback.jpg",
    "format": "paperback",
    "label": "Mass Market",
@@ -7971,15 +7978,15 @@ Object.assign(bookCovers, {
    "file": "arthur-c-clarke-the-collected-stories-of-arthur-c-clarke-hardcover.jpg",
    "format": "hardcover",
    "label": "Hardcover",
-   "year": 2000,
-   "source": "https://pictures.abebooks.com/isbn/9780575070653-us-300.jpg"
+   "year": 2001,
+   "source": "https://pictures.abebooks.com/isbn/9780312878214-us-300.jpg"
   },
   {
    "file": "arthur-c-clarke-the-collected-stories-of-arthur-c-clarke-paperback.jpg",
    "format": "paperback",
    "label": "Trade",
-   "year": 2001,
-   "source": "https://pictures.abebooks.com/isbn/9781857983234-us-300.jpg"
+   "year": 2002,
+   "source": "https://pictures.abebooks.com/isbn/9780312878603-us-300.jpg"
   }
  ],
  "Arthur C. Clarke::The Light of Other Days": [
