@@ -2668,6 +2668,13 @@ const bookCovers = {
   ],
   "Arthur Hailey::Flight into Danger": [
     {
+      "file": "arthur-hailey-flight-into-danger-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1958,
+      "source": "https://www.abebooks.com/book-search/title/flight-into-danger/author/arthur-hailey/"
+    },
+    {
       "file": "arthur-hailey-flight-into-danger-paperback.jpg",
       "format": "paperback",
       "label": "Mass Market",
@@ -3344,6 +3351,353 @@ const bookCovers = {
           "source": "https://books.google.com/books?vid=ISBN9798212514309"
       }
   ],
+  "Robert Byrne::Writing Rackets": [
+        {
+              "file": "robert-byrne-writing-rackets-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1969,
+              "source": "https://www.abebooks.com/9780818400957/Writing-Rackets-Byrne-Robert-L-0818400951/plp"
+        }
+  ],
+  "Robert Byrne::Memories of a Non-Jewish Childhood": [
+        {
+              "file": "robert-byrne-memories-of-a-non-jewish-childhood-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1970,
+              "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31648856723"
+        },
+        {
+              "file": "robert-byrne-memories-of-a-non-jewish-childhood-paperback.jpg",
+              "format": "paperback",
+              "label": "Mass Market",
+              "year": 1972,
+              "source": "https://www.abebooks.com/9780451049223/Memories-Non-Jewish-Childhood-Byrne-Robert-0451049225/plp"
+        }
+  ],
+  "Robert Byrne::McGoorty: The Story of a Billiard Bum": [
+        {
+              "file": "robert-byrne-mcgoorty-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1972,
+              "source": "https://www.abebooks.com/first-edition/McGoorty-story-billiard-bum-Robert-Byrne/31866068637/bd"
+        },
+        {
+              "file": "robert-byrne-mcgoorty-paperback.jpg",
+              "format": "paperback",
+              "label": "Trade",
+              "year": 1984,
+              "source": "https://www.abebooks.co.uk/9780806509259/McGoorty-Billiard-Hustlers-Life-Danny-0806509252/plp"
+        }
+  ],
+  "Robert Byrne::Mrs. Byrne's Dictionary of Unusual, Obscure, and Preposterous Words": [
+        {
+              "file": "robert-byrne-mrs-byrnes-dictionary-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1974,
+              "source": "https://poshmark.com/listing/Mrs-Byrne-s-Dictionary-by-Josefa-Heifetz-Hardcover-6b1a396195154f1dab090cd8"
+        },
+        {
+              "file": "robert-byrne-mrs-byrnes-dictionary-paperback.jpg",
+              "format": "paperback",
+              "label": "Trade",
+              "year": 1976,
+              "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32507765055"
+        }
+  ],
+  "Robert Byrne::The Tunnel": [
+        {
+              "file": "robert-byrne-the-tunnel-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1977,
+              "source": "https://www.abebooks.com/first-edition/Tunnel-Byrne-Robert-Harcourt-Brace-Jovanovich/150443936/bd"
+        },
+        {
+              "file": "robert-byrne-the-tunnel-paperback.jpg",
+              "format": "paperback",
+              "label": "Mass Market",
+              "year": 1979,
+              "source": "https://www.abebooks.com/9780440186090/Tunnel-Robert-Byrne-0440186099/plp"
+        }
+  ],
+  "Robert Byrne::Byrne's Standard Book of Pool and Billiards": [
+        {
+              "file": "robert-byrne-byrnes-standard-book-of-pool-and-billiards-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1978,
+              "source": "https://thecarycollection.com/collections/rare-books-billiards/gaming"
+        }
+  ],
+  "Robert Byrne::The Dam": [
+        {
+              "file": "robert-byrne-the-dam-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1981,
+              "source": "https://www.abebooks.com/9780689111235/Dam-Byrne-Robert-0689111231/plp"
+        },
+        {
+              "file": "robert-byrne-the-dam-paperback.jpg",
+              "format": "paperback",
+              "label": "Mass Market",
+              "year": 1982,
+              "source": "https://openlibrary.org/books/OL7501436M/The_Dam"
+        }
+  ],
+  "Robert Byrne::Always a Catholic": [
+        {
+              "file": "robert-byrne-always-a-catholic-paperback.jpg",
+              "format": "paperback",
+              "label": "Mass Market",
+              "year": 1981,
+              "source": "https://www.thriftbooks.com/w/always-a-catholic_robert-byrne/785762/"
+        }
+  ],
+  "Robert Byrne::Byrne's Treasury of Trick Shots in Pool and Billiards": [
+        {
+              "file": "robert-byrne-byrnes-treasury-of-trick-shots-in-pool-and-billiards-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1982,
+              "source": "https://www.abebooks.com/products/isbn/9780151152247"
+        },
+        {
+              "file": "robert-byrne-byrnes-treasury-of-trick-shots-in-pool-and-billiards-paperback.jpg",
+              "format": "paperback",
+              "label": "Trade",
+              "year": 1983,
+              "source": "https://www.biblio.com/book/byrnes-treasury-trick-shots-pool-billiards/d/624134499"
+        }
+  ],
+  "Robert Byrne::The 637 Best Things Anybody Ever Said": [
+        {
+              "file": "robert-byrne-the-637-best-things-anybody-ever-said-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1982,
+              "source": "https://www.abebooks.com/9780689113000/637-Best-Things-Said-Byrne-0689113005/plp"
+        },
+        {
+              "file": "robert-byrne-the-637-best-things-anybody-ever-said-paperback.jpg",
+              "format": "paperback",
+              "label": "Mass Market",
+              "year": 1983,
+              "source": "https://www.betterworldbooks.com/product/detail/637-best-things-anybody-ever-said-9780449203750"
+        }
+  ],
+  "Robert Byrne::Cat Scan": [
+        {
+              "file": "robert-byrne-cat-scan-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1983,
+              "source": "https://blackwells.co.uk/bookshop/product/Cat-Scan-by-Robert-Byrne-Teressa-Skelton-Missy-Camp-Dizick/9780689113901"
+        },
+        {
+              "file": "robert-byrne-cat-scan-paperback.jpg",
+              "format": "paperback",
+              "label": "Mass Market",
+              "year": 1984,
+              "source": "https://www.abebooks.com/first-edition/CAT-SCAN-Best-Literature-Cats-Byrne/66894285/bd"
+        }
+  ],
+  "Robert Byrne::Skyscraper": [
+        {
+              "file": "robert-byrne-skyscraper-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1984,
+              "source": "https://www.abebooks.co.uk/9780689114304/Skyscraper-Byrne-Robert-0689114303/plp"
+        },
+        {
+              "file": "robert-byrne-skyscraper-paperback.jpg",
+              "format": "paperback",
+              "label": "Mass Market",
+              "year": 1985,
+              "source": "https://blackwells.co.uk/bookshop/product/Skyscraper-by-Robert-Byrne/9780451135575"
+        }
+  ],
+  "Robert Byrne::The Other 637 Best Things Anybody Ever Said": [
+        {
+              "file": "robert-byrne-the-other-637-best-things-anybody-ever-said-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1984,
+              "source": "https://www.abebooks.com/9780689114724/637-Best-Things-Said-Byrne-0689114729/plp"
+        },
+        {
+              "file": "robert-byrne-the-other-637-best-things-anybody-ever-said-paperback.jpg",
+              "format": "paperback",
+              "label": "Mass Market",
+              "year": 1985,
+              "source": "https://www.abebooks.com/9780449207628/637-Best-Things-Said-Byrne-0449207625/plp"
+        }
+  ],
+  "Robert Byrne::The Third 637 Best Things Anybody Ever Said": [
+        {
+              "file": "robert-byrne-the-third-637-best-things-anybody-ever-said-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1986,
+              "source": "https://www.abebooks.com/9780689118227/THIRD-POSSIBLY-BEST-637-THINGS-0689118228/plp"
+        },
+        {
+              "file": "robert-byrne-the-third-637-best-things-anybody-ever-said-paperback.jpg",
+              "format": "paperback",
+              "label": "Mass Market",
+              "year": 1987,
+              "source": "https://openlibrary.org/books/OL7566133M/Third_and_Possibly_the_Best_637_Best_Things_Anybody_Ever_Said"
+        }
+  ],
+  "Robert Byrne::Mannequin": [
+        {
+              "file": "robert-byrne-mannequin-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1988,
+              "source": "https://www.abebooks.com/9780689118364/Mannequin-Byrne-Robert-0689118368/plp"
+        }
+  ],
+  "Robert Byrne::Every Day Is Father's Day": [
+        {
+              "file": "robert-byrne-every-day-is-fathers-day-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1989,
+              "source": "https://www.abebooks.com/first-edition/Day-Fathers-Best-Things-Said-Dear/22586125995/bd"
+        },
+        {
+              "file": "robert-byrne-every-day-is-fathers-day-paperback.jpg",
+              "format": "paperback",
+              "label": "Mass Market",
+              "year": 1990,
+              "source": "https://www.betterworldbooks.com/product/detail/every-day-is-father-s-day-the-best-things-ever-said-about-dear-old-dad-9780449218228"
+        }
+  ],
+  "Robert Byrne::The Fourth 637 Best Things Anybody Ever Said": [
+        {
+              "file": "robert-byrne-the-fourth-637-best-things-anybody-ever-said-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1990,
+              "source": "https://www.abebooks.com/9780689121005/Fourth-Far-Recent-637-Best-0689121008/plp"
+        }
+  ],
+  "Robert Byrne::Byrne's Advanced Technique in Pool and Billiards": [
+        {
+              "file": "robert-byrne-byrnes-advanced-technique-in-pool-and-billiards-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1990,
+              "source": "https://www.betterworldbooks.com/product/detail/byrne-s-advanced-technique-in-pool-and-billiards-9780151152223"
+        },
+        {
+              "file": "robert-byrne-byrnes-advanced-technique-in-pool-and-billiards-paperback.jpg",
+              "format": "paperback",
+              "label": "Trade",
+              "year": 1990,
+              "source": "https://www.harpercollins.com/products/byrnes-advanced-technique-in-pool-and-billiards-robert-byrne"
+        }
+  ],
+  "Robert Byrne::The Fifth 637 Best Things Anybody Ever Said": [
+        {
+              "file": "robert-byrne-the-fifth-637-best-things-anybody-ever-said-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1993,
+              "source": "https://iucat.iu.edu/catalog/11684022"
+        },
+        {
+              "file": "robert-byrne-the-fifth-637-best-things-anybody-ever-said-paperback.jpg",
+              "format": "paperback",
+              "label": "Mass Market",
+              "year": 1994,
+              "source": "https://openlibrary.org/books/OL24971213M/The_Fifth_and_far_finer_than_the_first_four_637_best_things_anybody_ever_said"
+        }
+  ],
+  "Robert Byrne::Thrill": [
+        {
+              "file": "robert-byrne-thrill-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1995,
+              "source": "https://www.abebooks.com/9780786701995/Thrill-Byrne-Robert-0786701994/plp"
+        }
+  ],
+  "Robert Byrne::Byrne's Book of Great Pool Stories": [
+        {
+              "file": "robert-byrne-byrnes-book-of-great-pool-stories-paperback.jpg",
+              "format": "paperback",
+              "label": "Trade",
+              "year": 1995,
+              "source": "https://www.biblio.com/book/byrnes-book-great-pool-stories-byrne/d/931933370"
+        }
+  ],
+  "Robert Byrne::Byrne's Wonderful World of Pool and Billiards": [
+        {
+              "file": "robert-byrne-byrnes-wonderful-world-of-pool-and-billiards-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1996,
+              "source": "https://www.abebooks.com/9780151001668/Byrnes-Wonderful-World-Pool-Billiards-0151001669/plp"
+        },
+        {
+              "file": "robert-byrne-byrnes-wonderful-world-of-pool-and-billiards-paperback.jpg",
+              "format": "paperback",
+              "label": "Trade",
+              "year": 1996,
+              "source": "https://www.abebooks.com/9780156002226/Byrnes-Wonderful-World-Pool-Billiards-0156002221/plp"
+        }
+  ],
+  "Robert Byrne::Byrne's New Standard Book of Pool and Billiards": [
+        {
+              "file": "robert-byrne-byrnes-new-standard-book-of-pool-and-billiards-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "year": 1998,
+              "source": "https://www.harpercollins.com/products/byrnes-new-standard-book-of-pool-and-billiards-robert-byrne"
+        },
+        {
+              "file": "robert-byrne-byrnes-new-standard-book-of-pool-and-billiards-paperback.jpg",
+              "format": "paperback",
+              "label": "Trade",
+              "year": 1998,
+              "source": "https://www.harpercollins.com/products/byrnes-new-standard-book-of-pool-and-billiards-robert-byrne"
+        }
+  ],
+  "Robert Byrne::Byrne's Complete Book of Pool Shots": [
+        {
+              "file": "robert-byrne-byrnes-complete-book-of-pool-shots-paperback.jpg",
+              "format": "paperback",
+              "label": "Trade",
+              "year": 2003,
+              "source": "https://www.biblio.com/book/byrnes-complete-book-pool-shots-350/d/461401124"
+        }
+  ],
+  "Robert Byrne::Behold My Shorts": [
+        {
+              "file": "robert-byrne-behold-my-shorts-paperback.jpg",
+              "format": "paperback",
+              "label": "Trade",
+              "year": 2009,
+              "source": "https://forums.azbilliards.com/threads/we-all-lost-dear-friend-bob-byrne.441885/page-4"
+        }
+  ],
+  "Robert Byrne::The 2,548 Wittiest Things Anybody Ever Said": [
+        {
+              "file": "robert-byrne-the-2548-wittiest-things-anybody-ever-said-paperback.jpg",
+              "format": "paperback",
+              "label": "Trade",
+              "year": 2012,
+              "source": "https://www.simonandschuster.com/books/The-2-548-Wittiest-Things-Anybody-Ever-Said/Robert-Byrne/9781451648904"
+        }
+  ]
+
 };
 function firstEditionCovers(work) {
   return (bookCovers[work] || []).filter(photo =>
