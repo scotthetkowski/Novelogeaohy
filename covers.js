@@ -2429,7 +2429,7 @@ function firstEditionCovers(work) {
     photo.file?.endsWith('-' + photo.format + '.jpg'));
 }
 function coverLabel(photo) {
-  return 'First Edition\n' + (photo.label || (photo.format==='hardcover'?'Hardcover':'Paperback')) + ' · ' + photo.year;
+  return 'First Edition\n' + (photo.label || (photo.format==='hardcover'?'Hardcover':'Paperback'));
 }
 function renderCovers(target,work) {
   const photos=firstEditionCovers(work);
