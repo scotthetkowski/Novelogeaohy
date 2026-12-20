@@ -275,6 +275,22 @@ header p{font-size:16px}
 .site-nav a{font-size:16px}
 @media(max-width:600px){.site-nav a{font-size:13px}}
 
+/* Keep all five nav tabs on one row on phones (incl. desktop-mode
+   viewports): no wrapping, compact padding/font, horizontal scroll
+   only as a fallback if a very narrow screen still cannot fit them. */
+@media(max-width:1100px){
+ .site-nav{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:0 12px}
+ .site-nav::-webkit-scrollbar{display:none}
+ .site-nav a{flex:0 0 auto;white-space:nowrap;font-size:15px;padding:10px 12px}
+}
+@media(max-width:600px){
+ .site-nav{padding:0 4px}
+ .site-nav a{flex:1 1 auto;display:flex;align-items:center;justify-content:center;text-align:center;min-height:42px;font-size:13px;letter-spacing:-.01em;padding:10px 3px}
+}
+@media(max-width:380px){
+ .site-nav a{font-size:12px;padding:10px 2px}
+}
+
 
 /* Price-point timeline */
 #timelinePage{max-width:100%;min-width:0;overflow-x:clip;overflow-wrap:break-word}
