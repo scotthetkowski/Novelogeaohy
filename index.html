@@ -535,7 +535,7 @@ header p{font-size:16px}
    across the whole bar so nothing clips and no empty sides remain.
    Hamburger rules at <=1100px are untouched. */
 html,body{max-width:100%;overflow-x:clip}
-main{width:min(1280px,80%);max-width:1280px;margin-inline:auto;min-width:0;padding-inline:clamp(20px,3vw,48px)}
+main{width:100%;max-width:none;margin-inline:auto;min-width:0;padding-inline:clamp(20px,3vw,48px)}
 main>section,main>.panel{min-width:0;max-width:100%}
 img,video,table,input,select,textarea{max-width:100%}
 .spotlight-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr))}
@@ -546,6 +546,7 @@ img,video,table,input,select,textarea{max-width:100%}
 .book-filters label,.rack-controls label,.artists-controls label,.publishers-controls label{min-width:0}
 @media(max-width:600px){.artist-covers,.publisher-covers{grid-template-columns:repeat(auto-fill,minmax(min(100%,96px),1fr))}}
 @media(min-width:1101px){
+ main{width:min(1280px,80%);max-width:1280px}
  header{padding-inline:clamp(20px,3vw,48px)}
  .site-nav{flex-wrap:nowrap;justify-content:stretch;padding-inline:0;max-width:100%;width:100%}
  .site-nav .nav-links{display:contents}
