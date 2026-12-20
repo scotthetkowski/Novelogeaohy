@@ -527,6 +527,27 @@ header p{font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){.nav-chevron{transition:none}}
 @media print{.nav-toggle{display:none!important}}
+
+/* Desktop width guard: ten nav tabs at 16px + 16px padding + 5vw side
+   padding totalled ~1440px, wider than a 1280-1366px laptop, clipping
+   My Account and pushing pages sideways. Fluid nav sizing, a capped
+   centered main, and grid minimums that cannot exceed their container.
+   Hamburger rules at <=1100px are untouched. */
+html,body{max-width:100%;overflow-x:clip}
+main{width:min(960px,100%);max-width:960px;margin-inline:auto;min-width:0}
+main>section,main>.panel{min-width:0;max-width:100%}
+img,video,table,input,select,textarea{max-width:100%}
+.spotlight-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+.publisher-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}
+.publisher-facts{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.artist-covers,.publisher-covers{grid-template-columns:repeat(auto-fill,minmax(min(100%,118px),1fr))}
+.spotlight-media{flex-wrap:wrap}
+.book-filters label,.rack-controls label,.artists-controls label,.publishers-controls label{min-width:0}
+@media(max-width:600px){.artist-covers,.publisher-covers{grid-template-columns:repeat(auto-fill,minmax(min(100%,96px),1fr))}}
+@media(min-width:1101px){
+ .site-nav{flex-wrap:wrap;justify-content:center;padding-inline:12px;max-width:100%}
+ .site-nav a{flex:0 1 auto;min-width:0;text-align:center;white-space:nowrap;font-size:clamp(13px,1.1vw,15px);padding:9px clamp(7px,.65vw,14px)}
+}
 </style><link rel="stylesheet" href="./community.css?v=3"><link rel="stylesheet" href="./forum.css?v=1"><header><h1>novelography.</h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation menu"><span class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-current" id="navCurrent">Menu</span><span class="nav-chevron" aria-hidden="true">&#9662;</span></button><div class="nav-links" id="navLinks"><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=spotlights" data-view="spotlights">Spotlights</a><a href="?view=artists" data-view="artists" aria-label="Cover Artists"><span class="nav-long">Cover Artists</span><span class="nav-short">Artists</span></a><a href="?view=publishers" data-view="publishers">Publishers</a><a href="?view=rack" data-view="rack" aria-label="The Spinner Rack"><span class="nav-long">The Spinner Rack</span><span class="nav-short">Rack</span></a><a href="?view=timeline" data-view="timeline" aria-label="The Price on the Cover"><span class="nav-long">The Price on the Cover</span><span class="nav-short">Price</span></a><a href="?view=checker" data-view="checker" aria-label="Is This a First Edition?"><span class="nav-long">Is This a First Edition?</span><span class="nav-short">First Edition?</span></a><a href="?view=forum" data-view="forum">Forum</a><a href="?view=collectors" data-view="collectors">My Account</a></div></nav><main><section class="panel account-compact" id="account" hidden><div class="bar"><strong>My Account</strong><button id="accountOpen">Sign In / Register</button><button id="profileOpen" hidden>My Profile</button><button id="logout" hidden>Sign Out</button></div><p id="accountStatus" class="muted" role="status">Browse as a guest. Sign in or register to save your collection.</p><button id="retrySync" hidden>Retry Sync</button><button id="mergeGuest" hidden>Import Previous Guest Collection</button></section>
 <dialog id="collector" aria-labelledby="profileTitle">
 <div class="bar"><strong id="profileVisibility"></strong><button id="dismissProfile">Close</button></div>
