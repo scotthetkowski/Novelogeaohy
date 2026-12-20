@@ -2038,6 +2038,13 @@ const bookCovers = {
         "label": "Hardcover",
         "year": 1982,
         "source": "https://www.abebooks.com/9780553050219/God-Project-Saul-John-0553050214/plp"
+    },
+    {
+        "file": "john-saul-the-god-project-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1983,
+        "source": "https://www.biblio.com/9780553233360"
     }
 ],
   "John Saul::Nathaniel": [
