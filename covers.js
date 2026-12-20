@@ -1978,7 +1978,447 @@ const bookCovers = {
       "year": 1982,
       "source": "https://www.abebooks.com/first-edition/Man-Who-Page-Thomas-Signet-Books/31822345240/bd"
     }
-  ]
+  ],
+  "John Saul::Suffer the Children": [
+    {
+        "file": "john-saul-suffer-the-children-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1977,
+        "source": "https://www.abebooks.com/9780440182931/Suffer-Children-Saul-John-044018293X/plp"
+    }
+],
+  "John Saul::Punish the Sinners": [
+    {
+        "file": "john-saul-punish-the-sinners-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1978,
+        "source": "https://www.abebooks.com/9780440170846/Punish-Sinners-Saul-John-0440170842/plp"
+    }
+],
+  "John Saul::Cry for the Strangers": [
+    {
+        "file": "john-saul-cry-for-the-strangers-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1979,
+        "source": "https://www.abebooks.com/9780440118695/Cry-Strangers-John-Saul-0440118697/plp"
+    }
+],
+  "John Saul::Comes the Blind Fury": [
+    {
+        "file": "john-saul-comes-the-blind-fury-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1980,
+        "source": "https://archive.org/details/comesblindfury00saulrich"
+    },
+    {
+        "file": "john-saul-comes-the-blind-fury-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1980,
+        "source": "https://www.abebooks.com/9780440114284/Comes-Blind-Fury-Saul-John-0440114284/plp"
+    }
+],
+  "John Saul::When the Wind Blows": [
+    {
+        "file": "john-saul-when-the-wind-blows-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1981,
+        "source": "https://www.abebooks.com/9780440198574/When-Wind-Blows-Saul-John-0440198577/plp"
+    }
+],
+  "John Saul::The God Project": [
+    {
+        "file": "john-saul-the-god-project-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1982,
+        "source": "https://www.abebooks.com/9780553050219/God-Project-Saul-John-0553050214/plp"
+    }
+],
+  "John Saul::Nathaniel": [
+    {
+        "file": "john-saul-nathaniel-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1984,
+        "source": "https://www.abebooks.com/9780553241723/Nathaniel-Saul-John-0553241729/plp"
+    }
+],
+  "John Saul::Brainchild": [
+    {
+        "file": "john-saul-brainchild-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1985,
+        "source": "https://paperbackpalette.blogspot.com/2021/07/hiram-richardson.html"
+    },
+    {
+        "file": "john-saul-brainchild-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1985,
+        "source": "https://www.abebooks.com/9780553249750/Brainchild-Saul-John-0553249754/plp"
+    }
+],
+  "John Saul::Hellfire": [
+    {
+        "file": "john-saul-hellfire-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1986,
+        "source": "https://bookshopapocalypse.com/products/hellfire-by-john-saul-bce"
+    },
+    {
+        "file": "john-saul-hellfire-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1986,
+        "source": "https://johnsaul.com/books2/"
+    }
+],
+  "John Saul::The Unwanted": [
+    {
+        "file": "john-saul-the-unwanted-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1987,
+        "source": "https://www.abebooks.com/9780553266573/Unwanted-Saul-John-0553266578/plp"
+    }
+],
+  "John Saul::The Unloved": [
+    {
+        "file": "john-saul-the-unloved-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1989,
+        "source": "https://www.abebooks.com/9780727817914/Unloved-Saul-John-0727817914/plp"
+    },
+    {
+        "file": "john-saul-the-unloved-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1988,
+        "source": "https://www.abebooks.com/9780553272615/Unloved-Saul-John-0553272616/plp"
+    }
+],
+  "John Saul::Creature": [
+    {
+        "file": "john-saul-creature-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1989,
+        "source": "https://www.abebooks.com/9780553053548/Creature-Saul-John-055305354X/plp"
+    },
+    {
+        "file": "john-saul-creature-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1990,
+        "source": "https://www.abebooks.com/9780553284114/Creature-Saul-John-0553284118/plp"
+    }
+],
+  "John Saul::Second Child": [
+    {
+        "file": "john-saul-second-child-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1990,
+        "source": "https://www.abebooks.com/9780553058772/Second-Child-Saul-John-0553058770/plp"
+    },
+    {
+        "file": "john-saul-second-child-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1991,
+        "source": "https://www.abebooks.com/9780553287306/Second-Child-Saul-John-0553287303/plp"
+    }
+],
+  "John Saul::Sleepwalk": [
+    {
+        "file": "john-saul-sleepwalk-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1992,
+        "source": "https://www.abebooks.com/9781850180944/Sleepwalk-Saul-John-1850180946/plp"
+    },
+    {
+        "file": "john-saul-sleepwalk-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1990,
+        "source": "https://www.penguinrandomhouse.com/books/160950/sleepwalk-by-john-saul/"
+    }
+],
+  "John Saul::Darkness": [
+    {
+        "file": "john-saul-darkness-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1991,
+        "source": "https://www.abebooks.com/9780553073737/Darkness-Saul-John-0553073737/plp"
+    },
+    {
+        "file": "john-saul-darkness-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1992,
+        "source": "https://www.abebooks.com/9780553297268/Darkness-Saul-John-0553297260/plp"
+    }
+],
+  "John Saul::Shadows": [
+    {
+        "file": "john-saul-shadows-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1992,
+        "source": "https://www.publishersweekly.com/9780553074741"
+    },
+    {
+        "file": "john-saul-shadows-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1993,
+        "source": "https://www.abebooks.com/9780553560275/Shadows-Saul-John-0553560271/plp"
+    }
+],
+  "John Saul::Guardian": [
+    {
+        "file": "john-saul-guardian-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1993,
+        "source": "https://www.publishersweekly.com/9780449908624"
+    },
+    {
+        "file": "john-saul-guardian-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1994,
+        "source": "https://www.abebooks.com/9780449223048/Guardian-Saul-John-0449223043/plp"
+    }
+],
+  "John Saul::The Homing": [
+    {
+        "file": "john-saul-the-homing-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1994,
+        "source": "https://www.abebooks.com/9780449908631/Homing-Saul-John-0449908631/plp"
+    },
+    {
+        "file": "john-saul-the-homing-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1995,
+        "source": "https://www.abebooks.com/9780449223796/Homing-Saul-John-0449223795/plp"
+    }
+],
+  "John Saul::Black Lightning": [
+    {
+        "file": "john-saul-black-lightning-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1995,
+        "source": "https://www.abebooks.com/9780449908648/Black-Lightning-Saul-John-044990864X/plp"
+    },
+    {
+        "file": "john-saul-black-lightning-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1996,
+        "source": "https://www.abebooks.com/9780449225042/Black-Lightning-Saul-John-0449225046/plp"
+    }
+],
+  "John Saul::The Presence": [
+    {
+        "file": "john-saul-the-presence-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1997,
+        "source": "https://www.bookstellyouwhy.com/pages/books/31224/john-saul/the-presence-1st-edition-1st-printing"
+    },
+    {
+        "file": "john-saul-the-presence-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 1998,
+        "source": "https://www.abebooks.com/9780449002414/Presence-Saul-John-0449002411/plp"
+    }
+],
+  "John Saul::The Blackstone Chronicles": [
+    {
+        "file": "john-saul-the-blackstone-chronicles-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1997,
+        "source": "https://www.isfdb.org/cgi-bin/title.cgi?27445"
+    },
+    {
+        "file": "john-saul-the-blackstone-chronicles-paperback.jpg",
+        "format": "paperback",
+        "label": "Trade",
+        "year": 1998,
+        "source": "https://www.penguinrandomhouse.com/books/160952/the-blackstone-chronicles-by-john-saul/"
+    }
+],
+  "John Saul::The Right Hand of Evil": [
+    {
+        "file": "john-saul-the-right-hand-of-evil-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1999,
+        "source": "https://www.publishersweekly.com/9780345433169"
+    },
+    {
+        "file": "john-saul-the-right-hand-of-evil-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 2000,
+        "source": "https://www.penguinrandomhouse.com/books/160958/the-right-hand-of-evil-by-john-saul/"
+    }
+],
+  "John Saul::Nightshade": [
+    {
+        "file": "john-saul-nightshade-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 2000,
+        "source": "https://www.abebooks.com/9780345433299/Nightshade-Saul-John-0345433297/plp"
+    },
+    {
+        "file": "john-saul-nightshade-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 2001,
+        "source": "https://www.penguinrandomhouse.com/books/160944/nightshade-by-john-saul/"
+    }
+],
+  "John Saul::The Manhattan Hunt Club": [
+    {
+        "file": "john-saul-the-manhattan-hunt-club-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 2001,
+        "source": "https://www.publishersweekly.com/9780345433305"
+    },
+    {
+        "file": "john-saul-the-manhattan-hunt-club-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 2002,
+        "source": "https://www.penguinrandomhouse.com/books/160956/the-manhattan-hunt-club-by-john-saul/"
+    }
+],
+  "John Saul::Midnight Voices": [
+    {
+        "file": "john-saul-midnight-voices-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 2002,
+        "source": "https://www.abebooks.com/9780345433312/Midnight-Voices-Saul-John-0345433319/plp"
+    },
+    {
+        "file": "john-saul-midnight-voices-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 2003,
+        "source": "https://www.penguinrandomhouse.com/books/160942/midnight-voices-by-john-saul/"
+    }
+],
+  "John Saul::Black Creek Crossing": [
+    {
+        "file": "john-saul-black-creek-crossing-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 2004,
+        "source": "https://www.abebooks.com/9780345433329/Black-Creek-Crossing-Saul-John-0345433327/plp"
+    },
+    {
+        "file": "john-saul-black-creek-crossing-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 2005,
+        "source": "https://www.abebooks.com/9780449006542/Black-Creek-Crossing-Saul-John-0449006549/plp"
+    }
+],
+  "John Saul::Perfect Nightmare": [
+    {
+        "file": "john-saul-perfect-nightmare-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 2005,
+        "source": "https://www.publishersweekly.com/9780345467317"
+    },
+    {
+        "file": "john-saul-perfect-nightmare-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 2006,
+        "source": "https://www.penguinrandomhouse.com/books/160945/perfect-nightmare-by-john-saul/"
+    }
+],
+  "John Saul::In the Dark of the Night": [
+    {
+        "file": "john-saul-in-the-dark-of-the-night-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 2006,
+        "source": "https://www.abebooks.com/9780345487018/Dark-Night-Saul-John-034548701X/plp"
+    },
+    {
+        "file": "john-saul-in-the-dark-of-the-night-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 2007,
+        "source": "https://www.penguinrandomhouse.com/books/160937/in-the-dark-of-the-night-by-john-saul/"
+    }
+],
+  "John Saul::The Devil's Labyrinth": [
+    {
+        "file": "john-saul-the-devils-labyrinth-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 2007,
+        "source": "https://www.publishersweekly.com/9780345487032"
+    },
+    {
+        "file": "john-saul-the-devils-labyrinth-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 2008,
+        "source": "https://www.abebooks.com/9780345487049/Devils-Labyrinth-Saul-John-0345487044/plp"
+    }
+],
+  "John Saul::Faces of Fear": [
+    {
+        "file": "john-saul-faces-of-fear-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 2008,
+        "source": "https://www.publishersweekly.com/9780345487056"
+    },
+    {
+        "file": "john-saul-faces-of-fear-paperback.jpg",
+        "format": "paperback",
+        "label": "Mass Market",
+        "year": 2009,
+        "source": "https://www.penguinrandomhouse.com/books/160932/faces-of-fear-by-john-saul/"
+    }
+],
+  "John Saul::House of Reckoning": [
+    {
+        "file": "john-saul-house-of-reckoning-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 2009,
+        "source": "https://www.publishersweekly.com/9780345514240"
+    }
+]
 };
 
 // Deliberately omit ISBN thumbnails and unverified edition candidates.
