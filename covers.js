@@ -241,6 +241,13 @@ const bookCovers = {
       "year": 1962,
       "source": "https://en.wikipedia.org/wiki/In_High_Places_(Hailey_novel)",
       "label": "Hardcover"
+    },
+    {
+      "file": "arthur-hailey-in-high-places-paperback.jpg",
+      "format": "paperback",
+      "year": 1962,
+      "source": "https://www.ebay.com/itm/397681797946",
+      "label": "Mass Market"
     }
   ],
   "Arthur Hailey::Hotel": [
