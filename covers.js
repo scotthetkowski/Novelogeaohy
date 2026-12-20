@@ -2024,6 +2024,13 @@ const bookCovers = {
 ],
   "John Saul::When the Wind Blows": [
     {
+        "file": "john-saul-when-the-wind-blows-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1981,
+        "source": "https://www.ebay.com/itm/317460725327"
+    },
+    {
         "file": "john-saul-when-the-wind-blows-paperback.jpg",
         "format": "paperback",
         "label": "Mass Market",
@@ -2048,6 +2055,13 @@ const bookCovers = {
     }
 ],
   "John Saul::Nathaniel": [
+    {
+        "file": "john-saul-nathaniel-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1984,
+        "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31116434382"
+    },
     {
         "file": "john-saul-nathaniel-paperback.jpg",
         "format": "paperback",
@@ -2089,6 +2103,13 @@ const bookCovers = {
     }
 ],
   "John Saul::The Unwanted": [
+    {
+        "file": "john-saul-the-unwanted-hardcover.jpg",
+        "format": "hardcover",
+        "label": "Hardcover",
+        "year": 1987,
+        "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=22520868502"
+    },
     {
         "file": "john-saul-the-unwanted-paperback.jpg",
         "format": "paperback",
