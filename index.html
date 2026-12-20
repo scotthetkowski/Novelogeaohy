@@ -46,6 +46,7 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 .book .inline-book-title{font:bold 17px/1.3 Arial,Helvetica,sans-serif;margin:0 0 4px;color:#173e80}
 .book .year{font-size:15px;line-height:1.35;margin:0 0 6px;font-weight:bold;color:#333}
 .book .edition-line{display:block;margin:3px 0;font-size:13px;line-height:1.4;color:#555e6b}
+.book .edition-biblio{display:block;margin:1px 0 3px;font-size:12px;line-height:1.4;color:#555e6b;overflow-wrap:anywhere}
 .book .edition-year{font-size:14px;font-weight:bold;color:#333}
 .book .book-context{font-size:12px;line-height:1.4;margin:3px 0 6px;color:#555e6b}
 .book .cover-wrap{display:flex;flex-direction:column;gap:7px;width:85px}
@@ -155,7 +156,7 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
   .authors button[aria-pressed="true"] {color:var(--bookshop-strong);background:transparent}
   .featured button[aria-pressed="true"],#collector button[type=submit] {background:var(--bookshop-header);color:var(--bookshop-on-dark);border-color:var(--bookshop-header)}
   a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible {outline:2px solid var(--bookshop-focus);outline-offset:2px}
-  .muted,footer,.book .year,.book .edition-line,.book .book-context,.book .book-source,.cover-note,.reference-note,.author-profile .author-dates {color:var(--bookshop-muted)}
+  .muted,footer,.book .year,.book .edition-line,.book .edition-biblio,.book .book-context,.book .book-source,.cover-note,.reference-note,.author-profile .author-dates {color:var(--bookshop-muted)}
   .book .edition-year,.book .year {color:var(--bookshop-strong)}
   .book,.recent-author,.directory-author,.author-profile,.author-group {border-color:var(--bookshop-rule)}
   .cover {background:var(--bookshop-bg);border-color:var(--bookshop-rule);color:var(--bookshop-muted)}
@@ -1348,6 +1349,11 @@ for(let {a,b} of rows){
     const details=[record?.title&&record.title!==b[1]?record.title:null,record?formatName(record):'Edition Details Pending',record?.publisher,record?.country,!isOriginal&&record?.verification==='provisional'?(hasCover?'Other details provisional':'Unverified'):null].filter(Boolean).join(' · ');
     row.append(document.createTextNode((year?' · ':'')+details));
     c.append(row);
+    if(record){
+      const price=checkerPrice(record);
+      const biblio=[record.pages?record.pages+' pp.':null,...checkerIdentifiers(record).map(x=>(x.kind==='isbn'?'ISBN ':'Catalog ')+x.value),price?'Cover price '+price.label:null].filter(Boolean).join(' · ');
+      if(biblio)c.append(el('div',biblio,'edition-biblio'));
+    }
   }
   addEdition(original,true);
   if(pb)addEdition(pb,false);
