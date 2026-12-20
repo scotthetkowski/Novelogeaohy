@@ -2183,20 +2183,70 @@ const bookCovers = {
     }
   ],
   "Thomas Page::The Hephaestus Plague": [
-    {
-      "file": "thomas-page-the-hephaestus-plague-hardcover.jpg",
-      "format": "hardcover",
-      "year": 1973,
-      "source": "https://www.abebooks.com/first-edition/Hephaestus-Plague-Thomas-Page-First-Edition/32384154379/bd"
-    }
+      {
+          "file": "thomas-page-the-hephaestus-plague-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1973,
+          "source": "https://www.abebooks.com/first-edition/Hephaestus-Plague-Thomas-Page-First-Edition/32384154379/bd"
+      },
+      {
+          "file": "thomas-page-the-hephaestus-plague-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1975,
+          "source": "https://essef.nl/boeken/en/P.html"
+      }
+  ],
+  "Thomas Page::The Spirit": [
+      {
+          "file": "thomas-page-the-spirit-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1977,
+          "source": "https://www.ebay.com/itm/235680046006"
+      },
+      {
+          "file": "thomas-page-the-spirit-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1978,
+          "source": "https://www.iberlibro.com/9780345276391/Spirit-Page-Thomas-0345276396/plp"
+      }
+  ],
+  "Thomas Page::Sigmet Active": [
+      {
+          "file": "thomas-page-sigmet-active-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1980,
+          "source": "https://www.abebooks.com/9780441763306/Sigmet-Active-Thomas-Page-0441763308/plp"
+      }
+  ],
+  "Thomas Page::Recall": [
+      {
+          "file": "thomas-page-recall-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1979,
+          "source": "https://www.oldscrolls.com/assets/images/product/022041.jpg"
+      },
+      {
+          "file": "thomas-page-recall-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1982,
+          "source": "https://vintagebookseller.myshopify.com/products/recall"
+      }
   ],
   "Thomas Page::The Man Who Would Not Die": [
-    {
-      "file": "thomas-page-the-man-who-would-not-die-paperback.jpg",
-      "format": "paperback",
-      "year": 1982,
-      "source": "https://www.abebooks.com/first-edition/Man-Who-Page-Thomas-Signet-Books/31822345240/bd"
-    }
+      {
+          "file": "thomas-page-the-man-who-would-not-die-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1982,
+          "source": "https://www.isfdb.org/cgi-bin/pl.cgi?279798"
+      }
   ],
   "John Saul::Suffer the Children": [
     {
