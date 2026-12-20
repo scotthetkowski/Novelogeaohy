@@ -1456,7 +1456,7 @@ function buildArtistGroups(){
   }
  }
  artistGroups=[...byArtist.entries()].map(([artist,items])=>({artist,items:items.sort((x,y)=>(x.cover.year||0)-(y.cover.year||0)||x.title.localeCompare(y.title))}))
-  .sort((x,y)=>surname(x.artist).localeCompare(surname(y.artist))||x.artist.localeCompare(y.artist));
+  .sort((x,y)=>y.items.length-x.items.length||surname(x.artist).localeCompare(surname(y.artist))||x.artist.localeCompare(y.artist));
  return artistGroups;
 }
 function renderArtists(){
