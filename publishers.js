@@ -19,7 +19,7 @@ const publisherHouses=[
   ladder:[["(none)","25¢"],["S","35¢"],["D","50¢"],["P","60¢"],["T","75¢"],["Q","95¢"],["Y","$1.25"],["W","$1.50"],["J","$1.95"],["AE","$2.50"]],
   ladderNote:"D and T began as the Double and Triple volumes that broke the quarter barrier. The E prefix rose within its own letter, from $1.75 upward, overlapping J chronologically — check the printed price.",
   sources:[["New American Library, Wikipedia","https://en.wikipedia.org/wiki/New_American_Library"],["BookScans, Signet checklist","https://bookscans.com/Publishers/signet/signet.htm"],["NAL, SF Encyclopedia","https://sf-encyclopedia.com/entry/new_american_library"]],
-  match:["Signet / New American Library","Signet","New American Library / Signet","NAL Books","NAL Books (The Bachman Books omnibus)","New American Library / World Publishing Company"]
+  match:["Signet / New American Library","Signet","New American Library / Signet","NAL Books","NAL Books (The Bachman Books omnibus)","New American Library / World Publishing Company","New American Library"]
  },
  {
   name:"Bantam Books",
@@ -50,7 +50,7 @@ const publisherHouses=[
   ladder:[["G","35¢"],["Y","40¢"],["F","50¢"],["X","60¢"],["S","75¢"],["Z","$1.25"]],
   ladderNote:"Letter-prefix price tiers as they appear in ISFDB year lists (G/Y/F in the early 1960s through Z by 1970); the sequence number runs across prefixes.",
   sources:[["Berkley Publishing Group, Wikipedia","https://en.wikipedia.org/wiki/Berkley_Publishing_Group"],["ISFDB, Berkley year lists","https://www.isfdb.org/cgi-bin/publisheryear.cgi?245+1967"]],
-  match:["Berkley Books","Berkley","Berkley Medallion","Berkley/Putnam","Berkley / G. P. Putnam's Sons"]
+  match:["Berkley Books","Berkley","Berkley Medallion","Berkley/Putnam","Berkley / G. P. Putnam's Sons","Berkley Highland"]
  },
  {
   name:"Pocket Books",
@@ -96,7 +96,7 @@ const publisherHouses=[
   ladder:[["(plain number)","35¢"],["H- (same number)","hardcover"],["F","50¢"]],
   ladderNote:"Classic-era tiers from ISFDB records; the U series began at 50¢ in 1963 and reached 60¢ by late 1965, so verify U-series prices from the copy.",
   sources:[["Ballantine Books, SF Encyclopedia","https://sf-encyclopedia.com/entry/ballantine_books"],["Del Rey Books, SF Encyclopedia","https://sf-encyclopedia.com/entry/del_rey_books"],["Ballantine Adult Fantasy series, Wikipedia","https://en.wikipedia.org/wiki/Ballantine_Adult_Fantasy_series"]],
-  match:["Ballantine","Ballantine Books","Del Rey / Ballantine","Del Rey / Ballantine (LucasBooks)"]
+  match:["Ballantine","Ballantine Books","Del Rey / Ballantine","Del Rey / Ballantine (LucasBooks)","Del Rey"]
  },
  {
   name:"Ace Books",

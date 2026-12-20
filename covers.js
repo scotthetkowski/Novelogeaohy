@@ -7401,3 +7401,658 @@ Object.assign(bookCovers, {
   }
  ]
 });
+
+// Arthur C. Clarke first-edition covers, traced per edition record.
+Object.assign(bookCovers, {
+ "Arthur C. Clarke::Prelude to Space": [
+  {
+   "file": "arthur-c-clarke-prelude-to-space-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1951,
+   "source": "https://pictures.abebooks.com/inventory/32311772108._SL300_.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-prelude-to-space-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1953,
+   "source": "https://pictures.abebooks.com/inventory/4386049754._SL300_.jpg"
+  }
+ ],
+ "Arthur C. Clarke::The Sands of Mars": [
+  {
+   "file": "arthur-c-clarke-the-sands-of-mars-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1951,
+   "source": "https://pictures.abebooks.com/inventory/31156934643._SL300_.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-the-sands-of-mars-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1954,
+   "source": "https://pictures.abebooks.com/inventory/22598032624._SL300_.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Islands in the Sky": [
+  {
+   "file": "arthur-c-clarke-islands-in-the-sky-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1952,
+   "source": "https://pictures.abebooks.com/inventory/31329170825._SL300_.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-islands-in-the-sky-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1960,
+   "source": "https://pictures.abebooks.com/inventory/30765275912._SL300_.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Against the Fall of Night": [
+  {
+   "file": "arthur-c-clarke-against-the-fall-of-night-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1953,
+   "source": "https://pictures.abebooks.com/inventory/32541456531._SL300_.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-against-the-fall-of-night-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1954,
+   "source": "https://pictures.abebooks.com/inventory/32307389980._SL300_.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Childhood's End": [
+  {
+   "file": "arthur-c-clarke-childhood-s-end-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1953,
+   "source": "https://pictures.abebooks.com/inventory/19009334240._SL300_.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-childhood-s-end-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1953,
+   "source": "https://pictures.abebooks.com/inventory/32534260145._SL300_.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Expedition to Earth": [
+  {
+   "file": "arthur-c-clarke-expedition-to-earth-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1953,
+   "source": "https://pictures.abebooks.com/inventory/31329170804._SL300_.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-expedition-to-earth-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1953,
+   "source": "https://pictures.abebooks.com/inventory/32111857970._SL300_.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Earthlight": [
+  {
+   "file": "arthur-c-clarke-earthlight-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1955,
+   "source": "https://pictures.abebooks.com/inventory/31363106054._SL300_.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-earthlight-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1955,
+   "source": "https://pictures.abebooks.com/inventory/32518771186._SL300_.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Reach for Tomorrow": [
+  {
+   "file": "arthur-c-clarke-reach-for-tomorrow-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1956,
+   "source": "https://pictures.abebooks.com/inventory/32571997014._SL300_.jpg"
+  }
+ ],
+ "Arthur C. Clarke::The City and the Stars": [
+  {
+   "file": "arthur-c-clarke-the-city-and-the-stars-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1956,
+   "source": "https://pictures.abebooks.com/inventory/31203988249._SL300_.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-the-city-and-the-stars-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1957,
+   "source": "https://pictures.abebooks.com/inventory/31886952053._SL300_.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Tales from the White Hart": [
+  {
+   "file": "arthur-c-clarke-tales-from-the-white-hart-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1957,
+   "source": "https://pictures.abebooks.com/inventory/31883996941._SL300_.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-tales-from-the-white-hart-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1970,
+   "source": "https://pictures.abebooks.com/inventory/8720900347._SL300_.jpg"
+  }
+ ],
+ "Arthur C. Clarke::The Deep Range": [
+  {
+   "file": "arthur-c-clarke-the-deep-range-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1957,
+   "source": "https://pictures.abebooks.com/inventory/30380986553._SL300_.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-the-deep-range-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1958,
+   "source": "https://pictures.abebooks.com/inventory/32369214661._SL300_.jpg"
+  }
+ ],
+ "Arthur C. Clarke::The Other Side of the Sky": [
+  {
+   "file": "arthur-c-clarke-the-other-side-of-the-sky-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1958,
+   "source": "https://pictures.abebooks.com/inventory/32226818365._SL300_.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-the-other-side-of-the-sky-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1959,
+   "source": "https://pictures.abebooks.com/inventory/31020710307._SL300_.jpg"
+  }
+ ],
+ "Arthur C. Clarke::A Fall of Moondust": [
+  {
+   "file": "arthur-c-clarke-a-fall-of-moondust-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1961,
+   "source": "https://pictures.abebooks.com/inventory/31329175582._SL300_.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-a-fall-of-moondust-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1963,
+   "source": "https://pictures.abebooks.com/inventory/2583126611._SL300_.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Tales of Ten Worlds": [
+  {
+   "file": "arthur-c-clarke-tales-of-ten-worlds-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1964,
+   "source": "https://pictures.abebooks.com/inventory/30529764550._SL300_.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Dolphin Island": [
+  {
+   "file": "arthur-c-clarke-dolphin-island-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1963,
+   "source": "https://pictures.abebooks.com/inventory/31052821079._SL300_.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-dolphin-island-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1968,
+   "source": "https://pictures.abebooks.com/inventory/31796657309._SL300_.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Glide Path": [
+  {
+   "file": "arthur-c-clarke-glide-path-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1965,
+   "source": "https://pictures.abebooks.com/inventory/32309133312._SL300_.jpg"
+  }
+ ],
+ "Arthur C. Clarke::The Nine Billion Names of God": [
+  {
+   "file": "arthur-c-clarke-the-nine-billion-names-of-god-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1967,
+   "source": "https://lwcurrey.cdn.bibliopolis.com/pictures/140796.jpg?width=320&height=427&fit=bounds&auto=webp&v=1682008037"
+  },
+  {
+   "file": "arthur-c-clarke-the-nine-billion-names-of-god-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1974,
+   "source": "https://i.ebayimg.com/images/g/fYMAAOSwiClmb5Bq/s-l1600.jpg"
+  }
+ ],
+ "Arthur C. Clarke::2001: A Space Odyssey": [
+  {
+   "file": "arthur-c-clarke-2001-a-space-odyssey-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1968,
+   "source": "https://www.picclickimg.com/itsAAeSwl1dqnLz8/2001-A-Space-Odyssey-Arthur-Clarke-1968-HC.webp"
+  },
+  {
+   "file": "arthur-c-clarke-2001-a-space-odyssey-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1968,
+   "source": "https://u-mercari-images.mercdn.net/photos/m65871039562_1.jpg?width=2560&quality=75&_=1715734604"
+  }
+ ],
+ "Arthur C. Clarke::The Wind from the Sun": [
+  {
+   "file": "arthur-c-clarke-the-wind-from-the-sun-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1972,
+   "source": "https://m.media-amazon.com/images/I/71UMuhrAVhL.SS700.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-the-wind-from-the-sun-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1973,
+   "source": "https://vintagebookseller.myshopify.com/cdn/shop/products/Book721_fae986ab-3e0a-4d5a-b768-9049cf216f48_large.jpg?v=1678554026"
+  }
+ ],
+ "Arthur C. Clarke::Rendezvous with Rama": [
+  {
+   "file": "arthur-c-clarke-rendezvous-with-rama-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1973,
+   "source": "https://www.rookebooks.com/media/catalog/product/cache/d24a34bded6d2df740ef66d66d2112c9/d/s/dsc_0018_1_26.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-rendezvous-with-rama-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1974,
+   "source": "https://postmarkedfromthestars.com/cdn/shop/products/image_553eed99-a80b-4e31-8c94-c50da3f18886_600x.jpg?v=1640715895"
+  }
+ ],
+ "Arthur C. Clarke::The Best of Arthur C. Clarke": [
+  {
+   "file": "arthur-c-clarke-the-best-of-arthur-c-clarke-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1973,
+   "source": "https://i.ebayimg.com/thumbs/images/g/Gp4AAOSw5CllVMpa/s-l400.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Imperial Earth": [
+  {
+   "file": "arthur-c-clarke-imperial-earth-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1975,
+   "source": "https://robertgavora.cdn.bibliopolis.com/pictures/49591.jpg?auto=webp&v=1621033982"
+  },
+  {
+   "file": "arthur-c-clarke-imperial-earth-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1976,
+   "source": "https://honeyburnbooks.com/cdn/shop/files/IMG-5120_8c045c05-ee81-4710-a1d3-9ee32f40d8b0.jpg?v=1750032350"
+  }
+ ],
+ "Arthur C. Clarke::The Fountains of Paradise": [
+  {
+   "file": "arthur-c-clarke-the-fountains-of-paradise-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1979,
+   "source": "https://bopcapbooks.co.uk/cdn/shop/files/Fountains_Of_Paradise_Clarke_S_grande.jpg?v=1785523420"
+  }
+ ],
+ "Arthur C. Clarke::2010: Odyssey Two": [
+  {
+   "file": "arthur-c-clarke-2010-odyssey-two-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1984,
+   "source": "https://www.picclickimg.com/CsYAAOSw2Itk5SWV/2010-Odyssey-Two-by-Arthur-C-Clarke-1984.webp"
+  }
+ ],
+ "Arthur C. Clarke::The Sentinel": [
+
+  {
+   "file": "arthur-c-clarke-the-sentinel-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1986,
+   "source": "https://postmarkedfromthestars.com/cdn/shop/files/EAA3E48E-26D7-4273-9746-5C95720405DE_360x.jpg?v=1715142778"
+  }
+ ],
+ "Arthur C. Clarke::The Songs of Distant Earth": [
+  {
+   "file": "arthur-c-clarke-the-songs-of-distant-earth-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1986,
+   "source": "https://www.picclickimg.com/TtQAAOSw7VhavSat/1986-The-Songs-Of-Distant-Earth-by-Arthur.webp"
+  },
+  {
+   "file": "arthur-c-clarke-the-songs-of-distant-earth-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1987,
+   "source": "https://madisonpaperbacks.com/cdn/shop/files/f68065ef-5848-4d2c-ba2d-9d486e48788f.jpg?v=1793914020&width=1445"
+  }
+ ],
+ "Arthur C. Clarke::2061: Odyssey Three": [
+  {
+   "file": "arthur-c-clarke-2061-odyssey-three-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1988,
+   "source": "https://www.picclickimg.com/J-gAAOSwQTVmKZvx/2061-odyssey-three-by-ARTHUR-C-CLARKE-Del.webp"
+  },
+  {
+   "file": "arthur-c-clarke-2061-odyssey-three-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1989,
+   "source": "https://www.picclickimg.com/YN8AAOSwhXNl76R8/2061-ODYSSEY-THREE-Space-Odyssey-Series-by-Arthur.webp"
+  }
+ ],
+ "Arthur C. Clarke::Cradle": [
+  {
+   "file": "arthur-c-clarke-cradle-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1988,
+   "source": "https://pictures.abebooks.com/isbn/9780575041646-us-300.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-cradle-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1989,
+   "source": "https://pictures.abebooks.com/isbn/9780446356015-us-300.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Rama II": [
+  {
+   "file": "arthur-c-clarke-rama-ii-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1989,
+   "source": "https://pictures.abebooks.com/isbn/9780575045453-us-300.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-rama-ii-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1990,
+   "source": "https://pictures.abebooks.com/isbn/9780553286588-us-300.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Tales from Planet Earth": [
+  {
+   "file": "arthur-c-clarke-tales-from-planet-earth-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1989,
+   "source": "https://pictures.abebooks.com/isbn/9780712634809-us-300.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-tales-from-planet-earth-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 1990,
+   "source": "https://pictures.abebooks.com/isbn/9780553348835-us-300.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Beyond the Fall of Night": [
+  {
+   "file": "arthur-c-clarke-beyond-the-fall-of-night-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1990,
+   "source": "https://pictures.abebooks.com/isbn/9780399134999-us-300.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-beyond-the-fall-of-night-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1991,
+   "source": "https://pictures.abebooks.com/isbn/9780441056125-us-300.jpg"
+  }
+ ],
+ "Arthur C. Clarke::The Ghost from the Grand Banks": [
+  {
+   "file": "arthur-c-clarke-the-ghost-from-the-grand-banks-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1990,
+   "source": "https://pictures.abebooks.com/isbn/9780575049062-us-300.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-the-ghost-from-the-grand-banks-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1992,
+   "source": "https://pictures.abebooks.com/isbn/9780553293876-us-300.jpg"
+  }
+ ],
+ "Arthur C. Clarke::More Than One Universe": [
+  {
+   "file": "arthur-c-clarke-more-than-one-universe-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1991,
+   "source": "https://pictures.abebooks.com/isbn/9780553291896-us-300.jpg"
+  }
+ ],
+ "Arthur C. Clarke::The Garden of Rama": [
+  {
+   "file": "arthur-c-clarke-the-garden-of-rama-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1991,
+   "source": "https://pictures.abebooks.com/isbn/9780575051690-us-300.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-the-garden-of-rama-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1992,
+   "source": "https://pictures.abebooks.com/isbn/9780553298178-us-300.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Rama Revealed": [
+  {
+   "file": "arthur-c-clarke-rama-revealed-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1993,
+   "source": "https://pictures.abebooks.com/isbn/9780575055773-us-300.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-rama-revealed-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1995,
+   "source": "https://pictures.abebooks.com/isbn/9780553569476-us-300.jpg"
+  }
+ ],
+ "Arthur C. Clarke::The Hammer of God": [
+  {
+   "file": "arthur-c-clarke-the-hammer-of-god-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1993,
+   "source": "https://pictures.abebooks.com/isbn/9780575056169-us-300.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-the-hammer-of-god-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1994,
+   "source": "https://pictures.abebooks.com/isbn/9780553568714-us-300.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Richter 10": [
+  {
+   "file": "arthur-c-clarke-richter-10-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1996,
+   "source": "https://pictures.abebooks.com/isbn/9780575061163-us-300.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-richter-10-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1997,
+   "source": "https://pictures.abebooks.com/isbn/9780553573336-us-300.jpg"
+  }
+ ],
+ "Arthur C. Clarke::3001: The Final Odyssey": [
+  {
+   "file": "arthur-c-clarke-3001-the-final-odyssey-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1997,
+   "source": "https://pictures.abebooks.com/isbn/9780345315229-us-300.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-3001-the-final-odyssey-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1998,
+   "source": "https://pictures.abebooks.com/isbn/9780345423498-us-300.jpg"
+  }
+ ],
+ "Arthur C. Clarke::The Trigger": [
+  {
+   "file": "arthur-c-clarke-the-trigger-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2000,
+   "source": "https://pictures.abebooks.com/isbn/9780553576207-us-300.jpg"
+  }
+ ],
+ "Arthur C. Clarke::The Collected Stories of Arthur C. Clarke": [
+  {
+   "file": "arthur-c-clarke-the-collected-stories-of-arthur-c-clarke-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2000,
+   "source": "https://pictures.abebooks.com/isbn/9780575070653-us-300.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-the-collected-stories-of-arthur-c-clarke-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2001,
+   "source": "https://pictures.abebooks.com/isbn/9781857983234-us-300.jpg"
+  }
+ ],
+ "Arthur C. Clarke::The Light of Other Days": [
+  {
+   "file": "arthur-c-clarke-the-light-of-other-days-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2000,
+   "source": "https://pictures.abebooks.com/isbn/9780312871994-us-300.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-the-light-of-other-days-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2001,
+   "source": "https://pictures.abebooks.com/isbn/9780812576405-us-300.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Time's Eye": [
+  {
+   "file": "arthur-c-clarke-time-s-eye-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2004,
+   "source": "https://upload.wikimedia.org/wikipedia/en/3/37/Time%27s_Eye_-_baxter2.JPG"
+  },
+  {
+   "file": "arthur-c-clarke-time-s-eye-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2005,
+   "source": "https://pictures.abebooks.com/isbn/9780345452474-us-300.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Sunstorm": [
+  {
+   "file": "arthur-c-clarke-sunstorm-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2005,
+   "source": "https://pictures.abebooks.com/isbn/9780345452504-us-300.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-sunstorm-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2006,
+   "source": "https://pictures.abebooks.com/isbn/9780345452511-us-300.jpg"
+  }
+ ],
+ "Arthur C. Clarke::Firstborn": [
+  {
+   "file": "arthur-c-clarke-firstborn-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2007,
+   "source": "https://pictures.abebooks.com/isbn/9780345491572-us-300.jpg"
+  },
+  {
+   "file": "arthur-c-clarke-firstborn-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2008,
+   "source": "https://pictures.abebooks.com/isbn/9780345491589-us-300.jpg"
+  }
+ ],
+ "Arthur C. Clarke::The Last Theorem": [
+  {
+   "file": "arthur-c-clarke-the-last-theorem-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2008,
+   "source": "https://pictures.abebooks.com/isbn/9780345470218-us-300.jpg"
+  }
+ ]
+});
