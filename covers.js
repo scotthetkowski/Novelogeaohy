@@ -207,7 +207,15 @@ const bookCovers = {
       "file": "arthur-hailey-airport-hardcover.jpg",
       "format": "hardcover",
       "year": 1968,
-      "source": "https://en.wikipedia.org/wiki/Airport_(Hailey_novel)"
+      "source": "https://en.wikipedia.org/wiki/Airport_(Hailey_novel)",
+      "label": "Hardcover"
+    },
+    {
+      "file": "arthur-hailey-airport-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1969,
+      "source": "https://www.abebooks.co.uk/first-edition/Airport-Hailey-Arthur-Bantam-Books-Canada/32526371776/bd"
     }
   ],
   "Arthur Hailey::Detective": [
@@ -215,7 +223,15 @@ const bookCovers = {
       "file": "arthur-hailey-detective-hardcover.jpg",
       "format": "hardcover",
       "year": 1997,
-      "source": "https://en.wikipedia.org/wiki/Detective_(novel)"
+      "source": "https://en.wikipedia.org/wiki/Detective_(novel)",
+      "label": "Hardcover"
+    },
+    {
+      "file": "arthur-hailey-detective-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1998,
+      "source": "https://www.abebooks.com/9780425163864/plp"
     }
   ],
   "Arthur Hailey::In High Places": [
@@ -223,7 +239,8 @@ const bookCovers = {
       "file": "arthur-hailey-in-high-places-hardcover.jpg",
       "format": "hardcover",
       "year": 1962,
-      "source": "https://en.wikipedia.org/wiki/In_High_Places_(Hailey_novel)"
+      "source": "https://en.wikipedia.org/wiki/In_High_Places_(Hailey_novel)",
+      "label": "Hardcover"
     }
   ],
   "Arthur Hailey::Hotel": [
@@ -231,7 +248,15 @@ const bookCovers = {
       "file": "arthur-hailey-hotel-hardcover.jpg",
       "format": "hardcover",
       "year": 1965,
-      "source": "https://en.wikipedia.org/wiki/Hotel_(Hailey_novel)"
+      "source": "https://en.wikipedia.org/wiki/Hotel_(Hailey_novel)",
+      "label": "Hardcover"
+    },
+    {
+      "file": "arthur-hailey-hotel-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1966,
+      "source": "https://openlibrary.org/books/OL24209847M/Hotel"
     }
   ],
   "Arthur Hailey::Overload": [
@@ -239,7 +264,15 @@ const bookCovers = {
       "file": "arthur-hailey-overload-hardcover.jpg",
       "format": "hardcover",
       "year": 1979,
-      "source": "https://en.wikipedia.org/wiki/Overload_(novel)"
+      "source": "https://en.wikipedia.org/wiki/Overload_(novel)",
+      "label": "Hardcover"
+    },
+    {
+      "file": "arthur-hailey-overload-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1980,
+      "source": "https://www.abebooks.com/9780553130285/plp"
     }
   ],
   "Arthur Hailey::Strong Medicine": [
@@ -247,7 +280,15 @@ const bookCovers = {
       "file": "arthur-hailey-strong-medicine-hardcover.jpg",
       "format": "hardcover",
       "year": 1984,
-      "source": "https://en.wikipedia.org/wiki/Strong_Medicine_(novel)"
+      "source": "https://en.wikipedia.org/wiki/Strong_Medicine_(novel)",
+      "label": "Hardcover"
+    },
+    {
+      "file": "arthur-hailey-strong-medicine-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1985,
+      "source": "https://www.abebooks.com/9780330288792/plp"
     }
   ],
   "Arthur Hailey::The Evening News": [
@@ -255,7 +296,15 @@ const bookCovers = {
       "file": "arthur-hailey-the-evening-news-hardcover.jpg",
       "format": "hardcover",
       "year": 1990,
-      "source": "https://www.abebooks.co.uk/Evening-News-Hailey-Arthur-Doubleday/32370554435/bd"
+      "source": "https://www.abebooks.co.uk/Evening-News-Hailey-Arthur-Doubleday/32370554435/bd",
+      "label": "Hardcover"
+    },
+    {
+      "file": "arthur-hailey-the-evening-news-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1991,
+      "source": "https://www.abebooks.com/9780440208512/plp"
     }
   ],
   "Arthur Hailey::The Final Diagnosis": [
@@ -263,7 +312,8 @@ const bookCovers = {
       "file": "arthur-hailey-the-final-diagnosis-hardcover.jpg",
       "format": "hardcover",
       "year": 1959,
-      "source": "https://www.abebooks.co.uk/first-edition/Final-Diagnosis-HAILEY-Arthur-Doubleday/30308675979/bd"
+      "source": "https://www.abebooks.co.uk/first-edition/Final-Diagnosis-HAILEY-Arthur-Doubleday/30308675979/bd",
+      "label": "Hardcover"
     }
   ],
   "Arthur Hailey::The Moneychangers": [
@@ -271,7 +321,15 @@ const bookCovers = {
       "file": "arthur-hailey-the-moneychangers-hardcover.jpg",
       "format": "hardcover",
       "year": 1975,
-      "source": "https://en.wikipedia.org/wiki/The_Moneychangers"
+      "source": "https://en.wikipedia.org/wiki/The_Moneychangers",
+      "label": "Hardcover"
+    },
+    {
+      "file": "arthur-hailey-the-moneychangers-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1976,
+      "source": "https://www.abebooks.com/9780553144633/plp"
     }
   ],
   "Arthur Hailey::Wheels": [
@@ -279,7 +337,15 @@ const bookCovers = {
       "file": "arthur-hailey-wheels-hardcover.jpg",
       "format": "hardcover",
       "year": 1971,
-      "source": "https://en.wikipedia.org/wiki/Wheels_(novel)"
+      "source": "https://en.wikipedia.org/wiki/Wheels_(novel)",
+      "label": "Hardcover"
+    },
+    {
+      "file": "arthur-hailey-wheels-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1973,
+      "source": "https://openlibrary.org/search?q=Wheels+Arthur+Hailey+Bantam+1973"
     }
   ],
   "Arthur Herzog III::Aries Rising": [
@@ -287,7 +353,15 @@ const bookCovers = {
       "file": "arthur-herzog-iii-aries-rising-hardcover.jpg",
       "format": "hardcover",
       "year": 1980,
-      "source": "https://openlibrary.org/isbn/9780399900884"
+      "source": "https://openlibrary.org/isbn/9780399900884",
+      "label": "Hardcover"
+    },
+    {
+      "file": "arthur-herzog-iii-aries-rising-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1982,
+      "source": "https://www.abebooks.com/9780330267810/plp"
     }
   ],
   "Arthur Herzog III::Earthsound": [
@@ -295,7 +369,15 @@ const bookCovers = {
       "file": "arthur-herzog-iii-earthsound-hardcover.jpg",
       "format": "hardcover",
       "year": 1975,
-      "source": "https://www.abebooks.com/first-edition/Earthsound-Arthur-Herzog-Simon-Schuster/31475575393/bd"
+      "source": "https://www.abebooks.com/first-edition/Earthsound-Arthur-Herzog-Simon-Schuster/31475575393/bd",
+      "label": "Hardcover"
+    },
+    {
+      "file": "arthur-herzog-iii-earthsound-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1976,
+      "source": "https://www.abebooks.com/9780451072550/plp"
     }
   ],
   "Arthur Herzog III::Glad to Be Here": [
@@ -303,7 +385,15 @@ const bookCovers = {
       "file": "arthur-herzog-iii-glad-to-be-here-hardcover.jpg",
       "format": "hardcover",
       "year": 1979,
-      "source": "https://openlibrary.org/isbn/9780690018189"
+      "source": "https://openlibrary.org/isbn/9780690018189",
+      "label": "Hardcover"
+    },
+    {
+      "file": "arthur-herzog-iii-glad-to-be-here-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2003,
+      "source": "https://www.abebooks.com/9780595268733/plp"
     }
   ],
   "Arthur Herzog III::Heat": [
@@ -311,7 +401,15 @@ const bookCovers = {
       "file": "arthur-herzog-iii-heat-hardcover.jpg",
       "format": "hardcover",
       "year": 1977,
-      "source": "https://www.abebooks.com/first-edition/Heat-Arthur-Herzog-Simon-Schuster/31242192019/bd"
+      "source": "https://www.abebooks.com/first-edition/Heat-Arthur-Herzog-Simon-Schuster/31242192019/bd",
+      "label": "Hardcover"
+    },
+    {
+      "file": "arthur-herzog-iii-heat-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1978,
+      "source": "https://www.abebooks.com/9780451081153/plp"
     }
   ],
   "Arthur Herzog III::Icetopia": [
@@ -319,7 +417,8 @@ const bookCovers = {
       "file": "arthur-herzog-iii-icetopia-paperback.jpg",
       "format": "paperback",
       "year": 2004,
-      "source": "https://www.iuniverse.com/en/bookstore/bookdetails/125682-icetopia"
+      "source": "https://www.iuniverse.com/en/bookstore/bookdetails/125682-icetopia",
+      "label": "Trade"
     }
   ],
   "Arthur Herzog III::Imortalon": [
@@ -327,7 +426,8 @@ const bookCovers = {
       "file": "arthur-herzog-iii-imortalon-paperback.jpg",
       "format": "paperback",
       "year": 2004,
-      "source": "https://www.iuniverse.com/en/bookstore/bookdetails/125680-imortalon"
+      "source": "https://www.iuniverse.com/en/bookstore/bookdetails/125680-imortalon",
+      "label": "Trade"
     }
   ],
   "Arthur Herzog III::IQ 83": [
@@ -335,7 +435,15 @@ const bookCovers = {
       "file": "arthur-herzog-iii-iq-83-hardcover.jpg",
       "format": "hardcover",
       "year": 1978,
-      "source": "https://openlibrary.org/isbn/9780671229061"
+      "source": "https://openlibrary.org/isbn/9780671229061",
+      "label": "Hardcover"
+    },
+    {
+      "file": "arthur-herzog-iii-iq-83-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1980,
+      "source": "https://www.abebooks.com/9780425044333/plp"
     }
   ],
   "Arthur Herzog III::L*S*I*T*T": [
@@ -343,7 +451,15 @@ const bookCovers = {
       "file": "arthur-herzog-iii-l-s-i-t-t-hardcover.jpg",
       "format": "hardcover",
       "year": 1983,
-      "source": "https://www.abebooks.com/9780877954705/LSITT-Herzog-Arthur-9780877959/plp"
+      "source": "https://www.abebooks.com/9780877954705/LSITT-Herzog-Arthur-9780877959/plp",
+      "label": "Hardcover"
+    },
+    {
+      "file": "arthur-herzog-iii-l-s-i-t-t-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1987,
+      "source": "https://www.abebooks.com/9780425105031/plp"
     }
   ],
   "Arthur Herzog III::Make Us Happy": [
@@ -351,7 +467,15 @@ const bookCovers = {
       "file": "arthur-herzog-iii-make-us-happy-hardcover.jpg",
       "format": "hardcover",
       "year": 1978,
-      "source": "https://openlibrary.org/books/OL4718037M"
+      "source": "https://openlibrary.org/books/OL4718037M",
+      "label": "Hardcover"
+    },
+    {
+      "file": "arthur-herzog-iii-make-us-happy-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2003,
+      "source": "https://www.abebooks.com/9780595268627/plp"
     }
   ],
   "Arthur Herzog III::Orca": [
@@ -359,7 +483,8 @@ const bookCovers = {
       "file": "arthur-herzog-iii-orca-paperback.jpg",
       "format": "paperback",
       "year": 1977,
-      "source": "https://sf-encyclopedia.com/entry/herzog_arthur"
+      "source": "https://sf-encyclopedia.com/entry/herzog_arthur",
+      "label": "Mass Market"
     }
   ],
   "Arthur Herzog III::Polar Swap": [
@@ -367,7 +492,8 @@ const bookCovers = {
       "file": "arthur-herzog-iii-polar-swap-paperback.jpg",
       "format": "paperback",
       "year": 2008,
-      "source": "https://www.waterstones.com/book/9781440108280"
+      "source": "https://www.waterstones.com/book/9781440108280",
+      "label": "Trade"
     }
   ],
   "Arthur Herzog III::The Craving": [
@@ -375,7 +501,8 @@ const bookCovers = {
       "file": "arthur-herzog-iii-the-craving-paperback.jpg",
       "format": "paperback",
       "year": 1982,
-      "source": "https://openlibrary.org/isbn/9780440110149"
+      "source": "https://openlibrary.org/isbn/9780440110149",
+      "label": "Mass Market"
     }
   ],
   "Arthur Herzog III::The Swarm": [
@@ -383,7 +510,15 @@ const bookCovers = {
       "file": "arthur-herzog-iii-the-swarm-hardcover.jpg",
       "format": "hardcover",
       "year": 1974,
-      "source": "https://openlibrary.org/isbn/9780671217099"
+      "source": "https://openlibrary.org/isbn/9780671217099",
+      "label": "Hardcover"
+    },
+    {
+      "file": "arthur-herzog-iii-the-swarm-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1975,
+      "source": "https://www.abebooks.com/9780451063510/plp"
     }
   ],
   "Arthur Herzog III::The Town That Moved to Mexico": [
@@ -391,7 +526,8 @@ const bookCovers = {
       "file": "arthur-herzog-iii-the-town-that-moved-to-mexico-paperback.jpg",
       "format": "paperback",
       "year": 2004,
-      "source": "https://openlibrary.org/isbn/9780595309542"
+      "source": "https://openlibrary.org/isbn/9780595309542",
+      "label": "Trade"
     }
   ],
   "Arthur Herzog III::The Village Buyers": [
@@ -399,7 +535,8 @@ const bookCovers = {
       "file": "arthur-herzog-iii-the-village-buyers-paperback.jpg",
       "format": "paperback",
       "year": 2003,
-      "source": "https://www.iuniverse.com/en/bookstore/bookdetails/110601-The-Village-Buyers"
+      "source": "https://www.iuniverse.com/en/bookstore/bookdetails/110601-The-Village-Buyers",
+      "label": "Trade"
     }
   ],
   "Frank Herbert::A Game of Authors": [
@@ -407,7 +544,8 @@ const bookCovers = {
       "file": "frank-herbert-a-game-of-authors-paperback.jpg",
       "format": "paperback",
       "year": 2013,
-      "source": "https://www.isfdb.org/cgi-bin/title.cgi?1986506"
+      "source": "https://www.isfdb.org/cgi-bin/title.cgi?1986506",
+      "label": "Trade"
     }
   ],
   "Frank Herbert::A Thorn in the Bush": [
@@ -415,7 +553,8 @@ const bookCovers = {
       "file": "frank-herbert-a-thorn-in-the-bush-paperback.jpg",
       "format": "paperback",
       "year": 2014,
-      "source": "https://www.isfdb.org/cgi-bin/title.cgi?1986507"
+      "source": "https://www.isfdb.org/cgi-bin/title.cgi?1986507",
+      "label": "Trade"
     }
   ],
   "Frank Herbert::Angel's Fall": [
@@ -423,7 +562,8 @@ const bookCovers = {
       "file": "frank-herbert-angels-fall-paperback.jpg",
       "format": "paperback",
       "year": 2013,
-      "source": "https://en.wikipedia.org/wiki/Angels'_Fall"
+      "source": "https://en.wikipedia.org/wiki/Angels'_Fall",
+      "label": "Trade"
     }
   ],
   "Frank Herbert::Chapterhouse: Dune": [
@@ -431,7 +571,15 @@ const bookCovers = {
       "file": "frank-herbert-chapterhouse-dune-hardcover.jpg",
       "format": "hardcover",
       "year": 1985,
-      "source": "https://www.isfdb.org/cgi-bin/title.cgi?2259+1"
+      "source": "https://www.isfdb.org/cgi-bin/title.cgi?2259+1",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-chapterhouse-dune-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1986,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32398448803"
     }
   ],
   "Frank Herbert::Children of Dune": [
@@ -439,7 +587,15 @@ const bookCovers = {
       "file": "frank-herbert-children-of-dune-hardcover.jpg",
       "format": "hardcover",
       "year": 1976,
-      "source": "https://en.wikipedia.org/wiki/Children_of_Dune"
+      "source": "https://en.wikipedia.org/wiki/Children_of_Dune",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-children-of-dune-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1977,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32401492247"
     }
   ],
   "Frank Herbert::Destination: Void": [
@@ -447,7 +603,8 @@ const bookCovers = {
       "file": "frank-herbert-destination-void-paperback.jpg",
       "format": "paperback",
       "year": 1966,
-      "source": "https://en.wikipedia.org/wiki/Destination:_Void"
+      "source": "https://en.wikipedia.org/wiki/Destination:_Void",
+      "label": "Mass Market"
     }
   ],
   "Frank Herbert::Direct Descent": [
@@ -455,7 +612,8 @@ const bookCovers = {
       "file": "frank-herbert-direct-descent-paperback.jpg",
       "format": "paperback",
       "year": 1980,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?10218+f"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?10218+f",
+      "label": "Mass Market"
     }
   ],
   "Frank Herbert::Dune": [
@@ -463,7 +621,15 @@ const bookCovers = {
       "file": "frank-herbert-dune-hardcover.jpg",
       "format": "hardcover",
       "year": 1965,
-      "source": "https://en.wikipedia.org/wiki/Dune_(novel)"
+      "source": "https://en.wikipedia.org/wiki/Dune_(novel)",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-dune-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1967,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32492215526"
     }
   ],
   "Frank Herbert::Dune Messiah": [
@@ -471,7 +637,15 @@ const bookCovers = {
       "file": "frank-herbert-dune-messiah-hardcover.jpg",
       "format": "hardcover",
       "year": 1969,
-      "source": "https://en.wikipedia.org/wiki/Dune_Messiah"
+      "source": "https://en.wikipedia.org/wiki/Dune_Messiah",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-dune-messiah-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1970,
+      "source": "https://www.abebooks.com/9780425018477/plp"
     }
   ],
   "Frank Herbert::Eye": [
@@ -479,7 +653,15 @@ const bookCovers = {
       "file": "frank-herbert-eye-paperback.jpg",
       "format": "paperback",
       "year": 1985,
-      "source": "https://en.wikipedia.org/wiki/Eye_(short_story_collection)"
+      "source": "https://en.wikipedia.org/wiki/Eye_(short_story_collection)",
+      "label": "Mass Market"
+    },
+    {
+      "file": "frank-herbert-eye-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1986,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32174841620"
     }
   ],
   "Frank Herbert::God Emperor of Dune": [
@@ -487,7 +669,15 @@ const bookCovers = {
       "file": "frank-herbert-god-emperor-of-dune-hardcover.jpg",
       "format": "hardcover",
       "year": 1981,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?15597"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?15597",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-god-emperor-of-dune-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 1982,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32574322650"
     }
   ],
   "Frank Herbert::Hellstrom's Hive": [
@@ -495,7 +685,15 @@ const bookCovers = {
       "file": "frank-herbert-hellstroms-hive-hardcover.jpg",
       "format": "hardcover",
       "year": 1973,
-      "source": "https://en.wikipedia.org/wiki/Hellstrom%27s_Hive"
+      "source": "https://en.wikipedia.org/wiki/Hellstrom%27s_Hive",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-hellstroms-hive-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1974,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32396979825"
     }
   ],
   "Frank Herbert::Heretics of Dune": [
@@ -503,7 +701,15 @@ const bookCovers = {
       "file": "frank-herbert-heretics-of-dune-hardcover.jpg",
       "format": "hardcover",
       "year": 1984,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?127111"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?127111",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-heretics-of-dune-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 1985,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31858306625"
     }
   ],
   "Frank Herbert::High-Opp": [
@@ -511,7 +717,8 @@ const bookCovers = {
       "file": "frank-herbert-high-opp-paperback.jpg",
       "format": "paperback",
       "year": 2012,
-      "source": "https://en.wikipedia.org/wiki/High-Opp"
+      "source": "https://en.wikipedia.org/wiki/High-Opp",
+      "label": "Trade"
     }
   ],
   "Frank Herbert::Man of Two Worlds": [
@@ -519,7 +726,15 @@ const bookCovers = {
       "file": "frank-herbert-man-of-two-worlds-hardcover.jpg",
       "format": "hardcover",
       "year": 1986,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?21314+c"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?21314+c",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-man-of-two-worlds-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1987,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31512255320"
     }
   ],
   "Frank Herbert::Soul Catcher": [
@@ -527,7 +742,15 @@ const bookCovers = {
       "file": "frank-herbert-soul-catcher-hardcover.jpg",
       "format": "hardcover",
       "year": 1972,
-      "source": "https://en.wikipedia.org/wiki/Soul_Catcher_(novel)"
+      "source": "https://en.wikipedia.org/wiki/Soul_Catcher_(novel)",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-soul-catcher-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1973,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=189769146"
     }
   ],
   "Frank Herbert::The Ascension Factor": [
@@ -535,7 +758,15 @@ const bookCovers = {
       "file": "frank-herbert-the-ascension-factor-hardcover.jpg",
       "format": "hardcover",
       "year": 1988,
-      "source": "https://www.isfdb.org/cgi-bin/title.cgi?2256"
+      "source": "https://www.isfdb.org/cgi-bin/title.cgi?2256",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-the-ascension-factor-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1989,
+      "source": "https://www.abebooks.com/9780441031276/plp"
     }
   ],
   "Frank Herbert::The Best of Frank Herbert": [
@@ -543,7 +774,8 @@ const bookCovers = {
       "file": "frank-herbert-the-best-of-frank-herbert-hardcover.jpg",
       "format": "hardcover",
       "year": 1975,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?35782+f"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?35782+f",
+      "label": "Hardcover"
     }
   ],
   "Frank Herbert::The Book of Frank Herbert": [
@@ -551,7 +783,8 @@ const bookCovers = {
       "file": "frank-herbert-the-book-of-frank-herbert-paperback.jpg",
       "format": "paperback",
       "year": 1973,
-      "source": "https://en.wikipedia.org/wiki/The_Book_of_Frank_Herbert"
+      "source": "https://en.wikipedia.org/wiki/The_Book_of_Frank_Herbert",
+      "label": "Mass Market"
     }
   ],
   "Frank Herbert::The Collected Stories of Frank Herbert": [
@@ -559,7 +792,15 @@ const bookCovers = {
       "file": "frank-herbert-the-collected-stories-of-frank-herbert-hardcover.jpg",
       "format": "hardcover",
       "year": 2014,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?482914+c"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?482914+c",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-the-collected-stories-of-frank-herbert-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2016,
+      "source": "https://www.abebooks.com/9780765336972/plp"
     }
   ],
   "Frank Herbert::The Dosadi Experiment": [
@@ -567,7 +808,15 @@ const bookCovers = {
       "file": "frank-herbert-the-dosadi-experiment-hardcover.jpg",
       "format": "hardcover",
       "year": 1977,
-      "source": "https://en.wikipedia.org/wiki/The_Dosadi_Experiment"
+      "source": "https://en.wikipedia.org/wiki/The_Dosadi_Experiment",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-the-dosadi-experiment-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1978,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31898821488"
     }
   ],
   "Frank Herbert::The Dragon in the Sea": [
@@ -575,7 +824,15 @@ const bookCovers = {
       "file": "frank-herbert-the-dragon-in-the-sea-hardcover.jpg",
       "format": "hardcover",
       "year": 1956,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?245633"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?245633",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-the-dragon-in-the-sea-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1956,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32149915127"
     }
   ],
   "Frank Herbert::The Eyes of Heisenberg": [
@@ -583,7 +840,15 @@ const bookCovers = {
       "file": "frank-herbert-the-eyes-of-heisenberg-paperback.jpg",
       "format": "paperback",
       "year": 1966,
-      "source": "https://en.wikipedia.org/wiki/The_Eyes_of_Heisenberg"
+      "source": "https://en.wikipedia.org/wiki/The_Eyes_of_Heisenberg",
+      "label": "Mass Market"
+    },
+    {
+      "file": "frank-herbert-the-eyes-of-heisenberg-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1975,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32494723985"
     }
   ],
   "Frank Herbert::The God Makers": [
@@ -591,7 +856,15 @@ const bookCovers = {
       "file": "frank-herbert-the-god-makers-hardcover.jpg",
       "format": "hardcover",
       "year": 1972,
-      "source": "https://en.wikipedia.org/wiki/The_Godmakers_(novel)"
+      "source": "https://en.wikipedia.org/wiki/The_Godmakers_(novel)",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-the-god-makers-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1973,
+      "source": "https://www.abebooks.com/9780425028612/plp"
     }
   ],
   "Frank Herbert::The Green Brain": [
@@ -599,7 +872,15 @@ const bookCovers = {
       "file": "frank-herbert-the-green-brain-paperback.jpg",
       "format": "paperback",
       "year": 1966,
-      "source": "https://en.wikipedia.org/wiki/The_Green_Brain"
+      "source": "https://en.wikipedia.org/wiki/The_Green_Brain",
+      "label": "Mass Market"
+    },
+    {
+      "file": "frank-herbert-the-green-brain-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1981,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=22609901129"
     }
   ],
   "Frank Herbert::The Heaven Makers": [
@@ -607,7 +888,8 @@ const bookCovers = {
       "file": "frank-herbert-the-heaven-makers-paperback.jpg",
       "format": "paperback",
       "year": 1968,
-      "source": "https://en.wikipedia.org/wiki/The_Heaven_Makers"
+      "source": "https://en.wikipedia.org/wiki/The_Heaven_Makers",
+      "label": "Mass Market"
     }
   ],
   "Frank Herbert::The Jesus Incident": [
@@ -615,7 +897,15 @@ const bookCovers = {
       "file": "frank-herbert-the-jesus-incident-hardcover.jpg",
       "format": "hardcover",
       "year": 1979,
-      "source": "https://en.wikipedia.org/wiki/The_Jesus_Incident"
+      "source": "https://en.wikipedia.org/wiki/The_Jesus_Incident",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-the-jesus-incident-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1980,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31113022382"
     }
   ],
   "Frank Herbert::The Lazarus Effect": [
@@ -623,7 +913,15 @@ const bookCovers = {
       "file": "frank-herbert-the-lazarus-effect-hardcover.jpg",
       "format": "hardcover",
       "year": 1983,
-      "source": "https://isfdb.org/cgi-bin/pl.cgi?228897"
+      "source": "https://isfdb.org/cgi-bin/pl.cgi?228897",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-the-lazarus-effect-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1984,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32561484028"
     }
   ],
   "Frank Herbert::The Priests of Psi": [
@@ -631,7 +929,15 @@ const bookCovers = {
       "file": "frank-herbert-the-priests-of-psi-hardcover.jpg",
       "format": "hardcover",
       "year": 1980,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?80163"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?80163",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-the-priests-of-psi-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1981,
+      "source": "https://www.abebooks.com/9780708880784/plp"
     }
   ],
   "Frank Herbert::The Santaroga Barrier": [
@@ -639,7 +945,15 @@ const bookCovers = {
       "file": "frank-herbert-the-santaroga-barrier-paperback.jpg",
       "format": "paperback",
       "year": 1968,
-      "source": "https://en.wikipedia.org/wiki/The_Santaroga_Barrier"
+      "source": "https://en.wikipedia.org/wiki/The_Santaroga_Barrier",
+      "label": "Mass Market"
+    },
+    {
+      "file": "frank-herbert-the-santaroga-barrier-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1970,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31040593197"
     }
   ],
   "Frank Herbert::The White Plague": [
@@ -647,7 +961,15 @@ const bookCovers = {
       "file": "frank-herbert-the-white-plague-hardcover.jpg",
       "format": "hardcover",
       "year": 1982,
-      "source": "https://en.wikipedia.org/wiki/The_White_Plague"
+      "source": "https://en.wikipedia.org/wiki/The_White_Plague",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-the-white-plague-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1983,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32579610975"
     }
   ],
   "Frank Herbert::The Worlds of Frank Herbert": [
@@ -655,7 +977,15 @@ const bookCovers = {
       "file": "frank-herbert-the-worlds-of-frank-herbert-paperback.jpg",
       "format": "paperback",
       "year": 1970,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?50549"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?50549",
+      "label": "Mass Market"
+    },
+    {
+      "file": "frank-herbert-the-worlds-of-frank-herbert-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1980,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31787733912"
     }
   ],
   "Frank Herbert::Unpublished Stories": [
@@ -663,7 +993,8 @@ const bookCovers = {
       "file": "frank-herbert-unpublished-stories-paperback.jpg",
       "format": "paperback",
       "year": 2016,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?580877"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?580877",
+      "label": "Trade"
     }
   ],
   "Frank Herbert::Whipping Star": [
@@ -671,273 +1002,281 @@ const bookCovers = {
       "file": "frank-herbert-whipping-star-hardcover.jpg",
       "format": "hardcover",
       "year": 1970,
-      "source": "https://en.wikipedia.org/wiki/Whipping_Star"
+      "source": "https://en.wikipedia.org/wiki/Whipping_Star",
+      "label": "Hardcover"
+    },
+    {
+      "file": "frank-herbert-whipping-star-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1970,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31478611436"
     }
   ],
   "Hank Searls::Altitude Zero": [
-          {
-                "file": "hank-searls-altitude-zero-hardcover.jpg",
-                "format": "hardcover",
-                "label": "Hardcover",
-                "year": 1991,
-                "source": "https://www.abebooks.com/9780393029895/Altitude-Zero-Searls-Hank-0393029891/plp"
-          },
-          {
-                "file": "hank-searls-altitude-zero-paperback.jpg",
-                "format": "paperback",
-                "label": "Mass Market",
-                "year": 1993,
-                "source": "https://openlibrary.org/books/OL24512858M/Altitude_zero"
-          }
-    ],
+    {
+      "file": "hank-searls-altitude-zero-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1991,
+      "source": "https://www.abebooks.com/9780393029895/Altitude-Zero-Searls-Hank-0393029891/plp"
+    },
+    {
+      "file": "hank-searls-altitude-zero-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1993,
+      "source": "https://openlibrary.org/books/OL24512858M/Altitude_zero"
+    }
+  ],
   "Hank Searls::Blood Song": [
-          {
-                "file": "hank-searls-blood-song-hardcover.jpg",
-                "format": "hardcover",
-                "label": "Hardcover",
-                "year": 1984,
-                "source": "https://www.abebooks.com/9780394535869/Blood-Song-Searls-Hank-0394535863/plp"
-          }
-    ],
+    {
+      "file": "hank-searls-blood-song-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1984,
+      "source": "https://www.abebooks.com/9780394535869/Blood-Song-Searls-Hank-0394535863/plp"
+    }
+  ],
   "Hank Searls::Firewind": [
-          {
-                "file": "hank-searls-firewind-hardcover.jpg",
-                "format": "hardcover",
-                "label": "Hardcover",
-                "year": 1981,
-                "source": "https://www.abebooks.com/9780385170840/Firewind-Searls-Hank-038517084X/plp"
-          },
-          {
-                "file": "hank-searls-firewind-paperback.jpg",
-                "format": "paperback",
-                "label": "Mass Market",
-                "year": 1982,
-                "source": "https://www.bookstores.com/books/firewind-hank-searls/9780425053980"
-          }
-    ],
+    {
+      "file": "hank-searls-firewind-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1981,
+      "source": "https://www.abebooks.com/9780385170840/Firewind-Searls-Hank-038517084X/plp"
+    },
+    {
+      "file": "hank-searls-firewind-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1982,
+      "source": "https://www.bookstores.com/books/firewind-hank-searls/9780425053980"
+    }
+  ],
   "Hank Searls::Jaws 2": [
-          {
-                "file": "hank-searls-jaws-2-hardcover.jpg",
-                "format": "hardcover",
-                "label": "Hardcover",
-                "year": 1978,
-                "source": "https://www.isfdb.org/cgi-bin/pl.cgi?282710"
-          },
-          {
-                "file": "hank-searls-jaws-2-paperback.jpg",
-                "format": "paperback",
-                "label": "Mass Market",
-                "year": 1978,
-                "source": "https://www.isfdb.org/cgi-bin/pl.cgi?282710"
-          }
-    ],
+    {
+      "file": "hank-searls-jaws-2-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1978,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?282710"
+    },
+    {
+      "file": "hank-searls-jaws-2-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1978,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?282710"
+    }
+  ],
   "Hank Searls::Jaws: The Revenge": [
-          {
-                "file": "hank-searls-jaws-the-revenge-paperback.jpg",
-                "format": "paperback",
-                "label": "Mass Market",
-                "year": 1987,
-                "source": "https://www.isfdb.org/cgi-bin/pl.cgi?287425"
-          }
-    ],
+    {
+      "file": "hank-searls-jaws-the-revenge-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1987,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?287425"
+    }
+  ],
   "Hank Searls::Kataki": [
-          {
-                "file": "hank-searls-kataki-hardcover.jpg",
-                "format": "hardcover",
-                "label": "Hardcover",
-                "year": 1987,
-                "source": "https://www.publishersweekly.com/978-0-07-056031-4"
-          },
-          {
-                "file": "hank-searls-kataki-paperback.jpg",
-                "format": "paperback",
-                "label": "Mass Market",
-                "year": 1988,
-                "source": "https://archive.org/details/kataki00hank"
-          }
-    ],
+    {
+      "file": "hank-searls-kataki-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1987,
+      "source": "https://www.publishersweekly.com/978-0-07-056031-4"
+    },
+    {
+      "file": "hank-searls-kataki-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1988,
+      "source": "https://archive.org/details/kataki00hank"
+    }
+  ],
   "Hank Searls::Never Kill a Cop": [
-          {
-                "file": "hank-searls-never-kill-a-cop-paperback.jpg",
-                "format": "paperback",
-                "label": "Mass Market",
-                "year": 1959,
-                "source": "https://www.orielisbooks.com/product/9315/Never-Kill-a-Cop"
-          }
-    ],
+    {
+      "file": "hank-searls-never-kill-a-cop-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1959,
+      "source": "https://www.orielisbooks.com/product/9315/Never-Kill-a-Cop"
+    }
+  ],
   "Hank Searls::Overboard": [
-          {
-                "file": "hank-searls-overboard-hardcover.jpg",
-                "format": "hardcover",
-                "label": "Hardcover",
-                "year": 1977,
-                "source": "https://www.biblio.com/9780393083644"
-          },
-          {
-                "file": "hank-searls-overboard-paperback.jpg",
-                "format": "paperback",
-                "label": "Mass Market",
-                "year": 1978,
-                "source": "https://openlibrary.org/books/OL11076461M/Overboard"
-          }
-    ],
+    {
+      "file": "hank-searls-overboard-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1977,
+      "source": "https://www.biblio.com/9780393083644"
+    },
+    {
+      "file": "hank-searls-overboard-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1978,
+      "source": "https://openlibrary.org/books/OL11076461M/Overboard"
+    }
+  ],
   "Hank Searls::Pentagon": [
-          {
-                "file": "hank-searls-pentagon-hardcover.jpg",
-                "format": "hardcover",
-                "label": "Hardcover",
-                "year": 1971,
-                "source": "https://www.boekmeter.nl/book/35625/info/"
-          },
-          {
-                "file": "hank-searls-pentagon-paperback.jpg",
-                "format": "paperback",
-                "label": "Mass Market",
-                "year": 1972,
-                "source": "https://archive.org/details/pentagonfirstpri0000hank"
-          }
-    ],
+    {
+      "file": "hank-searls-pentagon-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1971,
+      "source": "https://www.boekmeter.nl/book/35625/info/"
+    },
+    {
+      "file": "hank-searls-pentagon-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1972,
+      "source": "https://archive.org/details/pentagonfirstpri0000hank"
+    }
+  ],
   "Hank Searls::Sounding": [
-          {
-                "file": "hank-searls-sounding-hardcover.jpg",
-                "format": "hardcover",
-                "label": "Hardcover",
-                "year": 1982,
-                "source": "https://www.kirkusreviews.com/book-reviews/a/hank-searls-8/sounding/"
-          },
-          {
-                "file": "hank-searls-sounding-paperback.jpg",
-                "format": "paperback",
-                "label": "Trade",
-                "year": 1982,
-                "source": "https://openlibrary.org/books/OL3785861M/Sounding"
-          }
-    ],
+    {
+      "file": "hank-searls-sounding-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1982,
+      "source": "https://www.kirkusreviews.com/book-reviews/a/hank-searls-8/sounding/"
+    },
+    {
+      "file": "hank-searls-sounding-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 1982,
+      "source": "https://openlibrary.org/books/OL3785861M/Sounding"
+    }
+  ],
   "Hank Searls::The Adventures of Mike Blair": [
-          {
-                "file": "hank-searls-the-adventures-of-mike-blair-paperback.jpg",
-                "format": "paperback",
-                "label": "Trade",
-                "year": 1988,
-                "source": "https://openlibrary.org/books/OL2402908M/The_adventures_of_Mike_Blair"
-          }
-    ],
+    {
+      "file": "hank-searls-the-adventures-of-mike-blair-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 1988,
+      "source": "https://openlibrary.org/books/OL2402908M/The_adventures_of_Mike_Blair"
+    }
+  ],
   "Hank Searls::The Astronaut": [
-          {
-                "file": "hank-searls-the-astronaut-paperback.jpg",
-                "format": "paperback",
-                "label": "Mass Market",
-                "year": 1962,
-                "source": "https://www.isfdb.org/cgi-bin/pl.cgi?995590"
-          }
-    ],
+    {
+      "file": "hank-searls-the-astronaut-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1962,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?995590"
+    }
+  ],
   "Hank Searls::The Big X": [
-          {
-                "file": "hank-searls-the-big-x-hardcover.jpg",
-                "format": "hardcover",
-                "label": "Hardcover",
-                "year": 1959,
-                "source": "https://www.isfdb.org/cgi-bin/pl.cgi?35975"
-          },
-          {
-                "file": "hank-searls-the-big-x-paperback.jpg",
-                "format": "paperback",
-                "label": "Mass Market",
-                "year": 1960,
-                "source": "https://www.isfdb.org/cgi-bin/pl.cgi?333976"
-          }
-    ],
+    {
+      "file": "hank-searls-the-big-x-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1959,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?35975"
+    },
+    {
+      "file": "hank-searls-the-big-x-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1960,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?333976"
+    }
+  ],
   "Hank Searls::The Complete Cases of Mike Blair": [
-          {
-                "file": "hank-searls-the-complete-cases-of-mike-blair-paperback.jpg",
-                "format": "paperback",
-                "label": "Trade",
-                "year": 2020,
-                "source": "https://steegerbooks.com/shop/the-complete-cases-of-mike-blair-the-dime-detective-library-hank-searls/"
-          }
-    ],
+    {
+      "file": "hank-searls-the-complete-cases-of-mike-blair-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2020,
+      "source": "https://steegerbooks.com/shop/the-complete-cases-of-mike-blair-the-dime-detective-library-hank-searls/"
+    }
+  ],
   "Hank Searls::The Crowded Sky": [
-          {
-                "file": "hank-searls-the-crowded-sky-hardcover.jpg",
-                "format": "hardcover",
-                "label": "Hardcover",
-                "year": 1960,
-                "source": "https://openlibrary.org/books/OL5795599M"
-          },
-          {
-                "file": "hank-searls-the-crowded-sky-paperback.jpg",
-                "format": "paperback",
-                "label": "Mass Market",
-                "year": 1960,
-                "source": "https://openlibrary.org/books/OL47767237M"
-          }
-    ],
+    {
+      "file": "hank-searls-the-crowded-sky-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1960,
+      "source": "https://openlibrary.org/books/OL5795599M"
+    },
+    {
+      "file": "hank-searls-the-crowded-sky-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1960,
+      "source": "https://openlibrary.org/books/OL47767237M"
+    }
+  ],
   "Hank Searls::The Hero Ship": [
-          {
-                "file": "hank-searls-the-hero-ship-hardcover.jpg",
-                "format": "hardcover",
-                "label": "Hardcover",
-                "year": 1969,
-                "source": "https://www.iberlibro.com/primera-edicion/HERO-SHIP-Searls-Hank-Cleveland-World/30026622438/bd"
-          },
-          {
-                "file": "hank-searls-the-hero-ship-paperback.jpg",
-                "format": "paperback",
-                "label": "Mass Market",
-                "year": 1970,
-                "source": "https://www.biblio.com/booksearch/author/searls-hank/title/the-hero-ship"
-          }
-    ],
+    {
+      "file": "hank-searls-the-hero-ship-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1969,
+      "source": "https://www.iberlibro.com/primera-edicion/HERO-SHIP-Searls-Hank-Cleveland-World/30026622438/bd"
+    },
+    {
+      "file": "hank-searls-the-hero-ship-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1970,
+      "source": "https://www.biblio.com/booksearch/author/searls-hank/title/the-hero-ship"
+    }
+  ],
   "Hank Searls::The Lost Prince: Young Joe, the Forgotten Kennedy": [
-          {
-                "file": "hank-searls-the-lost-prince-young-joe-the-forgotten-kennedy-hardcover.jpg",
-                "format": "hardcover",
-                "label": "Hardcover",
-                "year": 1969,
-                "source": "https://www.biblio.com/book/lost-prince-young-joe-forgotten-kennedy/d/1471408371"
-          },
-          {
-                "file": "hank-searls-the-lost-prince-young-joe-the-forgotten-kennedy-paperback.jpg",
-                "format": "paperback",
-                "label": "Mass Market",
-                "year": 1971,
-                "source": "https://www.abebooks.com/LOST-PRINCE-Young-Joe-Forgotten-Kennedy/13914431323/bd"
-          }
-    ],
+    {
+      "file": "hank-searls-the-lost-prince-young-joe-the-forgotten-kennedy-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1969,
+      "source": "https://www.biblio.com/book/lost-prince-young-joe-forgotten-kennedy/d/1471408371"
+    },
+    {
+      "file": "hank-searls-the-lost-prince-young-joe-the-forgotten-kennedy-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1971,
+      "source": "https://www.abebooks.com/LOST-PRINCE-Young-Joe-Forgotten-Kennedy/13914431323/bd"
+    }
+  ],
   "Hank Searls::The New Breed": [
-          {
-                "file": "hank-searls-the-new-breed-paperback.jpg",
-                "format": "paperback",
-                "label": "Mass Market",
-                "year": 1962,
-                "source": "https://www.readinkbooks.com/product/22737/The-New-Breed"
-          }
-    ],
+    {
+      "file": "hank-searls-the-new-breed-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1962,
+      "source": "https://www.readinkbooks.com/product/22737/The-New-Breed"
+    }
+  ],
   "Hank Searls::The Penetrators": [
-          {
-                "file": "hank-searls-the-penetrators-paperback.jpg",
-                "format": "paperback",
-                "label": "Mass Market",
-                "year": 1966,
-                "source": "https://www.isfdb.org/cgi-bin/pl.cgi?365040"
-          }
-    ],
+    {
+      "file": "hank-searls-the-penetrators-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1966,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?365040"
+    }
+  ],
   "Hank Searls::The Pilgrim Project": [
-          {
-                "file": "hank-searls-the-pilgrim-project-hardcover.jpg",
-                "format": "hardcover",
-                "label": "Hardcover",
-                "year": 1964,
-                "source": "https://www.isfdb.org/cgi-bin/pl.cgi?45308"
-          },
-          {
-                "file": "hank-searls-the-pilgrim-project-paperback.jpg",
-                "format": "paperback",
-                "label": "Mass Market",
-                "year": 1965,
-                "source": "https://www.isfdb.org/cgi-bin/pl.cgi?210105"
-          }
-    ],
+    {
+      "file": "hank-searls-the-pilgrim-project-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1964,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?45308"
+    },
+    {
+      "file": "hank-searls-the-pilgrim-project-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1965,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?210105"
+    }
+  ],
   "Ingo Swann::Bigger than Life": [
     {
       "file": "ingo-swann-bigger-than-life-paperback.jpg",
@@ -1981,475 +2320,643 @@ const bookCovers = {
   ],
   "John Saul::Suffer the Children": [
     {
-        "file": "john-saul-suffer-the-children-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1977,
-        "source": "https://www.abebooks.com/9780440182931/Suffer-Children-Saul-John-044018293X/plp"
+      "file": "john-saul-suffer-the-children-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1977,
+      "source": "https://www.abebooks.com/9780440182931/Suffer-Children-Saul-John-044018293X/plp"
     }
-],
+  ],
   "John Saul::Punish the Sinners": [
     {
-        "file": "john-saul-punish-the-sinners-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1978,
-        "source": "https://www.abebooks.com/9780440170846/Punish-Sinners-Saul-John-0440170842/plp"
+      "file": "john-saul-punish-the-sinners-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1978,
+      "source": "https://www.abebooks.com/9780440170846/Punish-Sinners-Saul-John-0440170842/plp"
     }
-],
+  ],
   "John Saul::Cry for the Strangers": [
     {
-        "file": "john-saul-cry-for-the-strangers-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1979,
-        "source": "https://www.abebooks.com/9780440118695/Cry-Strangers-John-Saul-0440118697/plp"
+      "file": "john-saul-cry-for-the-strangers-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1979,
+      "source": "https://www.abebooks.com/9780440118695/Cry-Strangers-John-Saul-0440118697/plp"
     }
-],
+  ],
   "John Saul::Comes the Blind Fury": [
     {
-        "file": "john-saul-comes-the-blind-fury-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1980,
-        "source": "https://archive.org/details/comesblindfury00saulrich"
+      "file": "john-saul-comes-the-blind-fury-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1980,
+      "source": "https://archive.org/details/comesblindfury00saulrich"
     },
     {
-        "file": "john-saul-comes-the-blind-fury-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1980,
-        "source": "https://www.abebooks.com/9780440114284/Comes-Blind-Fury-Saul-John-0440114284/plp"
+      "file": "john-saul-comes-the-blind-fury-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1980,
+      "source": "https://www.abebooks.com/9780440114284/Comes-Blind-Fury-Saul-John-0440114284/plp"
     }
-],
+  ],
   "John Saul::When the Wind Blows": [
     {
-        "file": "john-saul-when-the-wind-blows-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1981,
-        "source": "https://www.ebay.com/itm/317460725327"
+      "file": "john-saul-when-the-wind-blows-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1981,
+      "source": "https://www.ebay.com/itm/317460725327"
     },
     {
-        "file": "john-saul-when-the-wind-blows-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1981,
-        "source": "https://www.abebooks.com/9780440198574/When-Wind-Blows-Saul-John-0440198577/plp"
+      "file": "john-saul-when-the-wind-blows-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1981,
+      "source": "https://www.abebooks.com/9780440198574/When-Wind-Blows-Saul-John-0440198577/plp"
     }
-],
+  ],
   "John Saul::The God Project": [
     {
-        "file": "john-saul-the-god-project-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1982,
-        "source": "https://www.abebooks.com/9780553050219/God-Project-Saul-John-0553050214/plp"
+      "file": "john-saul-the-god-project-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1982,
+      "source": "https://www.abebooks.com/9780553050219/God-Project-Saul-John-0553050214/plp"
     },
     {
-        "file": "john-saul-the-god-project-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1983,
-        "source": "https://www.biblio.com/9780553233360"
+      "file": "john-saul-the-god-project-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1983,
+      "source": "https://www.biblio.com/9780553233360"
     }
-],
+  ],
   "John Saul::Nathaniel": [
     {
-        "file": "john-saul-nathaniel-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1984,
-        "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31116434382"
+      "file": "john-saul-nathaniel-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1984,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31116434382"
     },
     {
-        "file": "john-saul-nathaniel-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1984,
-        "source": "https://www.abebooks.com/9780553241723/Nathaniel-Saul-John-0553241729/plp"
+      "file": "john-saul-nathaniel-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1984,
+      "source": "https://www.abebooks.com/9780553241723/Nathaniel-Saul-John-0553241729/plp"
     }
-],
+  ],
   "John Saul::Brainchild": [
     {
-        "file": "john-saul-brainchild-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1985,
-        "source": "https://paperbackpalette.blogspot.com/2021/07/hiram-richardson.html"
+      "file": "john-saul-brainchild-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1985,
+      "source": "https://paperbackpalette.blogspot.com/2021/07/hiram-richardson.html"
     },
     {
-        "file": "john-saul-brainchild-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1985,
-        "source": "https://www.abebooks.com/9780553249750/Brainchild-Saul-John-0553249754/plp"
+      "file": "john-saul-brainchild-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1985,
+      "source": "https://www.abebooks.com/9780553249750/Brainchild-Saul-John-0553249754/plp"
     }
-],
+  ],
   "John Saul::Hellfire": [
     {
-        "file": "john-saul-hellfire-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1986,
-        "source": "https://bookshopapocalypse.com/products/hellfire-by-john-saul-bce"
+      "file": "john-saul-hellfire-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1986,
+      "source": "https://bookshopapocalypse.com/products/hellfire-by-john-saul-bce"
     },
     {
-        "file": "john-saul-hellfire-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1986,
-        "source": "https://johnsaul.com/books2/"
+      "file": "john-saul-hellfire-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1986,
+      "source": "https://johnsaul.com/books2/"
     }
-],
+  ],
   "John Saul::The Unwanted": [
     {
-        "file": "john-saul-the-unwanted-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1987,
-        "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=22520868502"
+      "file": "john-saul-the-unwanted-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1987,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=22520868502"
     },
     {
-        "file": "john-saul-the-unwanted-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1987,
-        "source": "https://www.abebooks.com/9780553266573/Unwanted-Saul-John-0553266578/plp"
+      "file": "john-saul-the-unwanted-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1987,
+      "source": "https://www.abebooks.com/9780553266573/Unwanted-Saul-John-0553266578/plp"
     }
-],
+  ],
   "John Saul::The Unloved": [
     {
-        "file": "john-saul-the-unloved-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1989,
-        "source": "https://www.abebooks.com/9780727817914/Unloved-Saul-John-0727817914/plp"
+      "file": "john-saul-the-unloved-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1989,
+      "source": "https://www.abebooks.com/9780727817914/Unloved-Saul-John-0727817914/plp"
     },
     {
-        "file": "john-saul-the-unloved-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1988,
-        "source": "https://www.abebooks.com/9780553272615/Unloved-Saul-John-0553272616/plp"
+      "file": "john-saul-the-unloved-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1988,
+      "source": "https://www.abebooks.com/9780553272615/Unloved-Saul-John-0553272616/plp"
     }
-],
+  ],
   "John Saul::Creature": [
     {
-        "file": "john-saul-creature-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1989,
-        "source": "https://www.abebooks.com/9780553053548/Creature-Saul-John-055305354X/plp"
+      "file": "john-saul-creature-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1989,
+      "source": "https://www.abebooks.com/9780553053548/Creature-Saul-John-055305354X/plp"
     },
     {
-        "file": "john-saul-creature-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1990,
-        "source": "https://www.abebooks.com/9780553284114/Creature-Saul-John-0553284118/plp"
+      "file": "john-saul-creature-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1990,
+      "source": "https://www.abebooks.com/9780553284114/Creature-Saul-John-0553284118/plp"
     }
-],
+  ],
   "John Saul::Second Child": [
     {
-        "file": "john-saul-second-child-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1990,
-        "source": "https://www.abebooks.com/9780553058772/Second-Child-Saul-John-0553058770/plp"
+      "file": "john-saul-second-child-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1990,
+      "source": "https://www.abebooks.com/9780553058772/Second-Child-Saul-John-0553058770/plp"
     },
     {
-        "file": "john-saul-second-child-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1991,
-        "source": "https://www.abebooks.com/9780553287306/Second-Child-Saul-John-0553287303/plp"
+      "file": "john-saul-second-child-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1991,
+      "source": "https://www.abebooks.com/9780553287306/Second-Child-Saul-John-0553287303/plp"
     }
-],
+  ],
   "John Saul::Sleepwalk": [
     {
-        "file": "john-saul-sleepwalk-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1992,
-        "source": "https://www.abebooks.com/9781850180944/Sleepwalk-Saul-John-1850180946/plp"
+      "file": "john-saul-sleepwalk-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1992,
+      "source": "https://www.abebooks.com/9781850180944/Sleepwalk-Saul-John-1850180946/plp"
     },
     {
-        "file": "john-saul-sleepwalk-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1990,
-        "source": "https://www.penguinrandomhouse.com/books/160950/sleepwalk-by-john-saul/"
+      "file": "john-saul-sleepwalk-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1990,
+      "source": "https://www.penguinrandomhouse.com/books/160950/sleepwalk-by-john-saul/"
     }
-],
+  ],
   "John Saul::Darkness": [
     {
-        "file": "john-saul-darkness-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1991,
-        "source": "https://www.abebooks.com/9780553073737/Darkness-Saul-John-0553073737/plp"
+      "file": "john-saul-darkness-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1991,
+      "source": "https://www.abebooks.com/9780553073737/Darkness-Saul-John-0553073737/plp"
     },
     {
-        "file": "john-saul-darkness-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1992,
-        "source": "https://www.abebooks.com/9780553297268/Darkness-Saul-John-0553297260/plp"
+      "file": "john-saul-darkness-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1992,
+      "source": "https://www.abebooks.com/9780553297268/Darkness-Saul-John-0553297260/plp"
     }
-],
+  ],
   "John Saul::Shadows": [
     {
-        "file": "john-saul-shadows-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1992,
-        "source": "https://www.publishersweekly.com/9780553074741"
+      "file": "john-saul-shadows-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1992,
+      "source": "https://www.publishersweekly.com/9780553074741"
     },
     {
-        "file": "john-saul-shadows-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1993,
-        "source": "https://www.abebooks.com/9780553560275/Shadows-Saul-John-0553560271/plp"
+      "file": "john-saul-shadows-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1993,
+      "source": "https://www.abebooks.com/9780553560275/Shadows-Saul-John-0553560271/plp"
     }
-],
+  ],
   "John Saul::Guardian": [
     {
-        "file": "john-saul-guardian-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1993,
-        "source": "https://www.publishersweekly.com/9780449908624"
+      "file": "john-saul-guardian-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1993,
+      "source": "https://www.publishersweekly.com/9780449908624"
     },
     {
-        "file": "john-saul-guardian-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1994,
-        "source": "https://www.abebooks.com/9780449223048/Guardian-Saul-John-0449223043/plp"
+      "file": "john-saul-guardian-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1994,
+      "source": "https://www.abebooks.com/9780449223048/Guardian-Saul-John-0449223043/plp"
     }
-],
+  ],
   "John Saul::The Homing": [
     {
-        "file": "john-saul-the-homing-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1994,
-        "source": "https://www.abebooks.com/9780449908631/Homing-Saul-John-0449908631/plp"
+      "file": "john-saul-the-homing-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1994,
+      "source": "https://www.abebooks.com/9780449908631/Homing-Saul-John-0449908631/plp"
     },
     {
-        "file": "john-saul-the-homing-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1995,
-        "source": "https://www.abebooks.com/9780449223796/Homing-Saul-John-0449223795/plp"
+      "file": "john-saul-the-homing-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1995,
+      "source": "https://www.abebooks.com/9780449223796/Homing-Saul-John-0449223795/plp"
     }
-],
+  ],
   "John Saul::Black Lightning": [
     {
-        "file": "john-saul-black-lightning-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1995,
-        "source": "https://www.abebooks.com/9780449908648/Black-Lightning-Saul-John-044990864X/plp"
+      "file": "john-saul-black-lightning-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1995,
+      "source": "https://www.abebooks.com/9780449908648/Black-Lightning-Saul-John-044990864X/plp"
     },
     {
-        "file": "john-saul-black-lightning-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1996,
-        "source": "https://www.abebooks.com/9780449225042/Black-Lightning-Saul-John-0449225046/plp"
+      "file": "john-saul-black-lightning-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1996,
+      "source": "https://www.abebooks.com/9780449225042/Black-Lightning-Saul-John-0449225046/plp"
     }
-],
+  ],
   "John Saul::The Presence": [
     {
-        "file": "john-saul-the-presence-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1997,
-        "source": "https://www.bookstellyouwhy.com/pages/books/31224/john-saul/the-presence-1st-edition-1st-printing"
+      "file": "john-saul-the-presence-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1997,
+      "source": "https://www.bookstellyouwhy.com/pages/books/31224/john-saul/the-presence-1st-edition-1st-printing"
     },
     {
-        "file": "john-saul-the-presence-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 1998,
-        "source": "https://www.abebooks.com/9780449002414/Presence-Saul-John-0449002411/plp"
+      "file": "john-saul-the-presence-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1998,
+      "source": "https://www.abebooks.com/9780449002414/Presence-Saul-John-0449002411/plp"
     }
-],
+  ],
   "John Saul::The Blackstone Chronicles": [
     {
-        "file": "john-saul-the-blackstone-chronicles-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1997,
-        "source": "https://www.isfdb.org/cgi-bin/title.cgi?27445"
+      "file": "john-saul-the-blackstone-chronicles-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1997,
+      "source": "https://www.isfdb.org/cgi-bin/title.cgi?27445"
     },
     {
-        "file": "john-saul-the-blackstone-chronicles-paperback.jpg",
-        "format": "paperback",
-        "label": "Trade",
-        "year": 1998,
-        "source": "https://www.penguinrandomhouse.com/books/160952/the-blackstone-chronicles-by-john-saul/"
+      "file": "john-saul-the-blackstone-chronicles-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 1998,
+      "source": "https://www.penguinrandomhouse.com/books/160952/the-blackstone-chronicles-by-john-saul/"
     }
-],
+  ],
   "John Saul::The Right Hand of Evil": [
     {
-        "file": "john-saul-the-right-hand-of-evil-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 1999,
-        "source": "https://www.publishersweekly.com/9780345433169"
+      "file": "john-saul-the-right-hand-of-evil-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1999,
+      "source": "https://www.publishersweekly.com/9780345433169"
     },
     {
-        "file": "john-saul-the-right-hand-of-evil-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 2000,
-        "source": "https://www.penguinrandomhouse.com/books/160958/the-right-hand-of-evil-by-john-saul/"
+      "file": "john-saul-the-right-hand-of-evil-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 2000,
+      "source": "https://www.penguinrandomhouse.com/books/160958/the-right-hand-of-evil-by-john-saul/"
     }
-],
+  ],
   "John Saul::Nightshade": [
     {
-        "file": "john-saul-nightshade-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 2000,
-        "source": "https://www.abebooks.com/9780345433299/Nightshade-Saul-John-0345433297/plp"
+      "file": "john-saul-nightshade-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 2000,
+      "source": "https://www.abebooks.com/9780345433299/Nightshade-Saul-John-0345433297/plp"
     },
     {
-        "file": "john-saul-nightshade-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 2001,
-        "source": "https://www.penguinrandomhouse.com/books/160944/nightshade-by-john-saul/"
+      "file": "john-saul-nightshade-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 2001,
+      "source": "https://www.penguinrandomhouse.com/books/160944/nightshade-by-john-saul/"
     }
-],
+  ],
   "John Saul::The Manhattan Hunt Club": [
     {
-        "file": "john-saul-the-manhattan-hunt-club-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 2001,
-        "source": "https://www.publishersweekly.com/9780345433305"
+      "file": "john-saul-the-manhattan-hunt-club-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 2001,
+      "source": "https://www.publishersweekly.com/9780345433305"
     },
     {
-        "file": "john-saul-the-manhattan-hunt-club-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 2002,
-        "source": "https://www.penguinrandomhouse.com/books/160956/the-manhattan-hunt-club-by-john-saul/"
+      "file": "john-saul-the-manhattan-hunt-club-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 2002,
+      "source": "https://www.penguinrandomhouse.com/books/160956/the-manhattan-hunt-club-by-john-saul/"
     }
-],
+  ],
   "John Saul::Midnight Voices": [
     {
-        "file": "john-saul-midnight-voices-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 2002,
-        "source": "https://www.abebooks.com/9780345433312/Midnight-Voices-Saul-John-0345433319/plp"
+      "file": "john-saul-midnight-voices-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 2002,
+      "source": "https://www.abebooks.com/9780345433312/Midnight-Voices-Saul-John-0345433319/plp"
     },
     {
-        "file": "john-saul-midnight-voices-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 2003,
-        "source": "https://www.penguinrandomhouse.com/books/160942/midnight-voices-by-john-saul/"
+      "file": "john-saul-midnight-voices-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 2003,
+      "source": "https://www.penguinrandomhouse.com/books/160942/midnight-voices-by-john-saul/"
     }
-],
+  ],
   "John Saul::Black Creek Crossing": [
     {
-        "file": "john-saul-black-creek-crossing-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 2004,
-        "source": "https://www.abebooks.com/9780345433329/Black-Creek-Crossing-Saul-John-0345433327/plp"
+      "file": "john-saul-black-creek-crossing-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 2004,
+      "source": "https://www.abebooks.com/9780345433329/Black-Creek-Crossing-Saul-John-0345433327/plp"
     },
     {
-        "file": "john-saul-black-creek-crossing-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 2005,
-        "source": "https://www.abebooks.com/9780449006542/Black-Creek-Crossing-Saul-John-0449006549/plp"
+      "file": "john-saul-black-creek-crossing-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 2005,
+      "source": "https://www.abebooks.com/9780449006542/Black-Creek-Crossing-Saul-John-0449006549/plp"
     }
-],
+  ],
   "John Saul::Perfect Nightmare": [
     {
-        "file": "john-saul-perfect-nightmare-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 2005,
-        "source": "https://www.publishersweekly.com/9780345467317"
+      "file": "john-saul-perfect-nightmare-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 2005,
+      "source": "https://www.publishersweekly.com/9780345467317"
     },
     {
-        "file": "john-saul-perfect-nightmare-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 2006,
-        "source": "https://www.penguinrandomhouse.com/books/160945/perfect-nightmare-by-john-saul/"
+      "file": "john-saul-perfect-nightmare-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 2006,
+      "source": "https://www.penguinrandomhouse.com/books/160945/perfect-nightmare-by-john-saul/"
     }
-],
+  ],
   "John Saul::In the Dark of the Night": [
     {
-        "file": "john-saul-in-the-dark-of-the-night-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 2006,
-        "source": "https://www.abebooks.com/9780345487018/Dark-Night-Saul-John-034548701X/plp"
+      "file": "john-saul-in-the-dark-of-the-night-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 2006,
+      "source": "https://www.abebooks.com/9780345487018/Dark-Night-Saul-John-034548701X/plp"
     },
     {
-        "file": "john-saul-in-the-dark-of-the-night-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 2007,
-        "source": "https://www.penguinrandomhouse.com/books/160937/in-the-dark-of-the-night-by-john-saul/"
+      "file": "john-saul-in-the-dark-of-the-night-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 2007,
+      "source": "https://www.penguinrandomhouse.com/books/160937/in-the-dark-of-the-night-by-john-saul/"
     }
-],
+  ],
   "John Saul::The Devil's Labyrinth": [
     {
-        "file": "john-saul-the-devils-labyrinth-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 2007,
-        "source": "https://www.publishersweekly.com/9780345487032"
+      "file": "john-saul-the-devils-labyrinth-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 2007,
+      "source": "https://www.publishersweekly.com/9780345487032"
     },
     {
-        "file": "john-saul-the-devils-labyrinth-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 2008,
-        "source": "https://www.abebooks.com/9780345487049/Devils-Labyrinth-Saul-John-0345487044/plp"
+      "file": "john-saul-the-devils-labyrinth-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 2008,
+      "source": "https://www.abebooks.com/9780345487049/Devils-Labyrinth-Saul-John-0345487044/plp"
     }
-],
+  ],
   "John Saul::Faces of Fear": [
     {
-        "file": "john-saul-faces-of-fear-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 2008,
-        "source": "https://www.publishersweekly.com/9780345487056"
+      "file": "john-saul-faces-of-fear-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 2008,
+      "source": "https://www.publishersweekly.com/9780345487056"
     },
     {
-        "file": "john-saul-faces-of-fear-paperback.jpg",
-        "format": "paperback",
-        "label": "Mass Market",
-        "year": 2009,
-        "source": "https://www.penguinrandomhouse.com/books/160932/faces-of-fear-by-john-saul/"
+      "file": "john-saul-faces-of-fear-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 2009,
+      "source": "https://www.penguinrandomhouse.com/books/160932/faces-of-fear-by-john-saul/"
     }
-],
+  ],
   "John Saul::House of Reckoning": [
     {
-        "file": "john-saul-house-of-reckoning-hardcover.jpg",
-        "format": "hardcover",
-        "label": "Hardcover",
-        "year": 2009,
-        "source": "https://www.publishersweekly.com/9780345514240"
+      "file": "john-saul-house-of-reckoning-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 2009,
+      "source": "https://www.publishersweekly.com/9780345514240"
     }
-]
+  ],
+  "Arthur Hailey::Flight into Danger": [
+    {
+      "file": "arthur-hailey-flight-into-danger-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1960,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=22842188514"
+    }
+  ],
+  "Arthur Herzog III::Smoking and the Public Interest": [
+    {
+      "file": "arthur-herzog-iii-smoking-and-the-public-interest-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 1963,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=16891678608"
+    }
+  ],
+  "Arthur Herzog III::The War-Peace Establishment": [
+    {
+      "file": "arthur-herzog-iii-the-war-peace-establishment-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1965,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=841531409"
+    },
+    {
+      "file": "arthur-herzog-iii-the-war-peace-establishment-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2003,
+      "source": "https://www.abebooks.com/9780595277612/plp"
+    }
+  ],
+  "Arthur Herzog III::The Church Trap": [
+    {
+      "file": "arthur-herzog-iii-the-church-trap-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2003,
+      "source": "https://www.abebooks.com/9780595276110/plp"
+    }
+  ],
+  "Arthur Herzog III::McCarthy for President": [
+    {
+      "file": "arthur-herzog-iii-mccarthy-for-president-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1969,
+      "source": "https://www.abebooks.com/9780670464267/plp"
+    },
+    {
+      "file": "arthur-herzog-iii-mccarthy-for-president-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2003,
+      "source": "https://www.abebooks.com/9780595271474/plp"
+    }
+  ],
+  "Arthur Herzog III::The B.S. Factor": [
+    {
+      "file": "arthur-herzog-iii-the-b-s-factor-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1973,
+      "source": "https://www.abebooks.com/9780671214668/plp"
+    },
+    {
+      "file": "arthur-herzog-iii-the-b-s-factor-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1974,
+      "source": "https://www.abebooks.com/9780140038232/plp"
+    }
+  ],
+  "Arthur Herzog III::Vesco": [
+    {
+      "file": "arthur-herzog-iii-vesco-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1987,
+      "source": "https://www.abebooks.com/9780385241765/plp"
+    },
+    {
+      "file": "arthur-herzog-iii-vesco-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2003,
+      "source": "https://www.abebooks.com/9780595272099/plp"
+    }
+  ],
+  "Arthur Herzog III::The Woodchipper Murder": [
+    {
+      "file": "arthur-herzog-iii-the-woodchipper-murder-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1989,
+      "source": "https://www.abebooks.com/9780805007532/plp"
+    },
+    {
+      "file": "arthur-herzog-iii-the-woodchipper-murder-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1990,
+      "source": "https://www.abebooks.com/9780821731133/plp"
+    }
+  ],
+  "Arthur Herzog III::17 Days: The Katie Beers Story": [
+    {
+      "file": "arthur-herzog-iii-17-days-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1993,
+      "source": "https://www.abebooks.com/9780061007236/plp"
+    }
+  ],
+  "Arthur Herzog III::A Murder in Our Town": [
+    {
+      "file": "arthur-herzog-iii-a-murder-in-our-town-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2004,
+      "source": "https://www.abebooks.com/9780595327833/plp"
+    }
+  ],
+  "Arthur Herzog III::Body Parts": [
+    {
+      "file": "arthur-herzog-iii-body-parts-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2005,
+      "source": "https://www.abebooks.com/9780595345358/plp"
+    }
+  ],
+  "Arthur Herzog III::The Third State": [
+    {
+      "file": "arthur-herzog-iii-the-third-state-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2005,
+      "source": "https://www.abebooks.com/9780595372276/plp"
+    }
+  ],
+  "Arthur Herzog III::Beyond Sci-Fi": [
+    {
+      "file": "arthur-herzog-iii-beyond-sci-fi-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2007,
+      "source": "https://www.abebooks.com/9780595456080/plp"
+    }
+  ],
+  "Arthur Herzog III::The Edge of Reality": [
+    {
+      "file": "arthur-herzog-iii-the-edge-of-reality-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2014,
+      "source": "https://www.abebooks.com/9781505647167/plp"
+    }
+  ],
+  "Frank Herbert::Songs of Muad'Dib": [
+    {
+      "file": "frank-herbert-songs-of-muaddib-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 1992,
+      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31961356552"
+    }
+  ]
 };
-
-// Deliberately omit ISBN thumbnails and unverified edition candidates.
 function firstEditionCovers(work) {
   return (bookCovers[work] || []).filter(photo =>
     ['hardcover','paperback'].includes(photo.format) &&

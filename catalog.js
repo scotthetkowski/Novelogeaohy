@@ -3786,7 +3786,8 @@ function shelfId(id){
     'Arthur Herzog III::Heat':'Arthur Herzog III::The Heat',
     'Alfred Bester::The Light Fantastic: The Great Short Fiction of Alfred Bester, Volume I':'Alfred Bester::The Light Fantastic: The Great Short Stories of Alfred Bester, Volume I',
     'Alfred Bester::Star Light, Star Bright: The Great Short Fiction of Alfred Bester, Volume II':'Alfred Bester::Star Light, Star Bright: The Great Short Stories of Alfred Bester, Volume II',
-    'Ingo Swann::The Natural ESP':'Ingo Swann::Everybody’s Guide to Natural ESP'
+    'Ingo Swann::The Natural ESP':'Ingo Swann::Everybody’s Guide to Natural ESP',
+    'Arthur Herzog III::The Town That Moved to Mexico':'Arthur Herzog III::The Village That Moved to Mexico'
   };
   return aliases[id]||id;
 }
@@ -3982,4 +3983,179 @@ function shelfId(id){
  patch("The Blackstone Chronicles","first-paperback",{year:1998,publisher:"Fawcett Columbine",format:"Trade paperback",country:"US",isbn:"044900192X",pages:527,source:"https://www.penguinrandomhouse.com/books/160952/the-blackstone-chronicles-by-john-saul/",printingNote:"First collected paperback and first trade edition; the true first paperback form is the six 1997 Fawcett Crest installments."});
  {const b=data[author].find(b=>b[1]==="The Blackstone Chronicles");b[2]="Originally serialized in six installments, 1996–1997";const w=works.find(w=>w.id===id("The Blackstone Chronicles"));if(w)w.note=b[2];}
  {const b=data[author].find(b=>b[1]==="The God Project");b[2]="UK title: All Fall Down (1983)";const w=works.find(w=>w.id===id("The God Project"));if(w)w.note=b[2];}
+}
+{const p=authorProfiles["Frank Herbert"];p.links=p.links.map(([n,u])=>u.includes('oreilly.com')?["Frank Herbert bibliography","https://en.wikipedia.org/wiki/Frank_Herbert_bibliography"]:[n,u]);
+ p.collector+=" Chilton Dune first-state points: $5.95 jacket, no ISBN, blue boards. Hellstrom's Hive hardcover is Science Fiction Book Club only. Heretics and Chapterhouse Gollancz jackets precede Putnam and are the true firsts. Berkley trade paperbacks of God Emperor and Heretics are scarcer than the mass markets.";}
+
+// Hailey / Herzog / Herbert reference-standard pass (2026-12-19): both formats.
+{
+ const patch=(author,title,role,fields)=>{
+  const workId=author+"::"+title;
+  let e=editions.find(e=>e.workId===workId&&e.role===role);
+  if(!e){e={id:workId+"::"+role,workId,role};editions.push(e);}
+  Object.assign(e,fields,{verification:"source-reviewed"});
+ };
+ const addWork=(author,year,title,note,desc,genres,source)=>{
+  if(!data[author].some(b=>b[1]===title)){data[author].push([year,title,note]);works.push({id:author+"::"+title,author,title,year,note,verification:"source-reviewed",sources:[source]});}
+  bookDescriptions[author+"::"+title]=desc;additionalGenreTags[author+"::"+title]=genres;
+ };
+ const desc=(author,obj)=>{for(const [t,d] of Object.entries(obj))bookDescriptions[author+"::"+t]=d;};
+ const gen=(author,obj)=>{for(const [t,g] of Object.entries(obj))additionalGenreTags[author+"::"+t]=g;};
+
+ // ---- Arthur Hailey ----
+ authorProfiles["Arthur Hailey"]={
+  years:"1920–2004",location:"Luton, England, UK",
+  bio:"Born in Luton, England, Hailey served as an RAF pilot (1939–47, flight lieutenant) before emigrating to Canada, where he worked in trade publishing and sales promotion. His 1956 CBC teleplay Flight into Danger launched a full-time writing career built on meticulously researched, institution-set bestsellers — hospitals, a hotel, an airport, the auto and banking industries, a power utility, pharmaceuticals, television news and a Miami homicide squad. His eleven novels sold some 170 million copies in 38 languages; Hotel, Airport, Wheels and The Moneychangers were filmed.",
+  collector:"Every novel exists in a Doubleday (or Souvenir/Crown) hardcover and a mass-market paperback, mostly Bantam — the Bantam first printings are the collectible paperbacks. Watch the aliases: Flight into Danger is Runway Zero-Eight in the US, and The Final Diagnosis became The Young Doctors for its Corgi paperback. John Castle, Flight into Danger's co-author, was the joint pseudonym of Ronald Payne and John Garrod; Hailey wrote the original teleplay. Book-club editions of the Doubleday titles are common and easily mistaken for firsts.",
+  links:[["Penguin Random House — author page","https://www.penguinrandomhouse.com/authors/11516/arthur-hailey/"],["Encyclopedia.com — bibliography","https://www.encyclopedia.com/education/news-wires-white-papers-and-books/hailey-arthur"],["University of Bahamas — Arthur Hailey Collection","https://ijbs.ub.edu.bs/index.php/files/article/view/183/235"]]};
+ desc("Arthur Hailey",{
+  "Flight into Danger":"When both pilots of a Vancouver–Winnipeg airliner are incapacitated by food poisoning, a traumatized ex-RAF passenger must land the plane. Novelization of Hailey's 1956 CBC teleplay; basis for Zero Hour! (1957).",
+  "The Final Diagnosis":"In a hospital pathology department, an aging chief pathologist's errors and a younger colleague's ambition collide over diagnoses that can kill. Filmed as The Young Doctors (1961).",
+  "In High Places":"Canada's prime minister negotiates union with the United States while a stateless refugee's case and a looming Soviet threat force a Cold War crisis.",
+  "Hotel":"Over five days in a steamy New Orleans summer, the staff and guests of the independent St. Gregory hotel face personal crises, a union fight and a takeover threat.",
+  "Airport":"During a blizzard at a major Midwestern airport, the general manager, pilots, controllers and passengers converge on a crippled airliner and a bomb aboard another flight.",
+  "Wheels":"Inside a Detroit auto giant, executives, engineers, union men and dealers fight over a new model, safety, race and corporate survival.",
+  "The Moneychangers":"A power struggle for the presidency of a great American bank entangles bankers, a counterfeiter, the FBI and a kidnapping.",
+  "Overload":"California's Golden State Power & Light faces soaring demand, threatened blackouts, environmental opposition and terrorist attacks on its plants.",
+  "Strong Medicine":"A pharmaceutical executive fights her way up a drug company while confronting the ethics of testing and marketing a promising but dangerous drug.",
+  "The Evening News":"TV anchorman Crawford Sloane's family is kidnapped by Peruvian guerrillas, forcing the network — and Sloane — into a negotiation played out on air.",
+  "Detective":"Miami homicide detective Malcolm Ainslie, a former priest, takes a death-row confession that reopens a murder case he thought closed."});
+ const haileyPB=[
+  ["Flight into Danger",1960,"Corgi Books","Mass market paperback","UK",null,"https://www.abebooks.com/first-edition/Flight-Danger-Castle-John-Hailey-Arthur/22842188514/bd","First paperback, catalog SN777, 2/6, cover by John Richards."],
+  ["The Final Diagnosis",1960,"Bantam Books","Mass market paperback","US",null,"https://www.encyclopedia.com/education/news-wires-white-papers-and-books/hailey-arthur","First paperback, November 1960; cover not yet traced. UK Corgi as The Young Doctors followed in 1962."],
+  ["In High Places",1962,"Bantam Books","Mass market paperback","US",null,"https://openlibrary.org/books/OL24210699M/In_high_places","First paperback; cover not yet traced (the Open Library image is a post-1968 reprint)."],
+  ["Hotel",1966,"Bantam Books","Mass market paperback","US",null,"https://openlibrary.org/books/OL24209847M/Hotel","First paperback, burning-hotel art; the white N3180 cover is the 1967 film tie-in."],
+  ["Airport",1969,"Bantam Books","Mass market paperback","US",null,"https://www.abebooks.co.uk/first-edition/Airport-Hailey-Arthur-Bantam-Books-Canada/32526371776/bd","First paperback, catalog T3982, $1.50."],
+  ["Wheels",1973,"Bantam Books","Mass market paperback","US",null,"https://openlibrary.org/search?q=Wheels+Arthur+Hailey+Bantam+1973","First paperback."],
+  ["The Moneychangers",1976,"Bantam Books","Mass market paperback","US","0553144634","https://www.abebooks.com/9780553144633/plp","First paperback, January 1976."],
+  ["Overload",1980,"Bantam Books","Mass market paperback","US","0553130285","https://www.abebooks.com/9780553130285/plp","First paperback, January 1980."],
+  ["Strong Medicine",1985,"Pan Books","Mass market paperback","UK","0330288792","https://www.abebooks.com/9780330288792/plp","First paperback, UK Pan, November 1985; first US paperback Dell, January 1986, ISBN 0440183669."],
+  ["The Evening News",1991,"Dell Books","Mass market paperback","US","0440208513","https://www.abebooks.com/9780440208512/plp","First paperback, March 1991."],
+  ["Detective",1998,"Berkley Books","Mass market paperback","US","0425163865","https://www.abebooks.com/9780425163864/plp","First paperback, August 1998."]];
+ for(const [t,year,publisher,format,country,isbn,source,printingNote] of haileyPB)
+  patch("Arthur Hailey",t,"first-paperback",{year,publisher,format,country,isbn,source,printingNote});
+ patch("Arthur Hailey","Flight into Danger","original-candidate",{year:1958,publisher:"Souvenir Press",format:"Hardcover",country:"UK",pages:162,source:"https://www.abebooks.com/first-edition/Flight-Danger-Arthur-Hailey-Souvenir-Press/4245683137/bd",printingNote:"First edition, blue cloth, gilt spine; simultaneous Canadian Ryerson edition. US edition retitled Runway Zero-Eight (Doubleday, 1959). Jacket image not yet traced; Souvenir reprints retain the 1958 copyright date."});
+
+ // ---- Arthur Herzog III ----
+ authorProfiles["Arthur Herzog III"]={
+  years:"1927–2010",location:"New York, USA",
+  bio:"Arthur H. Herzog III (born Manhattan, 6 April 1927; died Southampton, NY, 26 May 2010) was a journalist and novelist, son of songwriter Arthur Herzog Jr., who co-wrote “God Bless the Child” with Billie Holiday. A Stanford graduate and freelance magazine writer, he was also an early Eugene McCarthy campaign recruit, chronicled in McCarthy for President (1969). His 1970s disaster novels made his name: killer bees (The Swarm), earthquake (Earthsound), greenhouse-effect climate change (Heat, 1977 — strikingly early), genetic engineering (IQ 83), and the killer whale of Orca. Later came computer-rule satire, true-crime books, and a final run of iUniverse novels and collections; his widow assembled the posthumous The Edge of Reality (2014).",
+  collector:"The Simon & Schuster disaster hardcovers are the prize shelf — Paul Bacon jackets on The Swarm and Heat, Barry Littmann on IQ 83. Signet/Berkley/Pocket/Dell mass markets carry the vintage paperback art; the America books and Aries Rising had no vintage US paperback, so hardcovers are the only period editions. Beware 2003 iUniverse reissues masquerading as firsts in databases, Orca's movie tie-in versus a reported 1976 Pocket printing, and Takeover hiding L*S*I*T*T.",
+  links:[["The Encyclopedia of Science Fiction","https://sf-encyclopedia.com/entry/herzog_arthur"],["ISFDB","https://www.isfdb.org/cgi-bin/ea.cgi?30323"],["Locus — obituary","https://locusmag.com/2010/06/arthur-herzog-iii-1927-2010/"],["Encyclopedia.com — Contemporary Authors","https://www.encyclopedia.com/arts/culture-magazines/herzog-arthur"],["Open Library","https://openlibrary.org/authors/OL477982A/Arthur_Herzog"]]};
+ const Z="Arthur Herzog III", zsrc="https://sf-encyclopedia.com/entry/herzog_arthur";
+ addWork(Z,1963,"Smoking and the Public Interest","Nonfiction; coauthored","Coauthored Consumers Union report marshalling the medical evidence against cigarettes a year before the Surgeon General's report.",{"Nonfiction":[]},zsrc);
+ addWork(Z,1965,"The War-Peace Establishment","Nonfiction","Interviews with scientists, diplomats and strategists map the Cold War establishment of specialists who think about war and peace for a living.",{"Nonfiction":[]},zsrc);
+ addWork(Z,1968,"The Church Trap","Nonfiction","A critique of Protestant, Catholic and Jewish church organization in America: how institutional self-preservation traps the churches it is meant to serve.",{"Nonfiction":[]},zsrc);
+ addWork(Z,1969,"McCarthy for President","Nonfiction","Inside Eugene McCarthy's 1968 insurgent campaign. Herzog was an early recruit.",{"Nonfiction":[],"Politics":[]},zsrc);
+ addWork(Z,1973,"The B.S. Factor","Nonfiction","The theory and technique of faking it in America: a satirical field guide to bluff, jargon and credential-inflation.",{"Nonfiction":[],"Humor":[]},zsrc);
+ addWork(Z,1987,"Vesco","Nonfiction","Robert Vesco, king of white-collar crime: from Wall Street looting of Investors Overseas Service to exile in Castro's Cuba.",{"Nonfiction":["True Crime"],"Biography":[]},zsrc);
+ addWork(Z,1987,"How to Write Almost Anything Better","Nonfiction","Herzog's concise writing method: preparation is 75% of the process. Updated 1995 as --and Faster.",{"Nonfiction":[]},zsrc);
+ addWork(Z,1989,"The Woodchipper Murder","Nonfiction","Connecticut pilot Richard Crafts murdered his wife Helle and fed her body through a woodchipper — the case that convicted without a corpse.",{"Nonfiction":["True Crime"]},zsrc);
+ addWork(Z,1993,"17 Days: The Katie Beers Story","Nonfiction","Ten-year-old Katie Beers survived 17 days in a dungeon-like vault beneath a family friend's Long Island house.",{"Nonfiction":["True Crime"]},zsrc);
+ addWork(Z,2004,"A Murder in Our Town","Nonfiction","Murder, arson at town hall, and the Duntz brothers: Lt. James Hiltz investigates the killing of Earl Morey in Salisbury, Connecticut.",{"Nonfiction":["True Crime"]},zsrc);
+ addWork(Z,2005,"Body Parts","Collection","Stories built around body parts — brains without bodies, a loose tongue, pigs raised for artificial hearts.",{"Science Fiction":[],"Collection":[],"Horror":[]},zsrc);
+ addWork(Z,2005,"The Third State","","Detective Mike Boyle and partner Yvonne King investigate an apparent double homicide while Boyle's grip on reality slips.",{"Crime":[],"Thriller":[]},zsrc);
+ addWork(Z,2007,"Beyond Sci-Fi","Collection","A novella and stories: refugees on an ark after Long Island floods, jealous tennis rivals, and bloggers dying mysteriously.",{"Science Fiction":[],"Collection":[]},zsrc);
+ addWork(Z,2014,"The Edge of Reality","Posthumous collection","Posthumous third collection, assembled by Herzog's widow from stories stored in an attic box.",{"Science Fiction":[],"Collection":[],"Horror":[]},zsrc);
+ desc(Z,{"The Swarm":"Mutated African killer bees invade North America and besiege New York.","Earthsound":"Seismologist Harry Vail warns a New England town of an impossible earthquake; everyone else decides he is hysterical — or mad.","Heat":"Pollution-driven warming pushes the planet toward ecological collapse. A strikingly early climate-change novel; revised 1989.","Orca":"A male killer whale whose mate and offspring were killed by a fisherman turns its intelligence to revenge.","IQ 83":"A DNA experiment caps human intelligence at 83; Dr. James Healey races for a cure before his own genius drains away.","Make Us Happy":"America #1. A thousand years hence, computers run society; renegade lovers set out to foil the machines.","Glad to Be Here":"America #2. The revolutionaries return in triumph — and find nobody noticed.","Aries Rising":"A Chicago professor on a Caribbean yacht falls in with astrologer-crooks and a drug-running count.","The Craving":"Miracle diet food Sovwren makes millions thin — then obsessed.","L*S*I*T*T":"A family pharmaceutical firm markets a genuine aphrodisiac and draws a hostile takeover. Paperback retitled Takeover.","The Village Buyers":"A small town is bought up and invested in — possibly by aliens seeking a beachhead.","Imortalon":"A stolen rejuvenation drug becomes a blockbuster before its dire side effects emerge.","Icetopia":"A hidden community survives beneath the Greenland ice.","The Town That Moved to Mexico":"An earthquake slides a California town across the border into Mexico. Retitled The Village That Moved to Mexico for the 2012 ebook.","Polar Swap":"Four Americans fleeing an epidemic of skin cancer experiment with magnetic-pole reversal — then the poles actually swap."});
+ gen(Z,{"The Swarm":{"Science Fiction":["Disaster"],"Horror":[]},"Earthsound":{"Science Fiction":["Disaster"],"Horror":[]},"Heat":{"Science Fiction":["Disaster"]},"Orca":{"Thriller":[],"Horror":[]},"IQ 83":{"Science Fiction":[],"Thriller":[]},"Make Us Happy":{"Science Fiction":[],"Satire":[]},"Glad to Be Here":{"Science Fiction":[],"Satire":[]},"Aries Rising":{"Thriller":[]},"The Craving":{"Horror":[],"Satire":[]},"L*S*I*T*T":{"Thriller":[]},"The Village Buyers":{"Science Fiction":[]},"Imortalon":{"Science Fiction":[],"Thriller":[]},"Icetopia":{"Science Fiction":[]},"The Town That Moved to Mexico":{"Science Fiction":[],"Satire":[]},"Polar Swap":{"Science Fiction":["Disaster"]}});
+ const zEd=[
+  ["Smoking and the Public Interest","original-candidate",1963,"Consumers Union","Trade paperback","US",null,222,"Coauthored with Ruth and Edward Brecher, Walter Goodman, Gerald Walker."],
+  ["The War-Peace Establishment","original-candidate",1965,"Harper & Row","Hardcover","US",null,271,"First edition."],
+  ["The War-Peace Establishment","first-paperback",2003,"iUniverse","Trade paperback","US","9780595277612",null,"First paperback; no earlier paperback traced."],
+  ["The Church Trap","original-candidate",1968,"Macmillan","Hardcover","US",null,185,"First edition; jacket image not yet traced (scans show bare boards)."],
+  ["The Church Trap","first-paperback",2003,"iUniverse","Trade paperback","US","9780595276110",null,"First paperback."],
+  ["McCarthy for President","original-candidate",1969,"Viking","Hardcover","US","0670464260",309,"First edition."],
+  ["McCarthy for President","first-paperback",2003,"iUniverse","Trade paperback","US","9780595271474",null,"First paperback."],
+  ["The B.S. Factor","original-candidate",1973,"Simon & Schuster","Hardcover","US","0671214667",218,"First edition."],
+  ["The B.S. Factor","first-paperback",1974,"Penguin Books","Mass market paperback","US","014003823X",null,"First paperback."],
+  ["The Swarm","first-paperback",1975,"Signet","Mass market paperback","US","0451063511",null,"First paperback, March 1975; avoid 1978 movie tie-ins."],
+  ["Earthsound","first-paperback",1976,"Signet","Mass market paperback","US","0451072553",null,"First paperback, December 1976."],
+  ["Heat","first-paperback",1978,"Signet","Mass market paperback","US","0451081153",null,"First paperback, August 1978; the 1989 Tudor edition is revised text."],
+  ["IQ 83","first-paperback",1980,"Berkley Books","Mass market paperback","US","0425044335",null,"First paperback, March 1980."],
+  ["Make Us Happy","first-paperback",2003,"iUniverse","Trade paperback","US","9780595268627",null,"First paperback; no vintage US paperback exists."],
+  ["Glad to Be Here","first-paperback",2003,"iUniverse","Trade paperback","US","9780595268733",null,"First paperback; no vintage US paperback exists."],
+  ["Aries Rising","first-paperback",1982,"Pan Books","Mass market paperback","UK","0330267817",null,"First paperback, UK, cover by Josh Kirby."],
+  ["L*S*I*T*T","original-candidate",1983,"Arbor House","Hardcover","US","0877954704",301,"First edition, 1983."],
+  ["L*S*I*T*T","first-paperback",1987,"Berkley Books","Mass market paperback","US","0425105032",null,"First paperback, retitled Takeover."],
+  ["Vesco","original-candidate",1987,"Doubleday","Hardcover","US","0385241763",380,"First edition."],
+  ["Vesco","first-paperback",2003,"iUniverse","Trade paperback","US","9780595272099",null,"First paperback."],
+  ["How to Write Almost Anything Better","original-candidate",1987,"Carlton Press","Paperback","US","0806230479",120,"Binding unresolved in sources; updated edition 1995 reuses the ISBN. Cover not yet traced."],
+  ["The Woodchipper Murder","original-candidate",1989,"Henry Holt","Hardcover","US","0805007539",274,"First edition."],
+  ["The Woodchipper Murder","first-paperback",1990,"Zebra Books","Mass market paperback","US","0821731130",305,"First paperback."],
+  ["17 Days: The Katie Beers Story","original-candidate",1993,"HarperPaperbacks","Mass market paperback","US","0061007234",279,"Paperback original."],
+  ["A Murder in Our Town","original-candidate",2004,"iUniverse","Trade paperback","US","0595327834",null,"First edition."],
+  ["Body Parts","original-candidate",2005,"iUniverse","Trade paperback","US","0595345352",null,"First edition; a 2000 date in some listings is unverified."],
+  ["The Third State","original-candidate",2005,"iUniverse","Trade paperback","US","0595372279",null,"Herzog's sixteenth novel."],
+  ["Beyond Sci-Fi","original-candidate",2007,"iUniverse","Trade paperback","US","0595456081",null,"First edition."],
+  ["The Edge of Reality","original-candidate",2014,"CreateSpace","Trade paperback","US","9781505647167",null,"Posthumous collection."]];
+ for(const [t,role,year,publisher,format,country,isbn,pages,printingNote] of zEd)
+  patch(Z,t,role,{year,publisher,format,country,isbn,pages,source:zsrc,printingNote});
+ {const b=data[Z].find(b=>b[1]==="L*S*I*T*T");b[0]=1983;b[2]="Paperback retitled Takeover";}
+ data[Z].sort((a,b)=>a[0]-b[0]);
+
+ // ---- Frank Herbert ----
+ addWork("Frank Herbert",1992,"Songs of Muad'Dib","Collection; poetry; edited by Brian Herbert","Poetry collection edited by Brian Herbert.",{"Science Fiction":[],"Collection":[],"Poetry":[]},"https://sf-encyclopedia.com/entry/herbert_frank");
+ patch("Frank Herbert","Songs of Muad'Dib","original-candidate",{year:1992,publisher:"Ace Books",format:"Trade paperback",country:"US",isbn:"044177427X",source:"https://sf-encyclopedia.com/entry/herbert_frank",printingNote:"Trade paperback original, edited by Brian Herbert."});
+ desc("Frank Herbert",{
+  "Dune":"Paul Atreides journeys to Arrakis, the desert planet that is the only source of the spice melange.",
+  "Dune Messiah":"Paul, now emperor, faces conspiracy and the terrible future his prescience shows him.",
+  "Children of Dune":"Paul's twins Leto and Ghanima become the focus of plots for control of Arrakis.",
+  "God Emperor of Dune":"3,500 years on, Leto II rules as a sandworm-human hybrid enforcing his Golden Path.",
+  "Heretics of Dune":"The Bene Gesserit fight the Honored Matres for the future of humankind.",
+  "Chapterhouse: Dune":"The Bene Gesserit make their last stand against the Honored Matres.",
+  "Destination: Void":"A crew must create a true artificial intelligence aboard a colony ship — or die.",
+  "The Eyes of Heisenberg":"Genetically engineered immortals rule a humanity they keep sterile and controlled.",
+  "The Heaven Makers":"Immortal aliens stage Earth's history as entertainment; an investigator intervenes.",
+  "Whipping Star":"Jorj X. McKie negotiates with a star-faring alien whose death would kill billions.",
+  "The God Makers":"Lewis Orne, a man of dangerous charisma, is groomed to become a god.",
+  "Soul Catcher":"A Native American teacher kidnaps a boy to avenge his people and the land.",
+  "The Dosadi Experiment":"McKie is sent to Dosadi, a sealed experiment in extreme overpopulation.",
+  "The Jesus Incident":"Ship, an AI that believes it is God, tests the colonists of Pandora.",
+  "The Priests of Psi":"Collection of short fiction.","The Worlds of Frank Herbert":"Collection of short fiction.",
+  "The Book of Frank Herbert":"Collection of short fiction.","The Best of Frank Herbert":"Collection of short fiction.",
+  "Eye":"Collection of short fiction.","The Collected Stories of Frank Herbert":"Collection of short fiction.",
+  "Unpublished Stories":"Collection of short fiction.",
+  "The Lazarus Effect":"Pandora's mermen and islanders must unite against a sea-borne threat.",
+  "Man of Two Worlds":"An alien intelligence inhabits a human body on a mission to Earth.",
+  "The Ascension Factor":"Pandora's colonists confront Ship's final test.",
+  "Direct Descent":"A librarian guards Earth's knowledge against a government that wants it destroyed.",
+  "High-Opp":"Status is set by opinion polls; the low-opps rebel.",
+  "Angel's Fall":"Posthumous mainstream novel, written circa 1960.",
+  "A Game of Authors":"Posthumous mainstream novel, written circa 1960.",
+  "A Thorn in the Bush":"Posthumous mainstream novel, written circa 1960."});
+ const fsrc="https://sf-encyclopedia.com/entry/herbert_frank";
+ const fEd=[
+  ["The Dragon in the Sea","first-paperback",1956,"Avon Books","Mass market paperback","US",null,"First paperback, as 21st Century Sub, Avon T-146."],
+  ["Dune","first-paperback",1967,"Ace Books","Mass market paperback","US",null,"First paperback, Ace N-3."],
+  ["Dune Messiah","first-paperback",1970,"Berkley Medallion","Mass market paperback","US","0425018474","First paperback, cover by Jack Gaughan."],
+  ["Whipping Star","first-paperback",1970,"Berkley Books","Mass market paperback","US","0425019098","First paperback, pre-revision text; the 1977 Berkley is revised."],
+  ["The God Makers","first-paperback",1973,"Berkley Medallion","Mass market paperback","US","0425023443","First paperback, retitled The Godmakers."],
+  ["Soul Catcher","first-paperback",1973,"Bantam Books","Mass market paperback","US","0553115162","First paperback."],
+  ["Hellstrom's Hive","first-paperback",1974,"Bantam Books","Mass market paperback","US",null,"First paperback, Bantam T8276, 1974 (not 1973)."],
+  ["Children of Dune","original-candidate",1976,"Berkley / G. P. Putnam's Sons","Hardcover","US","0399116974","First hardcover, cover by Vincent Di Fate."],
+  ["Children of Dune","first-paperback",1977,"Berkley Medallion","Mass market paperback","US","0425033104","First paperback, February 1977."],
+  ["The Dosadi Experiment","original-candidate",1977,"Berkley / G. P. Putnam's Sons","Hardcover","US",null,"First hardcover."],
+  ["The Dosadi Experiment","first-paperback",1978,"Berkley Books","Mass market paperback","US","0425038343","First paperback."],
+  ["The Jesus Incident","first-paperback",1980,"Berkley Books","Mass market paperback","US","0425045048","First paperback, April 1980."],
+  ["God Emperor of Dune","first-paperback",1982,"Berkley Books","Trade paperback","US","0425053121","First paperback is the Berkley trade edition; mass market followed in 1983."],
+  ["The White Plague","first-paperback",1983,"Berkley Books","Mass market paperback","US","0425065553","First paperback."],
+  ["The Priests of Psi","first-paperback",1981,"Futura / Orbit","Mass market paperback","UK","0708880789","First paperback traced, UK; no US paperback traced."],
+  ["The Lazarus Effect","first-paperback",1984,"Berkley Books","Mass market paperback","US","0425071294","First paperback, August 1984."],
+  ["Heretics of Dune","first-paperback",1985,"Berkley Books","Trade paperback","US","0425076695","First paperback is the Berkley trade edition, March 1985. Hardcover shown is the Gollancz first, preceding Putnam."],
+  ["Chapterhouse: Dune","first-paperback",1986,"New English Library","Mass market paperback","UK","0450058867","First paperback, UK NEL, March 1986, before the Berkley trade. Hardcover shown is the Gollancz first."],
+  ["Man of Two Worlds","first-paperback",1987,"Ace Books","Mass market paperback","US","0441518575","First paperback."],
+  ["The Ascension Factor","first-paperback",1989,"Ace Books","Mass market paperback","US","0441031277","First paperback."],
+  ["The Collected Stories of Frank Herbert","first-paperback",2016,"Tor Books","Trade paperback","US","0765336979","First paperback, trade."],
+  ["The Eyes of Heisenberg","first-hardcover",1975,"New English Library","Hardcover","UK","0450023613","First hardcover, UK."],
+  ["The Santaroga Barrier","first-hardcover",1970,"Rapp & Whiting","Hardcover","UK","0853911592","First hardcover, UK."],
+  ["Eye","first-hardcover",1986,"Victor Gollancz","Hardcover","UK","057503906X","First hardcover, UK, jacket by Jim Burns."],
+  ["The Green Brain","first-hardcover",1981,"Gregg Press","Hardcover","US","0839826672","First hardcover, Gregg Press library edition, plain boards, no jacket."],
+  ["The Worlds of Frank Herbert","first-hardcover",1980,"Gregg Press","Hardcover","US","0839826494","First hardcover, Gregg Press library edition, plain boards, no jacket. Paperback shown is the UK NEL first."],
+  ["Destination: Void","first-hardcover",1981,"Gregg Press","Hardcover","US","0839825501","First hardcover, Gregg Press library edition; cover image not yet traced."],
+  ["The Book of Frank Herbert","first-hardcover",1997,"Amereon House","Hardcover","US","0848821017","First hardcover, library edition; cover image not yet traced."],
+  ["The Best of Frank Herbert","first-paperback",1976,"Sphere Books","Mass market paperback","UK",null,"No complete paperback ever issued; Sphere split it into two volumes, January 1976 (ISBN 0722145233 and 0722145284), so no single first-paperback cover is shown."]];
+ for(const [t,role,year,publisher,format,country,isbn,printingNote] of fEd)
+  patch("Frank Herbert",t,role,{year,publisher,format,country,isbn,source:fsrc,printingNote});
+ data["Frank Herbert"].sort((a,b)=>a[0]-b[0]);
 }
