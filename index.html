@@ -89,7 +89,7 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 .site-nav{display:flex;flex-wrap:wrap;gap:0;padding:0 max(5vw,20px);background:#e1e7ef;border-bottom:1px solid #a9b8cb}
 .site-nav a{display:block;padding:9px 16px;font-weight:bold;color:#173e80;border-right:1px solid #a9b8cb;text-decoration:none}
 .site-nav a:first-child{border-left:0}
-.site-nav a[data-view="bookshelf"]{border-right:0}
+.site-nav a[data-view="timeline"]{border-right:0}
 .site-nav a[aria-current="page"]{background:#fff;color:#263f65;text-decoration:underline}
 .site-nav a:hover{background:#f4f6f8}
 #homeFeature h3,#homeRecent h3{font:bold 17px Arial,Helvetica,sans-serif;margin:0 0 10px}
@@ -266,7 +266,22 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 /* Keep navigation tabs flush with the masthead. */
 header{border-bottom-width:0}
 
-</style><header><h1>novelography.</h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><a href="?view=home" data-view="home">Home</a><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=bookshelf" data-view="bookshelf">My Bookshelf</a></nav><main><section class="panel account-compact" id="account" hidden><div class="bar"><strong>My account</strong><button id="accountOpen">Sign in / Register</button><button id="profileOpen" hidden>My profile</button><button id="logout" hidden>Sign out</button></div><p id="accountStatus" class="muted" role="status">Guest mode · Your collection stays on this device.</p><button id="retrySync" hidden>Retry sync</button><button id="mergeGuest" hidden>Merge guest collection</button></section>
+
+/* Price-point timeline */
+.timeline-intro{font-size:15px;line-height:1.55}
+.price-era{display:grid;grid-template-columns:130px 1fr;gap:18px;border-top:2px solid var(--bookshop-border,#a47b53);padding:20px 0}
+.price-era .price-tag{font:900 34px Fraunces,Georgia,serif;color:var(--bookshop-header,#795048);line-height:1.05}
+.price-era .price-years{font:700 13px "Source Sans 3",Arial,sans-serif;color:var(--bookshop-muted,#6b574a);text-transform:uppercase;letter-spacing:.06em;margin-top:6px}
+.price-era h3{margin:0 0 8px;font-size:22px}
+.price-era p{margin:0 0 10px;line-height:1.55;font-size:15px}
+.price-covers{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}
+.price-cover{width:104px;text-align:center}
+.price-cover img{width:104px;height:156px;object-fit:cover;border:1px solid var(--bookshop-border,#a47b53);background:var(--bookshop-bg,#f3ebdd)}
+.price-cover figcaption{font-size:11px;line-height:1.35;color:var(--bookshop-muted,#6b574a);margin-top:5px}
+.price-cover figcaption strong{display:block;color:var(--bookshop-text,#38312c);font-size:12px}
+.timeline-sources{font-size:13px;line-height:1.6;color:var(--bookshop-muted,#6b574a)}
+@media(max-width:600px){.price-era{grid-template-columns:1fr;gap:8px}.price-era .price-tag{font-size:30px}.price-cover{width:92px}.price-cover img{width:92px;height:138px}}
+</style><header><h1>novelography.</h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><a href="?view=home" data-view="home">Home</a><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=bookshelf" data-view="bookshelf">My Bookshelf</a><a href="?view=timeline" data-view="timeline">Price Timeline</a></nav><main><section class="panel account-compact" id="account" hidden><div class="bar"><strong>My account</strong><button id="accountOpen">Sign in / Register</button><button id="profileOpen" hidden>My profile</button><button id="logout" hidden>Sign out</button></div><p id="accountStatus" class="muted" role="status">Guest mode · Your collection stays on this device.</p><button id="retrySync" hidden>Retry sync</button><button id="mergeGuest" hidden>Merge guest collection</button></section>
 <dialog id="collector" aria-labelledby="profileTitle">
 <div class="bar"><strong>Private · Only you</strong><button id="dismissProfile">Close</button></div>
 <h2 id="profileTitle">Collector profile</h2>
@@ -296,6 +311,59 @@ header{border-bottom-width:0}
 </div>
 <div class="panel" id="homeFeature"></div>
 <div class="panel" id="homeRecent"></div>
+</section>
+<section id="timelinePage" hidden>
+<h2>The Price on the Cover</h2>
+<p class="timeline-intro">Every mass-market paperback carried its price right on the front, in a corner circle or along the spine, and that little number is one of the best dating tools a collector has. This is the story of that number, from a quarter in 1939 to $7.99 in the format's last years. Prices below are typical cover prices for the era, not every book: thick novels, doubles, and special editions always cost more, and publishers raised prices on reprintings, so the same title can wear several prices across its life.</p>
+
+<div class="price-era"><div><div class="price-tag">25¢</div><div class="price-years">1939–1942</div></div><div>
+<h3>A quarter buys a novel</h3>
+<p>Robert de Graff launched Pocket Books in 1939 with small glued paperbacks, about 4¼ by 6½ inches, priced at 25 cents when a hardcover cost around $2.50. Legend says he picked the price after tossing a quarter into a toll booth and realizing nobody misses a quarter. The real revolution was distribution: magazine wholesalers put Pocket Books in drugstores, grocery stores, train stations, and candy stands, places that had never sold books. Within two years Pocket had sold 17 million copies. Our catalog's earliest authors come a little later, so this era has no cover to show yet, but every book on this site descends from that quarter.</p>
+</div></div>
+
+<div class="price-era"><div><div class="price-tag">Free</div><div class="price-years">1943–1947</div></div><div>
+<h3>Books go to war</h3>
+<p>During World War II the Council on Books in Wartime printed Armed Services Editions, wide, flat, stapled paperbacks made on magazine presses for about six cents a copy and given free to American service members. Between 1943 and 1947 nearly 123 million copies of 1,324 titles went overseas. They were made to be read to pieces and thrown away, and a generation of soldiers came home expecting books to be cheap, portable, and everywhere. The postwar paperback boom was built on that expectation.</p>
+</div></div>
+
+<div class="price-era"><div><div class="price-tag">25–50¢</div><div class="price-years">1950s</div></div><div>
+<h3>The paperback original</h3>
+<p>After the war Avon, Dell, Bantam, Signet, and Popular Library crowded the racks. In 1950 Fawcett's Gold Medal line began publishing original fiction written straight for paperback, no hardcover first, and the paperback original was born. Books grew about half an inch taller, to roughly seven inches, while staying rack-width, and prices climbed with them: 25 cents early in the decade, then 35, then 50 for longer books. Ace priced its famous Doubles, two novels bound back to back, at 35 cents. A 35-cent cover usually means the 1950s; 50 cents points to the late fifties or after.</p>
+<div class="price-covers"><figure class="price-cover"><img src="first-editions/alfred-bester-the-demolished-man-paperback.jpg" alt="The Demolished Man first mass-market paperback cover" loading="lazy"><figcaption><strong>The Demolished Man</strong>Alfred Bester · Signet, 1954</figcaption></figure><figure class="price-cover"><img src="first-editions/hank-searls-the-astronaut-paperback.jpg" alt="The Astronaut first mass-market paperback cover" loading="lazy"><figcaption><strong>The Astronaut</strong>Hank Searls · Pocket, 1962 · 35¢</figcaption></figure></div>
+</div></div>
+
+<div class="price-era"><div><div class="price-tag">60–95¢</div><div class="price-years">1960s</div></div><div>
+<h3>Still pocket change, barely</h3>
+<p>Costs crept up and so did the corner circle: 40 and 50 cents early in the decade, 60 and 75 by the middle, 95 for thick books by the end. Publishers even encoded price in catalog letters, Ace's H-series meant 60 cents, its A-series 75, its N-series 95, which is how we know the first paperback of Dune, Ace N-3 in 1967, sold for 95 cents. This is the era our catalog is richest in, and the price is often the fastest way to tell a first printing from a reprint: a Hailey Bantam wearing 75 cents and bragging about Hotel cannot be a 1960 first, because Hotel did not exist yet.</p>
+<div class="price-covers"><figure class="price-cover"><img src="first-editions/arthur-hailey-the-final-diagnosis-paperback.jpg" alt="The Final Diagnosis first mass-market paperback cover" loading="lazy"><figcaption><strong>The Final Diagnosis</strong>Arthur Hailey · Bantam, 1960 · 60¢</figcaption></figure><figure class="price-cover"><img src="first-editions/arthur-hailey-in-high-places-paperback.jpg" alt="In High Places first mass-market paperback cover" loading="lazy"><figcaption><strong>In High Places</strong>Arthur Hailey · Bantam, 1962 · 75¢</figcaption></figure><figure class="price-cover"><img src="first-editions/frank-herbert-dune-paperback.jpg" alt="Dune first mass-market paperback cover" loading="lazy"><figcaption><strong>Dune</strong>Frank Herbert · Ace, 1967 · 95¢</figcaption></figure><figure class="price-cover"><img src="first-editions/michael-crichton-zero-cool-paperback.jpg" alt="Zero Cool first mass-market paperback cover" loading="lazy"><figcaption><strong>Zero Cool</strong>John Lange · Signet, 1969 · 75¢</figcaption></figure></div>
+</div></div>
+
+<div class="price-era"><div><div class="price-tag">$1.25–$2.50</div><div class="price-years">1970s</div></div><div>
+<h3>The dollar barrier breaks</h3>
+<p>The seventies were the format's peak and its price shock. A typical novel crossed a dollar early in the decade, $1.25 around 1970 to 1975, then $1.50 and $1.95, and by 1979 a fat bestseller could wear $2.50. It did not slow sales: in 1979 some 387 million mass markets were sold, outselling hardcovers and trade paperbacks combined. Movie tie-ins ruled the racks, and Stephen King, Danielle Steel, and Sidney Sheldon became household names in this format first.</p>
+<div class="price-covers"><figure class="price-cover"><img src="first-editions/michael-crichton-the-andromeda-strain-paperback.jpg" alt="The Andromeda Strain first mass-market paperback cover" loading="lazy"><figcaption><strong>The Andromeda Strain</strong>Michael Crichton · Dell, 1970 · $1.25</figcaption></figure><figure class="price-cover"><img src="first-editions/robert-byrne-the-tunnel-paperback.jpg" alt="The Tunnel first mass-market paperback cover" loading="lazy"><figcaption><strong>The Tunnel</strong>Robert Byrne · Dell, 1979 · $1.95</figcaption></figure><figure class="price-cover"><img src="first-editions/john-saul-cry-for-the-strangers-paperback.jpg" alt="Cry for the Strangers first mass-market paperback cover" loading="lazy"><figcaption><strong>Cry for the Strangers</strong>John Saul · Dell, 1979 · $2.50</figcaption></figure></div>
+</div></div>
+
+<div class="price-era"><div><div class="price-tag">$2.95–$4.95</div><div class="price-years">1980s</div></div><div>
+<h3>Conglomerates and the $3.95 novel</h3>
+<p>By the mid-eighties the standard price was $2.95 to $3.95, heading for $4.50 and $4.95 by decade's end. The big publishing houses had bought the paperback lines and brought them in-house, so paperbacks stopped undercutting hardcovers and started protecting them, priced and timed to keep the hardcover window profitable. The books were still everywhere, but the quarter impulse buy was long gone.</p>
+<div class="price-covers"><figure class="price-cover"><img src="first-editions/michael-crichton-congo-paperback.jpg" alt="Congo first mass-market paperback cover" loading="lazy"><figcaption><strong>Congo</strong>Michael Crichton · Avon, 1981 · $2.95</figcaption></figure><figure class="price-cover"><img src="first-editions/john-saul-the-god-project-paperback.jpg" alt="The God Project first mass-market paperback cover" loading="lazy"><figcaption><strong>The God Project</strong>John Saul · Bantam, 1983 · $3.95</figcaption></figure><figure class="price-cover"><img src="first-editions/dan-simmons-phases-of-gravity-paperback.jpg" alt="Phases of Gravity first mass-market paperback cover" loading="lazy"><figcaption><strong>Phases of Gravity</strong>Dan Simmons · Bantam Spectra, 1989 · $4.50</figcaption></figure></div>
+</div></div>
+
+<div class="price-era"><div><div class="price-tag">$5.99–$6.99</div><div class="price-years">1990s</div></div><div>
+<h3>The $5.99 rack</h3>
+<p>Consolidation left a handful of companies printing most American paperbacks, and $5.99 became the standard price of the early nineties, $6.50 and $6.99 by the end. The heyday industry veterans place from the late sixties to the mid-nineties was ending: sales sagged, the trade paperback took the bookstore, and new portable technologies were coming for the rack.</p>
+<div class="price-covers"><figure class="price-cover"><img src="first-editions/dan-simmons-summer-of-night-paperback.jpg" alt="Summer of Night first mass-market paperback cover" loading="lazy"><figcaption><strong>Summer of Night</strong>Dan Simmons · Warner, 1992 · $5.99</figcaption></figure><figure class="price-cover"><img src="first-editions/dan-simmons-the-crook-factory-paperback.jpg" alt="The Crook Factory first mass-market paperback cover" loading="lazy"><figcaption><strong>The Crook Factory</strong>Dan Simmons · HarperTorch, 2000 · $6.99</figcaption></figure></div>
+</div></div>
+
+<div class="price-era"><div><div class="price-tag">$7.99</div><div class="price-years">2000s</div></div><div>
+<h3>The last standard price</h3>
+<p>By 2000 a bestselling mass market wore $7.99, and it stayed there for years, the price publishers treated as the ceiling for an impulse buy. But the racks themselves were disappearing: unit sales fell from 131 million in 2004 to 21 million in 2024 as e-books, audio, and trade paperbacks took the space. The format that began with a quarter in a toll booth ends, for now, as the thing collectors like us rescue from thrift stores, which is exactly why this site exists.</p>
+<div class="price-covers"><figure class="price-cover"><img src="first-editions/dan-simmons-ilium-paperback.jpg" alt="Ilium first mass-market paperback cover" loading="lazy"><figcaption><strong>Ilium</strong>Dan Simmons · HarperTorch, 2005 · $7.99</figcaption></figure></div>
+</div></div>
+
+<h3>Sources</h3>
+<p class="timeline-sources">Smithsonian Magazine, <a href="https://www.smithsonianmag.com/arts-culture/the-revolutionary-effect-of-the-paperback-book-36209689/" target="_blank" rel="noopener noreferrer">The Revolutionary Effect of the Paperback Book</a> · HISTORY, <a href="https://www.history.com/articles/mass-market-paperback-novels-impact" target="_blank" rel="noopener noreferrer">How Mass-Market Paperbacks Rewrote Reading Culture</a> · Library of Congress, <a href="https://blogs.loc.gov/loc/2015/09/books-in-action-the-armed-services-editions" target="_blank" rel="noopener noreferrer">Books in Action: The Armed Services Editions</a> · Ace Books letter-series price codes and Dune pricing via <a href="https://simple.wikipedia.org/wiki/Ace_Books" target="_blank" rel="noopener noreferrer">Ace Books history</a> · Publishers Weekly, <a href="https://www.publishersweekly.com/pw/print/20050801/20177-price-by-the-numbers.html" target="_blank" rel="noopener noreferrer">Price By the Numbers</a> ($6.99 in 1995, $7.99 in 2000 and 2005) and <a href="https://www.publishersweekly.com/pw/print/20141103/64595-mass-market-paperback-not-dead-yet.html" target="_blank" rel="noopener noreferrer">Mass Market Paperback: Not Dead Yet</a> · Example cover prices are from this site's own edition records. Era prices are typical cover prices; individual books varied.</p>
 </section>
 <section id="authorsPage" hidden>
 <h2>Authors</h2>
@@ -332,7 +400,7 @@ const allRows=Object.entries(data).flatMap(([a,bs])=>bs.map(b=>({a,b})));
 const authorURL=name=>'?author='+encodeURIComponent(name);
 function themeHref(href){const url=new URL(href,location.href);if(document.documentElement.dataset.theme)url.searchParams.set('theme',document.documentElement.dataset.theme);else url.searchParams.set('theme','');url.searchParams.delete('font');return url.pathname+url.search+url.hash;}
 function routeLink(label,href){const link=el('a',label);link.href=themeHref(href);link.onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate(href)};return link}
-function applyRoute(){const params=new URLSearchParams(location.search);applyPreviewTheme('disaster');for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);$('backAuthors').href=themeHref('?view=authors');const author=params.get('author'),view=params.get('view');active=author&&Object.hasOwn(data,author)?author:null;page=active?'author':params.has('q')?'books':['home','authors','books','bookshelf'].includes(view)?view:'home';mine=page==='bookshelf';$('q').value=page==='books'?(params.get('q')||'').slice(0,200):'';$('authorSearch').value='';$('category').value='all';$('missing').checked=false;for(const id of ['decade','genre','publisher','format','publicationType'])setFilterValue(id,page==='books'?params.get(id):'');refreshSubgenres(page==='books'?params.get('subgenre'):'');render()}
+function applyRoute(){const params=new URLSearchParams(location.search);applyPreviewTheme('disaster');for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);$('backAuthors').href=themeHref('?view=authors');const author=params.get('author'),view=params.get('view');active=author&&Object.hasOwn(data,author)?author:null;page=active?'author':params.has('q')?'books':['home','authors','books','bookshelf','timeline'].includes(view)?view:'home';mine=page==='bookshelf';$('q').value=page==='books'?(params.get('q')||'').slice(0,200):'';$('authorSearch').value='';$('category').value='all';$('missing').checked=false;for(const id of ['decade','genre','publisher','format','publicationType'])setFilterValue(id,page==='books'?params.get(id):'');refreshSubgenres(page==='books'?params.get('subgenre'):'');render()}
 function navigate(href){history.pushState({},'',themeHref(href));applyRoute();window.scrollTo(0,0)}
 window.addEventListener('popstate',applyRoute);
 for(const link of $('siteNav').querySelectorAll('a'))link.onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate(link.getAttribute('href'))};
@@ -469,9 +537,9 @@ function renderAuthors(){const target=$('authors');target.replaceChildren();let 
 function compareBookOrder(x,y,order){const title=(a,b)=>a.b[1].localeCompare(b.b[1],undefined,{sensitivity:'base',ignorePunctuation:true});return order==='az'||order==='za'?(order==='az'?1:-1)*title(x,y)||x.b[0]-y.b[0]||x.a.localeCompare(y.a):(order==='desc'?-1:1)*(x.b[0]-y.b[0])||title(x,y)||x.a.localeCompare(y.a)}
 function render(){
  mine=page==='bookshelf';const authorPage=page==='author',booksPage=page==='books',catalog=authorPage||booksPage||mine;
- $('homePage').hidden=page!=='home';$('authorsPage').hidden=page!=='authors';$('booksSearch').hidden=!booksPage;$('catalogPage').hidden=!catalog;$('account').hidden=!mine;
+ $('homePage').hidden=page!=='home';$('timelinePage').hidden=page!=='timeline';$('authorsPage').hidden=page!=='authors';$('booksSearch').hidden=!booksPage;$('catalogPage').hidden=!catalog;$('account').hidden=!mine;
  for(const link of $('siteNav').querySelectorAll('a')){const selected=link.dataset.view===(authorPage?'authors':page);if(selected)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')}
- if(page==='home'){renderHome();return}if(page==='authors'){renderAuthors();return}
+ if(page==='home'){renderHome();return}if(page==='timeline'){return}if(page==='authors'){renderAuthors();return}
  $('backAuthors').hidden=!authorPage;
  $('bibliographyFilters').hidden=!authorPage;$('missingLabel').hidden=mine;$('export').hidden=!mine;$('import').hidden=!mine;$('print').hidden=booksPage;$('collectionTools').hidden=false;
  let q=booksPage?$('q').value.trim().toLowerCase():'';
