@@ -395,7 +395,32 @@ header p{font-size:16px}
 @media(max-width:700px){.site-nav a{padding:10px 5px;font-size:12.5px}.checker-covers figure{flex-basis:42%;max-width:46%}}
 @media(max-width:380px){.site-nav a{padding:10px 3px;font-size:11.5px}}
 @media print{.checker-actions,.checker-results{display:none!important}}
-</style><header><h1>novelography.</h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><a href="?view=home" data-view="home">Home</a><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=bookshelf" data-view="bookshelf" aria-label="My Bookshelf"><span class="nav-long">My Bookshelf</span><span class="nav-short">Shelf</span></a><a href="?view=timeline" data-view="timeline" aria-label="Price Timeline"><span class="nav-long">Price Timeline</span><span class="nav-short">Timeline</span></a><a href="?view=rack" data-view="rack" aria-label="Spinner Rack"><span class="nav-long">Spinner Rack</span><span class="nav-short">Rack</span></a><a href="?view=checker" data-view="checker" aria-label="Is This a First?"><span class="nav-long">Is This a First?</span><span class="nav-short">First?</span></a></nav><main><section class="panel account-compact" id="account" hidden><div class="bar"><strong>My account</strong><button id="accountOpen">Sign in / Register</button><button id="profileOpen" hidden>My profile</button><button id="logout" hidden>Sign out</button></div><p id="accountStatus" class="muted" role="status">Guest mode · Your collection stays on this device.</p><button id="retrySync" hidden>Retry sync</button><button id="mergeGuest" hidden>Merge guest collection</button></section>
+
+/* Hamburger navigation at <=1100px (incl. desktop-mode phones):
+   inline tabs collapse behind a toggle showing the current page. */
+.nav-toggle{display:none}
+.nav-links{display:contents}
+@media(max-width:1100px){
+ .site-nav{position:relative;padding:0;overflow:visible;flex-wrap:nowrap}
+ .nav-toggle{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:10px max(5vw,16px);background:transparent;border:0;border-radius:0;color:var(--bookshop-text,#372b21);font:700 16px "Source Sans 3",Arial,sans-serif;text-align:left;cursor:pointer}
+ .nav-toggle:hover{background:var(--bookshop-hover,#f3d58c)}
+ .nav-toggle:focus-visible,.site-nav .nav-links a:focus-visible{outline:3px solid var(--bookshop-focus,#99411e);outline-offset:-3px}
+ .nav-burger{display:inline-flex;flex-direction:column;justify-content:center;gap:4px;width:22px;height:18px;flex:0 0 auto}
+ .nav-burger span{display:block;height:3px;border-radius:2px;background:currentColor}
+ .nav-current{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .nav-chevron{flex:0 0 auto;font-size:14px;transition:transform .18s ease}
+ .nav-toggle[aria-expanded="true"] .nav-chevron{transform:rotate(180deg)}
+ .nav-links{display:none}
+ .site-nav.nav-open .nav-links{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;z-index:60;background:var(--bookshop-panel,#fff9ea);border-bottom:2px solid var(--bookshop-border,#b47a36);box-shadow:0 14px 28px #38312c33;max-height:calc(100vh - 48px);overflow-y:auto}
+ .site-nav .nav-links a{display:block;flex:0 0 auto;padding:13px max(5vw,16px);font-size:16px;white-space:normal;border-right:0;border-top:1px solid var(--bookshop-rule,#ddcba9)}
+ .site-nav .nav-links a:first-child{border-top:0}
+ .site-nav .nav-links a[aria-current="page"]{background:var(--bookshop-nav,#e7b94f);color:var(--bookshop-text,#372b21);box-shadow:inset 5px 0 0 var(--bookshop-header,#a74624)}
+ .site-nav .nav-long{display:inline}
+ .site-nav .nav-short{display:none}
+}
+@media(prefers-reduced-motion:reduce){.nav-chevron{transition:none}}
+@media print{.nav-toggle{display:none!important}}
+</style><header><h1>novelography.</h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation menu"><span class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-current" id="navCurrent">Home</span><span class="nav-chevron" aria-hidden="true">&#9662;</span></button><div class="nav-links" id="navLinks"><a href="?view=home" data-view="home">Home</a><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=bookshelf" data-view="bookshelf" aria-label="My Bookshelf"><span class="nav-long">My Bookshelf</span><span class="nav-short">Shelf</span></a><a href="?view=timeline" data-view="timeline" aria-label="Price Timeline"><span class="nav-long">Price Timeline</span><span class="nav-short">Timeline</span></a><a href="?view=rack" data-view="rack" aria-label="Spinner Rack"><span class="nav-long">Spinner Rack</span><span class="nav-short">Rack</span></a><a href="?view=checker" data-view="checker" aria-label="Is This a First?"><span class="nav-long">Is This a First?</span><span class="nav-short">First?</span></a></div></nav><main><section class="panel account-compact" id="account" hidden><div class="bar"><strong>My account</strong><button id="accountOpen">Sign in / Register</button><button id="profileOpen" hidden>My profile</button><button id="logout" hidden>Sign out</button></div><p id="accountStatus" class="muted" role="status">Guest mode · Your collection stays on this device.</p><button id="retrySync" hidden>Retry sync</button><button id="mergeGuest" hidden>Merge guest collection</button></section>
 <dialog id="collector" aria-labelledby="profileTitle">
 <div class="bar"><strong>Private · Only you</strong><button id="dismissProfile">Close</button></div>
 <h2 id="profileTitle">Collector profile</h2>
@@ -721,6 +746,13 @@ function applyRoute(){const params=new URLSearchParams(location.search);applyPre
 function navigate(href){history.pushState({},'',themeHref(href));applyRoute();window.scrollTo(0,0)}
 window.addEventListener('popstate',applyRoute);
 for(const link of $('siteNav').querySelectorAll('a'))link.onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate(link.getAttribute('href'))};
+const navToggle=$('navToggle');
+function setNavOpen(open){$('siteNav').classList.toggle('nav-open',open);navToggle.setAttribute('aria-expanded',String(open));navToggle.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu')}
+navToggle.onclick=()=>setNavOpen(!$('siteNav').classList.contains('nav-open'));
+document.addEventListener('click',e=>{if($('siteNav').classList.contains('nav-open')&&!$('siteNav').contains(e.target))setNavOpen(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('siteNav').classList.contains('nav-open')){setNavOpen(false);navToggle.focus()}});
+window.addEventListener('resize',()=>{if(window.innerWidth>1100)setNavOpen(false)});
+for(const link of $('siteNav').querySelectorAll('a'))link.addEventListener('click',()=>setNavOpen(false));
 $('backAuthors').onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate('?view=authors')};
 function formatKey(format){const f=format||'';return /mass.market/i.test(f)?'mass':/trade paperback/i.test(f)?'trade':/hardcover|hardback/i.test(f)?'hardcover':/paperback/i.test(f)?'paperback':''}
 // Each work may belong to multiple genres and each genre may have several subgenres.
@@ -1269,7 +1301,7 @@ function compareBookOrder(x,y,order){const title=(a,b)=>a.b[1].localeCompare(b.b
 function render(){
  mine=page==='bookshelf';const authorPage=page==='author',booksPage=page==='books',catalog=authorPage||booksPage||mine;
  $('homePage').hidden=page!=='home';$('timelinePage').hidden=page!=='timeline';$('rackPage').hidden=page!=='rack';$('checkerPage').hidden=page!=='checker';$('authorsPage').hidden=page!=='authors';$('booksSearch').hidden=!booksPage;$('catalogPage').hidden=!catalog;$('account').hidden=!mine;
- for(const link of $('siteNav').querySelectorAll('a')){const selected=link.dataset.view===(authorPage?'authors':page);if(selected)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')}
+ for(const link of $('siteNav').querySelectorAll('a')){const selected=link.dataset.view===(authorPage?'authors':page);if(selected){link.setAttribute('aria-current','page');$('navCurrent').textContent=link.getAttribute('aria-label')||link.textContent.trim()}else link.removeAttribute('aria-current')}
  if(page==='home'){renderHome();return}if(page==='timeline'){return}if(page==='rack'){renderRack();return}if(page==='checker'){renderChecker();return}if(page==='authors'){renderAuthors();return}
  $('backAuthors').hidden=!authorPage;
  $('bibliographyFilters').hidden=!authorPage;$('missingLabel').hidden=mine;$('export').hidden=!mine;$('import').hidden=!mine;$('print').hidden=booksPage;$('collectionTools').hidden=false;
