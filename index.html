@@ -400,6 +400,46 @@ header p{font-size:16px}
 @media(prefers-reduced-motion:reduce){.artist-cover img{transition:none}.artist-cover:hover img{transform:none}}
 @media print{.artists-controls{display:none!important}}
 
+/* Publisher pages */
+#publishersPage,#publisherPage{max-width:100%;overflow-x:clip}
+.publishers-intro{font-size:15px;line-height:1.55;max-width:68ch}
+.publishers-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:16px 0 6px}
+.publishers-controls label{font-size:12px;font-weight:700;display:flex;flex-direction:column;gap:4px;flex:1 1 240px;max-width:420px}
+.publishers-controls input{padding:8px 10px;font-size:15px;width:100%;box-sizing:border-box}
+.publishers-status{font-size:13px;color:var(--bookshop-muted,#6b574a);margin:4px 0 14px}
+.publisher-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.publisher-card{display:block;min-width:0;text-decoration:none;color:var(--bookshop-text,#38312c);border:2px solid var(--bookshop-border,#a47b53);border-radius:12px;background:var(--bookshop-panel,#fffaf1);padding:14px;box-sizing:border-box}
+.publisher-card:hover,.publisher-card:focus-visible{transform:translateY(-2px)}
+.publisher-card{transition:transform .15s ease}
+.publisher-card h3{margin:0 0 2px;font-size:19px;overflow-wrap:break-word}
+.publisher-years{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--bookshop-muted,#6b574a);margin:0 0 8px}
+.publisher-card p{font-size:13px;line-height:1.45;margin:0 0 8px}
+.publisher-counts{font-size:12px;font-weight:700;color:var(--bookshop-muted,#6b574a)}
+.publisher-section{border-top:2px solid var(--bookshop-rule,#ddcba9);padding:14px 0 18px;margin-top:18px}
+.publisher-section h3{margin:0 0 10px;font-size:20px}
+.publisher-history p{font-size:15px;line-height:1.6;max-width:68ch;margin:0 0 12px}
+.publisher-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:14px 0}
+.publisher-fact{border:1px solid var(--bookshop-border,#a47b53);border-radius:10px;background:var(--bookshop-panel,#fffaf1);padding:12px;min-width:0}
+.publisher-fact h4{margin:0 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.05em}
+.publisher-fact p,.publisher-fact li{font-size:13px;line-height:1.5}
+.publisher-fact p{margin:0}
+.publisher-fact ul{margin:0;padding-left:18px}
+.publisher-ladder{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.publisher-ladder li{border:1px solid var(--bookshop-border,#a47b53);border-radius:8px;padding:6px 9px;font-size:13px;background:var(--bookshop-bg,#f3ebdd);white-space:nowrap}
+.publisher-ladder strong{font-size:15px}
+.publisher-sources{font-size:13px;line-height:1.6}
+.publisher-covers{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:16px 14px}
+.publisher-cover{min-width:0;text-decoration:none;color:var(--bookshop-text,#38312c)}
+.publisher-cover img{display:block;width:100%;aspect-ratio:2/3;object-fit:contain;background:var(--bookshop-bg,#f3ebdd);border:1px solid var(--bookshop-border,#a47b53);box-shadow:3px 5px 9px #38312c33;box-sizing:border-box;transition:transform .15s ease}
+.publisher-cover:hover img,.publisher-cover:focus-visible img{transform:translateY(-3px)}
+.publisher-cover-pending{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:2/3;box-sizing:border-box;border:1px dashed var(--bookshop-border,#a47b53);background:var(--bookshop-bg,#f3ebdd);color:var(--bookshop-muted,#6b574a);font-size:11px;text-align:center;padding:8px}
+.publisher-caption{display:block;margin-top:6px;font-size:11px;line-height:1.35;text-align:center;color:var(--bookshop-muted,#6b574a);overflow-wrap:break-word}
+.publisher-caption strong{display:block;font-size:12px;color:var(--bookshop-text,#38312c)}
+.publishers-empty{text-align:center;padding:28px 10px;color:var(--bookshop-muted,#6b574a)}
+@media(max-width:600px){.publisher-grid{grid-template-columns:1fr}.publisher-covers{grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:14px 10px}}
+@media(prefers-reduced-motion:reduce){.publisher-card,.publisher-cover img{transition:none}.publisher-card:hover,.publisher-cover:hover img{transform:none}}
+@media print{.publishers-controls{display:none!important}}
+
 /* Is This a First Edition? checker */
 #checkerPage{max-width:100%;overflow-x:clip}
 .checker-intro{font-size:15px;line-height:1.55;max-width:68ch}
@@ -458,7 +498,7 @@ header p{font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){.nav-chevron{transition:none}}
 @media print{.nav-toggle{display:none!important}}
-</style><link rel="stylesheet" href="./community.css?v=3"><link rel="stylesheet" href="./forum.css?v=1"><header><h1>novelography.</h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation menu"><span class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-current" id="navCurrent">Menu</span><span class="nav-chevron" aria-hidden="true">&#9662;</span></button><div class="nav-links" id="navLinks"><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=artists" data-view="artists" aria-label="Cover Artists"><span class="nav-long">Cover Artists</span><span class="nav-short">Artists</span></a><a href="?view=rack" data-view="rack" aria-label="The Spinner Rack"><span class="nav-long">The Spinner Rack</span><span class="nav-short">Rack</span></a><a href="?view=timeline" data-view="timeline" aria-label="The Price on the Cover"><span class="nav-long">The Price on the Cover</span><span class="nav-short">Price</span></a><a href="?view=checker" data-view="checker" aria-label="Is This a First Edition?"><span class="nav-long">Is This a First Edition?</span><span class="nav-short">First Edition?</span></a><a href="?view=forum" data-view="forum">Forum</a><a href="?view=collectors" data-view="collectors">My Account</a></div></nav><main><section class="panel account-compact" id="account" hidden><div class="bar"><strong>My Account</strong><button id="accountOpen">Sign In / Register</button><button id="profileOpen" hidden>My Profile</button><button id="logout" hidden>Sign Out</button></div><p id="accountStatus" class="muted" role="status">Browse as a guest. Sign in or register to save your collection.</p><button id="retrySync" hidden>Retry Sync</button><button id="mergeGuest" hidden>Import Previous Guest Collection</button></section>
+</style><link rel="stylesheet" href="./community.css?v=3"><link rel="stylesheet" href="./forum.css?v=1"><header><h1>novelography.</h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation menu"><span class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-current" id="navCurrent">Menu</span><span class="nav-chevron" aria-hidden="true">&#9662;</span></button><div class="nav-links" id="navLinks"><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=artists" data-view="artists" aria-label="Cover Artists"><span class="nav-long">Cover Artists</span><span class="nav-short">Artists</span></a><a href="?view=publishers" data-view="publishers">Publishers</a><a href="?view=rack" data-view="rack" aria-label="The Spinner Rack"><span class="nav-long">The Spinner Rack</span><span class="nav-short">Rack</span></a><a href="?view=timeline" data-view="timeline" aria-label="The Price on the Cover"><span class="nav-long">The Price on the Cover</span><span class="nav-short">Price</span></a><a href="?view=checker" data-view="checker" aria-label="Is This a First Edition?"><span class="nav-long">Is This a First Edition?</span><span class="nav-short">First Edition?</span></a><a href="?view=forum" data-view="forum">Forum</a><a href="?view=collectors" data-view="collectors">My Account</a></div></nav><main><section class="panel account-compact" id="account" hidden><div class="bar"><strong>My Account</strong><button id="accountOpen">Sign In / Register</button><button id="profileOpen" hidden>My Profile</button><button id="logout" hidden>Sign Out</button></div><p id="accountStatus" class="muted" role="status">Browse as a guest. Sign in or register to save your collection.</p><button id="retrySync" hidden>Retry Sync</button><button id="mergeGuest" hidden>Import Previous Guest Collection</button></section>
 <dialog id="collector" aria-labelledby="profileTitle">
 <div class="bar"><strong id="profileVisibility"></strong><button id="dismissProfile">Close</button></div>
 <h2 id="profileTitle">Collector Profile</h2>
@@ -763,6 +803,19 @@ header p{font-size:16px}
 <p class="artists-status" id="artistsStatus" role="status"></p>
 <div id="artistsGallery"></div>
 </section>
+<section id="publishersPage" hidden>
+<h2>Publishers</h2>
+<p class="publishers-intro">The houses behind the rack. Each major mass-market publisher gets its history, imprints, catalog numbering, and letter-prefix price ladder where it used one — plus every edition in this catalog that it published, covers included. Read a letter against its publisher, never on its own: A is 75 cents at Ace and 35 cents at Bantam.</p>
+<div class="publishers-controls">
+<label>Search Publisher<input id="publisherSearch" type="search" placeholder="Start typing a publisher or imprint…" autocomplete="off" aria-describedby="publishersStatus"></label>
+</div>
+<p class="publishers-status" id="publishersStatus" role="status"></p>
+<div id="publishersList"></div>
+</section>
+<section id="publisherPage" hidden>
+<a href="?view=publishers" id="backPublishers" class="back-link">All Publishers</a>
+<div id="publisherDetail"></div>
+</section>
 <section id="authorsPage" hidden>
 <h2>Authors</h2>
 <input id="authorSearch" type="search" placeholder="Find an author or pen name…" aria-label="Find an author or pen name">
@@ -792,7 +845,7 @@ header p{font-size:16px}
 <div id="progress" hidden></div><div id="list"></div>
 </section><footer>A growing reference for collectors of classic paperback-era fiction and its overlooked authors. We work hard to keep Novelography as accurate as possible, but it may contain errors. Always verify edition details before buying or selling.</footer></main><dialog id="detail"><div id="info"></div><button onclick="document.getElementById('detail').close()">Close</button></dialog><script>
 </script><script src="./catalog.js?v=cover-audit-1"></script>
-<script src="./covers.js?v=case-1"></script><script src="./artists.js?v=artists-1"></script><script>
+<script src="./covers.js?v=case-1"></script><script src="./artists.js?v=artists-1"></script><script src="./publishers.js?v=publishers-1"></script><script>
 let owned=new Set();let mine=false;const collapsed=new Set(),revealMissing=new Set();const surname=a=>a.replace(/\s+(III|II|IV|Jr\.?|Sr\.?)$/i,'').split(' ').pop();const key=(a,b)=>a+'::'+b[1];function save(){if(window.collectionOwner?.())window.accountSave?.()}let active=null,page='home';const kind=b=>/related novel by|estate-authorized sequel/i.test(b[2]||'')?'related':/nonfiction|memoir|screenplay|collection|essay|poem/i.test(b[2]||'')?'other':/#\d/.test(b[2]||'')?'series':'standalone';function sourceLink(url,label){const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}function isbnValid(isbn){const v=String(isbn||'').replace(/[^0-9X]/gi,'');if(v.length===10)return [...v].reduce((n,c,i)=>n+(c.toUpperCase()==='X'?10:Number(c))*(10-i),0)%11===0;if(v.length===13)return [...v].reduce((n,c,i)=>n+Number(c)*(i%2?3:1),0)%10===0;return false}const $=id=>document.getElementById(id);function el(tag,txt,cls){let e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;return e}
 const profiles=typeof authorProfiles!=='undefined'?authorProfiles:{};
 const allRows=Object.entries(data).flatMap(([a,bs])=>bs.map(b=>({a,b})));
@@ -805,7 +858,7 @@ const catalogIdsOnly=ids=>new Set([...ids].filter(inCatalog).map(shelfId));
 const authorURL=name=>'?author='+encodeURIComponent(name);
 function themeHref(href){const url=new URL(href,location.href);if(document.documentElement.dataset.theme)url.searchParams.set('theme',document.documentElement.dataset.theme);else url.searchParams.set('theme','');url.searchParams.delete('font');return url.pathname+url.search+url.hash;}
 function routeLink(label,href){const link=el('a',label);link.href=themeHref(href);link.onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate(href)};return link}
-function applyRoute(){const params=new URLSearchParams(location.search);applyPreviewTheme('disaster');for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);$('backAuthors').href=themeHref('?view=authors');$('backAccount').href=themeHref('?view=collectors');const author=params.get('author'),view=params.get('view');active=author&&Object.hasOwn(data,author)?author:null;page=active?'author':params.has('q')?'books':['home','authors','books','bookshelf','collectors','forum','timeline','rack','checker','artists'].includes(view)?view:'home';mine=page==='bookshelf';$('q').value=page==='books'?(params.get('q')||'').slice(0,200):'';$('authorSearch').value='';$('category').value='all';$('missing').checked=false;for(const id of ['decade','genre','publisher','format','publicationType'])setFilterValue(id,page==='books'?params.get(id):'');refreshSubgenres(page==='books'?params.get('subgenre'):'');render()}
+function applyRoute(){const params=new URLSearchParams(location.search);applyPreviewTheme('disaster');for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);$('backAuthors').href=themeHref('?view=authors');$('backAccount').href=themeHref('?view=collectors');const author=params.get('author'),view=params.get('view');active=author&&Object.hasOwn(data,author)?author:null;page=active?'author':params.has('q')?'books':['home','authors','books','bookshelf','collectors','forum','timeline','rack','checker','artists','publishers','publisher'].includes(view)?view:'home';mine=page==='bookshelf';$('q').value=page==='books'?(params.get('q')||'').slice(0,200):'';$('authorSearch').value='';$('category').value='all';$('missing').checked=false;for(const id of ['decade','genre','publisher','format','publicationType'])setFilterValue(id,page==='books'?params.get(id):'');refreshSubgenres(page==='books'?params.get('subgenre'):'');render()}
 function navigate(href){history.pushState({},'',themeHref(href));applyRoute();window.scrollTo(0,0)}
 window.addEventListener('popstate',applyRoute);
 for(const link of $('siteNav').querySelectorAll('a'))link.onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate(link.getAttribute('href'))};
@@ -1409,6 +1462,183 @@ function renderArtists(){
 }
 $('artistSearch').addEventListener('input',()=>{if(page==='artists')renderArtists()});
 
+/* Publisher pages: curated house histories live in publishers.js; book lists
+   are derived from catalog edition records so they can never drift. Raw
+   publisher strings are normalized by exact match against each house's
+   `match` list (imprints and co-publication strings included), then by
+   publisherAliases, then kept as their own house — every edition record
+   lands on exactly one publisher page, with its original string preserved
+   in the caption when it differs from the house name. */
+let publisherGroups=null;
+function publisherCanonical(raw){
+ const houses=typeof publisherHouses!=='undefined'?publisherHouses:[];
+ const house=houses.find(h=>(h.match||[]).includes(raw));
+ if(house)return house.name;
+ const aliases=typeof publisherAliases!=='undefined'?publisherAliases:{};
+ return aliases[raw]||raw;
+}
+function buildPublisherGroups(){
+ if(publisherGroups)return publisherGroups;
+ const houses=typeof publisherHouses!=='undefined'?publisherHouses:[];
+ const byName=new Map();
+ const groupFor=name=>{
+  if(!byName.has(name))byName.set(name,{name,house:houses.find(h=>h.name===name)||null,items:[]});
+  return byName.get(name);
+ };
+ for(const house of houses)groupFor(house.name);
+ for(const edition of editions){
+  const sep=edition.workId.indexOf('::');
+  const author=edition.workId.slice(0,sep),title=edition.workId.slice(sep+2);
+  groupFor(publisherCanonical(edition.publisher)).items.push({author,title,edition});
+ }
+ publisherGroups=[...byName.values()].filter(g=>g.items.length);
+ for(const group of publisherGroups){
+  group.items.sort((x,y)=>(x.edition.year||0)-(y.edition.year||0)||x.author.localeCompare(y.author)||x.title.localeCompare(y.title));
+  group.works=new Set(group.items.map(i=>i.edition.workId)).size;
+  group.authors=new Set(group.items.map(i=>i.author)).size;
+  group.massMarket=group.items.filter(i=>/mass market/i.test(i.edition.format||'')).length;
+  const years=group.items.map(i=>i.edition.year).filter(Boolean);
+  group.yearRange=years.length?Math.min(...years)+'–'+Math.max(...years):'';
+ }
+ return publisherGroups;
+}
+function publisherURL(name){return '?view=publisher&name='+encodeURIComponent(name)}
+function publisherCounts(group){
+ return group.items.length+' catalog edition'+(group.items.length===1?'':'s')+' · '+group.works+' work'+(group.works===1?'':'s')+' · '+group.authors+' author'+(group.authors===1?'':'s')+(group.massMarket?' · '+group.massMarket+' mass market':'')+(group.yearRange?' · in catalog '+group.yearRange:'');
+}
+function publisherCard(group){
+ const card=routeLink('',publisherURL(group.name));card.className='publisher-card';
+ card.append(el('h3',group.name));
+ if(group.house?.years)card.append(el('p',group.house.years,'publisher-years'));
+ if(group.house?.tagline)card.append(el('p',group.house.tagline));
+ card.append(el('p',publisherCounts(group),'publisher-counts'));
+ return card;
+}
+function renderPublishers(){
+ const list=$('publishersList'),status=$('publishersStatus');
+ const groups=buildPublisherGroups();
+ const major=groups.filter(g=>g.house).sort((x,y)=>y.items.length-x.items.length||x.name.localeCompare(y.name));
+ const other=groups.filter(g=>!g.house).sort((x,y)=>x.name.localeCompare(y.name));
+ const q=$('publisherSearch').value.trim().toLowerCase();
+ const matches=g=>!q||(g.name+' '+(g.house?.imprints||[]).join(' ')+' '+(g.house?.match||[]).join(' ')).toLowerCase().includes(q);
+ const shownMajor=major.filter(matches),shownOther=other.filter(matches);
+ const shownEditions=[...shownMajor,...shownOther].reduce((n,g)=>n+g.items.length,0);
+ status.textContent=q
+  ? (shownMajor.length+shownOther.length)+' publisher'+(shownMajor.length+shownOther.length===1?'':'s')+' · '+shownEditions+' catalog editions matching “'+$('publisherSearch').value.trim()+'”'
+  : major.length+' major mass-market houses · '+groups.length+' publishers in all · '+editions.length+' catalog editions';
+ list.replaceChildren();
+ if(!shownMajor.length&&!shownOther.length){list.append(el('p','No publisher or imprint matches that name yet.','publishers-empty'));return}
+ const section=(heading,shown)=>{
+  if(!shown.length)return;
+  const wrap=el('section','','publisher-section');
+  wrap.append(el('h3',heading));
+  const grid=el('div','','publisher-grid');
+  for(const group of shown)grid.append(publisherCard(group));
+  wrap.append(grid);list.append(wrap);
+ };
+ section('Major Mass-Market Houses',shownMajor);
+ section('Other Houses in the Catalog',shownOther);
+}
+$('publisherSearch').addEventListener('input',()=>{if(page==='publishers')renderPublishers()});
+$('backPublishers').onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate('?view=publishers')};
+function publisherCover(item){
+ const photos=typeof firstEditionCovers==='function'?firstEditionCovers(item.edition.workId):[];
+ const want=/hardcover|hardback/i.test(item.edition.format||'')?'hardcover':'paperback';
+ const sameFormat=photos.filter(p=>p.format===want);
+ return sameFormat.find(p=>p.year===item.edition.year)||(sameFormat.length===1?sameFormat[0]:null);
+}
+function publisherFormatLabel(format){
+ const f=format||'';
+ if(/premium mass market|tall rack/i.test(f))return 'Premium Mass Market';
+ if(/mass market/i.test(f))return 'Mass Market';
+ if(/trade paperback/i.test(f))return 'Trade Paperback';
+ if(/hardcover|hardback/i.test(f))return 'Hardcover';
+ if(/paperback/i.test(f))return 'Paperback';
+ return f||'Edition';
+}
+function renderPublisher(){
+ const target=$('publisherDetail');
+ const name=new URLSearchParams(location.search).get('name')||'';
+ const group=buildPublisherGroups().find(g=>g.name.toLowerCase()===name.toLowerCase());
+ target.replaceChildren();
+ if(!group){
+  target.append(el('h2','Publisher Not Found'));
+  target.append(el('p','No publisher in the catalog matches “'+name+'” yet.','publishers-empty'));
+  return;
+ }
+ const house=group.house;
+ target.append(el('h2',group.name));
+ if(house?.years)target.append(el('p',house.years,'publisher-years'));
+ target.append(el('p',publisherCounts(group),'publishers-status'));
+ if(house?.history?.length){
+  const history=el('div','','publisher-history');
+  for(const paragraph of house.history)history.append(el('p',paragraph));
+  target.append(history);
+ }else{
+  target.append(el('p','A house represented in the catalog by the editions below. Its full history has not been written up yet — the records are shown exactly as cataloged.','publishers-intro'));
+ }
+ const facts=[];
+ if(house?.imprints?.length)facts.push(['Imprints & Lines',house.imprints]);
+ if(house?.numbering)facts.push(['Catalog Numbering',[house.numbering]]);
+ if(house?.ladderNote)facts.push(['Price Codes',[house.ladderNote]]);
+ if(facts.length||house?.ladder?.length){
+  const wrap=el('div','','publisher-facts');
+  for(const [heading,lines] of facts){
+   const fact=el('div','','publisher-fact');
+   fact.append(el('h4',heading));
+   if(lines.length===1)fact.append(el('p',lines[0]));
+   else{const ul=el('ul','');for(const line of lines)ul.append(el('li',line));fact.append(ul)}
+   wrap.append(fact);
+  }
+  if(house?.ladder?.length){
+   const fact=el('div','','publisher-fact');
+   fact.append(el('h4','Letter-Prefix Price Ladder'));
+   const ul=el('ul','','publisher-ladder');
+   for(const [letter,price] of house.ladder){
+    const li=el('li','');li.append(el('strong',letter),document.createTextNode(' '+price));ul.append(li);
+   }
+   fact.append(ul);wrap.append(fact);
+  }
+  target.append(wrap);
+ }
+ if(house?.sources?.length){
+  const sources=el('p','','publisher-sources');
+  sources.append(document.createTextNode('Sources: '));
+  house.sources.forEach(([label,url],i)=>{
+   if(i)sources.append(document.createTextNode(' · '));
+   sources.append(sourceLink(url,label));
+  });
+  target.append(sources);
+ }
+ const section=el('section','','publisher-section');
+ section.append(el('h3','In the Catalog'));
+ section.append(el('p',group.items.length+' edition'+(group.items.length===1?'':'s')+', oldest first. Tap a cover to open that author\u2019s page.','publishers-status'));
+ const grid=el('div','','publisher-covers');
+ for(const item of group.items){
+  const link=routeLink('',authorURL(item.author));link.className='publisher-cover';
+  link.title=item.title+' — '+item.author;
+  const photo=publisherCover(item);
+  if(photo){
+   const img=el('img');img.src='./first-editions/'+photo.file;img.loading='lazy';
+   img.alt=item.title+' first-edition '+(photo.label||photo.format)+' cover, '+group.name;
+   img.onerror=()=>{const pending=el('span','Cover pending','publisher-cover-pending');img.replaceWith(pending)};
+   link.append(img);
+  }else{
+   link.append(el('span','Cover pending','publisher-cover-pending'));
+  }
+  const caption=el('span','','publisher-caption');
+  caption.append(el('strong',item.title));
+  const ids=checkerIdentifiers(item.edition).map(x=>(x.kind==='isbn'?'ISBN ':'')+x.value);
+  const price=checkerPrice(item.edition);
+  const bits=[item.author,item.edition.year,publisherFormatLabel(item.edition.format),...ids,price?price.label:null,item.edition.publisher!==group.name?item.edition.publisher:null].filter(Boolean);
+  caption.append(document.createTextNode(bits.join(' · ')));
+  link.append(caption);
+  grid.append(link);
+ }
+ section.append(grid);
+ target.append(section);
+}
+
 function renderChecker(){
  if(checkerReady)return;checkerReady=true;
  $('checkerSearch').addEventListener('input',checkerSearch);
@@ -1428,11 +1658,11 @@ function renderAuthors(){const target=$('authors');target.replaceChildren();let 
 function compareBookOrder(x,y,order){const title=(a,b)=>a.b[1].localeCompare(b.b[1],undefined,{sensitivity:'base',ignorePunctuation:true});return order==='az'||order==='za'?(order==='az'?1:-1)*title(x,y)||x.b[0]-y.b[0]||x.a.localeCompare(y.a):(order==='desc'?-1:1)*(x.b[0]-y.b[0])||title(x,y)||x.a.localeCompare(y.a)}
 function render(){
  mine=page==='bookshelf';const authorPage=page==='author',booksPage=page==='books',catalog=authorPage||booksPage||mine,canCollect=Boolean(window.collectionOwner?.()),collectionLoading=window.collectionLoading?.()===true,hasSession=window.collectionSession?.()===true;
- $('homePage').hidden=page!=='home';$('timelinePage').hidden=page!=='timeline';$('rackPage').hidden=page!=='rack';$('checkerPage').hidden=page!=='checker';$('artistsPage').hidden=page!=='artists';$('authorsPage').hidden=page!=='authors';$('booksSearch').hidden=!booksPage;$('catalogPage').hidden=!catalog;$('account').hidden=!(mine||page==='collectors');$('communityPage').hidden=page!=='collectors';$('forumPage').hidden=page!=='forum';
+ $('homePage').hidden=page!=='home';$('timelinePage').hidden=page!=='timeline';$('rackPage').hidden=page!=='rack';$('checkerPage').hidden=page!=='checker';$('artistsPage').hidden=page!=='artists';$('publishersPage').hidden=page!=='publishers';$('publisherPage').hidden=page!=='publisher';$('authorsPage').hidden=page!=='authors';$('booksSearch').hidden=!booksPage;$('catalogPage').hidden=!catalog;$('account').hidden=!(mine||page==='collectors');$('communityPage').hidden=page!=='collectors';$('forumPage').hidden=page!=='forum';
  $('navCurrent').textContent='Menu';
- for(const link of $('siteNav').querySelectorAll('a')){const selected=link.dataset.view===(authorPage?'authors':mine?'collectors':page);if(selected){link.setAttribute('aria-current','page');$('navCurrent').textContent=link.getAttribute('aria-label')||link.textContent.trim()}else link.removeAttribute('aria-current')}
+ for(const link of $('siteNav').querySelectorAll('a')){const selected=link.dataset.view===(authorPage?'authors':mine?'collectors':page==='publisher'?'publishers':page);if(selected){link.setAttribute('aria-current','page');$('navCurrent').textContent=link.getAttribute('aria-label')||link.textContent.trim()}else link.removeAttribute('aria-current')}
  if(window.communityRefresh)void window.communityRefresh();if(window.forumRefresh)void window.forumRefresh();if(page==='collectors'||page==='forum')return;
- if(page==='home'){renderHome();return}if(page==='timeline'){return}if(page==='rack'){renderRack();return}if(page==='checker'){renderChecker();return}if(page==='artists'){renderArtists();return}if(page==='authors'){renderAuthors();return}
+ if(page==='home'){renderHome();return}if(page==='timeline'){return}if(page==='rack'){renderRack();return}if(page==='checker'){renderChecker();return}if(page==='artists'){renderArtists();return}if(page==='publishers'){renderPublishers();return}if(page==='publisher'){renderPublisher();return}if(page==='authors'){renderAuthors();return}
  $('backAuthors').hidden=!authorPage;$('backAccount').hidden=!mine;
  $('bibliographyFilters').hidden=!authorPage;$('missingLabel').hidden=mine||!canCollect;if(!canCollect)$('missing').checked=false;$('export').hidden=!mine||!canCollect;$('import').hidden=!mine||!canCollect;$('print').hidden=booksPage||(mine&&!canCollect);$('collectionSignIn').hidden=canCollect||hasSession||collectionLoading;$('collectionTools').hidden=false;$('sort').hidden=mine&&!canCollect;
  if(mine&&!canCollect){$('heading').textContent='My Bookshelf';$('count').textContent=collectionLoading?'Loading Your Collection…':hasSession?'Collection Unavailable':'Members Only';$('authorProfile').replaceChildren();$('authorProfile').hidden=true;$('progress').hidden=true;$('progress').replaceChildren();$('list').replaceChildren(el('p',collectionLoading?'Your saved collection is loading.':hasSession?'Your saved collection could not be loaded. Use Retry Sync in My Account.':'Sign in or register for a free account to save your books and keep your collection across devices. If you previously used a guest collection, you can import it after signing in.'));return;}
