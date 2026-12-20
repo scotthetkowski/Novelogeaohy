@@ -1,0 +1,75 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const path = require('node:path');
+
+const root = process.argv[2] || path.join(__dirname, '..');
+const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+const script = fs.readFileSync(path.join(root, 'profile.js'), 'utf8');
+const formMarkup = html.match(/<form id="profileForm"[\s\S]*?<\/form>/)[0];
+assert.match(formMarkup, /name="username" required/);
+assert.doesNotMatch(formMarkup, /display_name|Display name/i);
+assert.match(html, /id="profileVisibility"/);
+assert.match(html, /profile\.js\?v=username-only/);
+
+const makeField = value => ({value, disabled:false});
+const fields = {username:makeField(''), bio:makeField(''), favorite_authors:makeField(''), picture:makeField(''), editor:makeField('')};
+let photoSrc = null;
+const nodes = Object.fromEntries(['profileMessage','membership','statistics','profileVisibility','dismissProfile','removePhoto','profileOpen'].map(id=>[id,{textContent:''}]));
+nodes.portrait = { get src(){return photoSrc}, set src(s){photoSrc=s}, removeAttribute(){photoSrc=null}, getAttribute(){return photoSrc} };
+nodes.collector = {open:false, close(){this.open=false},showModal(){this.open=true}};
+nodes.profileForm = {elements:fields, hidden:true, reset(){for(const f of Object.values(fields)) f.value=''}};
+const existing = {username:'old_handle',display_name:'Legacy Name',bio:'Biography',favorite_authors:'A',avatar:'data:image/jpeg;base64,AA==',profile_public:true,shelf_public:true};
+let row = existing, query = '', upserts = [], error = null, who = {id:'uid',created_at:'2026-01-01'};
+const client = {from(table) {assert.equal(table,'collector_profiles');return {
+  select(columns){query=columns;return {eq(key,value){assert.equal(key,'user_id');assert.equal(value,'uid');return {async maybeSingle(){return {data:row,error:null}}}}}},
+  async upsert(payload,options){upserts.push({payload,options});return {error}}
+}}};
+const context={ $:id=>nodes[id], data:{}, owned:new Set(), console };
+vm.createContext(context);vm.runInContext(script,context);
+const clear=context.collectorProfile(client,()=>who);
+(async()=>{
+  await nodes.profileOpen.onclick();
+  assert.equal(fields.username.value,'old_handle');
+  assert.equal(fields.bio.value,'Biography');
+  assert.equal(photoSrc,existing.avatar);
+  assert.equal(nodes.profileVisibility.textContent,'Public profile · Public bookshelf');
+  assert.doesNotMatch(query,/display_name/);
+  fields.username.value='New_Handle';
+  await nodes.profileForm.onsubmit({preventDefault(){}});
+  assert.equal(upserts.length,1);
+  assert.equal(upserts[0].payload.username,'new_handle');
+  assert.equal(upserts[0].payload.display_name,'new_handle');
+  assert.equal(upserts[0].payload.user_id,'uid');
+  assert.equal(upserts[0].payload.bio,existing.bio);
+  assert.equal(upserts[0].payload.avatar,existing.avatar);
+  assert.equal(upserts[0].options.onConflict,'user_id');
+  assert.ok(!('profile_public' in upserts[0].payload));
+  assert.ok(!('shelf_public' in upserts[0].payload));
+  assert.equal(nodes.profileMessage.textContent,'Profile saved.');
+  assert.equal(fields.username.value,'new_handle');
+  error={code:'23505'};
+  fields.username.value='taken';
+  await nodes.profileForm.onsubmit({preventDefault(){}});
+  assert.equal(nodes.profileMessage.textContent,'That username is already taken.');
+  assert.equal(fields.editor.disabled,false);
+  fields.username.value='invalid username';
+  const count=upserts.length;
+  await nodes.profileForm.onsubmit({preventDefault(){}});
+  assert.equal(upserts.length,count);
+  assert.match(nodes.profileMessage.textContent,/Choose a username/);
+  row=null;error=null;
+  await nodes.profileOpen.onclick();
+  assert.equal(nodes.profileVisibility.textContent,'Private · Only you');
+  fields.username.value='first_handle';
+  await nodes.profileForm.onsubmit({preventDefault(){}});
+  assert.equal(upserts.at(-1).payload.username,'first_handle');
+  assert.equal(upserts.at(-1).payload.display_name,'first_handle');
+  clear();
+  assert.equal(nodes.profileVisibility.textContent,'');
+  assert.equal(nodes.profileForm.hidden,true);
+  who=null;
+  await nodes.profileOpen.onclick();
+  assert.equal(nodes.collector.open,false);
+  console.log('PASS: markup, existing and new profile, normalization, username collision, invalid input, privacy flags, sign-out.');
+})().catch(error=>{console.error(error);process.exitCode=1});

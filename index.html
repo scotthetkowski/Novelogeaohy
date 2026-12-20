@@ -422,7 +422,7 @@ header p{font-size:16px}
 @media print{.nav-toggle{display:none!important}}
 </style><header><h1>novelography.</h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation menu"><span class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-current" id="navCurrent">Home</span><span class="nav-chevron" aria-hidden="true">&#9662;</span></button><div class="nav-links" id="navLinks"><a href="?view=home" data-view="home">Home</a><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=bookshelf" data-view="bookshelf" aria-label="My Bookshelf"><span class="nav-long">My Bookshelf</span><span class="nav-short">Shelf</span></a><a href="?view=timeline" data-view="timeline" aria-label="The Price on the Cover"><span class="nav-long">The Price on the Cover</span><span class="nav-short">Price</span></a><a href="?view=rack" data-view="rack" aria-label="The Spinner Rack"><span class="nav-long">The Spinner Rack</span><span class="nav-short">Rack</span></a><a href="?view=checker" data-view="checker" aria-label="Is This a First Edition?"><span class="nav-long">Is This a First Edition?</span><span class="nav-short">First Edition?</span></a></div></nav><main><section class="panel account-compact" id="account" hidden><div class="bar"><strong>My account</strong><button id="accountOpen">Sign in / Register</button><button id="profileOpen" hidden>My profile</button><button id="logout" hidden>Sign out</button></div><p id="accountStatus" class="muted" role="status">Guest mode · Your collection stays on this device.</p><button id="retrySync" hidden>Retry sync</button><button id="mergeGuest" hidden>Merge guest collection</button></section>
 <dialog id="collector" aria-labelledby="profileTitle">
-<div class="bar"><strong>Private · Only you</strong><button id="dismissProfile">Close</button></div>
+<div class="bar"><strong id="profileVisibility"></strong><button id="dismissProfile">Close</button></div>
 <h2 id="profileTitle">Collector profile</h2>
 <div class="muted" id="membership"></div>
 <p id="statistics"></p>
@@ -431,15 +431,15 @@ header p{font-size:16px}
 <div class="bar"><img id="portrait" width="80" height="80" hidden alt="Profile picture"><button type="button" id="removePhoto">Remove picture</button></div>
 <label>Profile picture<input name="picture" type="file" accept="image/jpeg,image/png,image/webp"></label>
 <label>Username <span class="muted">3–24 letters, numbers or underscores</span>
-<input name="username" required pattern="[a-zA-Z0-9_]{3,24}" maxlength="24" autocapitalize="none"></label>
-<label>Display name<input name="display_name" required maxlength="60"></label>
+<input name="username" required pattern="[a-zA-Z0-9_]{3,24}" maxlength="24" autocapitalize="none" autocomplete="username" aria-describedby="usernameHelp"></label>
+<p id="usernameHelp" class="muted">Your username is your profile identity. No real name required.</p>
 <label>Bio<textarea name="bio" rows="3" maxlength="500"></textarea></label>
 <label>Favorite authors<input name="favorite_authors" maxlength="300" placeholder="Separate names with commas"></label>
 <button type="submit">Save profile</button>
 </fieldset></form>
 <p id="profileMessage" role="status"></p>
 </dialog>
-<script src="./profile.js"></script>
+<script src="./profile.js?v=username-only"></script>
 <dialog id="authDialog"><h2>Welcome to Novelography</h2><form id="authForm"><label>Email<input id="email" type="email" required autocomplete="email"></label><label>Password<input id="password" type="password" minlength="8" required autocomplete="current-password"></label><div class="tools"><button type="submit" value="login">Sign in</button><button type="submit" value="signup">Register</button><button type="button" id="resetPassword">Reset password</button><button type="button" id="closeAuth">Close</button></div></form><p id="authStatus" role="status"></p></dialog><section id="homePage" hidden>
 <div class="home-intro" lang="en">
 <h2>Discover overlooked authors.</h2>
