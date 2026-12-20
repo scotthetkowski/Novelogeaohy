@@ -268,9 +268,13 @@ header{border-bottom-width:0}
 
 
 /* Price-point timeline */
+#timelinePage{max-width:100%;min-width:0;overflow-x:clip;overflow-wrap:break-word}
+#timelinePage img{max-width:100%}
+#timelinePage a{overflow-wrap:anywhere}
 .timeline-intro{font-size:15px;line-height:1.55}
-.price-era{display:grid;grid-template-columns:130px 1fr;gap:18px;border-top:2px solid var(--bookshop-border,#a47b53);padding:20px 0}
-.price-era .price-tag{font:900 34px Fraunces,Georgia,serif;color:var(--bookshop-header,#795048);line-height:1.05}
+.price-era{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;border-top:2px solid var(--bookshop-border,#a47b53);padding:20px 0;max-width:100%}
+.price-era>*{min-width:0}
+.price-era .price-tag{font:900 clamp(26px,4vw,34px) Fraunces,Georgia,serif;color:var(--bookshop-header,#795048);line-height:1.05;overflow-wrap:break-word}
 .price-era .price-years{font:700 13px "Source Sans 3",Arial,sans-serif;color:var(--bookshop-muted,#6b574a);text-transform:uppercase;letter-spacing:.06em;margin-top:6px}
 .price-era .price-real{font:italic 400 13px "Source Sans 3",Arial,sans-serif;color:var(--bookshop-muted,#6b574a);line-height:1.4;margin-top:7px}
 .price-era h3{margin:0 0 8px;font-size:22px}
@@ -284,12 +288,12 @@ header{border-bottom-width:0}
 .timeline-intro{max-width:72ch}
 .price-era h4{margin:14px 0 6px;font-size:16px}
 .timeline-note{border-left:3px solid var(--bookshop-border,#a47b53);padding:8px 14px;margin:16px 0;font-size:14px;line-height:1.55;background:color-mix(in srgb,var(--bookshop-bg,#f3ebdd) 55%,transparent)}
-.timeline-table{width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
-.timeline-table th,.timeline-table td{border-bottom:1px solid var(--bookshop-border,#a47b53);padding:7px 8px;text-align:left;vertical-align:top}
+.timeline-table{width:100%;max-width:100%;border-collapse:collapse;font-size:14px;margin:12px 0}
+.timeline-table th,.timeline-table td{border-bottom:1px solid var(--bookshop-border,#a47b53);padding:7px 8px;text-align:left;vertical-align:top;overflow-wrap:break-word}
 .timeline-biblio{font-size:13.5px;line-height:1.55;padding-left:20px}
-.timeline-biblio li{margin:0 0 7px}
+.timeline-biblio li{margin:0 0 7px;overflow-wrap:anywhere}
 .timeline-toc{font-size:14px;line-height:1.7}
-.timeline-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0}
+.timeline-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0;max-width:100%;min-width:0}
 .timeline-table-wrap .timeline-table{min-width:620px;margin:0}
 .timeline-list{margin:0 0 12px;padding-left:20px;line-height:1.55;font-size:15px}
 .timeline-list li{margin:0 0 7px}
@@ -299,7 +303,7 @@ header{border-bottom-width:0}
 .price-era h4{margin:16px 0 6px}
 
 
-@media(max-width:600px){.price-era{grid-template-columns:1fr;gap:8px}.price-era .price-tag{font-size:30px}.price-cover{width:92px}.price-cover img{width:92px;height:138px}}
+@media(max-width:700px){.price-era{grid-template-columns:minmax(0,1fr);gap:8px;padding:16px 0}.price-era .price-tag{font-size:30px}.price-era .price-years{margin-top:3px}.price-era .price-real{margin-top:4px}.price-cover{width:92px}.price-cover img{width:92px;height:138px}.timeline-intro{max-width:100%}}
 </style><header><h1>novelography.</h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><a href="?view=home" data-view="home">Home</a><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=bookshelf" data-view="bookshelf">My Bookshelf</a><a href="?view=timeline" data-view="timeline">Price Timeline</a></nav><main><section class="panel account-compact" id="account" hidden><div class="bar"><strong>My account</strong><button id="accountOpen">Sign in / Register</button><button id="profileOpen" hidden>My profile</button><button id="logout" hidden>Sign out</button></div><p id="accountStatus" class="muted" role="status">Guest mode · Your collection stays on this device.</p><button id="retrySync" hidden>Retry sync</button><button id="mergeGuest" hidden>Merge guest collection</button></section>
 <dialog id="collector" aria-labelledby="profileTitle">
 <div class="bar"><strong>Private · Only you</strong><button id="dismissProfile">Close</button></div>
@@ -456,7 +460,7 @@ header{border-bottom-width:0}
 <div class="price-era"><div><div class="price-tag">Real terms</div><div class="price-years">1939–2025</div></div><div>
 <h3>Cheaper or pricier, after inflation?</h3>
 <p>Pricier, in the end, and by a lot. If the original 1939 quarter had simply tracked inflation, it would have become about $5.79 by 2025. Instead the last standard rack books wore $9.99 and big-name premiums reached $11.99, roughly double the real price of the first Pocket Books. The path was not straight. Postwar competition made the early-1950s book genuinely cheaper in real terms, around $3.35 to $5.55 in 2025 money. Then cover prices outran inflation through the 1960s, 1970s, and 1980s, reaching roughly $13 to $15 in 2025 money by the early 1990s. Long nominal freezes in the 2000s let inflation quietly erode the real price, until the taller premium format pushed it back up.</p>
-<table class="timeline-table"><thead><tr><th>Year</th><th>Typical cover price</th><th>Benchmark</th><th>What it meant</th></tr></thead><tbody>
+<div class="timeline-table-wrap"><table class="timeline-table"><thead><tr><th>Year</th><th>Typical cover price</th><th>Benchmark</th><th>What it meant</th></tr></thead><tbody>
 <tr><td>1939–40</td><td>25¢</td><td>Movie ticket ≈ 24¢; manufacturing wage 63.2¢/hr</td><td>About one movie, or 24 minutes of gross pay</td></tr>
 <tr><td>1950</td><td>25¢</td><td>Movie ticket ≈ 44¢ before tax</td><td>Just over half a movie ticket; cheapest era in real terms</td></tr>
 <tr><td>1960</td><td>35–50¢</td><td>Minimum wage $1.00/hr</td><td>A third to a half hour of minimum-wage work</td></tr>
@@ -465,7 +469,7 @@ header{border-bottom-width:0}
 <tr><td>1989</td><td>$3.95–$4.95</td><td>Minimum wage $3.35/hr; movie ≈ $3.97</td><td>Above an hour of minimum-wage work, above a movie</td></tr>
 <tr><td>1992</td><td>$5.99</td><td>Minimum wage $4.25/hr; movie $4.15</td><td>About 1.4 hours, about 1.44 movies</td></tr>
 <tr><td>2025</td><td>$9.99–$11.99</td><td>Trade-paperback replacement ≈ $18.57 in one romance sample</td><td>The cheap format ends; its replacement costs roughly double</td></tr>
-</tbody></table>
+</tbody></table></div>
 <p>So the mass market did not merely keep pace with the cost of living. Over its life it climbed from pocket change to a real purchase, even as the books themselves grew larger and better made. That, as much as e-books and vanishing racks, is the story the corner circle tells: a format priced itself out of its own mission, one nickel at a time.</p>
 </div></div>
 
