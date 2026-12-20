@@ -4059,8 +4059,162 @@ const bookCovers = {
           "source": "https://pictures.abebooks.com/isbn/9780312994686-us.jpg",
           "year": 2004
       }
+  ],
+  "Dan Simmons::Ilium": [
+        {
+              "file": "dan-simmons-ilium-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "source": "https://upload.wikimedia.org/wikipedia/en/5/5e/Dan_Simmons_Ilium.jpg",
+              "year": 2003
+        },
+        {
+              "file": "dan-simmons-ilium-paperback.jpg",
+              "format": "paperback",
+              "label": "Trade",
+              "source": "https://pictures.abebooks.com/isbn/9780575072602-us.jpg",
+              "year": 2003
+        }
+  ],
+  "Dan Simmons::Olympos": [
+        {
+              "file": "dan-simmons-olympos-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "source": "https://upload.wikimedia.org/wikipedia/en/8/80/Dan_Simmons_Olympos.jpg",
+              "year": 2005
+        },
+        {
+              "file": "dan-simmons-olympos-paperback.jpg",
+              "format": "paperback",
+              "label": "Trade",
+              "source": "https://pictures.abebooks.com/isbn/9780575072626-us.jpg",
+              "year": 2005
+        }
+  ],
+  "Dan Simmons::The Terror": [
+        {
+              "file": "dan-simmons-the-terror-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "source": "https://upload.wikimedia.org/wikipedia/en/4/42/Terror_simmons.jpg",
+              "year": 2007
+        },
+        {
+              "file": "dan-simmons-the-terror-paperback.jpg",
+              "format": "paperback",
+              "label": "Trade",
+              "source": "https://pictures.abebooks.com/isbn/9780593057636-us.jpg",
+              "year": 2007
+        }
+  ],
+  "Dan Simmons::Muse of Fire": [
+        {
+              "file": "dan-simmons-muse-of-fire-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "source": "https://upload.wikimedia.org/wikipedia/en/1/12/Muse_of_Fire_bookcover.jpg",
+              "year": 2008
+        }
+  ],
+  "Dan Simmons::Drood": [
+        {
+              "file": "dan-simmons-drood-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "source": "https://upload.wikimedia.org/wikipedia/en/a/ab/Drood_bookcover.jpg",
+              "year": 2009
+        },
+        {
+              "file": "dan-simmons-drood-paperback.jpg",
+              "format": "paperback",
+              "label": "Trade",
+              "source": "https://pictures.abebooks.com/isbn/9781847247957-us.jpg",
+              "year": 2009
+        }
+  ],
+  "Dan Simmons::Black Hills": [
+        {
+              "file": "dan-simmons-black-hills-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "source": "https://pictures.abebooks.com/isbn/9780316006989-us.jpg",
+              "year": 2010
+        },
+        {
+              "file": "dan-simmons-black-hills-paperback.jpg",
+              "format": "paperback",
+              "label": "Trade",
+              "source": "https://pictures.abebooks.com/isbn/9781849160896-us.jpg",
+              "year": 2010
+        }
+  ],
+  "Dan Simmons::Flashback": [
+        {
+              "file": "dan-simmons-flashback-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "source": "https://pictures.abebooks.com/isbn/9780316006965-us.jpg",
+              "year": 2011
+        },
+        {
+              "file": "dan-simmons-flashback-paperback.jpg",
+              "format": "paperback",
+              "label": "Trade",
+              "source": "https://pictures.abebooks.com/isbn/9781780870953-us.jpg",
+              "year": 2012
+        }
+  ],
+  "Dan Simmons::The Guiding Nose of Ulfänt Banderōz": [
+        {
+              "file": "dan-simmons-the-guiding-nose-of-ulfant-banderoz-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "source": "https://cdn11.bigcommerce.com/s-65f8qukrjx/images/stencil/640w/products/6771/17228/Simmons_The_Guiding_Nose_of_Ulfant_Banderoz_cover__52029.1687451120.jpg?c=1",
+              "year": 2013
+        }
+  ],
+  "Dan Simmons::The Abominable": [
+        {
+              "file": "dan-simmons-the-abominable-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "source": "https://pictures.abebooks.com/isbn/9780751550283-us.jpg",
+              "year": 2013
+        },
+        {
+              "file": "dan-simmons-the-abominable-paperback.jpg",
+              "format": "paperback",
+              "label": "Trade",
+              "source": "https://pictures.abebooks.com/isbn/9780751548709-us.jpg",
+              "year": 2014
+        }
+  ],
+  "Dan Simmons::The Fifth Heart": [
+        {
+              "file": "dan-simmons-the-fifth-heart-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "source": "https://pictures.abebooks.com/isbn/9780316198820-us.jpg",
+              "year": 2015
+        },
+        {
+              "file": "dan-simmons-the-fifth-heart-paperback.jpg",
+              "format": "paperback",
+              "label": "Trade",
+              "source": "https://pictures.abebooks.com/isbn/9780316198790-us.jpg",
+              "year": 2015
+        }
+  ],
+  "Dan Simmons::This Year's Class Picture": [
+        {
+              "file": "dan-simmons-this-years-class-picture-hardcover.jpg",
+              "format": "hardcover",
+              "label": "Hardcover",
+              "source": "https://c2.bibtopia.com/h/284/543/1362543284.3.l.jpg",
+              "year": 2016
+        }
   ]
-
 };
 function firstEditionCovers(work) {
   return (bookCovers[work] || []).filter(photo =>
