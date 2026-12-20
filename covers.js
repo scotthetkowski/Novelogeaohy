@@ -551,7 +551,7 @@ const bookCovers = {
       "file": "frank-herbert-the-dragon-in-the-sea-hardcover.jpg",
       "format": "hardcover",
       "year": 1956,
-      "source": "http://www.isfdb.org/cgi-bin/pl.cgi?245633"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?245633"
     }
   ],
   "Frank Herbert::The Eyes of Heisenberg": [
@@ -631,7 +631,7 @@ const bookCovers = {
       "file": "frank-herbert-the-worlds-of-frank-herbert-paperback.jpg",
       "format": "paperback",
       "year": 1970,
-      "source": "http://www.isfdb.org/cgi-bin/pl.cgi?50549"
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?50549"
     }
   ],
   "Frank Herbert::Unpublished Stories": [

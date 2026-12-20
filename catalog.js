@@ -1995,11 +1995,22 @@ for(const [title,year,publisher,format,isbn,date,source,pages] of [
  const t=data[author].find(b=>b[1]==="The Village That Moved to Mexico");
  town.title=t[1]="The Town That Moved to Mexico";town.year=t[0]=2004;
  town.note=t[2]="2012 ebook also cataloged as The Village That Moved to Mexico.";
- editions.push({id:town.id+"::original-candidate",workId:town.id,role:"original-candidate",year:2004,date:"2004-04-18",publisher:"iUniverse",format:"Trade paperback",isbn:"9780595309542",cover:null,source:"https://www.fictiondb.com/book/the-town-that-moved-to-mexico~arthur-herzog~142095.htm",verification:"provisional"});
- editions.push({id:town.id+"::2012-ebook",workId:town.id,role:"reprint",year:2012,publisher:"Leslie Mandel Enterprises",format:"Ebook",isbn:null,cover:null,source:"https://sf-encyclopedia.com/entry/herzog_arthur",verification:"provisional"});
+ editions.push({id:author+"::The Town That Moved to Mexico::original-candidate",workId:author+"::The Town That Moved to Mexico",role:"original-candidate",year:2004,date:"2004-04-18",publisher:"iUniverse",format:"Trade paperback",isbn:"9780595309542",cover:null,source:"https://www.fictiondb.com/book/the-town-that-moved-to-mexico~arthur-herzog~142095.htm",verification:"provisional"});
+ editions.push({id:author+"::The Town That Moved to Mexico::2012-ebook",workId:author+"::The Town That Moved to Mexico",role:"reprint",year:2012,publisher:"Leslie Mandel Enterprises",format:"Ebook",isbn:null,cover:null,source:"https://sf-encyclopedia.com/entry/herzog_arthur",verification:"provisional"});
  const ls=works.find(w=>w.id===author+"::L*S*I*T*T");
- const b=data[author].find(b=>b[1]===ls.title);ls.year=b[0]=1983;ls.note=b[2]="1983 reported by bibliographies; original publisher and format unconfirmed. Also reported as Takeover.";
- editions.push({id:ls.id+"::original-candidate",workId:ls.id,role:"original-candidate",year:1983,publisher:null,format:null,isbn:null,cover:null,source:"https://www.fantasticfiction.com/h/arthur-herzog/",verification:"provisional"});
+ const b=data[author].find(b=>b[1]===ls.title);ls.year=b[0]=1983;ls.note=b[2]="Arbor House hardcover, 1983. Also reported as Takeover.";
+ editions.push({id:ls.id+"::original-candidate",workId:ls.id,role:"original-candidate",year:1983,publisher:"Arbor House",format:"Hardcover",isbn:"9780877954705",cover:null,source:"https://www.abebooks.com/9780877954705/LSITT-Herzog-Arthur-9780877959/plp",verification:"provisional"});
+ // Edition records matching the first-edition covers added 2026-12-19, so every
+ // Herzog cover has a record with the same year and format (Bester standard).
+ for(const [title,year,date,isbn,source] of [
+  ["The Village Buyers",2003,"2003-12-07","9780595295012","https://openlibrary.org/isbn/9780595295012"],
+  ["Icetopia",2004,"2004-04-15","9780595309535","https://www.iuniverse.com/en/bookstore/bookdetails/125682-icetopia"],
+  ["Imortalon",2004,"2004-01-04","9780595297627","https://www.iuniverse.com/en/bookstore/bookdetails/125680-imortalon"],
+  ["Polar Swap",2008,null,"9781440108280","https://openlibrary.org/isbn/9781440108280"]
+ ]){
+  const e=editions.find(item=>item.workId===author+"::"+title&&item.role==="original-candidate");
+  if(e)Object.assign(e,{year,date,publisher:"iUniverse",format:"Trade paperback",isbn,source});
+ }
  data[author].sort((a,b)=>a[0]-b[0]);
 }
 
