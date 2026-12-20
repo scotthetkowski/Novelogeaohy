@@ -90,7 +90,7 @@ function collectorProfile(client, account) {
       portrait(canvas.toDataURL('image/jpeg',0.8));
       message.textContent = '';
     } catch {
-      if (request === revision) message.textContent = 'Choose a JPEG, PNG or WebP up to 10 MB.';
+      if (request === revision) message.textContent = 'Choose a JPEG, PNG, or WebP up to 10 MB.';
     } finally {
       if (request === revision) {
         fields.picture.value = '';
@@ -109,7 +109,7 @@ function collectorProfile(client, account) {
       row[field] = fields[field].value.trim();
     row.username = row.username.toLowerCase();
     if (!/^[a-z0-9_]{3,24}$/.test(row.username)) {
-      message.textContent = 'Choose a username with 3–24 letters, numbers or underscores.';
+      message.textContent = 'Choose a username with 3–24 letters, numbers, or underscores.';
       return;
     }
     // The legacy required column mirrors the username; it is never a separate identity.
