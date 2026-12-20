@@ -126,6 +126,7 @@ function collectorProfile(client, account) {
       showVisibility();
       message.textContent = 'Profile saved.';
       if(window.communityRefresh)void window.communityRefresh();
+      if(window.forumRefresh)void window.forumRefresh();
     } catch (error) {
       if (request === revision) message.textContent = error.code === '23505'
         ? 'That username is already taken.' : 'Could not save. Please try again.';
