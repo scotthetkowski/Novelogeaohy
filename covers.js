@@ -4542,6 +4542,13 @@ Object.assign(bookCovers,{
    "label": "Hardcover",
    "year": 1972,
    "source": "https://pictures.abebooks.com/isbn/9780151997404-us.jpg"
+  },
+  {
+   "file": "robin-cook-the-year-of-the-intern-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1973,
+   "source": "https://pictures.abebooks.com/inventory/32474276641._SL1500_.jpg"
   }
  ],
  "Robin Cook::Coma": [
@@ -4630,7 +4637,14 @@ Object.assign(bookCovers,{
    "format": "hardcover",
    "label": "Hardcover",
    "year": 1985,
-   "source": "https://pictures.abebooks.com/isbn/9780399129667-us.jpg"
+   "source": "https://pictures.abebooks.com/inventory/1347614095._SL1500_.jpg"
+  },
+  {
+   "file": "robin-cook-mindbend-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1986,
+   "source": "https://pictures.abebooks.com/inventory/15500762645._SL1500_.jpg"
   }
  ],
  "Robin Cook::Outbreak": [
@@ -4646,7 +4660,7 @@ Object.assign(bookCovers,{
    "format": "paperback",
    "label": "Mass Market",
    "year": 1988,
-   "source": "https://pictures.abebooks.com/isbn/9780425106877-us.jpg"
+   "source": "https://pictures.abebooks.com/inventory/1000586596._SL1500_.jpg"
   }
  ],
  "Robin Cook::Mortal Fear": [
@@ -4662,7 +4676,7 @@ Object.assign(bookCovers,{
    "format": "paperback",
    "label": "Mass Market",
    "year": 1989,
-   "source": "https://pictures.abebooks.com/isbn/9780425113882-us.jpg"
+   "source": "https://pictures.abebooks.com/inventory/31788193220._SL1500_.jpg"
   }
  ],
  "Robin Cook::Mutation": [
@@ -4678,7 +4692,7 @@ Object.assign(bookCovers,{
    "format": "paperback",
    "label": "Mass Market",
    "year": 1990,
-   "source": "https://pictures.abebooks.com/isbn/9780425119655-us.jpg"
+   "source": "https://pictures.abebooks.com/inventory/32353339353._SL1500_.jpg"
   }
  ],
  "Robin Cook::Harmful Intent": [
@@ -4687,14 +4701,7 @@ Object.assign(bookCovers,{
    "format": "hardcover",
    "label": "Hardcover",
    "year": 1990,
-   "source": "https://pictures.abebooks.com/isbn/9780399134814-us.jpg"
-  },
-  {
-   "file": "robin-cook-harmful-intent-paperback.jpg",
-   "format": "paperback",
-   "label": "Mass Market",
-   "year": 1991,
-   "source": "https://pictures.abebooks.com/isbn/9780425125465-us.jpg"
+   "source": "https://pictures.abebooks.com/inventory/31795101334._SL1500_.jpg"
   }
  ],
  "Robin Cook::Vital Signs": [
@@ -4710,7 +4717,7 @@ Object.assign(bookCovers,{
    "format": "paperback",
    "label": "Mass Market",
    "year": 1992,
-   "source": "https://pictures.abebooks.com/isbn/9780425131763-us.jpg"
+   "source": "https://d3525k1ryd2155.cloudfront.net/h/566/179/1523179566.0.l.jpg"
   }
  ],
  "Robin Cook::Blindsight": [
@@ -4726,7 +4733,7 @@ Object.assign(bookCovers,{
    "format": "paperback",
    "label": "Mass Market",
    "year": 1993,
-   "source": "https://pictures.abebooks.com/isbn/9780425136195-us.jpg"
+   "source": "https://covers.readinglength.com/aXhRSn2x-L.webp"
   }
  ],
  "Robin Cook::Terminal": [
@@ -4774,7 +4781,7 @@ Object.assign(bookCovers,{
    "format": "paperback",
    "label": "Mass Market",
    "year": 1996,
-   "source": "https://pictures.abebooks.com/isbn/9780425151860-us._SL500_.jpg"
+   "source": "https://images.pangobooks.com/book_images/6iQVlr5KiiQVb8JdYTxAQ8GSLpJ2/1661098712167_6iQVlr5KiiQVb8JdYTxAQ8GSLpJ2?width=800&quality=85&crop=1%3A1"
   }
  ],
  "Robin Cook::Contagion": [
@@ -4790,7 +4797,7 @@ Object.assign(bookCovers,{
    "format": "paperback",
    "label": "Mass Market",
    "year": 1996,
-   "source": "https://pictures.abebooks.com/isbn/9780425155943-us._SL500_.jpg"
+   "source": "https://rezised-images.knhbt.cz/1920x1920/61766838.webp"
   }
  ],
  "Robin Cook::Chromosome 6": [
@@ -4806,7 +4813,7 @@ Object.assign(bookCovers,{
    "format": "paperback",
    "label": "Mass Market",
    "year": 1998,
-   "source": "https://pictures.abebooks.com/isbn/9780425161241-us._SL500_.jpg"
+   "source": "https://www.picclickimg.com/OYQAAOSwsidkkhBt/Chromosome-6-by-Robin-Cook-Paperback.webp"
   }
  ],
  "Robin Cook::Invasion": [
@@ -4815,7 +4822,7 @@ Object.assign(bookCovers,{
    "format": "paperback",
    "label": "Mass Market",
    "year": 1997,
-   "source": "https://pictures.abebooks.com/isbn/9780425155400-us._SL500_.jpg"
+   "source": "https://www.bobshop.co.za/invasion-by-robin-cook/p/688699724"
   }
  ],
  "Robin Cook::Toxin": [
@@ -4824,14 +4831,14 @@ Object.assign(bookCovers,{
    "format": "hardcover",
    "label": "Hardcover",
    "year": 1998,
-   "source": "https://pictures.abebooks.com/isbn/9780399143168-us._SL500_.jpg"
+   "source": "https://www.betweenthecovers.com/pages/books/157017/robin-cook/toxin"
   },
   {
    "file": "robin-cook-toxin-paperback.jpg",
    "format": "paperback",
    "label": "Mass Market",
    "year": 1999,
-   "source": "https://pictures.abebooks.com/isbn/9780425166611-us._SL500_.jpg"
+   "source": "https://i.ebayimg.com/images/g/ho4AAOSwTfFbM6xd/s-l1600.jpg"
   }
  ],
  "Robin Cook::Vector": [
@@ -4847,7 +4854,7 @@ Object.assign(bookCovers,{
    "format": "paperback",
    "label": "Mass Market",
    "year": 2000,
-   "source": "https://pictures.abebooks.com/isbn/9780425172995-us._SL500_.jpg"
+   "source": "https://rezised-images.knhbt.cz/1920x1920/41977917.jpg"
   }
  ],
  "Robin Cook::Abduction": [
@@ -4856,7 +4863,7 @@ Object.assign(bookCovers,{
    "format": "paperback",
    "label": "Mass Market",
    "year": 2000,
-   "source": "https://pictures.abebooks.com/isbn/9780425177365-us._SL500_.jpg"
+   "source": "https://pictures.abebooks.com/inventory/31797737420._SL500_.jpg"
   }
  ],
  "Robin Cook::Shock": [
@@ -4872,7 +4879,7 @@ Object.assign(bookCovers,{
    "format": "paperback",
    "label": "Mass Market",
    "year": 2002,
-   "source": "https://pictures.abebooks.com/isbn/9780425182864-us._SL500_.jpg"
+   "source": "https://pictures.abebooks.com/inventory/31613939999._SL500_.jpg"
   }
  ],
  "Robin Cook::Seizure": [
@@ -4904,7 +4911,7 @@ Object.assign(bookCovers,{
    "format": "paperback",
    "label": "Mass Market",
    "year": 2006,
-   "source": "https://pictures.abebooks.com/isbn/9780425207345-us._SL500_.jpg"
+   "source": "https://images1.penguinrandomhouse.com/cover/9780425207345"
   }
  ],
  "Robin Cook::Crisis": [
@@ -4936,7 +4943,7 @@ Object.assign(bookCovers,{
    "format": "paperback",
    "label": "Mass Market",
    "year": 2008,
-   "source": "https://pictures.abebooks.com/isbn/9780425222881-us._SL500_.jpg"
+   "source": "https://pictures.abebooks.com/inventory/32353342983._SL500_.jpg"
   }
  ],
  "Robin Cook::Foreign Body": [
@@ -4945,14 +4952,14 @@ Object.assign(bookCovers,{
    "format": "hardcover",
    "label": "Hardcover",
    "year": 2008,
-   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780399155024"
+   "source": "https://pictures.abebooks.com/inventory/32386705059._SL500_.jpg"
   },
   {
    "file": "robin-cook-foreign-body-paperback.jpg",
    "format": "paperback",
    "label": "Mass Market",
    "year": 2009,
-   "source": "https://images1.penguinrandomhouse.com/cover/9780425228951"
+   "source": "https://pictures.abebooks.com/inventory/32353337531._SL500_.jpg"
   }
  ],
  "Robin Cook::Intervention": [
@@ -4961,7 +4968,7 @@ Object.assign(bookCovers,{
    "format": "hardcover",
    "label": "Hardcover",
    "year": 2009,
-   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780399155703"
+   "source": "https://pictures.abebooks.com/isbn/9780399155703-us._SL500_.jpg"
   },
   {
    "file": "robin-cook-intervention-paperback.jpg",
@@ -4977,14 +4984,14 @@ Object.assign(bookCovers,{
    "format": "hardcover",
    "label": "Hardcover",
    "year": 2010,
-   "source": "https://images1.penguinrandomhouse.com/cover/9780399156625"
+   "source": "https://pictures.abebooks.com/isbn/9780399156625-us._SL500_.jpg"
   },
   {
    "file": "robin-cook-cure-paperback.jpg",
    "format": "paperback",
    "label": "Mass Market",
    "year": 2011,
-   "source": "https://images1.penguinrandomhouse.com/cover/9780425242605"
+   "source": "https://pictures.abebooks.com/inventory/32333299848._SL500_.jpg"
   }
  ],
  "Robin Cook::Death Benefit": [
@@ -4993,14 +5000,14 @@ Object.assign(bookCovers,{
    "format": "hardcover",
    "label": "Hardcover",
    "year": 2011,
-   "source": "https://images1.penguinrandomhouse.com/cover/9780399157462"
+   "source": "https://pictures.abebooks.com/isbn/9780399157462-us._SL500_.jpg"
   },
   {
    "file": "robin-cook-death-benefit-paperback.jpg",
    "format": "paperback",
    "label": "Mass Market",
    "year": 2012,
-   "source": "https://images1.penguinrandomhouse.com/cover/9780425250365"
+   "source": "https://pictures.abebooks.com/inventory/31086062430._SL500_.jpg"
   }
  ],
  "Robin Cook::Nano": [
