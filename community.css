@@ -49,3 +49,4 @@
 
 .community-shelf-sort{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px;margin:12px 0;font-size:14px;font-weight:600}
 .community-shelf-sort select{min-width:0;max-width:100%;width:auto}
+.community-actions a{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border:1px solid var(--bookshop-border,#b47a36);border-radius:6px;background:var(--bookshop-panel,#fff9ea);color:var(--bookshop-text,#372b21);font-weight:bold;text-decoration:none}
