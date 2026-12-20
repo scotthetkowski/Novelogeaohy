@@ -1369,6 +1369,7 @@ for(let {a,b} of rows){
   const editionEntries=[{record:original,isOriginal:true},...(pb?[{record:pb,isOriginal:false}]:[]),...(hc?[{record:hc,isOriginal:false}]:[]),...other.map(record=>({record,isOriginal:false})),...alternate.map(record=>({record,isOriginal:false}))];
   const recordYear=record=>record?.year||Number(String(record?.date||'').slice(0,4))||null;
   const recordFormat=record=>/hardcover|hardback/i.test(record?.format||'')?'hardcover':/paperback/i.test(record?.format||'')?'paperback':null;
+  editionEntries.sort((x,y)=>{const rank=e=>/paperback/i.test(e.record?.format||'')?0:/hardcover|hardback/i.test(e.record?.format||'')?1:2;return rank(x)-rank(y)});
   const coverAssignments=new Map();
   for(const exact of [true,false]){
     for(const entry of editionEntries){
