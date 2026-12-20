@@ -977,7 +977,7 @@ header{padding-inline:clamp(20px,3vw,48px)}
 <div class="tools" id="collectionTools"><button id="collectionSignIn" type="button">Sign In to Save Books</button><label class="checklabel" id="missingLabel"><input type="checkbox" id="missing"> Missing Only</label><button id="print">Print Checklist</button><button id="export">Export Collection</button><button id="import">Import Backup</button><input id="file" type="file" accept="application/json" hidden></div>
 <div id="progress" hidden></div><div id="list"></div>
 </section><footer>A growing reference for collectors of classic paperback-era fiction and its overlooked authors. We work hard to keep Novelography as accurate as possible, but it may contain errors. Always verify edition details before buying or selling.</footer></main><dialog id="detail"><div id="info"></div><button onclick="document.getElementById('detail').close()">Close</button></dialog><script>
-</script><script src="./catalog.js?v=clarke-us-1"></script>
+</script><script src="./catalog.js?v=genres-1"></script>
 <script src="./covers.js?v=clarke-us-1"></script><script src="./artists.js?v=clarke-us-1"></script><script src="./publishers.js?v=clarke-1"></script><script src="./spotlights.js?v=spotlights-1"></script><script>
 let owned=new Set();let mine=false;const collapsed=new Set(),revealMissing=new Set();const surname=a=>a.replace(/\s+(III|II|IV|Jr\.?|Sr\.?)$/i,'').split(' ').pop();const key=(a,b)=>a+'::'+b[1];function save(){if(window.collectionOwner?.())window.accountSave?.()}let active=null,page='home';const kind=b=>/related novel by|estate-authorized sequel/i.test(b[2]||'')?'related':/nonfiction|memoir|screenplay|collection|essay|poem/i.test(b[2]||'')?'other':/#\d/.test(b[2]||'')?'series':'standalone';function sourceLink(url,label){const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}function isbnValid(isbn){const v=String(isbn||'').replace(/[^0-9X]/gi,'');if(v.length===10)return [...v].reduce((n,c,i)=>n+(c.toUpperCase()==='X'?10:Number(c))*(10-i),0)%11===0;if(v.length===13)return [...v].reduce((n,c,i)=>n+Number(c)*(i%2?3:1),0)%10===0;return false}const $=id=>document.getElementById(id);function el(tag,txt,cls){let e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;return e}
 const profiles=typeof authorProfiles!=='undefined'?authorProfiles:{};
@@ -1057,23 +1057,125 @@ const knownGenres={
  'Robin Cook::Outbreak':{'Science Thriller':['Medical','Biological'],'Disaster Thriller':['Biological']},
  'Robin Cook::Mutation':{'Science Thriller':['Medical','Genetic Engineering']}
 };
-const cleanLabel=s=>String(s).replace(/\b\d+\b/g,'').replace(/\s+/g,' ').trim().replace(/\b\w/g,c=>c.toUpperCase());
-function genresOf(a,b){return knownGenres[key(a,b)]||(typeof additionalGenreTags!=='undefined'?additionalGenreTags[key(a,b)]:null)||(/nonfiction|memoir/i.test(b[2]||'')?{'Nonfiction':[]}:/film novelization/i.test(b[2]||'')?{'Novelization':[]}:{'Unclassified':[]})}
+// Genre taxonomy (cleaned 2026-12-20): raw tags in catalog.js / knownGenres
+// arrive in several shapes and spellings (object form, list form, lowercase,
+// near-duplicates like Historical / Historical Fiction). Everything the site
+// shows or filters by passes through normalizeGenres(), so each label is
+// Title Case, merged with its duplicates, and backed by at least one book.
+// Science Fiction and Science Thriller stay distinct on purpose.
+const cleanLabel=s=>{const t=String(s).replace(/\b\d+\b/g,'').replace(/\s+/g,' ').trim();if(t.length<=1)return'';
+ const special={'coming-of-age':'Coming-of-Age','small-town horror':'Small-Town Horror','tie-in':'Tie-In','hard sf':'Hard SF','fbi procedural':'FBI Procedural','cosmological sf':'Cosmological SF','military sf':'Military SF','social sf':'Social SF','sense of wonder':'Sense of Wonder','fix-up / sequel':'Fix-Up/Sequel'};
+ return special[t.toLowerCase()]||t.toLowerCase().replace(/(^|[\s\-\/])(\w)/g,(m,p,c)=>p+c.toUpperCase()).replace(/\bSf\b/g,'SF')};
+// Raw genre -> [canonical genre, subgenre to keep the distinction], or null to drop.
+const genreAliases={
+ 'anthology':['Short Stories'],'aviation':['Thriller','Aviation'],'collection':['Short Stories'],
+ 'crime fiction':['Crime'],'dark fantasy':['Fantasy','Dark Fantasy'],'disaster':['Disaster Thriller'],
+ 'drama':['General Fiction','Drama'],'dystopian':['Science Fiction','Dystopian'],
+ 'dystopian thriller':['Science Fiction','Dystopian'],'fairy tale':['Fantasy','Fairy Tale'],
+ 'ghost story':['Horror','Ghosts'],'hard case crime':['Crime','Hard Case Crime'],
+ 'historical':['Historical Fiction'],'historical fiction':['Historical Fiction'],
+ 'illustrated novella':['Novella'],'medical fiction':['Science Thriller','Medical'],
+ 'novella collection':['Novella'],'novellas':['Novella'],
+ 'psychological horror':['Horror','Psychological'],'psychological thriller':['Thriller','Psychological'],
+ 'quest fiction':['Fantasy','Quest'],'science fiction thriller':['Science Thriller'],
+ 'sea story':['Adventure','Maritime'],'short fiction':['Short Stories'],
+ 'short stories':['Short Stories'],'short story collection':['Short Stories'],
+ 'spy':['Thriller','Espionage'],'supernatural thriller':['Thriller','Supernatural'],
+ 'vampire fiction':['Horror','Vampires'],'werewolf fiction':['Horror','Werewolves']};
+// One-book form/theme labels that belong as a subgenre of the book's other genre.
+const subgenreOnlyGenres={'romance':'Romance','screenplay':'Screenplay','serial novel':'Serial Novel','sports':'Sports','survival':'Survival'};
+// Raw subgenre -> canonical subgenre, [genre, subgenre] to promote, or null to drop
+// (series/franchise names are not subgenres).
+const subgenreAliases={
+ 'biotech':'Biological','colonisation':'Colonization','coming of age':['Coming-of-Age'],
+ 'creature':'Creature Features','erotic horror':'Erotic Horror','ghost story':'Ghosts',
+ 'gothic horror':'Gothic','hard science fiction':'Hard SF','hardboiled mystery':'Hardboiled',
+ 'humour':['Humor'],'mythological horror':'Mythological Horror','near-future':'Near Future',
+ 'noir mystery':'Noir','ocean':'Maritime','political':'Politics','post-apocalypse':'Post-Apocalyptic',
+ 'psychic':'Psychic Powers','sea':'Maritime','small town':'Small-Town Horror',
+ 'supernatural horror':'Supernatural','hyperion cantos':null,'jack vance homage':null,
+ 'joe kurtz':null,'seasons of horror':null,'shakespeare':null,'sherlock holmes':null,
+ 'adventure':['Adventure'],'collection':['Short Stories'],'disaster':['Disaster Thriller'],
+ 'linked collection':['Short Stories'],'novella':['Novella'],'novella collection':['Novella'],
+ 'retrospective':['Short Stories'],'sea story':['Adventure','Maritime'],
+ 'short fiction':['Short Stories'],'short stories':['Short Stories'],
+ 'technothriller':['Science Thriller','Technological'],'thriller':['Thriller']};
+// Under a bare Fiction tag, the subgenre is the real genre; promote it.
+const fictionPromotions={
+ 'aviation':['Thriller','Aviation'],'crime fiction':['Crime'],'dystopian thriller':['Science Fiction','Dystopian'],
+ 'espionage thriller':['Thriller','Espionage'],'fantasy':['Fantasy'],'historical':['Historical Fiction'],
+ 'historical adventure':['Adventure','Historical Adventure'],'historical fiction':['Historical Fiction'],
+ 'historical horror':['Horror','Historical Horror'],'historical mystery':['Mystery','Historical Mystery'],
+ 'horror':['Horror'],'literary thriller':['Thriller','Literary'],
+ 'mountaineering thriller':['Thriller','Mountaineering'],
+ 'near-future science fiction':['Science Fiction','Near Future'],'science fiction':['Science Fiction'],
+ 'short fiction':['Short Stories'],'suspense':['Thriller','Suspense'],
+ 'suspense thriller':['Thriller','Suspense'],'war novel':['Historical Fiction','War']};
+// List-form tags (a few Greg Bear records): first entry is the genre, the rest
+// are subgenres unless they name a genre of their own.
+const listTagGenres={
+ 'adventure':['Adventure'],'biological thriller':['Science Thriller','Biological'],
+ 'conspiracy thriller':['Thriller','Conspiracy'],'ghost story':['Horror','Ghosts'],
+ 'horror':['Horror'],'near-future thriller':['Science Thriller','Near Future'],
+ 'short story collection':['Short Stories'],'star wars':['Tie-In','Star Wars'],
+ 'techno-thriller':['Science Thriller','Technological'],'tie-in novel':['Tie-In']};
+function normalizeGenres(raw){
+ const out={};
+ const add=(genre,sub)=>{genre=cleanLabel(genre);if(!genre)return;out[genre]=out[genre]||[];
+  sub=sub&&cleanLabel(sub);if(sub&&!out[genre].includes(sub))out[genre].push(sub)};
+ const addSub=(genre,rawSub)=>{
+  const k=String(rawSub).trim().toLowerCase();
+  if(k in subgenreAliases){const v=subgenreAliases[k];if(v===null)return;
+   if(Array.isArray(v)){add(v[0],v[1]);return}add(genre,v);return}
+  add(genre,rawSub)};
+ if(Array.isArray(raw)){
+  const [primary,...rest]=raw,primaryGenre=(genreAliases[String(primary).trim().toLowerCase()]||[primary])[0];
+  add(primaryGenre);
+  for(const tag of rest){const k=String(tag).trim().toLowerCase();
+   if(k in listTagGenres){const v=listTagGenres[k];add(v[0],v[1])}
+   else if(k in genreAliases){const v=genreAliases[k];add(v[0],v[1])}
+   else addSub(primaryGenre,tag)}
+ }else if(raw&&typeof raw==='object'){
+  const hasPoetry=Object.keys(raw).some(g=>g.trim().toLowerCase()==='poetry');
+  const deferred=[];
+  for(const [rawGenre,rawSubs] of Object.entries(raw)){
+   const k=rawGenre.trim().toLowerCase(),subs=Array.isArray(rawSubs)?rawSubs:[rawSubs];
+   if(k==='collection'&&hasPoetry)continue; // a poetry collection is not Short Stories
+   if(k in subgenreOnlyGenres){deferred.push(subgenreOnlyGenres[k]);continue}
+   if(k==='fiction'||k==='general fiction'){
+    const leftover=[];let promoted=null;
+    for(const sub of subs){const sk=String(sub).trim().toLowerCase();
+     if(sk in fictionPromotions){const v=fictionPromotions[sk];add(v[0],v[1]);promoted=promoted||v[0]}
+     else if(sk in subgenreAliases&&subgenreAliases[sk]===null)continue;
+     else leftover.push(sub)}
+    // Leftover themes belong with the promoted genre, not a bare Fiction tag.
+    for(const sub of leftover)addSub(promoted||'General Fiction',sub);
+    if(!subs.length||!promoted)add('General Fiction');
+    continue}
+   const v=genreAliases[k]||[rawGenre];
+   add(v[0],v[1]);
+   for(const sub of subs)addSub(v[0],sub);
+  }
+  for(const sub of deferred)add(Object.keys(out)[0]||'General Fiction',sub);
+ }
+ return Object.keys(out).length?out:{'Unclassified':[]};
+}
+function genresOf(a,b){return normalizeGenres(knownGenres[key(a,b)]||(typeof additionalGenreTags!=='undefined'?additionalGenreTags[key(a,b)]:null)||(/nonfiction|memoir/i.test(b[2]||'')?{'Nonfiction':[]}:/film novelization/i.test(b[2]||'')?{'Novelization':[]}:{'Unclassified':[]}))}
 function catalogEditions(a,b){return editionsFor(key(a,b)).filter(e=>['original-candidate','first-paperback','first-hardcover','additional-standard','alternate-title'].includes(e.role))}
 function paperbackOriginal(a,b,type){const records=catalogEditions(a,b),original=records.find(e=>e.role==='original-candidate');if(!original)return false;const format=formatKey(original.format);if(type==='originalMass'?format!=='mass':!['mass','trade','paperback'].includes(format))return false;
 // A same-year hardcover is ambiguous when edition chronology is not established.
 return !records.some(e=>e.role==='first-hardcover'&&(!e.year||e.year<=b[0]));}
 function matchesBook({a,b},f){const editionList=catalogEditions(a,b),genres=genresOf(a,b);
  const terms=(a+' '+b.join(' ')+' '+Object.entries(genres).flat().join(' ')+' '+editionList.map(e=>[e.title,e.isbn,e.publisher].filter(Boolean).join(' ')).join(' ')).toLowerCase();
- return (!f.q||terms.includes(f.q.toLowerCase()))&&(!f.decade||Math.floor(b[0]/10)*10===Number(f.decade))&&(!f.genre||Object.keys(genres).some(g=>cleanLabel(g)===f.genre))&&(!f.subgenre||(f.genre?Object.entries(genres).filter(([g])=>cleanLabel(g)===f.genre).flatMap(([,v])=>v):Object.values(genres).flat()).map(cleanLabel).includes(f.subgenre))&&(!f.publicationType||paperbackOriginal(a,b,f.publicationType))&&(!(f.publisher||f.format)||editionList.some(e=>(!f.publisher||e.publisher===f.publisher)&&(!f.format||formatKey(e.format)===f.format)));
+ return (!f.q||terms.includes(f.q.toLowerCase()))&&(!f.decade||Math.floor(b[0]/10)*10===Number(f.decade))&&(!f.genre||Object.hasOwn(genres,f.genre))&&(!f.subgenre||(f.genre?(genres[f.genre]||[]):Object.values(genres).flat()).includes(f.subgenre))&&(!f.publicationType||paperbackOriginal(a,b,f.publicationType))&&(!(f.publisher||f.format)||editionList.some(e=>(!f.publisher||e.publisher===f.publisher)&&(!f.format||formatKey(e.format)===f.format)));
 }
 const filterIds=['decade','genre','subgenre','publisher','format','publicationType'];
 function fillOptions(id,values){const sel=$(id);for(const [v,label] of values){const opt=el('option',label);opt.value=v;sel.append(opt)}}
 function setFilterValue(id,value){const select=$(id);select.value=[...select.options].some(o=>o.value===value)?value:''}
-function refreshSubgenres(preferred){const selected=$('genre').value,sel=$('subgenre');sel.replaceChildren(el('option','All Subgenres'));sel.options[0].value='';const subgenres=[...new Set(allRows.flatMap(({a,b})=>selected?Object.entries(genresOf(a,b)).filter(([g])=>cleanLabel(g)===selected).flatMap(([,v])=>v):Object.values(genresOf(a,b)).flat()).map(cleanLabel).filter(Boolean))].sort();fillOptions('subgenre',subgenres.map(s=>[s,s]));setFilterValue('subgenre',preferred)}
+function refreshSubgenres(preferred){const selected=$('genre').value,sel=$('subgenre');sel.replaceChildren(el('option','All Subgenres'));sel.options[0].value='';const subgenres=[...new Set(allRows.flatMap(({a,b})=>selected?genresOf(a,b)[selected]||[]:Object.values(genresOf(a,b)).flat()))].sort();fillOptions('subgenre',subgenres.map(s=>[s,s]));setFilterValue('subgenre',preferred)}
 function updateBookFilters(){const params=new URLSearchParams(location.search);if(page==='books'){params.set('view','books');for(const id of ['q',...filterIds]){const value=$(id).value.trim();if(value)params.set(id,value);else params.delete(id)}history.replaceState({},'',location.pathname+'?'+params.toString()+location.hash)}render()}
 fillOptions('decade',[...new Set(allRows.map(({b})=>Math.floor(b[0]/10)*10))].sort((a,b)=>a-b).map(y=>[String(y),y+'s']));
-fillOptions('genre',[...new Set(allRows.flatMap(({a,b})=>Object.keys(genresOf(a,b))).map(cleanLabel).filter(Boolean))].sort().map(s=>[s,s]));
+fillOptions('genre',[...new Set(allRows.flatMap(({a,b})=>Object.keys(genresOf(a,b))))].sort().map(s=>[s,s]));
 fillOptions('publisher',[...new Set(allRows.flatMap(({a,b})=>catalogEditions(a,b).map(e=>e.publisher)).filter(Boolean))].sort((a,b)=>a.localeCompare(b)).map(s=>[s,s]));
 const fictionSource=slug=>'https://www.fantasticfiction.com/'+slug.split('-').pop()[0]+'/'+slug+'/';
 const authorPortraits={
