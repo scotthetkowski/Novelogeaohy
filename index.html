@@ -60,6 +60,18 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 @media(max-width:600px){.book{grid-template-columns:68px minmax(0,1fr) 47px;gap:9px}.book .cover-wrap,.book .cover{width:68px}.book .cover{height:100px}.book .inline-book-title{font-size:16px}.book .checklabel{flex-direction:column;gap:2px}}
 
 
+/* Per-edition rows keep each cover beside the information for that edition. */
+.book{grid-template-columns:minmax(0,1fr) 72px}
+.book .edition-rows{display:grid;gap:12px;margin-top:8px}
+.book .edition-row{display:grid;grid-template-columns:85px minmax(0,1fr);gap:14px;align-items:start}
+.book .edition-cover{width:85px;min-width:0}
+.book .edition-cover .cover{width:85px;height:125px}
+.book .edition-info{min-width:0;overflow-wrap:anywhere}
+.book .edition-info .edition-line{margin-top:0}
+@media(max-width:600px){.book{grid-template-columns:minmax(0,1fr) 47px}.book .edition-row{grid-template-columns:68px minmax(0,1fr);gap:9px}.book .edition-cover,.book .edition-cover .cover{width:68px}.book .edition-cover .cover{height:100px}}
+@media print{.book .edition-row{break-inside:avoid}}
+
+
 /* A quiet reference-library introduction and author profiles. */
 .home-intro{padding:8px 12px 4px}
 .home-intro .intro{text-align:left}
@@ -1340,30 +1352,61 @@ for(let {a,b} of rows){
   const coverWrap=el('div','','cover-wrap');
   const formatName=e=>{const f=e?.format||'';if(/large print/i.test(f))return 'Large Print';if(/mass.market paperback/i.test(f))return 'Mass Market Paperback';if(/trade paperback/i.test(f))return 'Trade Paperback';if(/hardcover|hardback/i.test(f))return 'Hardcover';if(/paperback/i.test(f))return 'Paperback (Type Unconfirmed)';return 'Format Unconfirmed'};
   const photos=renderCovers(coverWrap,key(a,b));
+  const coverGroups=photos.map((photo,i)=>({photo,group:coverWrap.children[i],used:false}));
+  const editionEntries=[{record:original,isOriginal:true},...(pb?[{record:pb,isOriginal:false}]:[]),...(hc?[{record:hc,isOriginal:false}]:[]),...other.map(record=>({record,isOriginal:false})),...alternate.map(record=>({record,isOriginal:false}))];
+  const recordYear=record=>record?.year||Number(String(record?.date||'').slice(0,4))||null;
+  const recordFormat=record=>/hardcover|hardback/i.test(record?.format||'')?'hardcover':/paperback/i.test(record?.format||'')?'paperback':null;
+  const coverAssignments=new Map();
+  for(const exact of [true,false]){
+    for(const entry of editionEntries){
+      if(!entry.record||coverAssignments.has(entry))continue;
+      const matched=coverGroups.find(item=>!item.used&&item.photo.format===recordFormat(entry.record)&&(!exact||item.photo.year===recordYear(entry.record)));
+      if(matched){matched.used=true;coverAssignments.set(entry,matched)}
+    }
+  }
   c.append(el('h3',b[1],'inline-book-title'));
   if(booksPage){const by=el('p','','book-context');by.append(routeLink(a,authorURL(a)));c.append(by);const tags=genresOf(a,b),labels=Object.entries(tags).filter(([g])=>g!=='Unclassified').map(([g,subs])=>g+(subs.length?' — '+subs.join(', '):''));if(labels.length)c.append(el('p',labels.join(' · '),'book-context'))}
   const context=(b[2]||'').split(/;\s*/).filter(s=>/^(As |With |Also titled |Alternate title|Nonfiction|Memoir|Screenplay|Collection|Essay|Novella|Related novel|Estate-authorized|Film novelization|attribution and edition unverified)/i.test(s)).map(s=>s.trim()).join(' · ');
-  function addEdition(record,isOriginal){
+  const editionRows=el('div','','edition-rows');
+  c.append(editionRows);
+  function addEdition(entry){
+    const {record,isOriginal}=entry;
+    const editionRow=el('div','','edition-row');
+    const matched=coverAssignments.get(entry);
+    if(matched){
+      matched.group.className='edition-cover';
+      editionRow.append(matched.group);
+    }else{
+      const coverCell=el('div','','edition-cover');
+      coverCell.append(el('div','Cover pending','cover'));
+      editionRow.append(coverCell);
+    }
+    const info=el('div','','edition-info');
     const row=el('div','','edition-line');
-    const editionYear=record?.year||Number(String(record?.date||'').slice(0,4))||null;
+    const editionYear=recordYear(record);
     const year=isOriginal?b[0]:editionYear;
     if(year)row.append(el('strong',String(year),'edition-year'));
-    const hasCover=record&&photos.some(photo=>photo.year===year&&formatName(record).toLowerCase().includes(photo.format));
+    const hasCover=Boolean(matched);
     const details=[record?.title&&record.title!==b[1]?record.title:null,record?formatName(record):'Edition Details Pending',record?.publisher,record?.country,!isOriginal&&record?.verification==='provisional'?(hasCover?'Other details provisional':'Unverified'):null].filter(Boolean).join(' · ');
     row.append(document.createTextNode((year?' · ':'')+details));
-    c.append(row);
+    info.append(row);
     if(record){
       const price=checkerPrice(record);
       const biblio=[record.pages?record.pages+' pp.':null,...checkerIdentifiers(record).map(x=>(x.kind==='isbn'?'ISBN ':'Catalog ')+x.value),price?'Cover price '+price.label:null].filter(Boolean).join(' · ');
-      if(biblio)c.append(el('div',biblio,'edition-biblio'));
-      if(record.points)c.append(el('div','First printing points: '+record.points,'edition-points'));
+      if(biblio)info.append(el('div',biblio,'edition-biblio'));
+      if(record.points)info.append(el('div','First printing points: '+record.points,'edition-points'));
     }
+    editionRow.append(info);
+    editionRows.append(editionRow);
   }
-  addEdition(original,true);
-  if(pb)addEdition(pb,false);
-  if(hc)addEdition(hc,false);
-  for(const e of other)addEdition(e,false);
-  for(const e of alternate)addEdition(e,false);
+  for(const entry of editionEntries)addEdition(entry);
+  for(const item of coverGroups){
+    if(item.used)continue;
+    item.group.className='edition-cover';
+    const editionRow=el('div','','edition-row');
+    editionRow.append(item.group,el('div','','edition-info'));
+    editionRows.append(editionRow);
+  }
   const bookDescription=typeof bookDescriptions!=='undefined'?bookDescriptions[key(a,b)]:null;
   if(bookDescription){const ph=el('p','Plot Summary');ph.style.cssText='font-weight:bold;font-size:13px;margin:7px 0 0';c.append(ph);const pd=el('p',bookDescription,'book-description');pd.style.marginTop='2px';c.append(pd)}
   if(context){const cx=el('p',context,'book-context');cx.style.fontStyle='italic';c.append(cx)}
@@ -1388,7 +1431,7 @@ for(let {a,b} of rows){
   for(const e of alternate)addSource(e.source,'Alternate title: '+e.title);
   if(pb&&pb.verification==='provisional'&&!photos.some(photo=>photo.format==='paperback')){sources.append(el('p','Early paperback edition documented by the linked source; first-edition priority and artwork are not yet confirmed.'));hasSources=true}
   if(hasSources)c.append(sources);
-  r.append(coverWrap,c);
+  r.append(c);
   const cb=el('input','');cb.type='checkbox';cb.className='owned';cb.checked=owned.has(shelfId(key(a,b)));cb.setAttribute('aria-label','Own '+b[1]);
   cb.onchange=()=>{if(cb.checked)owned.add(shelfId(key(a,b)));else owned.delete(shelfId(key(a,b)));save();render()};
   const label=el('label','','checklabel');label.append(cb,document.createTextNode('Owned'));r.append(label);
