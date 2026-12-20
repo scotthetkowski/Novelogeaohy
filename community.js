@@ -22,7 +22,29 @@ function collectorCommunity(client, account) {
   function img(src, alt, cls) {if(!isPhoto(src))return null;const i=node('img','',''+cls);i.src=src;i.alt=alt;i.loading='lazy';return i;}
   function bookInfo(id) {const x=books.get(shelfId(id));if(x)return {title:x.b[1],author:x.a,year:x.b[0],genres:Object.keys(genresOf(x.a,x.b))};const [author,...title]=String(id).split('::');return {title:title.join('::')||String(id),author:title.length?author:'',year:null,genres:[]};}
   function bookLabel(id) {const b=bookInfo(id);return b.title+(b.author?' — '+b.author:'');}
-  function bookLine(id) {const b=bookInfo(id);const line=node('div','','community-line');const text=node('div');text.append(routeLink(b.title,'?view=books&q='+encodeURIComponent(b.title)));if(b.author)text.append(node('span',' — '+b.author+(b.year?' ('+b.year+')':''),'muted'));line.append(text);return line;}
+  // Use paperback-era artwork already cataloged for this work, not a generic book image.
+  function bookThumbnail(id) {
+    const frame=node('span','','community-book-thumb');frame.setAttribute('aria-hidden','true');
+    const work=books.get(shelfId(id));
+    const rank=photo=>photo.format==='paperback'?(/mass[\s-]*market/i.test(photo.label||'')?0:/trade/i.test(photo.label||'')?1:2):3;
+    const covers=work&&typeof firstEditionCovers==='function'?firstEditionCovers(key(work.a,work.b)).slice().sort((a,b)=>rank(a)-rank(b)||a.year-b.year):[];
+    let next=0;
+    function loadCover(){
+      if(next>=covers.length){frame.textContent='Cover Pending';frame.classList.add('community-book-thumb-pending');return}
+      const photo=covers[next++],image=node('img');
+      image.alt='';image.loading='lazy';image.decoding='async';
+      image.title=(photo.label||photo.format)+' First Edition ('+photo.year+')';
+      image.onerror=()=>{image.remove();loadCover()};
+      frame.replaceChildren(image);image.src='./first-editions/'+photo.file;
+    }
+    loadCover();return frame;
+  }
+  function bookLine(id) {
+    const b=bookInfo(id),line=node('div','','community-line community-book-line'),entry=node('div','','community-book-entry'),text=node('div','','community-book-text');
+    text.append(routeLink(b.title,'?view=books&q='+encodeURIComponent(b.title)));
+    if(b.author)text.append(node('span',' — '+b.author+(b.year?' ('+b.year+')':''),'muted'));
+    entry.append(bookThumbnail(id),text);line.append(entry);return line;
+  }
   function countBy(ids, field) {const counts=new Map();for(const id of new Set(ids)){const b=bookInfo(id);for(const value of field(b)){if(value)counts.set(value,(counts.get(value)||0)+1)}}return [...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));}
   function showStats(parent, ids, formatCounts) {
     const unique=[...new Set(ids)];const authors=countBy(unique,b=>[b.author]);
@@ -48,7 +70,7 @@ function collectorCommunity(client, account) {
   }
   function wantsList(parent, rows, remove) {
     if(!rows.length){note(parent,'No wants listed.');return}
-    for(const row of rows){const line=bookLine(row.book_id);if(row.edition)line.firstChild.append(node('div',row.edition,'muted'));if(remove)line.append(btn('Remove',()=>remove(row.book_id)));parent.append(line)}
+    for(const row of rows){const line=bookLine(row.book_id);if(row.edition)line.querySelector('.community-book-text').append(node('div',row.edition,'muted'));if(remove)line.append(btn('Remove',()=>remove(row.book_id)));parent.append(line)}
   }
   function gallery(parent, rows, remove) {
     if(!rows.length){note(parent,'No collection photos yet.');return}

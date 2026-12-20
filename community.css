@@ -37,3 +37,12 @@
 #communityMessage:empty{display:none}
 @media(max-width:480px){.community-details{padding:8px}.community-gallery{grid-template-columns:1fr}.community-avatar{width:54px;height:54px}.community-search input{max-width:180px}}
 @media print{#communityPage{display:none!important}}
+
+/* Compact, uncropped first-edition artwork for shared bookshelves and want lists. */
+.community-book-line{align-items:center}
+.community-book-entry{display:flex;align-items:center;gap:12px;min-width:0;flex:1}
+.community-book-text{min-width:0;overflow-wrap:anywhere}
+.community-book-thumb{display:flex;align-items:center;justify-content:center;width:46px;height:68px;flex:0 0 46px;background:var(--bookshop-bg,#f3ebdd);border:1px solid var(--bookshop-rule,#ddcba9);box-sizing:border-box}
+.community-book-thumb img{display:block;width:100%;height:100%;object-fit:contain}
+.community-book-thumb-pending{font-size:9px;font-weight:600;line-height:1.2;text-align:center;color:var(--bookshop-muted,#635747);padding:1px;overflow-wrap:normal;word-break:normal}
+@media(max-width:480px){.community-book-entry{gap:9px}.community-book-thumb{width:40px;height:60px;flex-basis:40px}}
