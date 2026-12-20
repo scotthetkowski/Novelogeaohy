@@ -67,13 +67,30 @@ function collectorCommunity(client, account) {
     group('Collected Formats',counts.length?counts:[['Unspecified',unique.length]].filter(x=>x[1]));
     block.append(grid);note(block,'Genres can overlap. Format counts reflect recorded format tags; untagged works are unspecified.');parent.append(block);
   }
+  let sharedShelfOrder='az';
   function showBooks(parent, ids) {
-    const sorted=knownIds(ids).sort((a,b)=>bookLabel(a).localeCompare(bookLabel(b)));
-    if(!sorted.length){note(parent,'No works shared yet.');return}
+    const entries=knownIds(ids).map(id=>({id,...bookInfo(id)}));
+    if(!entries.length){note(parent,'No works shared yet.');return}
+    const toolbar=node('label','Sort Books','community-shelf-sort');
+    const order=node('select');order.setAttribute('aria-label','Sort Shared Bookshelf');
+    for(const [value,label] of [['asc','Oldest First'],['desc','Newest First'],['az','Title A–Z'],['za','Title Z–A']]){
+      const option=node('option',label);option.value=value;order.append(option);
+    }
+    order.value=sharedShelfOrder;toolbar.append(order);parent.append(toolbar);
     const list=node('div','','community-list');parent.append(list);
-    let shown=0;const more=btn('Show More',draw);
-    function draw(){for(const id of sorted.slice(shown,shown+60))list.append(bookLine(id));shown+=60;more.hidden=shown>=sorted.length;}
-    draw();parent.append(more);
+    let shown=0,sorted=[];const more=btn('Show More',draw);parent.append(more);
+    const titleOrder=(a,b)=>a.title.localeCompare(b.title,undefined,{sensitivity:'base',ignorePunctuation:true});
+    const year=b=>Number.isFinite(Number(b.year))&&Number(b.year)>0?Number(b.year):null;
+    function compare(a,b){
+      const ay=year(a),by=year(b),missing=(ay===null?1:0)-(by===null?1:0);
+      const dates=missing||(ay!==null&&by!==null?ay-by:0);
+      const t=titleOrder(a,b),author=a.author.localeCompare(b.author),id=a.id.localeCompare(b.id);
+      if(order.value==='az'||order.value==='za')return (order.value==='az'?1:-1)*t||dates||author||id;
+      return missing||(order.value==='desc'?-1:1)*dates||t||author||id;
+    }
+    function draw(){for(const entry of sorted.slice(shown,shown+60))list.append(bookLine(entry.id));shown+=60;more.hidden=shown>=sorted.length;}
+    function reset(){sharedShelfOrder=order.value;sorted=entries.slice().sort(compare);shown=0;list.replaceChildren();draw()}
+    order.onchange=reset;reset();
   }
   function wantsList(parent, rows, remove) {
     rows=knownRows(rows);

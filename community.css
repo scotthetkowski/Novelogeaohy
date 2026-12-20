@@ -46,3 +46,6 @@
 .community-book-thumb img{display:block;width:100%;height:100%;object-fit:contain}
 .community-book-thumb-pending{font-size:9px;font-weight:600;line-height:1.2;text-align:center;color:var(--bookshop-muted,#635747);padding:1px;overflow-wrap:normal;word-break:normal}
 @media(max-width:480px){.community-book-entry{gap:9px}.community-book-thumb{width:40px;height:60px;flex-basis:40px}}
+
+.community-shelf-sort{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px;margin:12px 0;font-size:14px;font-weight:600}
+.community-shelf-sort select{min-width:0;max-width:100%;width:auto}
