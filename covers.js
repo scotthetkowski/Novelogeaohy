@@ -4,6 +4,7 @@ const bookCovers = {
     {
       "file": "alfred-bester-an-alfred-bester-omnibus-hardcover.jpg",
       "format": "hardcover",
+      "label": "HC",
       "year": 1967,
       "source": "https://sf-encyclopedia.com/gallery.php?id=Bester-Omnibus.jpg"
     }
@@ -12,12 +13,14 @@ const bookCovers = {
     {
       "file": "alfred-bester-golem100-hardcover.jpg",
       "format": "hardcover",
+      "label": "HC",
       "year": 1980,
       "source": "https://en.wikipedia.org/wiki/Golem100"
     },
     {
       "file": "alfred-bester-golem100-paperback.jpg",
       "format": "paperback",
+      "label": "MMPB",
       "year": 1981,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?280841"
     }
@@ -26,6 +29,7 @@ const bookCovers = {
     {
       "file": "alfred-bester-psychoshop-paperback.jpg",
       "format": "paperback",
+      "label": "Trade",
       "year": 1998,
       "source": "https://en.wikipedia.org/wiki/Psychoshop"
     }
@@ -34,6 +38,7 @@ const bookCovers = {
     {
       "file": "alfred-bester-redemolished-paperback.jpg",
       "format": "paperback",
+      "label": "Trade",
       "year": 2000,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?27664"
     }
@@ -42,12 +47,14 @@ const bookCovers = {
     {
       "file": "alfred-bester-star-light-star-bright-hardcover.jpg",
       "format": "hardcover",
+      "label": "HC",
       "year": 1976,
       "source": "https://sf-encyclopedia.com/gallery.php?id=Bester-StarLight.jpg"
     },
     {
       "file": "alfred-bester-star-light-star-bright-paperback.jpg",
       "format": "paperback",
+      "label": "MMPB",
       "year": 1979,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?167581"
     }
@@ -56,6 +63,7 @@ const bookCovers = {
     {
       "file": "alfred-bester-starburst-paperback.jpg",
       "format": "paperback",
+      "label": "MMPB",
       "year": 1958,
       "source": "https://en.wikipedia.org/wiki/Starburst_(Alfred_Bester)"
     }
@@ -64,6 +72,7 @@ const bookCovers = {
     {
       "file": "alfred-bester-tender-loving-rage-hardcover.jpg",
       "format": "hardcover",
+      "label": "HC",
       "year": 1991,
       "source": "https://en.wikipedia.org/wiki/Tender_Loving_Rage"
     }
@@ -72,12 +81,14 @@ const bookCovers = {
     {
       "file": "alfred-bester-the-computer-connection-hardcover.jpg",
       "format": "hardcover",
+      "label": "HC",
       "year": 1975,
       "source": "https://en.wikipedia.org/wiki/The_Computer_Connection"
     },
     {
       "file": "alfred-bester-the-computer-connection-paperback.jpg",
       "format": "paperback",
+      "label": "MMPB",
       "year": 1976,
       "source": "https://archive.org/details/computerconnecti0000best"
     }
@@ -86,6 +97,7 @@ const bookCovers = {
     {
       "file": "alfred-bester-the-dark-side-of-the-earth-paperback.jpg",
       "format": "paperback",
+      "label": "MMPB",
       "year": 1964,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?161031"
     }
@@ -94,12 +106,14 @@ const bookCovers = {
     {
       "file": "alfred-bester-the-deceivers-paperback.jpg",
       "format": "paperback",
+      "label": "Trade",
       "year": 1981,
       "source": "https://en.wikipedia.org/wiki/The_Deceivers_(Bester_novel)"
     },
     {
       "file": "alfred-bester-the-deceivers-hardcover.jpg",
       "format": "hardcover",
+      "label": "HC",
       "year": 1984,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?38213"
     }
@@ -108,12 +122,14 @@ const bookCovers = {
     {
       "file": "alfred-bester-the-demolished-man-hardcover.jpg",
       "format": "hardcover",
+      "label": "HC",
       "year": 1953,
       "source": "https://sciencefiction.loa.org/biographies/bester_other.php"
     },
     {
       "file": "alfred-bester-the-demolished-man-paperback.jpg",
       "format": "paperback",
+      "label": "MMPB",
       "year": 1954,
       "source": "https://www.jwkbooks.com/pages/books/30347/alfred-bester/the-demolished-man"
     }
@@ -122,6 +138,7 @@ const bookCovers = {
     {
       "file": "alfred-bester-the-life-and-death-of-a-satellite-hardcover.jpg",
       "format": "hardcover",
+      "label": "HC",
       "year": 1966,
       "source": "https://www.isfdb.org/wiki/images/a/af/THLFNDDTHF1966.jpg"
     }
@@ -130,12 +147,14 @@ const bookCovers = {
     {
       "file": "alfred-bester-the-light-fantastic-hardcover.jpg",
       "format": "hardcover",
+      "label": "HC",
       "year": 1976,
       "source": "https://sf-encyclopedia.com/gallery.php?id=Bester-LightFant.jpg"
     },
     {
       "file": "alfred-bester-the-light-fantastic-paperback.jpg",
       "format": "paperback",
+      "label": "MMPB",
       "year": 1979,
       "source": "https://www.isfdb.org/wiki/images/1/1b/THLGHTFNTS1979.jpg"
     }
@@ -144,12 +163,14 @@ const bookCovers = {
     {
       "file": "alfred-bester-tiger-tiger-hardcover.jpg",
       "format": "hardcover",
+      "label": "HC",
       "year": 1956,
       "source": "https://sf-encyclopedia.com/gallery.php?id=Bester-TigerTiger.jpg"
     },
     {
       "file": "alfred-bester-tiger-tiger-paperback.jpg",
       "format": "paperback",
+      "label": "MMPB",
       "year": 1957,
       "source": "https://sf-encyclopedia.com/gallery.php?id=Bester-Stars.jpg",
       "detail": "The Stars My Destination (revised US title)"
@@ -159,6 +180,7 @@ const bookCovers = {
     {
       "file": "alfred-bester-virtual-unrealities-paperback.jpg",
       "format": "paperback",
+      "label": "MMPB",
       "year": 1997,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?53392"
     }
@@ -167,12 +189,14 @@ const bookCovers = {
     {
       "file": "alfred-bester-who-he-hardcover.jpg",
       "format": "hardcover",
+      "label": "HC",
       "year": 1953,
       "source": "https://sciencefiction.loa.org/biographies/bester_other.php"
     },
     {
       "file": "alfred-bester-who-he-paperback.jpg",
       "format": "paperback",
+      "label": "MMPB",
       "year": 1956,
       "source": "https://mysteryfile.com/blog/?p=91567",
       "detail": "The Rat Race (retitled US paperback)"
@@ -1516,7 +1540,7 @@ function firstEditionCovers(work) {
     photo.file?.endsWith('-' + photo.format + '.jpg'));
 }
 function coverLabel(photo) {
-  return '1st ' + photo.format.charAt(0).toUpperCase() + photo.format.slice(1) + ' · ' + photo.year;
+  return '1st ' + (photo.label || (photo.format==='hardcover'?'HC':'Paperback')) + ' · ' + photo.year;
 }
 function renderCovers(target,work) {
   const photos=firstEditionCovers(work);
