@@ -314,6 +314,13 @@ const bookCovers = {
       "year": 1959,
       "source": "https://www.abebooks.co.uk/first-edition/Final-Diagnosis-HAILEY-Arthur-Doubleday/30308675979/bd",
       "label": "Hardcover"
+    },
+    {
+      "file": "arthur-hailey-the-final-diagnosis-paperback.jpg",
+      "format": "paperback",
+      "year": 1960,
+      "source": "https://www.biblio.com/booksearch/author/hailey-arthur/title/the-final-diagnosis",
+      "label": "Mass Market"
     }
   ],
   "Arthur Hailey::The Moneychangers": [
