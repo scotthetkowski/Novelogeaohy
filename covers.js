@@ -16,12 +16,60 @@ const bookCovers = {
       "source": "https://en.wikipedia.org/wiki/Golem100"
     }
   ],
+  "Alfred Bester::Psychoshop": [
+    {
+      "file": "alfred-bester-psychoshop-paperback.jpg",
+      "format": "paperback",
+      "year": 1998,
+      "source": "https://en.wikipedia.org/wiki/Psychoshop"
+    }
+  ],
+  "Alfred Bester::Star Light, Star Bright: The Great Short Stories of Alfred Bester, Volume II": [
+    {
+      "file": "alfred-bester-star-light-star-bright-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1976,
+      "source": "https://sf-encyclopedia.com/gallery.php?id=Bester-StarLight.jpg"
+    }
+  ],
   "Alfred Bester::Starburst": [
     {
       "file": "alfred-bester-starburst-paperback.jpg",
       "format": "paperback",
       "year": 1958,
       "source": "https://en.wikipedia.org/wiki/Starburst_(Alfred_Bester)"
+    }
+  ],
+  "Alfred Bester::Tender Loving Rage": [
+    {
+      "file": "alfred-bester-tender-loving-rage-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1991,
+      "source": "https://en.wikipedia.org/wiki/Tender_Loving_Rage"
+    }
+  ],
+  "Alfred Bester::The Computer Connection": [
+    {
+      "file": "alfred-bester-the-computer-connection-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1975,
+      "source": "https://en.wikipedia.org/wiki/The_Computer_Connection"
+    }
+  ],
+  "Alfred Bester::The Dark Side of the Earth": [
+    {
+      "file": "alfred-bester-the-dark-side-of-the-earth-paperback.jpg",
+      "format": "paperback",
+      "year": 1964,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?161031"
+    }
+  ],
+  "Alfred Bester::The Deceivers": [
+    {
+      "file": "alfred-bester-the-deceivers-paperback.jpg",
+      "format": "paperback",
+      "year": 1981,
+      "source": "https://en.wikipedia.org/wiki/The_Deceivers_(Bester_novel)"
     }
   ],
   "Alfred Bester::The Demolished Man": [
@@ -36,6 +84,14 @@ const bookCovers = {
       "format": "paperback",
       "year": 1954,
       "source": "https://www.jwkbooks.com/pages/books/30347/alfred-bester/the-demolished-man"
+    }
+  ],
+  "Alfred Bester::The Light Fantastic: The Great Short Stories of Alfred Bester, Volume I": [
+    {
+      "file": "alfred-bester-the-light-fantastic-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1976,
+      "source": "https://sf-encyclopedia.com/gallery.php?id=Bester-LightFant.jpg"
     }
   ],
   "Alfred Bester::Tiger! Tiger!": [
@@ -53,6 +109,14 @@ const bookCovers = {
       "detail": "The Stars My Destination (revised US title)"
     }
   ],
+  "Alfred Bester::Virtual Unrealities: The Short Fiction of Alfred Bester": [
+    {
+      "file": "alfred-bester-virtual-unrealities-paperback.jpg",
+      "format": "paperback",
+      "year": 1997,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?53392"
+    }
+  ],
   "Alfred Bester::Who He?": [
     {
       "file": "alfred-bester-who-he-hardcover.jpg",
@@ -61,12 +125,84 @@ const bookCovers = {
       "source": "https://sciencefiction.loa.org/biographies/bester_other.php"
     }
   ],
+  "Arthur Hailey::Airport": [
+    {
+      "file": "arthur-hailey-airport-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1968,
+      "source": "https://en.wikipedia.org/wiki/Airport_(Hailey_novel)"
+    }
+  ],
+  "Arthur Hailey::Detective": [
+    {
+      "file": "arthur-hailey-detective-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1997,
+      "source": "https://en.wikipedia.org/wiki/Detective_(novel)"
+    }
+  ],
+  "Arthur Hailey::In High Places": [
+    {
+      "file": "arthur-hailey-in-high-places-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1962,
+      "source": "https://en.wikipedia.org/wiki/In_High_Places_(Hailey_novel)"
+    }
+  ],
   "Arthur Hailey::Hotel": [
     {
       "file": "arthur-hailey-hotel-hardcover.jpg",
       "format": "hardcover",
       "year": 1965,
       "source": "https://en.wikipedia.org/wiki/Hotel_(Hailey_novel)"
+    }
+  ],
+  "Arthur Hailey::Overload": [
+    {
+      "file": "arthur-hailey-overload-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1979,
+      "source": "https://en.wikipedia.org/wiki/Overload_(novel)"
+    }
+  ],
+  "Arthur Hailey::Strong Medicine": [
+    {
+      "file": "arthur-hailey-strong-medicine-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1984,
+      "source": "https://en.wikipedia.org/wiki/Strong_Medicine_(novel)"
+    }
+  ],
+  "Arthur Hailey::The Evening News": [
+    {
+      "file": "arthur-hailey-the-evening-news-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1990,
+      "source": "https://www.abebooks.co.uk/Evening-News-Hailey-Arthur-Doubleday/32370554435/bd"
+    }
+  ],
+  "Arthur Hailey::The Final Diagnosis": [
+    {
+      "file": "arthur-hailey-the-final-diagnosis-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1959,
+      "source": "https://www.abebooks.co.uk/first-edition/Final-Diagnosis-HAILEY-Arthur-Doubleday/30308675979/bd"
+    }
+  ],
+  "Arthur Hailey::The Moneychangers": [
+    {
+      "file": "arthur-hailey-the-moneychangers-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1975,
+      "source": "https://en.wikipedia.org/wiki/The_Moneychangers"
+    }
+  ],
+  "Arthur Hailey::Wheels": [
+    {
+      "file": "arthur-hailey-wheels-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1971,
+      "source": "https://en.wikipedia.org/wiki/Wheels_(novel)"
     }
   ],
   "Arthur Herzog III::Heat": [
