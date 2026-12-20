@@ -81,7 +81,7 @@ function collectorCommunity(client, account) {
   async function pages(makeQuery, size=200){const result=[];for(let start=0;;start+=size){const rows=await get(makeQuery().range(start,start+size-1));result.push(...rows);if(rows.length<size)return result;}}
   async function photoData(file) {
     if(!file)return null;
-    if(file.size>10000000 || !/^image\/(jpeg|png|webp)$/.test(file.type))throw Error('Choose a JPEG, PNG or WebP up to 10 MB.');
+    if(file.size>10000000 || !/^image\/(jpeg|png|webp)$/.test(file.type))throw Error('Choose a JPEG, PNG, or WebP up to 10 MB.');
     const bitmap=await createImageBitmap(file);
     try {
       const canvas=document.createElement('canvas');let size=900,quality=.78;
@@ -151,7 +151,7 @@ function collectorCommunity(client, account) {
       gallery(show,photos,id=>{if(confirm('Remove this photograph?'))void mutate(rev,uid,()=>get(client.from('collector_showcases').delete().eq('user_id',uid).eq('id',id)),'Photograph removed.')});
       if(photos.length===30)note(show,'Showing your most recent 30 photos.');
       const contrib=details(holder,'Contribute to the Catalog');
-      note(contrib,'Submit missing cover artwork, publication details or corrections for editorial review. Nothing is automatically published.');
+      note(contrib,'Submit missing cover artwork, publication details, or corrections for editorial review. Nothing is automatically published.');
       const {f:cf,submit:cs}=guardedForm(contrib,'Submit for Review',async()=>{
         const url=evidence.value.trim();if(url&&!/^https?:\/\//i.test(url))throw Error('Provide an HTTP or HTTPS source link.');
         const photo=await photoData(cfile.files[0]);if(revision!==rev||account()?.id!==uid)return;
@@ -162,7 +162,7 @@ function collectorCommunity(client, account) {
     }catch(error){if(revision===rev)loading.textContent='Collector tools could not be loaded. Refresh to retry.';}
   }
   async function directory(parent,user,rev) {
-    const panel=section('Collector Directory',parent);note(panel,'Find public collector profiles, share collections and discover books. Private profiles do not appear here.');
+    const panel=section('Collector Directory',parent);note(panel,'Find public collector profiles, share collections, and discover books. Private profiles do not appear here.');
     const tools=node('div','','community-actions');const search=input('search',24,'Search Usernames');search.value=filter;search.setAttribute('aria-label','Search Collector Usernames');
     const form=node('form','','community-search');form.append(search);const find=node('button','Search');find.type='submit';form.append(find);form.onsubmit=e=>{e.preventDefault();filter=search.value.trim().toLowerCase();offset=0;void refresh()};tools.append(form);
     if(user){const toggle=btn(followingOnly?'Show All Collectors':'Show Following',()=>{followingOnly=!followingOnly;offset=0;void refresh()});tools.append(toggle)}panel.append(tools);
