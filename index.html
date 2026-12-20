@@ -570,6 +570,31 @@ img,video,table,input,select,textarea{max-width:100%}
 @media(max-width:600px){
  .book-filters{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* Desktop rack captions + nav labels (Scott, 2026-12-20): rack titles
+   that wrap to two or three lines had no reserved space, so captions
+   sat right on the shelf wire below; and the equal-width desktop nav
+   tabs (flex:1 1 0) forced long labels like "Is This a First
+   Edition?" onto two lines. Rack: reserve two title lines plus the
+   author line in every caption, pad the tier below the captions so
+   the shelf wire clears them, and widen the gap to the next tier;
+   a three-line title simply grows its tier and pushes the shelf
+   down with it. Nav: tabs size to their label (flex:1 1 auto, so
+   long labels get wider tabs and spare width is shared out), labels
+   never wrap, and font/padding scale fluidly so all ten fit one row
+   from just above the hamburger breakpoint up. Hamburger rules at
+   <=1100px and the phone rack rules at <=900px are untouched. */
+@media(min-width:901px){
+ .rack-frame{padding-bottom:22px}
+ .rack-tier{padding:10px 6px 18px;margin:0 0 46px}
+ .rack-book{display:flex;flex-direction:column;height:100%}
+ .rack-caption{position:relative;z-index:2;margin-top:8px;margin-bottom:2px;min-height:64px;line-height:1.35}
+ .rack-caption strong{line-height:1.3;min-height:2.6em;margin-bottom:2px}
+}
+@media(min-width:1101px){
+ .site-nav{flex-wrap:nowrap}
+ .site-nav a{flex:1 1 auto;white-space:nowrap;font-size:clamp(12.5px,1.15vw,15px);letter-spacing:-.01em;line-height:1.2;padding:10px clamp(6px,.65vw,12px)}
+}
 </style><link rel="stylesheet" href="./community.css?v=3"><link rel="stylesheet" href="./forum.css?v=1"><header><h1>novelography.</h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation menu"><span class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-current" id="navCurrent">Menu</span><span class="nav-chevron" aria-hidden="true">&#9662;</span></button><div class="nav-links" id="navLinks"><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=spotlights" data-view="spotlights">Spotlights</a><a href="?view=artists" data-view="artists" aria-label="Cover Artists"><span class="nav-long">Cover Artists</span><span class="nav-short">Artists</span></a><a href="?view=publishers" data-view="publishers">Publishers</a><a href="?view=rack" data-view="rack" aria-label="The Spinner Rack"><span class="nav-long">The Spinner Rack</span><span class="nav-short">Rack</span></a><a href="?view=timeline" data-view="timeline" aria-label="The Price on the Cover"><span class="nav-long">The Price on the Cover</span><span class="nav-short">Price</span></a><a href="?view=checker" data-view="checker" aria-label="Is This a First Edition?"><span class="nav-long">Is This a First Edition?</span><span class="nav-short">First Edition?</span></a><a href="?view=forum" data-view="forum">Forum</a><a href="?view=collectors" data-view="collectors">My Account</a></div></nav><main><section class="panel account-compact" id="account" hidden><div class="bar"><strong>My Account</strong><button id="accountOpen">Sign In / Register</button><button id="profileOpen" hidden>My Profile</button><button id="logout" hidden>Sign Out</button></div><p id="accountStatus" class="muted" role="status">Browse as a guest. Sign in or register to save your collection.</p><button id="retrySync" hidden>Retry Sync</button><button id="mergeGuest" hidden>Import Previous Guest Collection</button></section>
 <dialog id="collector" aria-labelledby="profileTitle">
 <div class="bar"><strong id="profileVisibility"></strong><button id="dismissProfile">Close</button></div>
