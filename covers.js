@@ -3793,7 +3793,7 @@ const bookCovers = {
           "label": "Mass Market",
           "year": 1989,
           "file": "dan-simmons-phases-of-gravity-paperback.jpg",
-          "source": "https://www.downtownbrown.com/pages/books/307516/dan-simmons/phases-of-gravity?soldItem=true"
+          "source": "https://pictures.abebooks.com/isbn/9780553277647-us.jpg"
       }
   ],
   "Dan Simmons::The Fall of Hyperion": [
@@ -4186,7 +4186,7 @@ const bookCovers = {
               "file": "dan-simmons-the-abominable-paperback.jpg",
               "format": "paperback",
               "label": "Trade",
-              "source": "https://pictures.abebooks.com/isbn/9780751548709-us.jpg",
+              "source": "https://pictures.abebooks.com/isbn/9780316198844-us.jpg",
               "year": 2014
         }
   ],
@@ -4353,35 +4353,35 @@ function renderCovers(target,work) {
   "format": "paperback",
   "label": "Mass Market",
   "year": 1990,
-  "source": "https://ecx.images-amazon.com/images/P/0553283685.01._SX400_SY800_SCRM_.jpg"
+  "source": "https://burnsiderarebooks.cdn.bibliopolis.com/pictures/140949927.jpg?width=320&height=427&fit=bounds&auto=webp&v=1790265409"
  },
  "Dan Simmons::The Fall of Hyperion": {
   "file": "dan-simmons-the-fall-of-hyperion-paperback.jpg",
   "format": "paperback",
   "label": "Mass Market",
   "year": 1991,
-  "source": "https://pictures.abebooks.com/inventory/30163461289.jpg"
+  "source": "https://pictures.abebooks.com/isbn/9780553288209-us.jpg"
  },
  "Dan Simmons::Prayers to Broken Stones": {
   "file": "dan-simmons-prayers-to-broken-stones-paperback.jpg",
   "format": "paperback",
   "label": "Mass Market",
   "year": 1992,
-  "source": "https://cdn.booko.info/variants-production/829fbaf73dd1ca97/500x750.jpeg"
+  "source": "https://pictures.abebooks.com/isbn/9780553296655-us.jpg"
  },
  "Dan Simmons::Summer of Night": {
   "file": "dan-simmons-summer-of-night-paperback.jpg",
   "format": "paperback",
   "label": "Mass Market",
   "year": 1992,
-  "source": "https://ecx.images-amazon.com/images/P/0446362662.01._SX300_SY600_SCRM_.jpg"
+  "source": "https://pictures.abebooks.com/isbn/9780446362665-us.jpg"
  },
  "Dan Simmons::Children of the Night": {
   "file": "dan-simmons-children-of-the-night-paperback.jpg",
   "format": "paperback",
   "label": "Mass Market",
   "year": 1993,
-  "source": "https://bookshopapocalypse.com/cdn/shop/products/childrenofthenight-1.png?v=1589490075&width=1445"
+  "source": "https://pictures.abebooks.com/isbn/9780446364751-us.jpg"
  },
  "Dan Simmons::The Hollow Man": {
   "file": "dan-simmons-the-hollow-man-paperback.jpg",
@@ -4396,6 +4396,20 @@ function renderCovers(target,work) {
   "label": "Mass Market",
   "year": 1994,
   "source": "https://b-assets.readersvibe.com/bookcover/67619c8459c21f2ed148a052.jpg"
+ },
+ "Dan Simmons::Fires of Eden": {
+  "file": "dan-simmons-fires-of-eden-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1995,
+  "source": "https://ecx.images-amazon.com/images/P/0061056146.01._SX400_SY800_SCRM_.jpg"
+ },
+ "Dan Simmons::Endymion": {
+  "file": "dan-simmons-endymion-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1996,
+  "source": "https://ecx.images-amazon.com/images/P/0553572946.01._SX400_SY800_SCRM_.jpg"
  },
  "Dan Simmons::The Rise of Endymion": {
   "file": "dan-simmons-the-rise-of-endymion-paperback.jpg",
@@ -4430,21 +4444,21 @@ function renderCovers(target,work) {
   "format": "paperback",
   "label": "Mass Market",
   "year": 2011,
-  "source": "https://janusbooks.ca/cdn/shop/files/413529_1200x1200.jpg?v=1756316369"
+  "source": "https://pictures.abebooks.com/isbn/9780316120616-us.jpg"
  },
  "Dan Simmons::Black Hills": {
   "file": "dan-simmons-black-hills-paperback.jpg",
   "format": "paperback",
   "label": "Mass Market",
   "year": 2011,
-  "source": "https://m.media-amazon.com/images/I/51bj3vwqybL.jpg"
+  "source": "https://pictures.abebooks.com/isbn/9780316186650-us.jpg"
  },
  "Dan Simmons::Flashback": {
   "file": "dan-simmons-flashback-paperback.jpg",
   "format": "paperback",
   "label": "Mass Market",
   "year": 2013,
-  "source": "https://www.essef.nl/images/books//65194/cf46779929722f2013f419b07a8bbe84.jpg"
+  "source": "https://pictures.abebooks.com/isbn/9780316006972-us.jpg"
  },
  "Stephen King::Joyland": {
   "file": "stephen-king-joyland-paperback.jpg",

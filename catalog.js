@@ -4702,7 +4702,7 @@ function shelfId(id){
   "isbn": "0-446-35920-3",
   "pages": 884,
   "source": "https://www.isfdb.org/cgi-bin/title.cgi?2279",
-  "printingNote": "Oct 1990, $5.95, Don Brautigam skeleton cover. First US mass market; the UK Headline trade paperback (1990) is not shown per Scott\u2019s mass-market rule."
+  "printingNote": "Oct 1990, $5.95, Don Brautigam skeleton cover. First US mass market; the UK Headline trade paperback (1990) is not shown per Scott\u2019s mass-market rule. The '1990 Bram Stoker Award Winner' line is correct on the first printing — the 1989 award was presented in 1990, before this October paperback."
  },
  "Dan Simmons::Hyperion": {
   "year": 1990,
@@ -4710,7 +4710,7 @@ function shelfId(id){
   "isbn": "0-553-28368-5",
   "pages": 482,
   "source": "https://www.isfdb.org/cgi-bin/title.cgi?1749",
-  "printingNote": "Mar 1990, $4.95, Gary Ruddell cover. First US mass market; the simultaneous Doubleday Foundation trade paperback (1989) shared the hardcover art and is not shown."
+  "printingNote": "Mar 1990, $4.95, Gary Ruddell cover. First US mass market; the simultaneous Doubleday Foundation trade paperback (1989) shared the hardcover art and is not shown. First-printing cover carries an Isaac Asimov's Science Fiction Magazine quote and no Hugo seal — the Hugo was won later in 1990, so seal copies are later printings under the same ISBN."
  },
  "Dan Simmons::The Fall of Hyperion": {
   "year": 1991,
@@ -4718,7 +4718,7 @@ function shelfId(id){
   "isbn": "0-553-28820-2",
   "pages": 517,
   "source": "https://isfdb.org/cgi-bin/title.cgi?1970",
-  "printingNote": "Mar 1991, $5.95, Gary Ruddell cover. First US mass market; the Doubleday trade paperback (1990) is not shown."
+  "printingNote": "Mar 1991, $5.95, Gary Ruddell cover. First US mass market; the Doubleday trade paperback (1990) is not shown. Mass-market cover reads 'The sequel to the Hugo Award-winning Hyperion' with white lettering — the grey-lettered 'sequel to Hyperion' design is the Doubleday hardcover/trade jacket."
  },
  "Dan Simmons::Prayers to Broken Stones": {
   "year": 1992,
@@ -4734,7 +4734,7 @@ function shelfId(id){
   "isbn": "0-446-36266-2",
   "pages": 600,
   "source": "https://www.isfdb.org/cgi-bin/title.cgi?1083",
-  "printingNote": "Mar 1992, $5.99, Peter Mueller cover. First US mass market; the UK Headline trade paperback (1991) is not shown. Later printings reuse the ISBN with updated banners."
+  "printingNote": "Mar 1992, $5.99, Peter Mueller cover (boys on bicycles seen through a curtained window; 'Award-winning author of Carrion Comfort'). First US mass market; the UK Headline trade paperback (1991) is not shown. Later printings reuse the ISBN with updated banners — the schoolhouse cover citing A Winter Haunting is the 2002 Aspect redesign, not the first."
  },
  "Dan Simmons::Children of the Night": {
   "year": 1993,
@@ -4750,7 +4750,7 @@ function shelfId(id){
   "isbn": "0-553-56350-5",
   "pages": 341,
   "source": "https://www.isfdb.org/cgi-bin/title.cgi?1771",
-  "printingNote": "Oct 1993, $5.99, John Jude Palencar cover. First US mass market; the UK Headline trade paperback (1992) is not shown."
+  "printingNote": "Oct 1993, $5.99, John Jude Palencar cover. First US mass market; the UK Headline trade paperback (1992) is not shown. First-printing banner reads 'Award-winning author of Hyperion and Summer of Night' — copies citing Endymion are later printings."
  },
  "Dan Simmons::Lovedeath": {
   "year": 1994,
@@ -4759,6 +4759,22 @@ function shelfId(id){
   "pages": 354,
   "source": "https://www.isfdb.org/cgi-bin/pubs_not_in_series.cgi?1883+1",
   "printingNote": "Nov 1994, $5.99, John Jude Palencar cracked-statue cover. First US mass market; the UK Headline trade paperback (1993, neon-green lettering) is not shown."
+ },
+ "Dan Simmons::Fires of Eden": {
+  "year": 1995,
+  "publisher": "HarperPrism",
+  "isbn": "0-06-105614-6",
+  "pages": 408,
+  "source": "https://www.isfdb.org/cgi-bin/pl.cgi?13733",
+  "printingNote": "Sep 1995, $5.99, Rick Lieder cover. First US mass market; the UK Headline paperback (1995) is not shown."
+ },
+ "Dan Simmons::Endymion": {
+  "year": 1996,
+  "publisher": "Bantam Spectra",
+  "isbn": "0-553-57294-6",
+  "pages": 563,
+  "source": "https://www.isfdb.org/cgi-bin/title.cgi?11",
+  "printingNote": "Dec 1996, $5.99, Gary Ruddell cover. First US mass market; the UK Headline paperback (1996) is not shown. ISBN reused for later $6.50/$7.99 printings."
  },
  "Dan Simmons::The Rise of Endymion": {
   "year": 1998,
@@ -4790,7 +4806,7 @@ function shelfId(id){
   "isbn": "978-0-316-00807-5",
   "pages": 960,
   "source": "https://isfdb.org/cgi-bin/title.cgi?220141",
-  "printingNote": "Jan 2009, $7.99. First US mass market; the Back Bay trade paperback (2007) and UK Bantam Press trade are not shown. Later printings of this ISBN add an \u201cAuthor of Drood\u201d banner."
+  "printingNote": "Jan 2009, $7.99. First US mass market; the Back Bay trade paperback (2007) and UK Bantam Press trade are not shown. Cover touts Drood, published the following month by the same publisher; no variant first-printing cover traced."
  },
  "Dan Simmons::Drood": {
   "year": 2011,
@@ -4806,15 +4822,15 @@ function shelfId(id){
   "isbn": "978-0-316-18665-0",
   "pages": 640,
   "source": "https://www.abebooks.com/book-search/isbn/9780316186650/",
-  "printingNote": "Nov 2011, $9.99. First US mass market; the UK Quercus trade paperback (2010) and US trade paperback are not shown."
+  "printingNote": "Dec 1, 2011, $9.99, block-letter BLACK HILLS cover. First US mass market; the UK Quercus trade paperback (2010) and the US trade paperback (red-script cover, reading-group guide) are not shown."
  },
  "Dan Simmons::Flashback": {
   "year": 2013,
-  "publisher": "Little, Brown",
+  "publisher": "Reagan Arthur / Little, Brown",
   "isbn": "978-0-316-00697-2",
   "pages": 720,
   "source": "https://www.publishersweekly.com/978-0-316-00696-5",
-  "printingNote": "Apr 2013. First US mass market; the UK Quercus trade paperback (2012) and US trade paperback (2012) are not shown."
+  "printingNote": "Apr 30, 2013, $9.99. First US mass market; the UK Quercus trade paperback (2012) and US trade paperback (2012) are not shown."
  },
  "Michael Crichton::Twister": {
   "year": 1996,
@@ -4948,7 +4964,7 @@ function shelfId(id){
   if (e && e.format === 'Paperback') e.format = 'Trade paperback';
  }
  const abominable = editions.find(e => e.workId === 'Dan Simmons::The Abominable' && e.role === 'first-paperback');
- if (abominable) Object.assign(abominable, {year: 2014, publisher: 'Back Bay Books', format: 'Trade paperback', isbn: '978-0-316-19884-4', pages: 688});
+ if (abominable) Object.assign(abominable, {year: 2014, publisher: 'Back Bay Books', format: 'Trade paperback', country: 'United States', isbn: '978-0-316-19884-4', pages: 688, source: 'https://www.hachettebookgroup.com/products/meta/9780316198844/', printingNote: 'Dec 2, 2014, first US paperback (Back Bay trade). The UK Sphere trade paperback (Jan 2014, 9780751548709) is not shown. No mass-market edition; trade paperback shown.'});
  const bloodSong = editions.find(e => e.workId === 'Hank Searls::Blood Song' && /paperback/i.test(e.format || ''));
  if (bloodSong && !(bloodSong.printingNote || '').includes('unverified'))
   bloodSong.printingNote = ((bloodSong.printingNote ? bloodSong.printingNote + ' ' : '') + 'Ballantine paperback record unverified online; no mass-market edition confirmed.').trim();
