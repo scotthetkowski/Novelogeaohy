@@ -428,7 +428,7 @@ const authorProfiles={
     "years": "1933–2013",
     "location": "Telluride, Colorado, USA",
     "bio": "Ingo Douglas Swann was born September 14, 1933, in Telluride, Colorado, and died January 31, 2013, in New York City. After a biology degree and three years in the US Army in the Far East, he settled in New York, worked at the United Nations Secretariat (1958–1969), and became a self-taught painter of \"cosmic art.\" From 1972 he was the star test subject of Stanford Research Institute's CIA-funded remote-viewing research — a term he is credited with coining — including a famous 1973 session describing rings around Jupiter years before Voyager. A 1995 independent review concluded remote viewing had never produced actionable intelligence, and the program was shut down. His one science-fiction novel, Star Fire (1978), draws directly on that world.",
-    "collector": "Star Fire is Swann's only SF novel: Dell mass-market paperback, May 1978, John Berkey cover, with a Souvenir Press hardcover and Sphere paperback the same year in the UK. Earlier he published three Olympia Press erotic novels (1971) as Defence Eakens and Hero Haubold. Most of his other books are ESP/remote-viewing nonfiction, several self-published under Ingo Swann Books; the estate (Swann-Ryder Productions) has reissued them since 2018 and published previously unpublished manuscripts, including the 1976-written novel The Windy Song (2020).",
+    "collector": "Star Fire is Swann's only SF novel: Dell mass-market paperback, May 1978, John Berkey cover, with a Souvenir Press hardcover and Sphere paperback the same year in the UK. Earlier he published three Olympia Press erotic novels (1971) as Defence Eakens and Hero Haubold. Most of his other books are ESP/remote-viewing nonfiction, several self-published under Ingo Swann Books; the estate (Swann-Ryder Productions) has reissued them since 2018 and published previously unpublished manuscripts, including Psychic Literacy (2018), Preserving the Psychic Child and Resurrecting the Mysterious (2020), the 1976-written novel The Windy Song (2020), and Master of Harmlessness (2021), followed by the illustrated Stardust Highways (2023) and an edited Superpowers of the Human Biomind essay collection (2024). The Natural ESP (1987) and its revised retitling Everybody’s Guide to Natural ESP (1991) are catalogued as one work.",
     "links": [
       [
         "University of West Georgia — archival biography",
@@ -547,16 +547,8 @@ const bookDescriptions={
  [
   1987,
   "The Natural ESP",
-  "Nonfiction",
+  "Nonfiction; Also titled Everybody’s Guide to Natural ESP (1991)",
   "Bantam",
-  null,
-  null
- ],
- [
-  1991,
-  "Everybody’s Guide to Natural ESP",
-  "Nonfiction",
-  "Tarcher",
   null,
   null
  ],
@@ -634,6 +626,33 @@ const bookDescriptions={
   null
  ],
  [
+  2018,
+  "Psychic Literacy: & the Coming Psychic Renaissance",
+  "Nonfiction; Published posthumously",
+  "Swann-Ryder Productions, LLC",
+  "Trade paperback",
+  "9781949214475",
+  "https://www.spr.ac.uk/node/15611"
+ ],
+ [
+  2020,
+  "Preserving the Psychic Child",
+  "Nonfiction; Published posthumously",
+  "Swann-Ryder Productions, LLC",
+  "Trade paperback",
+  "9781949214345",
+  "https://www.spr.ac.uk/node/15705"
+ ],
+ [
+  2020,
+  "Resurrecting the Mysterious: Ingo Swann's 'Great Lost Work'",
+  "Nonfiction; Edited by Nick Cook; Published posthumously",
+  "Swann-Ryder Productions, LLC",
+  "Trade paperback",
+  "9781949214192",
+  "https://openlibrary.org/books/OL35291358M/Resurrecting_the_Mysterious"
+ ],
+ [
   2020,
   "The Windy Song",
   "Written in 1976; published posthumously in 2020",
@@ -644,6 +663,33 @@ const bookDescriptions={
   null,
   null,
   "Manuscript completed in 1976; the estate published it in 2020. No 1976 published edition is documented."
+ ],
+ [
+  2021,
+  "Master of Harmlessness",
+  "Novella; Published posthumously",
+  "Swann-Ryder Productions, LLC",
+  "Trade paperback",
+  "9781949214048",
+  "https://www.isfdb.org/cgi-bin/title.cgi?2832569"
+ ],
+ [
+  2023,
+  "Stardust Highways: Ingo Swann's Art of Entertaining",
+  "Nonfiction; Memoir; Edited by Elly Flippen; Published posthumously",
+  "Swann-Ryder Productions, LLC",
+  "Trade paperback",
+  "9781949214703",
+  "https://bookshop.org/p/books/stardust-highways-ingo-swann-s-art-of-entertaining-ingo-swann/0b4724d89a6c963b?&ean=9781949214703&next=t"
+ ],
+ [
+  2024,
+  "Why Do We Feel There Is More to Us Than We, or Anyone, Knows?",
+  "Nonfiction; Collection; Edited by Elly Flippen; Published posthumously",
+  "Swann-Ryder Productions, LLC",
+  "Trade paperback",
+  "9781949214352",
+  "https://www.indigo.ca/products/why-do-we-feel-there-is-more-to-us-than-we-or-anyone-knows"
  ]
 ];
  data[author]=bibliography.map(([year,title,note])=>[year,title,note]);
@@ -3739,7 +3785,8 @@ function shelfId(id){
   const aliases={
     'Arthur Herzog III::Heat':'Arthur Herzog III::The Heat',
     'Alfred Bester::The Light Fantastic: The Great Short Fiction of Alfred Bester, Volume I':'Alfred Bester::The Light Fantastic: The Great Short Stories of Alfred Bester, Volume I',
-    'Alfred Bester::Star Light, Star Bright: The Great Short Fiction of Alfred Bester, Volume II':'Alfred Bester::Star Light, Star Bright: The Great Short Stories of Alfred Bester, Volume II'
+    'Alfred Bester::Star Light, Star Bright: The Great Short Fiction of Alfred Bester, Volume II':'Alfred Bester::Star Light, Star Bright: The Great Short Stories of Alfred Bester, Volume II',
+    'Ingo Swann::The Natural ESP':'Ingo Swann::Everybody’s Guide to Natural ESP'
   };
   return aliases[id]||id;
 }
@@ -3758,7 +3805,6 @@ function shelfId(id){
   [id("Cosmic Art")]:"An illustrated survey of metaphysical 'cosmic' artists from 1911 to 1955, by Raymond F. Piper and Lila K. Piper, completed and edited by Swann from Raymond Piper's files.",
   [id("What Will Happen to You When the Soviets Take Over")]:"A Cold War-era edited survey of how a Soviet takeover of the United States would treat people by profession and lifestyle, from auto workers to yoga instructors.",
   [id("The Natural ESP")]:"Swann's guide to the 'ESP core,' arguing extrasensory perception is a natural, trainable faculty, with a foreword by Marilyn Ferguson and an introduction by Harold Puthoff.",
-  [id("Everybody’s Guide to Natural ESP")]:"A revised presentation, under a new title, of the ESP-training techniques from The Natural ESP, aimed at unlocking the reader's extrasensory potential.",
   [id("Your Nostradamus Factor")]:"Swann argues future-seeing is innate and developable through dreams, astrology, and prediction-testing, with millennium-era forecasts.",
   [id("The Great Apparitions of Mary")]:"A chronological examination of twenty-two reported Marian apparitions, from Guadalupe in 1531 to Medjugorje, read through Swann's psi and holography lens.",
   [id("Penetration: The Question of Extraterrestrial and Human Telepathy")]:"Swann's autobiographical account of his psychic career, including claimed telepathic contact and a secret underground facility, framed around whether telepathy can bridge human and extraterrestrial minds.",
@@ -3777,7 +3823,6 @@ function shelfId(id){
   "Star Fire":{"Science Fiction":[]},
   "What Will Happen to You When the Soviets Take Over":{"Nonfiction":[],"Politics":[]},
   "The Natural ESP":{"Nonfiction":[],"Parapsychology":[]},
-  "Everybody’s Guide to Natural ESP":{"Nonfiction":[],"Parapsychology":[]},
   "Your Nostradamus Factor":{"Nonfiction":[],"Parapsychology":[]},
   "Purple Fables: Quartet":{"Fantasy":["Supernatural"],"Collection":[]},
   "The Great Apparitions of Mary":{"Nonfiction":[],"Religion":[],"Parapsychology":[]},
@@ -3798,8 +3843,8 @@ function shelfId(id){
  patch("Cosmic Art",{publisher:"Hawthorn Books",format:"Hardcover",country:"US",isbn:"0801517745",pages:152,source:"https://openlibrary.org/works/OL7204813W",printingNote:"By Raymond F. Piper and Lila K. Piper; Swann is editor and foreword writer, not sole author. Hardcover only; no paperback found."});
  patch("Star Fire",{publisher:"Dell Books",format:"Mass market paperback",country:"US",isbn:"0440182190",pages:314,printingNote:"First paperback, May 1978, John Berkey cover; precedes the Sphere UK paperback (Oct 1978), which is not the first paperback. Souvenir Press hardcover page count is given as both 314 and 320."});
  patch("What Will Happen to You When the Soviets Take Over",{publisher:"Starform",format:"Trade paperback",country:"US",isbn:"0960494669",pages:244,source:"https://openlibrary.org/works/OL19447930W",printingNote:"Edited by Ingo Swann. Quarto illustrated wrappers; no hardcover. CreateSpace reprint dated 1980 is not the original."});
- patch("The Natural ESP",{format:"Trade paperback",publisher:"Bantam New Age Books",isbn:"055334417X",pages:216,country:"US",source:"https://openlibrary.org/books/OL2741661M/Natural_ESP",printingNote:"Paperback original; no hardcover. Revised and retitled as Everybody's Guide to Natural ESP (Tarcher, 1991)."});
- patch("Everybody’s Guide to Natural ESP",{publisher:"J.P. Tarcher",format:"Trade paperback",country:"US",isbn:"0874776686",pages:218,source:"https://openlibrary.org/books/OL1552232M/Everybody's_guide_to_natural_ESP",printingNote:"Stated first edition under this title; a revised reissue of The Natural ESP (Bantam, 1987), not a wholly new work. No hardcover. The galaxy-doorway cover is the 2018 Swann-Ryder reprint."});
+ patch("The Natural ESP",{format:"Trade paperback",publisher:"Bantam New Age Books",isbn:"055334417X",pages:216,country:"US",source:"https://openlibrary.org/books/OL2741661M/Natural_ESP",printingNote:"Paperback original; no hardcover. Revised and retitled as Everybody’s Guide to Natural ESP (J.P. Tarcher, 1991, trade paperback, ISBN 0874776686, 218 pp.), stated first edition under that title but not a wholly new work. The verified 1991 Tarcher cover is documented at the linked alternate-title edition record; only the 1987 first-edition cover is shown because the cover system allows one paperback per work. The galaxy-doorway cover circulating online is the 2018 Swann-Ryder reprint, not the 1991 Tarcher cover."});
+ editions.push({id:id("The Natural ESP")+"::alternate-title::1991::J.P. Tarcher::Everybody’s Guide to Natural ESP",workId:id("The Natural ESP"),role:"alternate-title",title:"Everybody’s Guide to Natural ESP",year:1991,publisher:"J.P. Tarcher",format:"Trade paperback",country:"US",isbn:"0874776686",pages:218,source:"https://openlibrary.org/books/OL1552232M/Everybody's_guide_to_natural_ESP",printingNote:"Revised retitling of The Natural ESP (Bantam New Age Books, 1987); merged into that entry. The 1991 cover is documented by the linked edition record but is not rendered alongside the 1987 cover under the one-paperback-cover rule.",verification:"source-reviewed"});
  patch("Your Nostradamus Factor",{publisher:"Fireside",format:"Trade paperback",country:"US",isbn:"0671750585",pages:320,source:"https://www.biblio.com/book/your-nostradamus-factor-ingo-swann/d/461986220",printingNote:"Fireside is Simon & Schuster's trade imprint. Paperback original; no hardcover. 2018 Swann-Ryder reprint uses different art."});
  patch("Purple Fables: Quartet",{publisher:"Hampton Roads",format:"Trade paperback",country:"US",isbn:"1571740090",pages:96,source:"https://openlibrary.org/books/OL855788M/Purple_fables_(quartet)",printingNote:"Paperback original; no hardcover. 2018 Swann-Ryder reprint (116 pp., seascape art) is not the first edition."});
  patch("The Great Apparitions of Mary",{publisher:"Crossroad Publishing Company",format:"Trade paperback",country:"US",isbn:"0824516141",pages:239,source:"https://openlibrary.org/works/OL3068400W/The_Great_Apparitions_of_Mary",printingNote:"Paperback original; no hardcover. Crossroad Press (2015) is a different publisher from Crossroad Publishing."});
@@ -3810,4 +3855,27 @@ function shelfId(id){
  patch("Reality Boxes and Other Black Holes in Human Consciousness",{publisher:"Ingo Swann Books",format:"Trade paperback",country:"US",isbn:"0966767446",pages:188,source:"https://www.abebooks.com/9780966767445/Reality-Boxes-Black-Holes-Human-0966767446/plp",printingNote:"Self-published paperback original; no hardcover. No cover image traced to the 2003 ISBN; circulating design matches the 2018 reissue, unverified as first."});
  patch("The Wisdom Category",{publisher:"Ingo Swann Books",format:"Trade paperback",country:"US",isbn:"0966767454",pages:206,source:"https://www.abebooks.com/first-edition/Wisdom-Category-Shedding-Light-Lost-Swann/30620697136/bd",printingNote:"Self-published paperback original; no hardcover. Only first-edition-traced cover image is low-resolution; 2018 reissue has a new black-pyramids cover."});
  patch("The Windy Song",{publisher:"Swann-Ryder Productions",format:"Trade paperback",country:"US",isbn:"9781949214802",pages:142,printingNote:"Written 1976, published posthumously in 2020; cover art is Swann's painting Reflection. A parallel 2020 paperback ISBN (9781949214024) shares the cover. No hardcover."});
+
+ Object.assign(bookDescriptions,{
+  [id("Psychic Literacy: & the Coming Psychic Renaissance")]:"Swann's late-1980s overview of human psychic potential, ranging across visions, hunches, astrology, geomagnetism, bio-electricity and modern physics, published posthumously from an unpublished manuscript with an introduction by Colin Wilson and contribution by Dean Radin.",
+  [id("Preserving the Psychic Child")]:"A short posthumously published manuscript on children innately sensitive to nonphysical phenomena, emotions and influences, offering parents guideposts for protecting that awareness as social conditioning increases.",
+  [id("Resurrecting the Mysterious: Ingo Swann's 'Great Lost Work'")]:"A posthumous compilation, presented by Nick Cook, of Swann's previously unpublished manuscripts The Hidden Revelation and Beyond the Gods' Devices, offered as his grand unified theory of consciousness, awakening and an expanded reality-set.",
+  [id("Master of Harmlessness")]:"A short metaphysical fable dictated over Christmas and New Year 1993 as a companion to Purple Fables: a Master resting in a small town answers questioners with teachings on mindfulness, harmlessness and the real self.",
+  [id("Stardust Highways: Ingo Swann's Art of Entertaining")]:"An illustrated posthumous celebration of Swann as artist, chef and host, combining his writings and autobiographical stories with photographs, five decades of artwork and favorite recipes; edited by Elly Flippen.",
+  [id("Why Do We Feel There Is More to Us Than We, or Anyone, Knows?")]:"Elly Flippen's edited collection of excerpts from Swann's online Superpowers of the Human Biomind essays, on innate human potential, perception and the feeling that there is more to us than anyone knows."
+ });
+ for(const [title,genres] of Object.entries({
+  "Psychic Literacy: & the Coming Psychic Renaissance":{"Nonfiction":[],"Parapsychology":[],"Consciousness":[]},
+  "Preserving the Psychic Child":{"Nonfiction":[],"Parapsychology":[],"Parenting":[]},
+  "Resurrecting the Mysterious: Ingo Swann's 'Great Lost Work'":{"Nonfiction":[],"Parapsychology":[],"Consciousness":[]},
+  "Master of Harmlessness":{"Fantasy":["Supernatural"],"Novella":[]},
+  "Stardust Highways: Ingo Swann's Art of Entertaining":{"Nonfiction":[],"Memoir":[],"Art":[],"Cooking":[]},
+  "Why Do We Feel There Is More to Us Than We, or Anyone, Knows?":{"Nonfiction":[],"Parapsychology":[],"Consciousness":[],"Collection":[]}
+ }))additionalGenreTags[id(title)]=genres;
+ patch("Psychic Literacy: & the Coming Psychic Renaissance",{publisher:"Swann-Ryder Productions, LLC",format:"Trade paperback",country:"US",isbn:"9781949214475",pages:370,source:"https://www.spr.ac.uk/node/15611",printingNote:"Posthumous first publication of a previously unpublished late-1980s manuscript from Swann's University of West Georgia papers; Colin Wilson introduction dated 1989, Dean Radin contribution, Brian Lord editor. Trade paperback original; no hardcover found. Parallel paperback ISBN 9781949214727 (370 pp.) was issued through another distribution channel in October 2018. Retailer 'reprint' boilerplate is misleading for this title."});
+ patch("Preserving the Psychic Child",{publisher:"Swann-Ryder Productions, LLC",format:"Trade paperback",country:"US",isbn:"9781949214345",pages:136,source:"https://www.spr.ac.uk/node/15705",printingNote:"Posthumous first publication of a recently uncovered manuscript. Trade paperback original (8 x 5 in.); no hardcover found. Parallel paperback ISBN 9781949214406 is listed at 134 pp. Retailer 'reprint' boilerplate is misleading for this title."});
+ patch("Resurrecting the Mysterious: Ingo Swann's 'Great Lost Work'",{publisher:"Swann-Ryder Productions, LLC",format:"Trade paperback",country:"US",isbn:"9781949214192",pages:578,source:"https://openlibrary.org/books/OL35291358M/Resurrecting_the_Mysterious",printingNote:"Posthumous compilation presented/edited by Nick Cook from two previously unpublished manuscripts, The Hidden Revelation (found by Cook in 2016) and Beyond the Gods' Devices. Trade paperback original (9 x 6 in.); no hardcover found. Parallel paperback ISBN 9781949214611 (576 pp.) was issued a day earlier through another distribution channel."});
+ patch("Master of Harmlessness",{publisher:"Swann-Ryder Productions, LLC",format:"Trade paperback",country:"US",isbn:"9781949214048",pages:82,source:"https://www.isfdb.org/cgi-bin/title.cgi?2832569",printingNote:"Posthumous first publication of a 76-draft-page novella dictated Christmas-New Year 1993 as a Purple Fables companion; manuscript found by the family after Swann's death. Trade paperback chapbook original; no hardcover found. ISFDB also lists a parallel trade-paperback ISBN 9781949214338 at 81 pp."});
+ patch("Stardust Highways: Ingo Swann's Art of Entertaining",{publisher:"Swann-Ryder Productions, LLC",format:"Trade paperback",country:"US",isbn:"9781949214703",pages:196,source:"https://bookshop.org/p/books/stardust-highways-ingo-swann-s-art-of-entertaining-ingo-swann/0b4724d89a6c963b?&ean=9781949214703&next=t",printingNote:"Posthumous illustrated memoir/art/recipe collection edited by Elly Flippen. Square trade paperback original (8.5 x 8.5 in.); no hardcover found. Open Library lists parallel ISBNs 9781949214505, 9781949214604 and 9781949214109 without format distinctions; 9781949214703 is the widely carried print ISBN."});
+ patch("Why Do We Feel There Is More to Us Than We, or Anyone, Knows?",{publisher:"Swann-Ryder Productions, LLC",format:"Trade paperback",country:"US",isbn:"9781949214352",pages:144,source:"https://www.indigo.ca/products/why-do-we-feel-there-is-more-to-us-than-we-or-anyone-knows",printingNote:"Full subtitle: A Collection of Ingo Swann's Superpowers of the Human Biomind Essays Excerpted and Edited by His Niece Elly Flippen. First book edition of excerpts from Swann's online essay database. Trade paperback original; no hardcover found. The cover wording adds “About?” before the subtitle; parallel paperback ISBN 9781949214154, titled with “About?”, is listed at 143 pp."});
 }

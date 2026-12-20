@@ -956,15 +956,6 @@ const bookCovers = {
       "source": "https://openlibrary.org/works/OL7204813W"
     }
   ],
-  "Ingo Swann::Everybody’s Guide to Natural ESP": [
-    {
-      "file": "ingo-swann-everybody-s-guide-to-natural-esp-paperback.jpg",
-      "format": "paperback",
-      "label": "Trade",
-      "year": 1991,
-      "source": "https://openlibrary.org/books/OL1552232M/Everybody's_guide_to_natural_ESP"
-    }
-  ],
   "Ingo Swann::Penetration: The Question of Extraterrestrial and Human Telepathy": [
     {
       "file": "ingo-swann-penetration-the-question-of-extraterrestrial-and-human-telepathy-paperback.jpg",
@@ -1076,6 +1067,60 @@ const bookCovers = {
       "label": "Trade",
       "year": 1993,
       "source": "https://www.biblio.com/book/your-nostradamus-factor-ingo-swann/d/461986220"
+    }
+  ],
+  "Ingo Swann::Master of Harmlessness": [
+    {
+      "file": "ingo-swann-master-of-harmlessness-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2021,
+      "source": "https://www.isfdb.org/cgi-bin/title.cgi?2832569"
+    }
+  ],
+  "Ingo Swann::Preserving the Psychic Child": [
+    {
+      "file": "ingo-swann-preserving-the-psychic-child-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2020,
+      "source": "https://bookshop.org/p/books/preserving-the-psychic-child-ingo-swann/3bc82ae956969de6?ean=9781949214345"
+    }
+  ],
+  "Ingo Swann::Psychic Literacy: & the Coming Psychic Renaissance": [
+    {
+      "file": "ingo-swann-psychic-literacy-the-coming-psychic-renaissance-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2018,
+      "source": "https://www.indigo.ca/products/psychic-literacy-1"
+    }
+  ],
+  "Ingo Swann::Resurrecting the Mysterious: Ingo Swann's 'Great Lost Work'": [
+    {
+      "file": "ingo-swann-resurrecting-the-mysterious-ingo-swann-s-great-lost-work-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2020,
+      "source": "https://openlibrary.org/books/OL35291358M/Resurrecting_the_Mysterious"
+    }
+  ],
+  "Ingo Swann::Stardust Highways: Ingo Swann's Art of Entertaining": [
+    {
+      "file": "ingo-swann-stardust-highways-ingo-swann-s-art-of-entertaining-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2023,
+      "source": "https://bookshop.org/p/books/stardust-highways-ingo-swann-s-art-of-entertaining-ingo-swann/0b4724d89a6c963b?&ean=9781949214703&next=t"
+    }
+  ],
+  "Ingo Swann::Why Do We Feel There Is More to Us Than We, or Anyone, Knows?": [
+    {
+      "file": "ingo-swann-why-do-we-feel-there-is-more-to-us-than-we-or-anyone-knows-about-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2024,
+      "source": "https://www.indigo.ca/products/why-do-we-feel-there-is-more-to-us-than-we-or-anyone-knows"
     }
   ],
   "Michael Crichton::A Case of Need": [

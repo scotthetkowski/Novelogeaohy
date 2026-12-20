@@ -33,7 +33,7 @@ function collectorProfile(client, account) {
     clear();
     const request = revision;
     const counts = Object.entries(data).map(([author, books]) =>
-      books.filter(book => owned.has(key(author, book))).length);
+      books.filter(book => owned.has(shelfId(key(author, book)))).length);
     const total = Object.values(data).flat().length;
     $('statistics').textContent = counts.reduce((a,b) => a+b, 0) + ' of ' + total +
       ' catalog books owned · ' + counts.filter(Boolean).length + ' authors collected';
