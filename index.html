@@ -1057,6 +1057,7 @@ const knownGenres={
  'Robin Cook::Outbreak':{'Science Thriller':['Medical','Biological'],'Disaster Thriller':['Biological']},
  'Robin Cook::Mutation':{'Science Thriller':['Medical','Genetic Engineering']}
 };
+const cleanLabel=s=>String(s).replace(/\b\d+\b/g,'').replace(/\s+/g,' ').trim().replace(/\b\w/g,c=>c.toUpperCase());
 function genresOf(a,b){return knownGenres[key(a,b)]||(typeof additionalGenreTags!=='undefined'?additionalGenreTags[key(a,b)]:null)||(/nonfiction|memoir/i.test(b[2]||'')?{'Nonfiction':[]}:/film novelization/i.test(b[2]||'')?{'Novelization':[]}:{'Unclassified':[]})}
 function catalogEditions(a,b){return editionsFor(key(a,b)).filter(e=>['original-candidate','first-paperback','first-hardcover','additional-standard','alternate-title'].includes(e.role))}
 function paperbackOriginal(a,b,type){const records=catalogEditions(a,b),original=records.find(e=>e.role==='original-candidate');if(!original)return false;const format=formatKey(original.format);if(type==='originalMass'?format!=='mass':!['mass','trade','paperback'].includes(format))return false;
@@ -1064,15 +1065,14 @@ function paperbackOriginal(a,b,type){const records=catalogEditions(a,b),original
 return !records.some(e=>e.role==='first-hardcover'&&(!e.year||e.year<=b[0]));}
 function matchesBook({a,b},f){const editionList=catalogEditions(a,b),genres=genresOf(a,b);
  const terms=(a+' '+b.join(' ')+' '+Object.entries(genres).flat().join(' ')+' '+editionList.map(e=>[e.title,e.isbn,e.publisher].filter(Boolean).join(' ')).join(' ')).toLowerCase();
- return (!f.q||terms.includes(f.q.toLowerCase()))&&(!f.decade||Math.floor(b[0]/10)*10===Number(f.decade))&&(!f.genre||Object.hasOwn(genres,f.genre))&&(!f.subgenre||(f.genre?(genres[f.genre]||[]):Object.values(genres).flat()).includes(f.subgenre))&&(!f.publicationType||paperbackOriginal(a,b,f.publicationType))&&(!(f.publisher||f.format)||editionList.some(e=>(!f.publisher||e.publisher===f.publisher)&&(!f.format||formatKey(e.format)===f.format)));
+ return (!f.q||terms.includes(f.q.toLowerCase()))&&(!f.decade||Math.floor(b[0]/10)*10===Number(f.decade))&&(!f.genre||Object.keys(genres).some(g=>cleanLabel(g)===f.genre))&&(!f.subgenre||(f.genre?Object.entries(genres).filter(([g])=>cleanLabel(g)===f.genre).flatMap(([,v])=>v):Object.values(genres).flat()).map(cleanLabel).includes(f.subgenre))&&(!f.publicationType||paperbackOriginal(a,b,f.publicationType))&&(!(f.publisher||f.format)||editionList.some(e=>(!f.publisher||e.publisher===f.publisher)&&(!f.format||formatKey(e.format)===f.format)));
 }
 const filterIds=['decade','genre','subgenre','publisher','format','publicationType'];
 function fillOptions(id,values){const sel=$(id);for(const [v,label] of values){const opt=el('option',label);opt.value=v;sel.append(opt)}}
 function setFilterValue(id,value){const select=$(id);select.value=[...select.options].some(o=>o.value===value)?value:''}
-function refreshSubgenres(preferred){const selected=$('genre').value,sel=$('subgenre');sel.replaceChildren(el('option','All Subgenres'));sel.options[0].value='';const subgenres=[...new Set(allRows.flatMap(({a,b})=>selected?genresOf(a,b)[selected]||[]:Object.values(genresOf(a,b)).flat()).map(cleanLabel).filter(Boolean))].sort();fillOptions('subgenre',subgenres.map(s=>[s,s]));setFilterValue('subgenre',preferred)}
+function refreshSubgenres(preferred){const selected=$('genre').value,sel=$('subgenre');sel.replaceChildren(el('option','All Subgenres'));sel.options[0].value='';const subgenres=[...new Set(allRows.flatMap(({a,b})=>selected?Object.entries(genresOf(a,b)).filter(([g])=>cleanLabel(g)===selected).flatMap(([,v])=>v):Object.values(genresOf(a,b)).flat()).map(cleanLabel).filter(Boolean))].sort();fillOptions('subgenre',subgenres.map(s=>[s,s]));setFilterValue('subgenre',preferred)}
 function updateBookFilters(){const params=new URLSearchParams(location.search);if(page==='books'){params.set('view','books');for(const id of ['q',...filterIds]){const value=$(id).value.trim();if(value)params.set(id,value);else params.delete(id)}history.replaceState({},'',location.pathname+'?'+params.toString()+location.hash)}render()}
 fillOptions('decade',[...new Set(allRows.map(({b})=>Math.floor(b[0]/10)*10))].sort((a,b)=>a-b).map(y=>[String(y),y+'s']));
-const cleanLabel=s=>String(s).replace(/\b\d+\b/g,'').replace(/\s+/g,' ').trim().replace(/\b\w/g,c=>c.toUpperCase());
 fillOptions('genre',[...new Set(allRows.flatMap(({a,b})=>Object.keys(genresOf(a,b))).map(cleanLabel).filter(Boolean))].sort().map(s=>[s,s]));
 fillOptions('publisher',[...new Set(allRows.flatMap(({a,b})=>catalogEditions(a,b).map(e=>e.publisher)).filter(Boolean))].sort((a,b)=>a.localeCompare(b)).map(s=>[s,s]));
 const fictionSource=slug=>'https://www.fantasticfiction.com/'+slug.split('-').pop()[0]+'/'+slug+'/';
