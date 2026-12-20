@@ -343,7 +343,7 @@ const bookCovers = {
       "format": "paperback",
       "label": "Mass Market",
       "year": 1976,
-      "source": "https://www.abebooks.com/9780553144633/plp"
+      "source": "https://www.abebooks.com/9780553023008/plp"
     }
   ],
   "Arthur Hailey::Wheels": [
@@ -637,13 +637,6 @@ const bookCovers = {
       "year": 1965,
       "source": "https://en.wikipedia.org/wiki/Dune_(novel)",
       "label": "Hardcover"
-    },
-    {
-      "file": "frank-herbert-dune-paperback.jpg",
-      "format": "paperback",
-      "label": "Mass Market",
-      "year": 1967,
-      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32492215526"
     }
   ],
   "Frank Herbert::Dune Messiah": [
@@ -983,7 +976,7 @@ const bookCovers = {
       "format": "paperback",
       "label": "Mass Market",
       "year": 1983,
-      "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32579610975"
+      "source": "https://pictures.abebooks.com/isbn/9780425065556-us.jpg"
     }
   ],
   "Frank Herbert::The Worlds of Frank Herbert": [
@@ -1081,7 +1074,7 @@ const bookCovers = {
       "format": "paperback",
       "label": "Mass Market",
       "year": 1978,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?282710"
+      "source": "https://www.abebooks.com/first-edition/JAWS-Book-Two-April1978-1st-Canadian/32246257845/bd"
     }
   ],
   "Hank Searls::Jaws: The Revenge": [
@@ -2250,6 +2243,13 @@ const bookCovers = {
   ],
   "John Saul::Suffer the Children": [
     {
+      "file": "john-saul-suffer-the-children-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1977,
+      "source": "https://i.ebayimg.com/images/g/-CEAAOSwCHJnmR~L/s-l600.webp"
+    },
+    {
       "file": "john-saul-suffer-the-children-paperback.jpg",
       "format": "paperback",
       "label": "Mass Market",
@@ -2448,7 +2448,7 @@ const bookCovers = {
       "format": "paperback",
       "label": "Mass Market",
       "year": 1990,
-      "source": "https://www.penguinrandomhouse.com/books/160950/sleepwalk-by-john-saul/"
+      "source": "https://www.picclickimg.com/Qw8AAOSwq7NfDUG-/Sleepwalk-by-Saul-John-Hardback-Book-The-Fast.webp"
     }
   ],
   "John Saul::Darkness": [
@@ -3335,7 +3335,7 @@ const bookCovers = {
           "format": "paperback",
           "label": "Mass Market",
           "year": 2005,
-          "source": "https://www.abebooks.com/9780061015731/plp"
+          "source": "https://www.picclickimg.com/E-YAAOSw5nRl4jGt/State-of-Fear-by-Michael-Crichton-2005-Mass.webp"
       }
   ],
   "Michael Crichton::Next": [
@@ -3506,7 +3506,7 @@ const bookCovers = {
               "format": "hardcover",
               "label": "Hardcover",
               "year": 1977,
-              "source": "https://www.abebooks.com/first-edition/Tunnel-Byrne-Robert-Harcourt-Brace-Jovanovich/150443936/bd"
+              "source": "https://www.abebooks.com/first-edition/Tunnel-Byrne-Robert-Harcourt-Brace-Jovanovich/31672290532/bd"
         },
         {
               "file": "robert-byrne-the-tunnel-paperback.jpg",
@@ -3827,7 +3827,7 @@ const bookCovers = {
           "label": "Hardcover",
           "year": 1989,
           "file": "dan-simmons-hyperion-hardcover.jpg",
-          "source": "https://www.isfdb.org/cgi-bin/title.cgi?1749"
+          "source": "https://pictures.abebooks.com/isbn/9780385249492-us.jpg"
       }
   ],
   "Dan Simmons::Phases of Gravity": [
@@ -3852,7 +3852,7 @@ const bookCovers = {
           "label": "Hardcover",
           "year": 1990,
           "file": "dan-simmons-the-fall-of-hyperion-hardcover.jpg",
-          "source": "https://www.isfdb.org/cgi-bin/title.cgi?1970"
+          "source": "https://pictures.abebooks.com/isbn/9780385249508-us.jpg"
       }
   ],
   "Dan Simmons::Prayers to Broken Stones": [
@@ -4245,7 +4245,7 @@ const bookCovers = {
               "file": "dan-simmons-the-fifth-heart-hardcover.jpg",
               "format": "hardcover",
               "label": "Hardcover",
-              "source": "https://pictures.abebooks.com/isbn/9780316198820-us.jpg",
+              "source": "https://cdn.waterstones.com/bookjackets/large/9780/7515/9780751560954.jpg",
               "year": 2015
         },
         {
@@ -4564,7 +4564,7 @@ function renderCovers(target,work) {
   "format": "paperback",
   "label": "Mass Market",
   "year": 1981,
-  "source": "https://m.media-amazon.com/images/I/51WrAt4l5bL.jpg"
+  "source": "https://pictures.abebooks.com/isbn/9780441149032-us.jpg"
  },
  "Frank Herbert::Eye": {
   "file": "frank-herbert-eye-paperback.jpg",
@@ -5740,7 +5740,7 @@ Object.assign(bookCovers,{
    "format": "hardcover",
    "label": "Hardcover",
    "year": 1994,
-   "source": "https://pictures.abebooks.com/isbn/9780670855032-us.jpg"
+   "source": "https://liljas-library.com/img/uscovers/insomnia.jpg"
   },
   {
    "file": "stephen-king-insomnia-paperback.jpg",
@@ -6118,13 +6118,6 @@ Object.assign(bookCovers,{
    "label": "Hardcover",
    "year": 2010,
    "source": "https://www.publishersweekly.com/9781439192566"
-  },
-  {
-   "file": "stephen-king-full-dark-no-stars-paperback.jpg",
-   "format": "paperback",
-   "label": "Mass Market",
-   "year": 2011,
-   "source": "https://pictures.abebooks.com/isbn/9781439192603-us.jpg"
   }
  ],
  "Stephen King::11/22/63": [
@@ -6206,7 +6199,7 @@ Object.assign(bookCovers,{
    "format": "hardcover",
    "label": "Hardcover",
    "year": 2014,
-   "source": "https://pictures.abebooks.com/isbn/9781476754451-us.jpg"
+   "source": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/0d/Mrmercedes.jpg/250px-Mrmercedes.jpg"
   },
   {
    "file": "stephen-king-mr-mercedes-paperback.jpg",
@@ -6238,7 +6231,7 @@ Object.assign(bookCovers,{
    "format": "hardcover",
    "label": "Hardcover",
    "year": 2015,
-   "source": "https://pictures.abebooks.com/isbn/9781501100079-us.jpg"
+   "source": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f4/Finders_Keepers_2015.jpg/250px-Finders_Keepers_2015.jpg"
   },
   {
    "file": "stephen-king-finders-keepers-paperback.jpg",
@@ -6270,7 +6263,7 @@ Object.assign(bookCovers,{
    "format": "hardcover",
    "label": "Hardcover",
    "year": 2016,
-   "source": "https://pictures.abebooks.com/isbn/9781501129742-us.jpg"
+   "source": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/90/End_of_Watch_cover.jpg/250px-End_of_Watch_cover.jpg"
   },
   {
    "file": "stephen-king-end-of-watch-paperback.jpg",
@@ -6286,7 +6279,7 @@ Object.assign(bookCovers,{
    "format": "hardcover",
    "label": "Hardcover",
    "year": 2017,
-   "source": "https://pictures.abebooks.com/isbn/9781501163401-us.jpg"
+   "source": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/ff/Sleeping_Beauties_novel.png/250px-Sleeping_Beauties_novel.png"
   },
   {
    "file": "stephen-king-sleeping-beauties-paperback.jpg",
@@ -6318,7 +6311,7 @@ Object.assign(bookCovers,{
    "format": "hardcover",
    "label": "Hardcover",
    "year": 2018,
-   "source": "https://pictures.abebooks.com/isbn/9781501180989-us.jpg"
+   "source": "https://thumb.wikimedia.org/wikipedia/en/thumb/e/e4/The_Outsider_by_Stephen_King.jpg/250px-The_Outsider_by_Stephen_King.jpg"
   },
   {
    "file": "stephen-king-the-outsider-paperback.jpg",
@@ -6350,7 +6343,7 @@ Object.assign(bookCovers,{
    "format": "hardcover",
    "label": "Hardcover",
    "year": 2019,
-   "source": "https://pictures.abebooks.com/isbn/9781982110567-us.jpg"
+   "source": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/00/The_Institute_%28King_novel%29.png/250px-The_Institute_%28King_novel%29.png"
   },
   {
    "file": "stephen-king-the-institute-paperback.jpg",
@@ -6366,7 +6359,7 @@ Object.assign(bookCovers,{
    "format": "hardcover",
    "label": "Hardcover",
    "year": 2020,
-   "source": "https://pictures.abebooks.com/isbn/9781982137977-us.jpg"
+   "source": "https://thumb.wikimedia.org/wikipedia/en/thumb/2/24/If_It_Bleeds_%28Stephen_King%29.png/250px-If_It_Bleeds_%28Stephen_King%29.png"
   },
   {
    "file": "stephen-king-if-it-bleeds-paperback.jpg",
@@ -6387,7 +6380,7 @@ Object.assign(bookCovers,{
   {
    "file": "stephen-king-later-paperback.jpg",
    "format": "paperback",
-   "label": "Mass Market",
+   "label": "Trade",
    "year": 2021,
    "source": "https://pictures.abebooks.com/isbn/9781789096491-us.jpg"
   }
@@ -6398,7 +6391,7 @@ Object.assign(bookCovers,{
    "format": "hardcover",
    "label": "Hardcover",
    "year": 2021,
-   "source": "https://pictures.abebooks.com/isbn/9781982173616-us.jpg"
+   "source": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1f/First_edition_cover_for_Stephen_King%27s_2021_novel_Billy_Summers.png/250px-First_edition_cover_for_Stephen_King%27s_2021_novel_Billy_Summers.png"
   },
   {
    "file": "stephen-king-billy-summers-paperback.jpg",
@@ -6430,7 +6423,7 @@ Object.assign(bookCovers,{
    "format": "hardcover",
    "label": "Hardcover",
    "year": 2022,
-   "source": "https://pictures.abebooks.com/isbn/9781668002179-us.jpg"
+   "source": "https://thumb.wikimedia.org/wikipedia/en/thumb/6/68/Fairy_Tale_%28Stephen_King%29.png/250px-Fairy_Tale_%28Stephen_King%29.png"
   },
   {
    "file": "stephen-king-fairy-tale-paperback.jpg",
@@ -6478,7 +6471,7 @@ Object.assign(bookCovers,{
    "format": "hardcover",
    "label": "Hardcover",
    "year": 2025,
-   "source": "https://pictures.abebooks.com/isbn/9781668089330-us.jpg"
+   "source": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/c1/Never_Flinch_Stephen_King_book_cover.jpg/250px-Never_Flinch_Stephen_King_book_cover.jpg"
   },
   {
    "file": "stephen-king-never-flinch-paperback.jpg",
