@@ -3431,5 +3431,13 @@ const coverArtists={
 Object.assign(coverArtists, {
  "arthur-c-clarke-the-sands-of-mars-hardcover.jpg": [["Ric Binkley", "https://www.isfdb.org/cgi-bin/title.cgi?8532", "illustration"]],
  "arthur-c-clarke-2010-odyssey-two-hardcover.jpg": [["Michael Whelan", "https://www.isfdb.org/cgi-bin/title.cgi?2484", "illustration"]],
- "arthur-c-clarke-the-trigger-hardcover.jpg": [["Werner", "https://www.isfdb.org/cgi-bin/title.cgi?20033", "illustration"]]
+ "arthur-c-clarke-the-trigger-hardcover.jpg": [["Werner", "https://www.isfdb.org/cgi-bin/title.cgi?20033", "illustration"]],
+ "lincoln-child-utopia-hardcover.jpg": [["Ernst Haas", "https://www.isfdb.org/cgi-bin/pl.cgi?392184", "illustration"]],
+ "lincoln-child-deep-storm-hardcover.jpg": [["Shasti O'Leary Soudant", "https://www.isfdb.org/cgi-bin/title.cgi?324981", "illustration"]],
+ "lincoln-child-deep-storm-paperback.jpg": [["Shasti O'Leary Soudant", "https://www.isfdb.org/cgi-bin/pl.cgi?259751", "illustration"]],
+ "lincoln-child-terminal-freeze-hardcover.jpg": [["Shasti O'Leary Soudant", "https://www.isfdb.org/cgi-bin/pl.cgi?345439", "illustration"]],
+ "lincoln-child-terminal-freeze-paperback.jpg": [["Shasti O'Leary Soudant", "https://www.isfdb.org/cgi-bin/title.cgi?1249018", "illustration"]],
+ "lincoln-child-the-third-gate-hardcover.jpg": [["Will Staehle", "https://www.isfdb.org/cgi-bin/title.cgi?1434957", "design"]],
+ "lincoln-child-full-wolf-moon-hardcover.jpg": [["Will Staehle", "https://sf-encyclopedia.com/entry/child_lincoln", "design"]],
+ "lincoln-child-full-wolf-moon-paperback.jpg": [["Michael J. Windsor", "https://www.ziesings.com/pages/books/60877/lincoln-child/full-wolf-moon", "illustration"]]
 });

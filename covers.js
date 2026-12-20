@@ -8061,5 +8061,133 @@ Object.assign(bookCovers, {
    "year": 2008,
    "source": "https://pictures.abebooks.com/isbn/9780345470218-us-300.jpg"
   }
- ]
+ ],
+ "Lincoln Child::Utopia": [
+ {
+  "file": "lincoln-child-utopia-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 2002,
+  "source": "https://images-na.ssl-images-amazon.com/images/P/0385506686.01.L.jpg"
+ },
+ {
+  "file": "lincoln-child-utopia-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 2003,
+  "source": "https://images1.penguinrandomhouse.com/cover/9780345455208"
+ }
+],
+ "Lincoln Child::Death Match": [
+ {
+  "file": "lincoln-child-death-match-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 2004,
+  "source": "https://images-na.ssl-images-amazon.com/images/P/0385506708.01.L.jpg"
+ },
+ {
+  "file": "lincoln-child-death-match-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 2006,
+  "source": "https://images1.penguinrandomhouse.com/cover/9780307275561"
+ }
+],
+ "Lincoln Child::Deep Storm": [
+ {
+  "file": "lincoln-child-deep-storm-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 2007,
+  "source": "https://images-na.ssl-images-amazon.com/images/P/0385515502.01.L.jpg"
+ },
+ {
+  "file": "lincoln-child-deep-storm-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 2008,
+  "source": "https://images1.penguinrandomhouse.com/cover/9781400095476"
+ }
+],
+ "Lincoln Child::Terminal Freeze": [
+ {
+  "file": "lincoln-child-terminal-freeze-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 2009,
+  "source": "https://images-na.ssl-images-amazon.com/images/P/0385515510.01.L.jpg"
+ },
+ {
+  "file": "lincoln-child-terminal-freeze-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 2009,
+  "source": "https://images1.penguinrandomhouse.com/cover/9781400095483"
+ }
+],
+ "Lincoln Child::The Third Gate": [
+ {
+  "file": "lincoln-child-the-third-gate-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 2012,
+  "source": "https://images1.penguinrandomhouse.com/cover/9780385531382"
+ },
+ {
+  "file": "lincoln-child-the-third-gate-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 2013,
+  "source": "https://images1.penguinrandomhouse.com/cover/9780307473745"
+ }
+],
+ "Lincoln Child::The Forgotten Room": [
+ {
+  "file": "lincoln-child-the-forgotten-room-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 2015,
+  "source": "https://images1.penguinrandomhouse.com/cover/9780385531405"
+ },
+ {
+  "file": "lincoln-child-the-forgotten-room-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 2016,
+  "source": "https://images1.penguinrandomhouse.com/cover/9780307473752"
+ }
+],
+ "Lincoln Child::Full Wolf Moon": [
+ {
+  "file": "lincoln-child-full-wolf-moon-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 2017,
+  "source": "https://images1.penguinrandomhouse.com/cover/9780385531429"
+ },
+ {
+  "file": "lincoln-child-full-wolf-moon-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 2018,
+  "source": "https://images1.penguinrandomhouse.com/cover/9780307473769"
+ }
+],
+ "Lincoln Child::Chrysalis": [
+ {
+  "file": "lincoln-child-chrysalis-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 2022,
+  "source": "https://images1.penguinrandomhouse.com/cover/9780385543675"
+ },
+ {
+  "file": "lincoln-child-chrysalis-paperback.jpg",
+  "format": "paperback",
+  "label": "Trade",
+  "year": 2023,
+  "source": "https://images1.penguinrandomhouse.com/cover/9780525562481"
+ }
+]
 });
