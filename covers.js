@@ -4219,7 +4219,7 @@ const bookCovers = {
 function firstEditionCovers(work) {
   return (bookCovers[work] || []).filter(photo =>
     ['hardcover','paperback'].includes(photo.format) &&
-    Number.isInteger(photo.year) && photo.source?.startsWith('https://') &&
+    Number.isInteger(photo.year) && (photo.source?.startsWith('https://') || photo.source === "Scott's copy") &&
     photo.file?.endsWith('-' + photo.format + '.jpg'));
 }
 function coverLabel(photo) {
@@ -4247,8 +4247,8 @@ function renderCovers(target,work) {
     const caption=document.createElement('a');
     caption.className='cover-note';
     caption.textContent=coverLabel(photo);
-    caption.href=photo.source;
-    caption.title=photo.detail || 'View first-edition source';
+    caption.href=photo.source?.startsWith('https://') ? photo.source : './first-editions/'+photo.file;
+    caption.title=photo.detail || (photo.source === "Scott's copy" ? "Scott's copy" : 'View first-edition source');
     caption.target='_blank';
     caption.rel='noopener noreferrer';
     group.append(frame,caption);
@@ -4702,6 +4702,13 @@ Object.assign(bookCovers,{
    "label": "Hardcover",
    "year": 1990,
    "source": "https://pictures.abebooks.com/inventory/31795101334._SL1500_.jpg"
+  },
+  {
+   "file": "robin-cook-harmful-intent-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1991,
+   "source": "Scott's copy"
   }
  ],
  "Robin Cook::Vital Signs": [

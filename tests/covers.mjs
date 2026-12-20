@@ -31,7 +31,7 @@ for (const [work, photos] of Object.entries(bookCovers)) {
   }
   for (const {file, source} of photos) {
     assert(files.delete(file), 'Missing or reused file ' + file);
-    assert.equal(new URL(source).protocol, 'https:', source);
+    assert(source === "Scott's copy" || new URL(source).protocol === 'https:', source);
     const bytes = read('first-editions/' + file);
     assert.equal(bytes.readUInt16BE(), 0xffd8, file);
     const hash = createHash('sha256').update(bytes).digest('hex');
