@@ -4376,3 +4376,43 @@ function shelfId(id){
  patch("The 2,548 Wittiest Things Anybody Ever Said","original-candidate",{"year": 2012, "publisher": "Touchstone / Simon & Schuster", "format": "Trade paperback", "country": "US", "isbn": "9781451648904", "pages": 653, "source": "https://www.simonandschuster.com/books/The-2-548-Wittiest-Things-Anybody-Ever-Said/Robert-Byrne/9781451648904", "printingNote": "First Touchstone trade paperback edition, May 2012; no hardcover edition."});
  {const e=editions.find(e=>e.workId===id("Memories of a Non-Jewish Childhood")&&e.role==="alternate-title");if(e)Object.assign(e,{title:"Once a Catholic",year:1981,publisher:"Pinnacle Books",format:"Mass market paperback",isbn:"0523411650",country:"US",source:"http://byrne.org/works.html",verification:"source-reviewed"});}
 }
+
+/* Scott's edition rule (2026-12-20): show only the first hardcover and the
+   first paperback per title — no second/third/later editions, retitled
+   reprints, or additional-standard records. The original-candidate record is
+   the first edition overall; keep the first-hardcover/first-paperback record
+   only when it is the first in the other format. Trap notes from removed
+   records are merged into the kept record first. Sole exception:
+   The Blackstone Chronicles, whose true first paperback is six serialized
+   1997 installments (original-candidate) while the cover shown is the first
+   collected paperback (1998, first-paperback), so both paperback records
+   stay. Owned shelfId aliases live in index.html and are untouched. */
+{
+ const isPB=e=>/paperback/i.test(e?.format||''),isHC=e=>/hardcover|hardback/i.test(e?.format||'');
+ const rec=(workId,role)=>editions.find(e=>e.workId===workId&&e.role===role);
+ const appendNote=(e,text)=>{if(e&&!(e.printingNote||'').includes(text))e.printingNote=(e.printingNote?e.printingNote+' ':'')+text};
+ appendNote(rec('Alfred Bester::Tiger! Tiger!','first-paperback'),'The 1996 Vintage Books paperback is a re-edited text (Alex and Phyllis Eisenstein), not the first paperback.');
+ appendNote(rec('Alfred Bester::The Deceivers','original-candidate'),'First mass-market printing: Tor Books, 1982, $2.50; the trade paperback above is the true first paperback.');
+ appendNote(rec('Alfred Bester::The Computer Connection','original-candidate'),'UK hardcover retitled Extro (Eyre Methuen, 1975) is not the first hardcover.');
+ appendNote(rec('Stephen King::The Eyes of the Dragon','original-candidate'),'Limited first hardcover; first trade hardcover Viking, 1987, ISBN 9780670814589.');
+ appendNote(rec('Frank Herbert::Dune','first-paperback'),'The Illustrated Dune (Berkley, 1978) is a later illustrated edition, not the first paperback.');
+ appendNote(rec('Frank Herbert::Destination: Void','original-candidate'),'The 1978 Berkley paperback is the revised text, not the first paperback.');
+ appendNote(rec('Frank Herbert::The Worlds of Frank Herbert','original-candidate'),'Ace Books 1971 is the expanded US paperback, not the first paperback.');
+ appendNote(rec('Frank Herbert::The Book of Frank Herbert','original-candidate'),'The 1981 Berkley paperback is expanded, not the first paperback.');
+ appendNote(rec('Frank Herbert::The Heaven Makers','original-candidate'),'The 1977 Ballantine paperback is the revised text, not the first paperback.');
+ appendNote(rec('Frank Herbert::The Best of Frank Herbert','first-paperback'),'Split volumes titled The Best of Frank Herbert: 1952-1964 and The Best of Frank Herbert 1965-1970; neither is a complete reprint.');
+ appendNote(rec('Robin Cook::Invasion','original-candidate'),'Paperback original; the 2007 Putnam mass-market issue is a reprint, not the first paperback.');
+ const naturalESP=rec('Ingo Swann::The Natural ESP','original-candidate');
+ if(naturalESP?.printingNote)naturalESP.printingNote=naturalESP.printingNote.replace('The verified 1991 Tarcher cover is documented at the linked alternate-title edition record; only the 1987 first-edition cover is shown because the cover system allows one paperback per work.','Only the 1987 first-edition cover is shown because the cover system allows one paperback per work.');
+ const keep=new Set();
+ for(const workId of new Set(editions.map(e=>e.workId))){
+  const records=editions.filter(e=>e.workId===workId);
+  const original=records.find(e=>e.role==='original-candidate');
+  if(original)keep.add(original);
+  for(const e of records){
+   if(e.role==='first-hardcover'&&!isHC(original))keep.add(e);
+   if(e.role==='first-paperback'&&(!isPB(original)||workId==='John Saul::The Blackstone Chronicles'))keep.add(e);
+  }
+ }
+ for(let i=editions.length-1;i>=0;i--)if(!keep.has(editions[i]))editions.splice(i,1);
+}
