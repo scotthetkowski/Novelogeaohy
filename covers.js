@@ -3738,6 +3738,327 @@ const bookCovers = {
               "year": 2012,
               "source": "https://www.simonandschuster.com/books/The-2-548-Wittiest-Things-Anybody-Ever-Said/Robert-Byrne/9781451648904"
         }
+  ],
+  "Dan Simmons::Song of Kali": [
+      {
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1985,
+          "file": "dan-simmons-song-of-kali-hardcover.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/en/4/44/Song_of_Kali_bookcover.jpg"
+      },
+      {
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1986,
+          "file": "dan-simmons-song-of-kali-paperback.jpg",
+          "source": "https://nationalbookswap.com/pbs/xl/63/5663/9780812525663.jpg"
+      }
+  ],
+  "Dan Simmons::Carrion Comfort": [
+      {
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1989,
+          "file": "dan-simmons-carrion-comfort-hardcover.jpg",
+          "source": "https://upload.wikimedia.org/wikipedia/en/b/bb/Carrion_comfort_bookcover.jpg"
+      },
+      {
+          "format": "paperback",
+          "label": "Trade",
+          "year": 1990,
+          "file": "dan-simmons-carrion-comfort-paperback.jpg",
+          "source": "https://rezised-images.knhbt.cz/880x880/72176846.webp"
+      }
+  ],
+  "Dan Simmons::Hyperion": [
+      {
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1989,
+          "file": "dan-simmons-hyperion-hardcover.jpg",
+          "source": "https://www.isfdb.org/cgi-bin/title.cgi?1749"
+      }
+  ],
+  "Dan Simmons::Phases of Gravity": [
+      {
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1990,
+          "file": "dan-simmons-phases-of-gravity-hardcover.jpg",
+          "source": "https://www.sandstonebooks.co.uk/shop/first-editions-fiction/phases-of-gravity"
+      },
+      {
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1989,
+          "file": "dan-simmons-phases-of-gravity-paperback.jpg",
+          "source": "https://www.downtownbrown.com/pages/books/307516/dan-simmons/phases-of-gravity?soldItem=true"
+      }
+  ],
+  "Dan Simmons::The Fall of Hyperion": [
+      {
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1990,
+          "file": "dan-simmons-the-fall-of-hyperion-hardcover.jpg",
+          "source": "https://www.isfdb.org/cgi-bin/title.cgi?1970"
+      }
+  ],
+  "Dan Simmons::Prayers to Broken Stones": [
+      {
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1991,
+          "file": "dan-simmons-prayers-to-broken-stones-hardcover.jpg",
+          "source": "https://www.isfdb.org/cgi-bin/title.cgi?36907+2"
+      }
+  ],
+  "Dan Simmons::Entropy's Bed at Midnight": [
+      {
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1990,
+          "file": "dan-simmons-entropys-bed-at-midnight-hardcover.jpg",
+          "source": "https://www.isfdb.org/cgi-bin/title.cgi?14873"
+      }
+  ],
+  "Dan Simmons::Summer of Night": [
+      {
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1991,
+          "file": "dan-simmons-summer-of-night-hardcover.jpg",
+          "source": "https://www.isfdb.org/cgi-bin/title.cgi?1083"
+      },
+      {
+          "format": "paperback",
+          "label": "Trade",
+          "year": 1991,
+          "file": "dan-simmons-summer-of-night-paperback.jpg",
+          "source": "https://www.abebooks.com/9780747279570/Summer-Night-Simmons-Dan-9780747273/plp"
+      }
+  ],
+  "Dan Simmons::Going After the Rubber Chicken": [
+      {
+          "format": "paperback",
+          "label": "Trade",
+          "year": 1991,
+          "file": "dan-simmons-going-after-the-rubber-chicken-paperback.jpg",
+          "source": "https://capitolhillbooks-dc.cdn.bibliopolis.com/pictures/28879.jpg?auto=webp&v=1708702472"
+      }
+  ],
+  "Dan Simmons::Children of the Night": [
+      {
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1992,
+          "file": "dan-simmons-children-of-the-night-hardcover.jpg",
+          "source": "https://www.isfdb.org/cgi-bin/title.cgi?2246+1"
+      }
+  ],
+  "Dan Simmons::The Hollow Man": [
+      {
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1992,
+          "file": "dan-simmons-the-hollow-man-hardcover.jpg",
+          "source": "https://www.isfdb.org/cgi-bin/title.cgi?1771"
+      }
+  ],
+  "Dan Simmons::Summer Sketches": [
+      {
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1992,
+          "file": "dan-simmons-summer-sketches-hardcover.jpg",
+          "source": "https://bookshopapocalypse.com/cdn/shop/files/summersketches-1.jpg?v=1765348840&width=533"
+      }
+  ],
+  "Dan Simmons::Lovedeath": [
+      {
+          "file": "dan-simmons-lovedeath-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "source": "https://pictures.abebooks.com/isbn/9780446517560-us.jpg",
+          "year": 1993
+      }
+  ],
+  "Dan Simmons::Fires of Eden": [
+      {
+          "file": "dan-simmons-fires-of-eden-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "source": "https://isfdb.org/cgi-bin/title.cgi?1942",
+          "year": 1994
+      },
+      {
+          "file": "dan-simmons-fires-of-eden-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "source": "https://pictures.abebooks.com/isbn/9780747250050-us.jpg",
+          "year": 1995
+      }
+  ],
+  "Dan Simmons::Endymion": [
+      {
+          "file": "dan-simmons-endymion-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "source": "https://pictures.abebooks.com/isbn/9780553100204-us.jpg",
+          "year": 1996
+      },
+      {
+          "file": "dan-simmons-endymion-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "source": "https://pictures.abebooks.com/isbn/9780747238263-uk.jpg",
+          "year": 1996
+      }
+  ],
+  "Dan Simmons::The Rise of Endymion": [
+      {
+          "file": "dan-simmons-the-rise-of-endymion-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "source": "https://thumb.wikimedia.org/wikipedia/en/thumb/f/f5/TheRiseOfEndymion%281stEd%29.jpg/250px-TheRiseOfEndymion%281stEd%29.jpg",
+          "year": 1997
+      },
+      {
+          "file": "dan-simmons-the-rise-of-endymion-paperback.jpg",
+          "format": "paperback",
+          "label": "Trade",
+          "source": "https://pictures.abebooks.com/isbn/9780747276661-us.jpg",
+          "year": 1997
+      }
+  ],
+  "Dan Simmons::The Crook Factory": [
+      {
+          "file": "dan-simmons-the-crook-factory-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "source": "https://pictures.abebooks.com/isbn/9780380973682-us.jpg",
+          "year": 1999
+      },
+      {
+          "file": "dan-simmons-the-crook-factory-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "source": "https://pictures.abebooks.com/isbn/9780380789177-us.jpg",
+          "year": 2000
+      }
+  ],
+  "Dan Simmons::Negative Spaces: Two Talks": [
+      {
+          "file": "dan-simmons-negative-spaces-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "source": "https://rarebooksleuth.com/cdn/shop/files/IMG_1791_600x.png?v=1793639110",
+          "year": 1999
+      },
+      {
+          "file": "dan-simmons-negative-spaces-paperback.jpg",
+          "format": "paperback",
+          "label": "Trade",
+          "source": "https://pictures.abebooks.com/isbn/9781892284396-us.jpg",
+          "year": 1999
+      }
+  ],
+  "Dan Simmons::Darwin's Blade": [
+      {
+          "file": "dan-simmons-darwins-blade-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "source": "https://pictures.abebooks.com/isbn/9780380973699-us.jpg",
+          "year": 2000
+      },
+      {
+          "file": "dan-simmons-darwins-blade-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "source": "https://pictures.abebooks.com/isbn/9780380789184-us.jpg",
+          "year": 2001
+      }
+  ],
+  "Dan Simmons::Hardcase": [
+      {
+          "file": "dan-simmons-hardcase-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "source": "https://pictures.abebooks.com/isbn/9780312274979-us.jpg",
+          "year": 2001
+      },
+      {
+          "file": "dan-simmons-hardcase-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "source": "https://pictures.abebooks.com/isbn/9780312980160-us.jpg",
+          "year": 2002
+      }
+  ],
+  "Dan Simmons::A Winter Haunting": [
+      {
+          "file": "dan-simmons-a-winter-haunting-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "source": "https://www.isfdb.org/cgi-bin/title.cgi?22036",
+          "year": 2002
+      },
+      {
+          "file": "dan-simmons-a-winter-haunting-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "source": "https://pictures.abebooks.com/isbn/9780380817160-us.jpg",
+          "year": 2003
+      }
+  ],
+  "Dan Simmons::Worlds Enough & Time": [
+      {
+          "file": "dan-simmons-worlds-enough-and-time-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "source": "https://pictures.abebooks.com/isbn/9781931081542-us.jpg",
+          "year": 2002
+      },
+      {
+          "file": "dan-simmons-worlds-enough-and-time-paperback.jpg",
+          "format": "paperback",
+          "label": "Trade",
+          "source": "https://pictures.abebooks.com/isbn/9780060506049-us.jpg",
+          "year": 2002
+      }
+  ],
+  "Dan Simmons::Hard Freeze": [
+      {
+          "file": "dan-simmons-hard-freeze-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "source": "https://pictures.abebooks.com/isbn/9780312278540-us.jpg",
+          "year": 2002
+      },
+      {
+          "file": "dan-simmons-hard-freeze-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "source": "https://pictures.abebooks.com/isbn/9780312989484-us.jpg",
+          "year": 2003
+      }
+  ],
+  "Dan Simmons::Hard as Nails": [
+      {
+          "file": "dan-simmons-hard-as-nails-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "source": "https://pictures.abebooks.com/isbn/9780312305284-us.jpg",
+          "year": 2003
+      },
+      {
+          "file": "dan-simmons-hard-as-nails-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "source": "https://pictures.abebooks.com/isbn/9780312994686-us.jpg",
+          "year": 2004
+      }
   ]
 
 };
