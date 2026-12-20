@@ -3048,6 +3048,13 @@ const bookCovers = {
   ],
   "Michael Crichton::Dealing": [
       {
+          "file": "michael-crichton-dealing-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1972,
+          "source": "Scott's copy"
+      },
+      {
           "file": "michael-crichton-dealing-hardcover.jpg",
           "format": "hardcover",
           "label": "Hardcover",
