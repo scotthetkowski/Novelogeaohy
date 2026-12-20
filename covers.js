@@ -2984,6 +2984,13 @@ const bookCovers = {
   ],
   "Michael Crichton::The Venom Business": [
       {
+          "file": "michael-crichton-the-venom-business-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1970,
+          "source": "Scott's copy"
+      },
+      {
           "file": "michael-crichton-the-venom-business-hardcover.jpg",
           "format": "hardcover",
           "label": "Hardcover",

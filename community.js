@@ -4,6 +4,12 @@ function collectorCommunity(client, account) {
   const message = $('communityMessage');
   const books = new Map(allRows.map(({a,b}) => [shelfId(key(a,b)), {a,b}]));
   const catalog = [...books].sort((x,y) => x[1].b[1].localeCompare(y[1].b[1]) || x[1].a.localeCompare(y[1].a));
+  // IDs removed from the catalog (e.g. the nonfiction trim) may still persist
+  // in cloud rows and published snapshots; hide them everywhere. shelfId()
+  // aliases for renamed titles still cataloged resolve to a known book.
+  const known = id => typeof id === 'string' && books.has(shelfId(id));
+  const knownIds = ids => [...new Set((ids || []).filter(known).map(shelfId))];
+  const knownRows = rows => {const seen = new Map(); for (const row of rows || []) {if (!known(row.book_id)) continue; const id = shelfId(row.book_id); if (!seen.has(id) || seen.get(id).book_id !== id) seen.set(id, row);} return [...seen.values()];};
   const formats = ['Hardcover','Mass market paperback','Trade paperback','Other paperback','Other'];
   const displayLabel = value => ({'Mass market paperback':'Mass Market Paperback','Trade paperback':'Trade Paperback','Other paperback':'Other Paperback','Cover artwork':'Cover Artwork','Publication information':'Publication Information','Missing book or edition':'Missing Book or Edition',pending:'Pending',accepted:'Accepted',declined:'Declined'})[value] || value;
   const columns = 'user_id,username,bio,favorite_authors,avatar,profile_public,shelf_public,wants_public,showcase_public';
@@ -20,7 +26,7 @@ function collectorCommunity(client, account) {
   function select(values, empty) {const s=node('select');if(empty!==undefined){const o=node('option',empty);o.value='';s.append(o)}for(const v of values){const o=node('option',displayLabel(v));o.value=v;s.append(o)}return s;}
   function area(max) {const t=node('textarea');t.maxLength=max;t.rows=3;return t;}
   function img(src, alt, cls) {if(!isPhoto(src))return null;const i=node('img','',''+cls);i.src=src;i.alt=alt;i.loading='lazy';return i;}
-  function bookInfo(id) {const x=books.get(shelfId(id));if(x)return {title:x.b[1],author:x.a,year:x.b[0],genres:Object.keys(genresOf(x.a,x.b))};const [author,...title]=String(id).split('::');return {title:title.join('::')||String(id),author:title.length?author:'',year:null,genres:[]};}
+  function bookInfo(id) {const x=known(id)?books.get(shelfId(id)):null;return x?{title:x.b[1],author:x.a,year:x.b[0],genres:Object.keys(genresOf(x.a,x.b))}:null;}
   function bookLabel(id) {const b=bookInfo(id);return b.title+(b.author?' — '+b.author:'');}
   // Use paperback-era artwork already cataloged for this work, not a generic book image.
   function bookThumbnail(id) {
@@ -45,9 +51,9 @@ function collectorCommunity(client, account) {
     if(b.author)text.append(node('span',' — '+b.author+(b.year?' ('+b.year+')':''),'muted'));
     entry.append(bookThumbnail(id),text);line.append(entry);return line;
   }
-  function countBy(ids, field) {const counts=new Map();for(const id of new Set(ids)){const b=bookInfo(id);for(const value of field(b)){if(value)counts.set(value,(counts.get(value)||0)+1)}}return [...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));}
+  function countBy(ids, field) {const counts=new Map();for(const id of knownIds(ids)){const b=bookInfo(id);for(const value of field(b)){if(value)counts.set(value,(counts.get(value)||0)+1)}}return [...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));}
   function showStats(parent, ids, formatCounts) {
-    const unique=[...new Set(ids)];const authors=countBy(unique,b=>[b.author]);
+    const unique=knownIds(ids);const authors=countBy(unique,b=>[b.author]);
     const block=node('div','','community-stats');block.append(node('p',unique.length+(unique.length===1?' work · ':' works · ')+authors.length+(authors.length===1?' author':' authors'),'community-total'));
     const grid=node('div','','community-stat-grid');
     function group(title, values) {
@@ -56,12 +62,13 @@ function collectorCommunity(client, account) {
     group('Authors',authors.slice(0,8));
     group('Original Publication Decade',countBy(unique,b=>[Number.isFinite(Number(b.year))&&Number(b.year)>0?Math.floor(Number(b.year)/10)*10+'s':'Unknown']));
     group('Genres',countBy(unique,b=>b.genres).slice(0,10));
-    const counts=Object.entries(formatCounts||{}).filter(([name,n])=>(formats.includes(name)||name==='Unspecified')&&Number.isInteger(n)&&n>0);
+    let counts=Object.entries(formatCounts||{}).filter(([name,n])=>(formats.includes(name)||name==='Unspecified')&&Number.isInteger(n)&&n>0);
+    if(counts.reduce((sum,[,n])=>sum+n,0)>unique.length)counts=[];
     group('Collected Formats',counts.length?counts:[['Unspecified',unique.length]].filter(x=>x[1]));
     block.append(grid);note(block,'Genres can overlap. Format counts reflect recorded format tags; untagged works are unspecified.');parent.append(block);
   }
   function showBooks(parent, ids) {
-    const sorted=[...new Set(ids)].sort((a,b)=>bookLabel(a).localeCompare(bookLabel(b)));
+    const sorted=knownIds(ids).sort((a,b)=>bookLabel(a).localeCompare(bookLabel(b)));
     if(!sorted.length){note(parent,'No works shared yet.');return}
     const list=node('div','','community-list');parent.append(list);
     let shown=0;const more=btn('Show More',draw);
@@ -69,6 +76,7 @@ function collectorCommunity(client, account) {
     draw();parent.append(more);
   }
   function wantsList(parent, rows, remove) {
+    rows=knownRows(rows);
     if(!rows.length){note(parent,'No wants listed.');return}
     for(const row of rows){const line=bookLine(row.book_id);if(row.edition)line.querySelector('.community-book-text').append(node('div',row.edition,'muted'));if(remove)line.append(btn('Remove',()=>remove(row.book_id)));parent.append(line)}
   }
@@ -117,7 +125,7 @@ function collectorCommunity(client, account) {
     const controls=node('div','','community-actions');controls.append(routeLink('My Bookshelf','?view=bookshelf'));holder.append(controls);
     const loading=node('p','Loading your collection tools…','muted');holder.append(loading);
     try {
-      const [p,ownedRows,snapshot,wants,photos,submissions]=await Promise.all([
+      const [p,rawOwnedRows,snapshot,rawWants,photos,submissions]=await Promise.all([
         get(client.from('collector_profiles').select(columns).eq('user_id',uid).maybeSingle()),
         pages(()=>client.from('bookshelves').select('book_id,format').eq('user_id',uid).eq('owned',true).order('book_id')),
         get(client.from('shared_shelves').select('book_ids,format_counts,published_at').eq('user_id',uid).maybeSingle()),
@@ -125,6 +133,10 @@ function collectorCommunity(client, account) {
         get(client.from('collector_showcases').select('id,title,caption,photo').eq('user_id',uid).order('created_at',{ascending:false}).limit(30)),
         get(client.from('collector_contributions').select('id,kind,title,status,created_at').eq('user_id',uid).order('created_at',{ascending:false}).limit(100))
       ]);
+      if(revision!==rev||account()?.id!==uid)return;
+      const ownedRows=knownRows(rawOwnedRows), wants=knownRows(rawWants);
+      const staleWants=[...new Set(rawWants.filter(r=>!known(r.book_id)).map(r=>r.book_id))];
+      for(let i=0;i<staleWants.length;i+=100)await get(client.from('collector_wants').delete().eq('user_id',uid).in('book_id',staleWants.slice(i,i+100)));
       if(revision!==rev||account()?.id!==uid)return;
       loading.remove();
       controls.append(btn(p?'Edit Profile & Privacy':'Create a Collector Profile',()=>$('profileOpen').click()));
@@ -137,7 +149,8 @@ function collectorCommunity(client, account) {
       }
       const share=details(holder,'Public Bookshelf');
       note(share,p?.profile_public&&p.shelf_public?'Your saved snapshot is visible on your public profile. Your live private bookshelf is never exposed.':'Sharing is off. Enable public profile and bookshelf sharing in your profile settings if desired.');
-      note(share,snapshot?'Last shared snapshot: '+snapshot.book_ids.length+(snapshot.book_ids.length===1?' work':' works')+(snapshot.published_at?' · '+new Date(snapshot.published_at).toLocaleDateString():'')+'. Updates are manual.':'No snapshot published.');
+      const snapshotCount=knownIds(snapshot?.book_ids).length;
+      note(share,snapshot?'Last shared snapshot: '+snapshotCount+(snapshotCount===1?' work':' works')+(snapshot.published_at?' · '+new Date(snapshot.published_at).toLocaleDateString():'')+'. Updates are manual.':'No snapshot published.');
       if(p?.profile_public&&p.shelf_public){share.append(btn('Publish Current Bookshelf Snapshot',()=>{if(confirm('Publish all '+ownedRows.length+' currently owned catalog titles and format totals? Private notes and email will not be shared.'))void mutate(rev,uid,()=>get(client.rpc('publish_collector_shelf')),'Public bookshelf updated.')}))}
       const want=details(holder,'Want List');
       note(want,p?.profile_public&&p.wants_public?'Your want list and edition notes appear on your public profile.':'Your want list is private unless you enable sharing.');
