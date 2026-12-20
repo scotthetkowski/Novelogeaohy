@@ -91,6 +91,7 @@ function collectorCommunity(client, account) {
     const uid=user.id;
     const holder=details(parent,'My collector tools');holder.open=expanded.has('My collector tools')||!expanded.has('collector-tools-initialized');
     expanded.add('collector-tools-initialized');
+    const controls=node('div','','community-actions');controls.append(routeLink('My Bookshelf','?view=bookshelf'));holder.append(controls);
     const loading=node('p','Loading your collection tools…','muted');holder.append(loading);
     try {
       const [p,ownedRows,snapshot,wants,photos,submissions]=await Promise.all([
@@ -103,8 +104,8 @@ function collectorCommunity(client, account) {
       ]);
       if(revision!==rev||account()?.id!==uid)return;
       loading.remove();
-      const controls=node('div','','community-actions');controls.append(btn(p?'Edit profile & privacy':'Create a collector profile',()=>$('profileOpen').click()));
-      if(p?.profile_public)controls.append(routeLink('View my public profile',profileHref(p.username)));holder.append(controls);
+      controls.append(btn(p?'Edit profile & privacy':'Create a collector profile',()=>$('profileOpen').click()));
+      if(p?.profile_public)controls.append(routeLink('View my public profile',profileHref(p.username)));
       const stat=details(holder,'Collection statistics');const formatCounts={};for(const r of ownedRows){const f=formats.includes(r.format)?r.format:'Unspecified';formatCounts[f]=(formatCounts[f]||0)+1}
       showStats(stat,ownedRows.map(r=>r.book_id),formatCounts);
       note(stat,'Record one collected format per title for format statistics. This is optional; your private bookshelf stays unchanged.');
@@ -181,7 +182,7 @@ function collectorCommunity(client, account) {
     root.replaceChildren();if(!keepMessage)message.textContent='';
     const handle=new URLSearchParams(location.search).get('collector');
     if(handle){await publicProfile(root,handle,user,rev);return}
-    if(user)void privateTools(root,user,rev);else note(root,'Sign in to create a collector profile, manage wants, share photographs, or follow collectors.');
+    if(user)void privateTools(root,user,rev);else {const guestTools=details(root,'My collector tools');guestTools.open=true;const controls=node('div','','community-actions');controls.append(routeLink('My Bookshelf','?view=bookshelf'));guestTools.append(controls);note(guestTools,'Sign in to create a collector profile, manage wants, share photographs, or follow collectors.');}
     await directory(root,user,rev);
   }
   return refresh;

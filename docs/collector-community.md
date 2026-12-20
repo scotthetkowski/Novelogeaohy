@@ -1,6 +1,6 @@
 # Collector community
 
-The Collectors navigation opens the directory and public profiles. Signed-in users can manage their private wants, collection-format tags, submissions, and photographs, and follow public profiles. Profile visibility, shared bookshelf snapshots, wants, and showcase visibility are explicit settings. Following is private.
+My Account opens the collector tools and public collector directory. My Bookshelf is the first link in collector tools and remains available in guest mode. Signed-in users can manage their private wants, collection-format tags, submissions, and photographs, and follow public profiles. Profile visibility, shared bookshelf snapshots, wants, and showcase visibility are explicit settings. Following is private.
 
 The existing `shared_shelves` table stores the last published snapshot. No migration or ordinary private shelf sync republishes it. Use **Publish current bookshelf snapshot** to explicitly share current owned work IDs and recorded format totals. It excludes notes, edition descriptions, email, and other private fields. Public collection stats use the shared IDs and optional format totals; all other stats use private owned works.
 
