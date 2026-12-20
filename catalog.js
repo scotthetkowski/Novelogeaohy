@@ -737,7 +737,9 @@ authorProfiles["Hank Searls"]={
   "McGraw-Hill",
   "Hardcover",
   null,
-  "https://sf-encyclopedia.com/entry/searls_hank"
+  "https://www.isfdb.org/cgi-bin/title.cgi?20221",
+  null,
+  "First published May 25, 1964 (ISFDB; Kirkus). 1965 dates in some lists are the UK W. H. Allen hardcover and Crest paperback."
  ],
  [
   1965,
@@ -749,17 +751,6 @@ authorProfiles["Hank Searls"]={
   "https://www.isfdb.org/cgi-bin/pl.cgi?601667",
   null,
   "314 pp. First edition hardcover; Dell paperback followed August 1966. No verified Putnam jacket image located."
- ],
- [
-  1967,
-  "The Deceivers",
-  "As Lee Costigan; attribution and edition unverified",
-  null,
-  null,
-  null,
-  "https://en.wikipedia.org/wiki/Hank_Searls",
-  null,
-  "No edition located in Open Library, Internet Archive, WorldCat, ISFDB, SFE or Encyclopedia.com; likely a Fantastic Fiction/Wikipedia propagation error. Kept provisional pending evidence."
  ],
  [
   1969,
@@ -794,8 +785,10 @@ authorProfiles["Hank Searls"]={
   "",
   "W. W. Norton",
   "Hardcover",
+  "0393083640",
+  "https://www.bookstellyouwhy.com/pages/books/107056/hank-searls/overboard-1st-edition-1st-printing",
   null,
-  "https://www.bookstellyouwhy.com/pages/books/107056/hank-searls/overboard-1st-edition-1st-printing"
+  "First published March 28, 1977 (Kirkus; Norton 1st edition, ISBN 0393083640). 1978 dates in some lists are the Pocket paperback."
  ],
  [
   1978,
@@ -881,7 +874,7 @@ authorProfiles["Hank Searls"]={
  ]
 ];
  data[author]=bibliography.map(([year,title,note])=>[year,title,note]);
- for(const [year,title,note,publisher,format,isbn,source,cover,printingNote] of bibliography){const workId=author+"::"+title,verification=title==="The Deceivers"?"provisional":"source-reviewed";works.push({id:workId,author,title,year,note,verification,sources:[source]});editions.push({id:workId+"::original-candidate",workId,role:"original-candidate",year,publisher,format,isbn,source,cover:cover||null,coverSource:cover?source:null,coverLabel:cover?"Source-reported edition image":null,printingNote:printingNote||null,verification});}
+ for(const [year,title,note,publisher,format,isbn,source,cover,printingNote] of bibliography){const workId=author+"::"+title,verification="source-reviewed";works.push({id:workId,author,title,year,note,verification,sources:[source]});editions.push({id:workId+"::original-candidate",workId,role:"original-candidate",year,publisher,format,isbn,source,cover:cover||null,coverSource:cover?source:null,coverLabel:cover?"Source-reported edition image":null,printingNote:printingNote||null,verification});}
  for(const [title,year,publisher,format,isbn,source,cover] of [
  [
   "The Big X",
