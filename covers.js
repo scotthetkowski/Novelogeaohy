@@ -1516,7 +1516,7 @@ function firstEditionCovers(work) {
     photo.file?.endsWith('-' + photo.format + '.jpg'));
 }
 function coverLabel(photo) {
-  return 'First ' + photo.format + ' · ' + photo.year;
+  return '1st ' + photo.format.charAt(0).toUpperCase() + photo.format.slice(1) + ' · ' + photo.year;
 }
 function renderCovers(target,work) {
   const photos=firstEditionCovers(work);
