@@ -14,6 +14,12 @@ const bookCovers = {
       "format": "hardcover",
       "year": 1980,
       "source": "https://en.wikipedia.org/wiki/Golem100"
+    },
+    {
+      "file": "alfred-bester-golem100-paperback.jpg",
+      "format": "paperback",
+      "year": 1981,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?280841"
     }
   ],
   "Alfred Bester::Psychoshop": [
@@ -24,12 +30,26 @@ const bookCovers = {
       "source": "https://en.wikipedia.org/wiki/Psychoshop"
     }
   ],
-  "Alfred Bester::Star Light, Star Bright: The Great Short Stories of Alfred Bester, Volume II": [
+  "Alfred Bester::Redemolished": [
+    {
+      "file": "alfred-bester-redemolished-paperback.jpg",
+      "format": "paperback",
+      "year": 2000,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?27664"
+    }
+  ],
+  "Alfred Bester::Star Light, Star Bright: The Great Short Fiction of Alfred Bester, Volume II": [
     {
       "file": "alfred-bester-star-light-star-bright-hardcover.jpg",
       "format": "hardcover",
       "year": 1976,
       "source": "https://sf-encyclopedia.com/gallery.php?id=Bester-StarLight.jpg"
+    },
+    {
+      "file": "alfred-bester-star-light-star-bright-paperback.jpg",
+      "format": "paperback",
+      "year": 1979,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?167581"
     }
   ],
   "Alfred Bester::Starburst": [
@@ -54,6 +74,12 @@ const bookCovers = {
       "format": "hardcover",
       "year": 1975,
       "source": "https://en.wikipedia.org/wiki/The_Computer_Connection"
+    },
+    {
+      "file": "alfred-bester-the-computer-connection-paperback.jpg",
+      "format": "paperback",
+      "year": 1976,
+      "source": "https://archive.org/details/computerconnecti0000best"
     }
   ],
   "Alfred Bester::The Dark Side of the Earth": [
@@ -70,6 +96,12 @@ const bookCovers = {
       "format": "paperback",
       "year": 1981,
       "source": "https://en.wikipedia.org/wiki/The_Deceivers_(Bester_novel)"
+    },
+    {
+      "file": "alfred-bester-the-deceivers-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1984,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?38213"
     }
   ],
   "Alfred Bester::The Demolished Man": [
@@ -86,12 +118,26 @@ const bookCovers = {
       "source": "https://www.jwkbooks.com/pages/books/30347/alfred-bester/the-demolished-man"
     }
   ],
-  "Alfred Bester::The Light Fantastic: The Great Short Stories of Alfred Bester, Volume I": [
+  "Alfred Bester::The Life and Death of a Satellite": [
+    {
+      "file": "alfred-bester-the-life-and-death-of-a-satellite-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1966,
+      "source": "https://www.isfdb.org/wiki/images/a/af/THLFNDDTHF1966.jpg"
+    }
+  ],
+  "Alfred Bester::The Light Fantastic: The Great Short Fiction of Alfred Bester, Volume I": [
     {
       "file": "alfred-bester-the-light-fantastic-hardcover.jpg",
       "format": "hardcover",
       "year": 1976,
       "source": "https://sf-encyclopedia.com/gallery.php?id=Bester-LightFant.jpg"
+    },
+    {
+      "file": "alfred-bester-the-light-fantastic-paperback.jpg",
+      "format": "paperback",
+      "year": 1979,
+      "source": "https://www.isfdb.org/wiki/images/1/1b/THLGHTFNTS1979.jpg"
     }
   ],
   "Alfred Bester::Tiger! Tiger!": [
@@ -123,6 +169,13 @@ const bookCovers = {
       "format": "hardcover",
       "year": 1953,
       "source": "https://sciencefiction.loa.org/biographies/bester_other.php"
+    },
+    {
+      "file": "alfred-bester-who-he-paperback.jpg",
+      "format": "paperback",
+      "year": 1956,
+      "source": "https://mysteryfile.com/blog/?p=91567",
+      "detail": "The Rat Race (retitled US paperback)"
     }
   ],
   "Arthur Hailey::Airport": [
