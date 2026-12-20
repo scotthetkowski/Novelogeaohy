@@ -6448,3 +6448,146 @@ Object.assign(bookCovers,{
   }
  ]
 });
+
+// Thomas N. Scortia first-edition covers (traced; see catalog pass notes).
+Object.assign(bookCovers, {
+ "Thomas N. Scortia::What Mad Oracle?": [
+  {
+   "file": "thomas-n-scortia-what-mad-oracle-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1961,
+   "source": "https://www.bolerium.com/pages/books/335515/thomas-n-scortia/what-mad-oracle-a-novel-of-the-world-as-it-is"
+  }
+ ],
+ "Thomas N. Scortia::Artery of Fire": [
+  {
+   "file": "thomas-n-scortia-artery-of-fire-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1972,
+   "source": "https://pictures.abebooks.com/inventory/20491123005.jpg"
+  },
+  {
+   "file": "thomas-n-scortia-artery-of-fire-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1973,
+   "source": "https://www.isfdb.org/wiki/images/e/e4/ARTRYFFR1974.jpg"
+  }
+ ],
+ "Thomas N. Scortia::Earthwreck!": [
+  {
+   "file": "thomas-n-scortia-earthwreck-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1974,
+   "source": "https://x.sf-encyclopedia.com/gal/Scortia-Earthwreck.jpg"
+  }
+ ],
+ "Thomas N. Scortia::The Glass Inferno": [
+  {
+   "file": "thomas-n-scortia-the-glass-inferno-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1974,
+   "source": "https://pictures.abebooks.com/isbn/9780385051477-us-300.jpg"
+  },
+  {
+   "file": "thomas-n-scortia-the-glass-inferno-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1974,
+   "source": "https://pictures.abebooks.com/isbn/9780671787684-us-300.jpg"
+  }
+ ],
+ "Thomas N. Scortia::The Prometheus Crisis": [
+  {
+   "file": "thomas-n-scortia-the-prometheus-crisis-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1975,
+   "source": "https://www.bookstellyouwhy.com/pages/books/107018/thomas-n-scortia-frank-m-robinson/the-prometheus-crisis-1st-edition-1st-printing"
+  },
+  {
+   "file": "thomas-n-scortia-the-prometheus-crisis-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1976,
+   "source": "https://pictures.abebooks.com/inventory/30819975134.jpg"
+  }
+ ],
+ "Thomas N. Scortia::Caution! Inflammable!": [
+  {
+   "file": "thomas-n-scortia-caution-inflammable-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1975,
+   "source": "https://pictures.abebooks.com/isbn/9780385028196-us.jpg"
+  },
+  {
+   "file": "thomas-n-scortia-caution-inflammable-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1976,
+   "source": "https://pictures.abebooks.com/inventory/11155647344.jpg"
+  }
+ ],
+ "Thomas N. Scortia::The Nightmare Factor": [
+  {
+   "file": "thomas-n-scortia-the-nightmare-factor-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1978,
+   "source": "https://pictures.abebooks.com/inventory/32537949862.jpg"
+  },
+  {
+   "file": "thomas-n-scortia-the-nightmare-factor-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1979,
+   "source": "https://pictures.abebooks.com/isbn/9780553123814-us-300.jpg"
+  }
+ ],
+ "Thomas N. Scortia::The Gold Crew": [
+  {
+   "file": "thomas-n-scortia-the-gold-crew-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1980,
+   "source": "https://www.rarebookcellar.com/pages/books/196571/frank-m-robinson-thomas-n-scortia/the-gold-crew"
+  },
+  {
+   "file": "thomas-n-scortia-the-gold-crew-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1981,
+   "source": "https://pictures.abebooks.com/isbn/9780446835220-us-300.jpg"
+  }
+ ],
+ "Thomas N. Scortia::The Best of Thomas N. Scortia": [
+  {
+   "file": "thomas-n-scortia-the-best-of-thomas-n-scortia-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1981,
+   "source": "https://pictures.abebooks.com/isbn/9780385146951-us.jpg"
+  }
+ ],
+ "Thomas N. Scortia::Blow Out!": [
+  {
+   "file": "thomas-n-scortia-blow-out-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1987,
+   "source": "https://pictures.abebooks.com/inventory/30582394125.jpg"
+  },
+  {
+   "file": "thomas-n-scortia-blow-out-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1988,
+   "source": "https://pictures.abebooks.com/isbn/9780312910402-us-300.jpg"
+  }
+ ]
+});
