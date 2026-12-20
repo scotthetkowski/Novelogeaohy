@@ -1069,10 +1069,11 @@ function matchesBook({a,b},f){const editionList=catalogEditions(a,b),genres=genr
 const filterIds=['decade','genre','subgenre','publisher','format','publicationType'];
 function fillOptions(id,values){const sel=$(id);for(const [v,label] of values){const opt=el('option',label);opt.value=v;sel.append(opt)}}
 function setFilterValue(id,value){const select=$(id);select.value=[...select.options].some(o=>o.value===value)?value:''}
-function refreshSubgenres(preferred){const selected=$('genre').value,sel=$('subgenre');sel.replaceChildren(el('option','All Subgenres'));sel.options[0].value='';const subgenres=[...new Set(allRows.flatMap(({a,b})=>selected?genresOf(a,b)[selected]||[]:Object.values(genresOf(a,b)).flat()))].sort();fillOptions('subgenre',subgenres.map(s=>[s,s]));setFilterValue('subgenre',preferred)}
+function refreshSubgenres(preferred){const selected=$('genre').value,sel=$('subgenre');sel.replaceChildren(el('option','All Subgenres'));sel.options[0].value='';const subgenres=[...new Set(allRows.flatMap(({a,b})=>selected?genresOf(a,b)[selected]||[]:Object.values(genresOf(a,b)).flat()).map(cleanLabel).filter(Boolean))].sort();fillOptions('subgenre',subgenres.map(s=>[s,s]));setFilterValue('subgenre',preferred)}
 function updateBookFilters(){const params=new URLSearchParams(location.search);if(page==='books'){params.set('view','books');for(const id of ['q',...filterIds]){const value=$(id).value.trim();if(value)params.set(id,value);else params.delete(id)}history.replaceState({},'',location.pathname+'?'+params.toString()+location.hash)}render()}
 fillOptions('decade',[...new Set(allRows.map(({b})=>Math.floor(b[0]/10)*10))].sort((a,b)=>a-b).map(y=>[String(y),y+'s']));
-fillOptions('genre',[...new Set(allRows.flatMap(({a,b})=>Object.keys(genresOf(a,b))))].sort().map(s=>[s,s]));
+const cleanLabel=s=>String(s).replace(/\b\d+\b/g,'').replace(/\s+/g,' ').trim().replace(/\b\w/g,c=>c.toUpperCase());
+fillOptions('genre',[...new Set(allRows.flatMap(({a,b})=>Object.keys(genresOf(a,b))).map(cleanLabel).filter(Boolean))].sort().map(s=>[s,s]));
 fillOptions('publisher',[...new Set(allRows.flatMap(({a,b})=>catalogEditions(a,b).map(e=>e.publisher)).filter(Boolean))].sort((a,b)=>a.localeCompare(b)).map(s=>[s,s]));
 const fictionSource=slug=>'https://www.fantasticfiction.com/'+slug.split('-').pop()[0]+'/'+slug+'/';
 const authorPortraits={
