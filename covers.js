@@ -4866,6 +4866,13 @@ Object.assign(bookCovers,{
  ],
  "Robin Cook::Abduction": [
   {
+   "file": "robin-cook-abduction-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2002,
+   "source": "https://pictures.abebooks.com/isbn/9780333738849-uk.jpg"
+  },
+  {
    "file": "robin-cook-abduction-paperback.jpg",
    "format": "paperback",
    "label": "Mass Market",
