@@ -279,11 +279,11 @@ header{border-bottom-width:0}
 .price-era .price-real{font:italic 400 13px "Source Sans 3",Arial,sans-serif;color:var(--bookshop-muted,#6b574a);line-height:1.4;margin-top:7px}
 .price-era h3{margin:0 0 8px;font-size:22px}
 .price-era p{margin:0 0 10px;line-height:1.55;font-size:15px}
-.price-covers{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px}
-.price-cover{width:104px;text-align:center}
-.price-cover img{width:104px;height:156px;object-fit:cover;border:1px solid var(--bookshop-border,#a47b53);background:var(--bookshop-bg,#f3ebdd)}
-.price-cover figcaption{font-size:11px;line-height:1.35;color:var(--bookshop-muted,#6b574a);margin-top:5px}
-.price-cover figcaption strong{display:block;color:var(--bookshop-text,#38312c);font-size:12px}
+.price-covers{display:flex;gap:18px 14px;flex-wrap:wrap;margin-top:14px;width:100%}
+.price-cover{flex:1 1 150px;max-width:240px;min-width:0;margin:0;text-align:center}
+.price-cover img{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:2/3;object-fit:contain;border:1px solid var(--bookshop-border,#a47b53);background:var(--bookshop-bg,#f3ebdd)}
+.price-cover figcaption{font-size:12.5px;line-height:1.35;color:var(--bookshop-muted,#6b574a);margin-top:6px;overflow-wrap:break-word}
+.price-cover figcaption strong{display:block;color:var(--bookshop-text,#38312c);font-size:13.5px}
 .timeline-sources{font-size:13px;line-height:1.6;color:var(--bookshop-muted,#6b574a)}
 .timeline-intro{max-width:100%}
 .price-era h4{margin:14px 0 6px;font-size:16px}
@@ -303,7 +303,8 @@ header{border-bottom-width:0}
 .price-era h4{margin:16px 0 6px}
 
 
-@media(max-width:1100px){.price-era{grid-template-columns:minmax(0,1fr);gap:8px;padding:16px 0}.price-era .price-tag{font-size:30px}.price-era .price-years{margin-top:3px}.price-era .price-real{margin-top:4px}.price-cover{width:92px}.price-cover img{width:92px;height:138px}.timeline-intro{max-width:100%}}
+@media(max-width:1100px){.price-era{grid-template-columns:minmax(0,1fr);gap:8px;padding:16px 0}.price-era .price-tag{font-size:30px}.price-era .price-years{margin-top:3px}.price-era .price-real{margin-top:4px}.price-cover{flex-basis:140px}.timeline-intro{max-width:100%}}
+@media(max-width:600px){.price-cover{flex-basis:calc(50% - 7px);max-width:calc(50% - 7px)}}
 </style><header><h1>novelography.</h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><a href="?view=home" data-view="home">Home</a><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=bookshelf" data-view="bookshelf">My Bookshelf</a><a href="?view=timeline" data-view="timeline">Price Timeline</a></nav><main><section class="panel account-compact" id="account" hidden><div class="bar"><strong>My account</strong><button id="accountOpen">Sign in / Register</button><button id="profileOpen" hidden>My profile</button><button id="logout" hidden>Sign out</button></div><p id="accountStatus" class="muted" role="status">Guest mode · Your collection stays on this device.</p><button id="retrySync" hidden>Retry sync</button><button id="mergeGuest" hidden>Merge guest collection</button></section>
 <dialog id="collector" aria-labelledby="profileTitle">
 <div class="bar"><strong>Private · Only you</strong><button id="dismissProfile">Close</button></div>
