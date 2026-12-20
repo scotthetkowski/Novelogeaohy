@@ -529,7 +529,7 @@ for(let {a,b} of rows){
   for(const e of other)addEdition(e,false);
   for(const e of alternate)addEdition(e,false);
   const bookDescription=typeof bookDescriptions!=='undefined'?bookDescriptions[key(a,b)]:null;
-  if(bookDescription)c.append(el('p',bookDescription,'book-description'));
+  if(bookDescription){const ph=el('p','Plot Summary');ph.style.cssText='font-weight:bold;font-size:13px;margin:7px 0 0';c.append(ph);const pd=el('p',bookDescription,'book-description');pd.style.marginTop='2px';c.append(pd)}
   if(context){const cx=el('p',context,'book-context');cx.style.fontStyle='italic';c.append(cx)}
   const sources=el('details','','book-source');
   sources.append(el('summary','Sources'));
