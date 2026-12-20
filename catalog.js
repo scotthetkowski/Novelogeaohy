@@ -427,8 +427,8 @@ const authorProfiles={
   "Ingo Swann": {
     "years": "1933–2013",
     "location": "Telluride, Colorado, USA",
-    "bio": "An artist, Army veteran and former United Nations employee, Swann became a participant in Cold War research into purported psychic abilities at Stanford Research Institute. His 1978 novel Star Fire draws on that unusual background. A later independent review found remote viewing too inconsistent for intelligence use.",
-    "collector": "Star Fire is a particularly interesting find: the Dell paperback features cover art by John Berkey, and a Souvenir Press hardcover also appeared in 1978. Swann also published fiction under the pseudonyms Defence Eakens and Hero Haubold.",
+    "bio": "Ingo Douglas Swann was born September 14, 1933, in Telluride, Colorado, and died January 31, 2013, in New York City. After a biology degree and three years in the US Army in the Far East, he settled in New York, worked at the United Nations Secretariat (1958–1969), and became a self-taught painter of \"cosmic art.\" From 1972 he was the star test subject of Stanford Research Institute's CIA-funded remote-viewing research — a term he is credited with coining — including a famous 1973 session describing rings around Jupiter years before Voyager. A 1995 independent review concluded remote viewing had never produced actionable intelligence, and the program was shut down. His one science-fiction novel, Star Fire (1978), draws directly on that world.",
+    "collector": "Star Fire is Swann's only SF novel: Dell mass-market paperback, May 1978, John Berkey cover, with a Souvenir Press hardcover and Sphere paperback the same year in the UK. Earlier he published three Olympia Press erotic novels (1971) as Defence Eakens and Hero Haubold. Most of his other books are ESP/remote-viewing nonfiction, several self-published under Ingo Swann Books; the estate (Swann-Ryder Productions) has reissued them since 2018 and published previously unpublished manuscripts, including the 1976-written novel The Windy Song (2020).",
     "links": [
       [
         "University of West Georgia — archival biography",
@@ -445,6 +445,18 @@ const authorProfiles={
       [
         "CIA — history and assessment of remote viewing",
         "https://www.cia.gov/stories/story/ask-molly-did-cia-really-study-psychic-powers/"
+      ],
+      [
+        "University of West Georgia — Ingo Swann papers",
+        "https://aspace-uwg.galileo.usg.edu/repositories/2/resources/274"
+      ],
+      [
+        "Ingo Swann estate",
+        "https://ingoswann.com/works"
+      ],
+      [
+        "American Visionary Art Museum — artist page",
+        "https://www.avam.org/artists/ingo-swann"
       ]
     ]
   },
@@ -3734,3 +3746,68 @@ function shelfId(id){
 
 // Hank Searls genre tags (reference-standard pass).
 {const author="Hank Searls";for(const [title,genres] of Object.entries({"Never Kill a Cop":{"Crime":[]},"The Big X":{"Science Fiction":[],"Aviation":[]},"The Crowded Sky":{"Aviation":[],"Disaster":[]},"The Astronaut":{"Science Fiction":[],"Humor":[]},"The New Breed":{"Crime":[]},"The Hard Sell":{"Crime":[]},"The Pilgrim Project":{"Science Fiction":[]},"The Penetrators":{"Thriller":[],"Aviation":[]},"The Hero Ship":{"War":[],"Sea Story":[]},"The Lost Prince: Young Joe, the Forgotten Kennedy":{"Nonfiction":[],"Biography":[]},"Pentagon":{"Thriller":[]},"Overboard":{"Sea Story":[]},"Jaws 2":{"Horror":[],"Novelization":[]},"Firewind":{"Disaster":[]},"Sounding":{"Sea Story":[]},"Blood Song":{"Historical":[],"Thriller":[]},"Jaws: The Revenge":{"Horror":[],"Novelization":[]},"Kataki":{"Historical":[],"War":[]},"The Adventures of Mike Blair":{"Crime":[],"Collection":[]},"Altitude Zero":{"Aviation":[],"Thriller":[]},"The Complete Cases of Mike Blair":{"Crime":[],"Collection":[]}}))additionalGenreTags["Hank Searls::"+title]=genres;}
+
+// Ingo Swann reference-standard pass: descriptions, genres, edition records.
+{
+ const author="Ingo Swann", id=t=>author+"::"+t;
+ Object.assign(bookDescriptions,{
+  [id("Bigger than Life")]:"An erotic novel issued in Olympia Press's Party Books adult line, under the Defence Eakens pseudonym. No reliable plot synopsis survives in the sources checked.",
+  [id("Honeymoon Perversion")]:"A young bride's honeymoon becomes a sadistic initiation into depravity, in this Olympia Press adult novel written as Defence Eakens.",
+  [id("Golden Balls")]:"Rock star Quinn is imprisoned in a doctor's sexual-experimentation clinic serving rich old men, facing alterations that will end his life as a man. Written as Hero Haubold.",
+  [id("To Kiss Earth Good-Bye")]:"Swann's autobiographical account of his psychic experiences and out-of-body and laboratory work, framed as a retrospective on human mental development.",
+  [id("Cosmic Art")]:"An illustrated survey of metaphysical 'cosmic' artists from 1911 to 1955, by Raymond F. Piper and Lila K. Piper, completed and edited by Swann from Raymond Piper's files.",
+  [id("What Will Happen to You When the Soviets Take Over")]:"A Cold War-era edited survey of how a Soviet takeover of the United States would treat people by profession and lifestyle, from auto workers to yoga instructors.",
+  [id("The Natural ESP")]:"Swann's guide to the 'ESP core,' arguing extrasensory perception is a natural, trainable faculty, with a foreword by Marilyn Ferguson and an introduction by Harold Puthoff.",
+  [id("Everybody’s Guide to Natural ESP")]:"A revised presentation, under a new title, of the ESP-training techniques from The Natural ESP, aimed at unlocking the reader's extrasensory potential.",
+  [id("Your Nostradamus Factor")]:"Swann argues future-seeing is innate and developable through dreams, astrology, and prediction-testing, with millennium-era forecasts.",
+  [id("The Great Apparitions of Mary")]:"A chronological examination of twenty-two reported Marian apparitions, from Guadalupe in 1531 to Medjugorje, read through Swann's psi and holography lens.",
+  [id("Penetration: The Question of Extraterrestrial and Human Telepathy")]:"Swann's autobiographical account of his psychic career, including claimed telepathic contact and a secret underground facility, framed around whether telepathy can bridge human and extraterrestrial minds.",
+  [id("Psychic Sexuality")]:"Swann reports on the high-energy systems associated with sexual energies, drawing on his 1989 Menninger Foundation copper-wall chamber experiments with Elmer Green.",
+  [id("Secrets of Power, Volume I")]:"Swann argues societal power depends on conditioning individuals into depowerment and suppressing knowledge of innate human powers.",
+  [id("Secrets of Power, Volume II")]:"Turning from society to the individual, Swann identifies five innate categories of human power and offers exercises to vitalize them.",
+  [id("Reality Boxes and Other Black Holes in Human Consciousness")]:"Swann's thesis that perception is filtered through self-constructed 'reality boxes' that determine what a person can consciously perceive and act upon.",
+  [id("The Wisdom Category")]:"On innate human 'wisdom-making' and whether consciousness is designed for self-destruction or pro-survival into futurity."
+ });
+ for(const [title,genres] of Object.entries({
+  "Bigger than Life":{"Erotica":[]},
+  "Honeymoon Perversion":{"Erotica":[]},
+  "Golden Balls":{"Erotica":[],"Science Fiction":[]},
+  "To Kiss Earth Good-Bye":{"Nonfiction":[],"Memoir":[],"Parapsychology":[]},
+  "Cosmic Art":{"Nonfiction":[],"Art":[]},
+  "Star Fire":{"Science Fiction":[]},
+  "What Will Happen to You When the Soviets Take Over":{"Nonfiction":[],"Politics":[]},
+  "The Natural ESP":{"Nonfiction":[],"Parapsychology":[]},
+  "Everybody’s Guide to Natural ESP":{"Nonfiction":[],"Parapsychology":[]},
+  "Your Nostradamus Factor":{"Nonfiction":[],"Parapsychology":[]},
+  "Purple Fables: Quartet":{"Fantasy":["Supernatural"],"Collection":[]},
+  "The Great Apparitions of Mary":{"Nonfiction":[],"Religion":[],"Parapsychology":[]},
+  "Penetration: The Question of Extraterrestrial and Human Telepathy":{"Nonfiction":[],"Memoir":[],"UFOlogy":[]},
+  "Psychic Sexuality":{"Nonfiction":[],"Parapsychology":[]},
+  "Secrets of Power, Volume I":{"Nonfiction":[],"Consciousness":[]},
+  "Secrets of Power, Volume II":{"Nonfiction":[],"Consciousness":[]},
+  "Reality Boxes and Other Black Holes in Human Consciousness":{"Nonfiction":[],"Consciousness":[]},
+  "The Wisdom Category":{"Nonfiction":[],"Consciousness":[]},
+  "The Windy Song":{"Fantasy":["Supernatural"]}
+ }))additionalGenreTags[id(title)]=genres;
+ const patch=(t,fields)=>{const e=editions.find(e=>e.workId===id(t)&&e.role==="original-candidate");if(e)Object.assign(e,fields)};
+ patch("Bigger than Life",{publisher:"Olympia Press",format:"Mass market paperback",country:"US",catalogNumber:"Party Books TCP-002",pages:181,source:"https://openlibrary.org/works/OL15667938W/Bigger_than_Life",printingNote:"As Defence Eakens. No ISBN, no hardcover. Modern Olympia/Disruptive reprints (128 pp.) are not the first edition."});
+ patch("Honeymoon Perversion",{publisher:"Olympia Press",format:"Mass market paperback",country:"US",printingNote:"As Defence Eakens, Party Books. Catalog number and page count of the 1971 edition unverified; no library record found and no verified first-edition cover image. 2010/2014 reprints are not first-edition data."});
+ patch("Golden Balls",{publisher:"Ophelia Press",format:"Mass market paperback",country:"US",catalogNumber:"OPH-261",pages:190,source:"https://www.isfdb.org/cgi-bin/pl.cgi?919218",printingNote:"As Hero Haubold. No ISBN, no hardcover. A verified cover scan exists only on the ISFDB record; not yet retrieved."});
+ patch("To Kiss Earth Good-Bye",{publisher:"Hawthorn Books",format:"Hardcover",country:"US",isbn:"0801577748",pages:217,source:"https://openlibrary.org/works/OL3068407W/To_kiss_earth_good-bye",printingNote:"Jacket reproduces Swann's painting 'Aft Ship's View of Sagittarius.' Some sources claim 1974; copyright and library records say 1975. Open Library's ISBN cover is a title-page scan, not the jacket."});
+ editions.push({id:id("To Kiss Earth Good-Bye")+"::first-paperback",workId:id("To Kiss Earth Good-Bye"),role:"first-paperback",year:1977,publisher:"Dell Books",format:"Mass market paperback",country:"US",isbn:"0440389143",pages:254,source:"https://postmarkedfromthestars.com/products/to-kiss-earth-good-bye-ingo-swann-1977-dell-books-paperback",printingNote:"Dell catalog 38914. Cover art is Swann's own 'Out-of-Body Chute' (1977).",verification:"source-reviewed"});
+ patch("Cosmic Art",{publisher:"Hawthorn Books",format:"Hardcover",country:"US",isbn:"0801517745",pages:152,source:"https://openlibrary.org/works/OL7204813W",printingNote:"By Raymond F. Piper and Lila K. Piper; Swann is editor and foreword writer, not sole author. Hardcover only; no paperback found."});
+ patch("Star Fire",{publisher:"Dell Books",format:"Mass market paperback",country:"US",isbn:"0440182190",pages:314,printingNote:"First paperback, May 1978, John Berkey cover; precedes the Sphere UK paperback (Oct 1978), which is not the first paperback. Souvenir Press hardcover page count is given as both 314 and 320."});
+ patch("What Will Happen to You When the Soviets Take Over",{publisher:"Starform",format:"Trade paperback",country:"US",isbn:"0960494669",pages:244,source:"https://openlibrary.org/works/OL19447930W",printingNote:"Edited by Ingo Swann. Quarto illustrated wrappers; no hardcover. CreateSpace reprint dated 1980 is not the original."});
+ patch("The Natural ESP",{format:"Trade paperback",publisher:"Bantam New Age Books",isbn:"055334417X",pages:216,country:"US",source:"https://openlibrary.org/books/OL2741661M/Natural_ESP",printingNote:"Paperback original; no hardcover. Revised and retitled as Everybody's Guide to Natural ESP (Tarcher, 1991)."});
+ patch("Everybody’s Guide to Natural ESP",{publisher:"J.P. Tarcher",format:"Trade paperback",country:"US",isbn:"0874776686",pages:218,source:"https://openlibrary.org/books/OL1552232M/Everybody's_guide_to_natural_ESP",printingNote:"Stated first edition under this title; a revised reissue of The Natural ESP (Bantam, 1987), not a wholly new work. No hardcover. The galaxy-doorway cover is the 2018 Swann-Ryder reprint."});
+ patch("Your Nostradamus Factor",{publisher:"Fireside",format:"Trade paperback",country:"US",isbn:"0671750585",pages:320,source:"https://www.biblio.com/book/your-nostradamus-factor-ingo-swann/d/461986220",printingNote:"Fireside is Simon & Schuster's trade imprint. Paperback original; no hardcover. 2018 Swann-Ryder reprint uses different art."});
+ patch("Purple Fables: Quartet",{publisher:"Hampton Roads",format:"Trade paperback",country:"US",isbn:"1571740090",pages:96,source:"https://openlibrary.org/books/OL855788M/Purple_fables_(quartet)",printingNote:"Paperback original; no hardcover. 2018 Swann-Ryder reprint (116 pp., seascape art) is not the first edition."});
+ patch("The Great Apparitions of Mary",{publisher:"Crossroad Publishing Company",format:"Trade paperback",country:"US",isbn:"0824516141",pages:239,source:"https://openlibrary.org/works/OL3068400W/The_Great_Apparitions_of_Mary",printingNote:"Paperback original; no hardcover. Crossroad Press (2015) is a different publisher from Crossroad Publishing."});
+ patch("Penetration: The Question of Extraterrestrial and Human Telepathy",{publisher:"Ingo Swann Books",format:"Trade paperback",country:"US",isbn:"0966767403",pages:219,source:"https://openlibrary.org/books/OL8554746M/Penetration",printingNote:"Self-published paperback original; no hardcover. 2018 reprint and 2019/2020 Special Editions have different art and pagination."});
+ patch("Psychic Sexuality",{publisher:"Ingo Swann Books",format:"Trade paperback",country:"US",isbn:"0966767411",pages:318,source:"https://openlibrary.org/books/OL11743907M/Psychic_sexuality",printingNote:"Self-published paperback original; no hardcover. 2018 reissue has a new painted-face cover."});
+ patch("Secrets of Power, Volume I",{publisher:"Ingo Swann Books",format:"Trade paperback",country:"US",isbn:"096676742X",pages:220,source:"https://www.biblio.com/9780966767421",printingNote:"Oversized trade paperback original; no hardcover. No cover image traced to the 2000 ISBN; the circulating design matches the 2018 reissue and may be reused art, unverified as first."});
+ patch("Secrets of Power, Volume II",{publisher:"Ingo Swann Books",format:"Trade paperback",country:"US",isbn:"0966767438",pages:180,source:"https://www.biblio.com/secrets-of-power-volume-by-swann-ingo/work/3838107",printingNote:"Oversized trade paperback original; no hardcover. No cover image traced to the 2002 ISBN; circulating design matches the 2018 reissue, unverified as first."});
+ patch("Reality Boxes and Other Black Holes in Human Consciousness",{publisher:"Ingo Swann Books",format:"Trade paperback",country:"US",isbn:"0966767446",pages:188,source:"https://www.abebooks.com/9780966767445/Reality-Boxes-Black-Holes-Human-0966767446/plp",printingNote:"Self-published paperback original; no hardcover. No cover image traced to the 2003 ISBN; circulating design matches the 2018 reissue, unverified as first."});
+ patch("The Wisdom Category",{publisher:"Ingo Swann Books",format:"Trade paperback",country:"US",isbn:"0966767454",pages:206,source:"https://www.abebooks.com/first-edition/Wisdom-Category-Shedding-Light-Lost-Swann/30620697136/bd",printingNote:"Self-published paperback original; no hardcover. Only first-edition-traced cover image is low-resolution; 2018 reissue has a new black-pyramids cover."});
+ patch("The Windy Song",{publisher:"Swann-Ryder Productions",format:"Trade paperback",country:"US",isbn:"9781949214802",pages:142,printingNote:"Written 1976, published posthumously in 2020; cover art is Swann's painting Reflection. A parallel 2020 paperback ISBN (9781949214024) shares the cover. No hardcover."});
+}

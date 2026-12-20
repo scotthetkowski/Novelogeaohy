@@ -938,6 +938,146 @@ const bookCovers = {
                 "source": "https://www.isfdb.org/cgi-bin/pl.cgi?210105"
           }
     ],
+  "Ingo Swann::Bigger than Life": [
+    {
+      "file": "ingo-swann-bigger-than-life-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1971,
+      "source": "https://openlibrary.org/works/OL15667938W/Bigger_than_Life"
+    }
+  ],
+  "Ingo Swann::Cosmic Art": [
+    {
+      "file": "ingo-swann-cosmic-art-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1975,
+      "source": "https://openlibrary.org/works/OL7204813W"
+    }
+  ],
+  "Ingo Swann::Everybody’s Guide to Natural ESP": [
+    {
+      "file": "ingo-swann-everybody-s-guide-to-natural-esp-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 1991,
+      "source": "https://openlibrary.org/books/OL1552232M/Everybody's_guide_to_natural_ESP"
+    }
+  ],
+  "Ingo Swann::Penetration: The Question of Extraterrestrial and Human Telepathy": [
+    {
+      "file": "ingo-swann-penetration-the-question-of-extraterrestrial-and-human-telepathy-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 1998,
+      "source": "https://openlibrary.org/books/OL8554746M/Penetration"
+    }
+  ],
+  "Ingo Swann::Psychic Sexuality": [
+    {
+      "file": "ingo-swann-psychic-sexuality-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 1999,
+      "source": "https://openlibrary.org/books/OL11743907M/Psychic_sexuality"
+    }
+  ],
+  "Ingo Swann::Purple Fables: Quartet": [
+    {
+      "file": "ingo-swann-purple-fables-quartet-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 1994,
+      "source": "https://openlibrary.org/books/OL855788M/Purple_fables_(quartet)"
+    }
+  ],
+  "Ingo Swann::Star Fire": [
+    {
+      "file": "ingo-swann-star-fire-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1978,
+      "source": "https://openlibrary.org/books/OL9460338M/Star_Fire"
+    },
+    {
+      "file": "ingo-swann-star-fire-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1978,
+      "source": "https://openlibrary.org/books/OL7518217M/Star_fire"
+    }
+  ],
+  "Ingo Swann::The Great Apparitions of Mary": [
+    {
+      "file": "ingo-swann-the-great-apparitions-of-mary-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 1996,
+      "source": "https://openlibrary.org/works/OL3068400W/The_Great_Apparitions_of_Mary"
+    }
+  ],
+  "Ingo Swann::The Natural ESP": [
+    {
+      "file": "ingo-swann-the-natural-esp-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 1987,
+      "source": "https://openlibrary.org/books/OL2741661M/Natural_ESP"
+    }
+  ],
+  "Ingo Swann::The Windy Song": [
+    {
+      "file": "ingo-swann-the-windy-song-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2020,
+      "source": "https://centerlane-rv.org/books/windy-song"
+    }
+  ],
+  "Ingo Swann::The Wisdom Category": [
+    {
+      "file": "ingo-swann-the-wisdom-category-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 2003,
+      "source": "https://www.abebooks.com/first-edition/Wisdom-Category-Shedding-Light-Lost-Swann/30620697136/bd"
+    }
+  ],
+  "Ingo Swann::To Kiss Earth Good-Bye": [
+    {
+      "file": "ingo-swann-to-kiss-earth-good-bye-hardcover.jpg",
+      "format": "hardcover",
+      "label": "Hardcover",
+      "year": 1975,
+      "source": "https://openlibrary.org/works/OL3068407W/To_kiss_earth_good-bye"
+    },
+    {
+      "file": "ingo-swann-to-kiss-earth-good-bye-paperback.jpg",
+      "format": "paperback",
+      "label": "Mass Market",
+      "year": 1977,
+      "source": "https://postmarkedfromthestars.com/products/to-kiss-earth-good-bye-ingo-swann-1977-dell-books-paperback"
+    }
+  ],
+  "Ingo Swann::What Will Happen to You When the Soviets Take Over": [
+    {
+      "file": "ingo-swann-what-will-happen-to-you-when-the-soviets-take-over-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 1980,
+      "source": "https://openlibrary.org/works/OL19447930W"
+    }
+  ],
+  "Ingo Swann::Your Nostradamus Factor": [
+    {
+      "file": "ingo-swann-your-nostradamus-factor-paperback.jpg",
+      "format": "paperback",
+      "label": "Trade",
+      "year": 1993,
+      "source": "https://www.biblio.com/book/your-nostradamus-factor-ingo-swann/d/461986220"
+    }
+  ],
   "Michael Crichton::A Case of Need": [
     {
       "file": "michael-crichton-a-case-of-need-hardcover.jpg",
