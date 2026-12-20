@@ -50,7 +50,7 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 .book .book-context{font-size:12px;line-height:1.4;margin:3px 0 6px;color:#555e6b}
 .book .cover-wrap{display:flex;flex-direction:column;gap:7px;width:85px}
 .book .cover{width:85px;height:125px}
-.book .cover-note{font-size:11px;line-height:1.2;margin:3px 0 0;text-align:center}
+.book .cover-note{display:block;overflow-wrap:anywhere;font-size:11px;line-height:1.2;margin:3px 0 0;text-align:center}
 .book .book-source{font-size:12px;margin:6px 0 0;color:#555e6b}
 .book-source summary{cursor:pointer;color:#173e80;width:fit-content}
 .book-source p{margin:4px 0;overflow-wrap:anywhere}
@@ -75,8 +75,8 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 .portrait-print.unavailable{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#57452f;text-align:center;font:italic 15px/1.15 Georgia,serif}
 .unavailable::before{content:"";width:55%;aspect-ratio:1;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%236e593d' stroke-width='3' stroke-linecap='round'%3E%3Crect x='5' y='9' width='38' height='30' rx='2'/%3E%3Ccircle cx='31' cy='18' r='3'/%3E%3Cpath d='M6 33l11-12 9 10 5-5 11 11M3 3l42 42'/%3E%3C/svg%3E")}
 .recent-author .unavailable::before{width:78%}
-.portrait-print img{position:absolute;max-width:none;width:var(--size);height:auto;left:var(--x);top:var(--y);filter:grayscale(1) sepia(.36) contrast(1.08)}
-.portrait-print:after{content:"";position:absolute;inset:0;background:radial-gradient(#291c1028 .55px,transparent .8px) 0 0/3px 3px;box-shadow:inset 0 0 16px #351d1126;pointer-events:none}
+.portrait-print img{position:absolute;max-width:none;width:var(--size);height:auto;left:var(--x);top:var(--y);filter:saturate(.72)}
+.portrait-print:after{content:"";position:absolute;inset:0;background:radial-gradient(#20202020 .55px,transparent .8px) 0 0/3px 3px;box-shadow:inset 0 0 16px #20202020;pointer-events:none}
 .author-portrait figcaption{font:11px/1.35 Georgia,serif}
 .author-profile,#homeFeature{display:flow-root}
 @media(max-width:480px){.author-portrait{width:104px;margin-right:10px}}
@@ -325,7 +325,7 @@ header{border-bottom-width:0}
 <div id="progress" hidden></div><div id="list"></div>
 </section><footer>A growing reference for collectors of classic paperback-era fiction and its overlooked authors.</footer></main><dialog id="detail"><div id="info"></div><button onclick="document.getElementById('detail').close()">Close</button></dialog><script>
 </script><script src="./catalog.js?v=herzog-heat-1"></script>
-<script src="./covers.js?v=herzog-heat-1"></script><script>
+<script src="./covers.js?v=first-editions-1"></script><script>
 let owned=new Set(),storageOK=true;try{owned=new Set(JSON.parse(localStorage.getItem('novelography-owned-v1')||'[]'))}catch(e){storageOK=false}let mine=false;const collapsed=new Set(),revealMissing=new Set();const surname=a=>a.replace(/\s+(III|II|IV|Jr\.?|Sr\.?)$/i,'').split(' ').pop();const key=(a,b)=>a+'::'+b[1];function save(){if(window.accountSave){window.accountSave();return}try{localStorage.setItem('novelography-owned-v1',JSON.stringify([...owned]))}catch(e){storageOK=false}}let active=null,page='home';const kind=b=>/related novel by|estate-authorized sequel/i.test(b[2]||'')?'related':/nonfiction|memoir|screenplay|collection|essay|poem/i.test(b[2]||'')?'other':/#\d/.test(b[2]||'')?'series':'standalone';function sourceLink(url,label){const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}function isbnValid(isbn){const v=String(isbn||'').replace(/[^0-9X]/gi,'');if(v.length===10)return [...v].reduce((n,c,i)=>n+(c.toUpperCase()==='X'?10:Number(c))*(10-i),0)%11===0;if(v.length===13)return [...v].reduce((n,c,i)=>n+Number(c)*(i%2?3:1),0)%10===0;return false}const $=id=>document.getElementById(id);function el(tag,txt,cls){let e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;return e}
 const profiles=typeof authorProfiles!=='undefined'?authorProfiles:{};
 const allRows=Object.entries(data).flatMap(([a,bs])=>bs.map(b=>({a,b})));
@@ -418,17 +418,17 @@ fillOptions('publisher',[...new Set(allRows.flatMap(({a,b})=>catalogEditions(a,b
 const fictionSource=slug=>'https://www.fantasticfiction.com/'+slug.split('-').pop()[0]+'/'+slug+'/';
 const authorPortraits={
   'Alfred Bester':['bester',fictionSource('alfred-bester'),'Fantastic Fiction',105,-3,0],
-  'John Saul':['saul',fictionSource('john-saul'),'Fantastic Fiction',115,-8,0],
+  'John Saul':['saul-signing','https://johnsaul.com/photos/','First signing of Suffer the Children · John Saul’s archive',300,-94,-14],
   'Arthur Herzog III':['herzog',fictionSource('arthur-herzog'),'Fantastic Fiction',125,-3,0],
   'Arthur Hailey':['hailey',fictionSource('arthur-hailey'),'Fantastic Fiction',108,-4,0],
-  'Thomas N. Scortia':['scortia',fictionSource('thomas-n-scortia'),'Fantastic Fiction',100,0,-3],
+  'Thomas N. Scortia':['scortia-1974','https://pictures.abebooks.com/inventory/31932576748_4.jpg','The Glass Inferno jacket, 1974 · Tall Stories',451,-35,-38],
   'Hank Searls':['searls','https://sites.williams.edu/searchablesealit/s/searls-hank/','Searchable Sea Literature, Williams College',105,-3,0],
   'Ingo Swann':['swann','https://psi-encyclopedia.spr.ac.uk/articles/ingo-swann/','Psi Encyclopedia',196,-48,0],
   'Frank Herbert':['herbert','Frank_Herbert_headshot_(cropped).jpg','Robert E. Nylund, 1978',100,0,-3,'PD'],
   'Stephen King':['king','Portrait_photograph_of_Stephen_King_by_Alex_Gotfryd,_c._1974.jpg','Alex Gotfryd, c. 1974',158,-20,0,'PD'],
-  'Michael Crichton':['crichton','MichaelCrichton.jpg','Jon Chase / Harvard News Office, 2002',235,-29,-5,'by'],
-  'Robert Byrne':['byrne','BobByrne_cue.jpg','Ken Smith, 2011',204,-47,-9,'by-sa'],
-  'Robin Cook':['cook','Robin_Cook.JPG','Peterson, 2008',169,-49,-6,'by-sa']
+  'Michael Crichton':['crichton-early','https://michaelcrichton.com/biography/','Michael Crichton’s official biography',103,-1,0],
+  'Robert Byrne':['byrne-1970','https://pictures.abebooks.com/inventory/31863337268_5.jpg','Memories of a Non-Jewish Childhood jacket, 1970 · ThriftBooksVintage',255,-86,-40],
+  'Robin Cook':['cook-1981','https://pictures.abebooks.com/inventory/30412235042_2.jpg','Brain jacket, 1981 · Whitehorse Books',148,-14,-1]
 };
 function portraitPrint(name,thumbnail=false){
   if(!authorPortraits[name]){
@@ -461,7 +461,7 @@ function addAuthorPortrait(target,name){
   const figure=el('figure','','author-portrait'),caption=el('figcaption','');
   const commons=!file.startsWith('https://');
   const source=commons?'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(file):file;
-  caption.append(sourceLink(source,credit),' · Cropped and toned');
+  caption.append(sourceLink(source,credit),' · Cropped for display');
   if(license)caption.append(' · ',license!=='PD'?sourceLink('https://creativecommons.org/licenses/'+license+'/3.0/','CC '+license.toUpperCase()+' 3.0'):'Public domain');
   figure.append(portraitPrint(name),caption);
   target.append(figure);
@@ -508,18 +508,7 @@ for(let {a,b} of rows){
   const alternate=recordList.filter(e=>e.role==='alternate-title');
   const coverWrap=el('div','','cover-wrap');
   const formatName=e=>{const f=e?.format||'';if(/large print/i.test(f))return 'Large Print';if(/mass.market paperback/i.test(f))return 'Mass Market Paperback';if(/trade paperback/i.test(f))return 'Trade Paperback';if(/hardcover|hardback/i.test(f))return 'Hardcover';if(/paperback/i.test(f))return 'Paperback (Type Unconfirmed)';return 'Format Unconfirmed'};
-  const photos=bookCovers[key(a,b)]||[];
-  if(!photos.length)coverWrap.append(el('div','Cover unavailable','cover'));
-  for(const photo of photos){
-    const cover=el('div','','cover'),img=el('img','');
-    img.alt=b[1]+' by '+a+' — representative cover';
-    img.title='Cover art may vary by edition and printing';
-    img.loading='lazy';
-    img.onerror=()=>cover.replaceChildren(document.createTextNode('Cover unavailable'));
-    img.src='./covers/'+photo.file;
-    cover.append(img);
-    coverWrap.append(cover);
-  }
+  const photos=renderCovers(coverWrap,key(a,b));
   c.append(el('h3',b[1],'inline-book-title'));
   if(booksPage){const by=el('p','','book-context');by.append(routeLink(a,authorURL(a)));c.append(by);const tags=genresOf(a,b),labels=Object.entries(tags).filter(([g])=>g!=='Unclassified').map(([g,subs])=>g+(subs.length?' — '+subs.join(', '):''));if(labels.length)c.append(el('p',labels.join(' · '),'book-context'))}
   const context=(b[2]||'').split(/;\s*/).filter(s=>/^(As |With |Also titled |Alternate title|Nonfiction|Memoir|Screenplay|Collection|Essay|Novella|Related novel|Estate-authorized|Film novelization|attribution and edition unverified)/i.test(s)).map(s=>s.trim()).join(' · ');
@@ -528,7 +517,8 @@ for(let {a,b} of rows){
     const editionYear=record?.year||Number(String(record?.date||'').slice(0,4))||null;
     const year=isOriginal?b[0]:editionYear;
     if(year)row.append(el('strong',String(year),'edition-year'));
-    const details=[record?.title&&record.title!==b[1]?record.title:null,record?formatName(record):'Edition Details Pending',record?.publisher,record?.country,!isOriginal&&record?.verification==='provisional'?'Unverified':null].filter(Boolean).join(' · ');
+    const hasCover=record&&photos.some(photo=>photo.year===year&&formatName(record).toLowerCase().includes(photo.format));
+    const details=[record?.title&&record.title!==b[1]?record.title:null,record?formatName(record):'Edition Details Pending',record?.publisher,record?.country,!isOriginal&&record?.verification==='provisional'?(hasCover?'Other details provisional':'Unverified'):null].filter(Boolean).join(' · ');
     row.append(document.createTextNode((year?' · ':'')+details));
     c.append(row);
   }
@@ -548,8 +538,7 @@ for(let {a,b} of rows){
     const p=el('p','');p.append(sourceLink(url,label));sources.append(p);hasSources=true;
   }
   addSource(original?.source,'Original edition reference');
-  photos.forEach((photo,i)=>addSource(photo.source,photos.length>1?'Cover '+(i+1)+' source':'Cover source'));
-  if(photos.length)sources.append(el('p','Cover art illustrates the title and may differ from the editions listed.'));
+  for(const photo of photos)addSource(photo.source,coverLabel(photo)+(photo.detail?' · '+photo.detail:'')+' · Cover source');
   const originalEditionYear=original?.year||Number(String(original?.date||'').slice(0,4))||null;
   if(originalEditionYear&&originalEditionYear!==b[0]){sources.append(el('p','Referenced edition year: '+originalEditionYear));hasSources=true}
   if(original?.printingNote){sources.append(el('p',original.printingNote));hasSources=true}
@@ -559,7 +548,7 @@ for(let {a,b} of rows){
   addSource(hc?.source,'Hardcover edition reference');
   for(const e of other)addSource(e.source,(e.publisher||'Additional')+' edition reference');
   for(const e of alternate)addSource(e.source,'Alternate title: '+e.title);
-  if(pb&&pb.verification==='provisional'){sources.append(el('p','Early paperback edition documented by the linked source; first-edition priority and artwork are not yet confirmed.'));hasSources=true}
+  if(pb&&pb.verification==='provisional'&&!photos.some(photo=>photo.format==='paperback')){sources.append(el('p','Early paperback edition documented by the linked source; first-edition priority and artwork are not yet confirmed.'));hasSources=true}
   if(hasSources)c.append(sources);
   r.append(coverWrap,c);
   const cb=el('input','');cb.type='checkbox';cb.className='owned';cb.checked=owned.has(shelfId(key(a,b)));cb.setAttribute('aria-label','Own '+b[1]);
