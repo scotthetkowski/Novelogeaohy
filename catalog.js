@@ -649,7 +649,7 @@ const bookDescriptions={
 authorProfiles["Hank Searls"]={
   "years": "1922–2017",
   "location": "San Francisco, California, USA",
-  "bio": "Henry Hunt Searls Jr. graduated from the U.S. Naval Academy in 1944 and served in the Navy until 1954. While flying reconnaissance missions over Newfoundland, he began writing detective and aviation stories. His experience at sea and in the air informed his later novels about flight, ocean survival and disaster. He also worked in television, writing for The Fugitive.",
+  "bio": "Henry Hunt Searls Jr. was born August 10, 1922, in San Francisco. He graduated from the U.S. Naval Academy in 1944 and served in the Navy until 1954. While flying reconnaissance missions over Newfoundland, he began writing detective and aviation stories. His experience at sea and in the air informed his later novels about flight, ocean survival and disaster. He also worked in television, writing for The Fugitive, including \"Never Wave Goodbye\" (1963). He died February 17, 2017, in Gig Harbor, Washington.",
   "collector": "Searls wrote space-race thrillers, crime paperbacks under the name Lee Costigan and The Penetrators under Anthony Gray. He wrote the paperback novelizations of Jaws 2 and Jaws: The Revenge; The Crowded Sky and The Pilgrim Project also reached the screen. For collectors of 1960s aerospace fiction, his early paperbacks are particularly interesting.",
   "links": [
     [
@@ -700,7 +700,7 @@ authorProfiles["Hank Searls"]={
   "https://www.kirkusreviews.com/book-reviews/a/hank-searls-2/the-crowded-sky/"
  ],
  [
-  1960,
+  1962,
   "The Astronaut",
   "",
   "Pocket Books",
@@ -708,7 +708,7 @@ authorProfiles["Hank Searls"]={
   null,
   "https://sf-encyclopedia.com/gallery.php?id=Searls-Astronaut.jpg",
   "https://sf-encyclopedia.com/gal/clute/Searls-Astronaut.jpg",
-  "SFE dates the pictured Pocket edition to 1960; other bibliographies date a Pocket edition to 1962. Priority needs checking."
+  "Pocket #6093, 35 cents, 149 pp. Paperback original; SFE/Encyclopedia.com 1960 date is an error (ISFDB: August 1962)."
  ],
  [
   1962,
@@ -726,7 +726,7 @@ authorProfiles["Hank Searls"]={
   "The Hard Sell",
   "As Lee Costigan",
   "Tower Books",
-  "Paperback",
+  "Mass market paperback",
   null,
   "https://oliye.net/opac/index.php?classid=&ctpag=25&forder=&formaction=search&ftitle=%D8%A8%D8%AD%D8%AB+%D8%A8%D8%A7%D9%84%D9%85%D8%A4%D9%84%D9%81&inxlibid=&inxlibname=&ipage=%7Bipage%7D&mtlng=en&mttyp=&q=Lee&qt=300"
  ],
@@ -743,12 +743,12 @@ authorProfiles["Hank Searls"]={
   1965,
   "The Penetrators",
   "As Anthony Gray",
-  "Dell Books",
-  "Mass market paperback",
+  "G. P. Putnam's Sons",
+  "Hardcover",
   null,
-  "https://sf-encyclopedia.com/entry/searls_hank",
+  "https://www.isfdb.org/cgi-bin/pl.cgi?601667",
   null,
-  "Original paperback jacket credited to Dean Ellis by SFE."
+  "314 pp. First edition hardcover; Dell paperback followed August 1966. No verified Putnam jacket image located."
  ],
  [
   1967,
@@ -759,7 +759,7 @@ authorProfiles["Hank Searls"]={
   null,
   "https://en.wikipedia.org/wiki/Hank_Searls",
   null,
-  "Listed under this pen name in a secondary bibliography; independent edition evidence has not yet been located."
+  "No edition located in Open Library, Internet Archive, WorldCat, ISFDB, SFE or Encyclopedia.com; likely a Fantastic Fiction/Wikipedia propagation error. Kept provisional pending evidence."
  ],
  [
   1969,
@@ -856,8 +856,8 @@ authorProfiles["Hank Searls"]={
   "The Adventures of Mike Blair",
   "Collection",
   "Mysterious Press",
-  null,
-  null,
+  "Trade paperback",
+  "0892969180",
   "https://openlibrary.org/works/OL4453765W/The_adventures_of_Mike_Blair?edition=key%3A%2Fbooks%2FOL2402908M",
   "https://covers.openlibrary.org/b/olid/OL2402908M-M.jpg?default=false"
  ],
@@ -917,12 +917,11 @@ authorProfiles["Hank Searls"]={
  ],
  [
   "The Lost Prince: Young Joe, the Forgotten Kennedy",
-  1977,
-  "Ballantine Books",
-  "Paperback",
+  1971,
+  "Signet Books",
+  "Mass market paperback",
   null,
-  "https://openlibrary.org/books/OL10682907M/The_Lost_Prince",
-  "https://covers.openlibrary.org/b/olid/OL10682907M-M.jpg?default=false"
+  "https://www.abebooks.com/LOST-PRINCE-Young-Joe-Forgotten-Kennedy/13914431323/bd"
  ],
  [
   "Pentagon",
@@ -973,6 +972,14 @@ authorProfiles["Hank Searls"]={
   "https://www.fictiondb.com/book/kataki~hank-searls~83033.htm"
  ],
  [
+  "The Penetrators",
+  1966,
+  "Dell Books",
+  "Mass market paperback",
+  null,
+  "https://www.isfdb.org/cgi-bin/pl.cgi?365040"
+ ],
+ [
   "Altitude Zero",
   1993,
   "Jove",
@@ -982,6 +989,8 @@ authorProfiles["Hank Searls"]={
  ]
 ]){const workId=author+"::"+title;editions.push({id:workId+"::first-paperback",workId,role:"first-paperback",year,publisher,format,isbn,source,cover:cover||(isbn?"https://covers.openlibrary.org/b/isbn/"+isbn+"-M.jpg?default=false":null),coverLabel:"Edition image candidate",verification:"provisional"});}
  for(const [title,description] of Object.entries({"The Big X":"A test pilot confronts the risks of an experimental high-speed rocket aircraft.","The Crowded Sky":"Two aircraft on converging flights form the basis of an aviation disaster novel.","The Astronaut":"A comic novel about an unlikely man sent into the space program.","The Pilgrim Project":"A Cold War race to land a man on the Moon, adapted into the film Countdown.","The Penetrators":"A Cold War aviation technothriller published under the name Anthony Gray.","The Hero Ship":"A wartime naval adventure inspired by the author's service in the Pacific.","Overboard":"A married couple's sea voyage becomes a story of survival and strained relationships.","Firewind":"A devastating wildfire threatens a Southern California community.","Sounding":"A novel that explores human cruelty and survival through the perspective of an aging sperm whale.","Blood Song":"A historical thriller that links family ties to the California Gold Rush.","Kataki":"A historical thriller inspired by George H. W. Bush's wartime aviation experiences.","Altitude Zero":"A co-pilot faces a desperate crisis when a man takes control of her passenger plane."}))bookDescriptions[author+"::"+title]=description;
+ for(const [title,description] of Object.entries({"Never Kill a Cop":"A Lee Costigan crime paperback original from Pocket Books.","The New Breed":"A Lee Costigan original novel tied to the ABC television series.","The Lost Prince: Young Joe, the Forgotten Kennedy":"A biography of Joseph P. Kennedy Jr., the eldest Kennedy brother, killed in the Second World War.","Pentagon":"A thriller set inside the Pentagon.","Jaws 2":"Novelization of the 1978 film; a great white shark returns to Amity.","Jaws: The Revenge":"Novelization of the 1987 film, the fourth Jaws picture.","The Adventures of Mike Blair":"Collected Mike Blair detective stories from the pulp magazines.","The Complete Cases of Mike Blair":"Posthumous complete collection of the Mike Blair cases, issued by Steeger Books in trade paperback and hardcover with Norman Saunders cover art."}))bookDescriptions[author+"::"+title]=description;
+ editions.push({id:author+"::Jaws 2::first-hardcover",workId:author+"::Jaws 2",role:"first-hardcover",year:1978,publisher:"Nelson Doubleday",format:"Hardcover",isbn:null,source:"https://www.isfdb.org/cgi-bin/pl.cgi?282710",cover:null,coverSource:null,coverLabel:null,printingNote:"Book club edition only; no trade hardcover was published.",verification:"source-reviewed"});
 }
 
 authorProfiles["Thomas Page"]={
@@ -3729,3 +3738,6 @@ function shelfId(id){
   };
   return aliases[id]||id;
 }
+
+// Hank Searls genre tags (reference-standard pass).
+{const author="Hank Searls";for(const [title,genres] of Object.entries({"Never Kill a Cop":{"Crime":[]},"The Big X":{"Science Fiction":[],"Aviation":[]},"The Crowded Sky":{"Aviation":[],"Disaster":[]},"The Astronaut":{"Science Fiction":[],"Humor":[]},"The New Breed":{"Crime":[]},"The Hard Sell":{"Crime":[]},"The Pilgrim Project":{"Science Fiction":[]},"The Penetrators":{"Thriller":[],"Aviation":[]},"The Hero Ship":{"War":[],"Sea Story":[]},"The Lost Prince: Young Joe, the Forgotten Kennedy":{"Nonfiction":[],"Biography":[]},"Pentagon":{"Thriller":[]},"Overboard":{"Sea Story":[]},"Jaws 2":{"Horror":[],"Novelization":[]},"Firewind":{"Disaster":[]},"Sounding":{"Sea Story":[]},"Blood Song":{"Historical":[],"Thriller":[]},"Jaws: The Revenge":{"Horror":[],"Novelization":[]},"Kataki":{"Historical":[],"War":[]},"The Adventures of Mike Blair":{"Crime":[],"Collection":[]},"Altitude Zero":{"Aviation":[],"Thriller":[]},"The Complete Cases of Mike Blair":{"Crime":[],"Collection":[]}}))additionalGenreTags["Hank Searls::"+title]=genres;}

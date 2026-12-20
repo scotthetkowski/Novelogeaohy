@@ -674,6 +674,270 @@ const bookCovers = {
       "source": "https://en.wikipedia.org/wiki/Whipping_Star"
     }
   ],
+  "Hank Searls::Altitude Zero": [
+          {
+                "file": "hank-searls-altitude-zero-hardcover.jpg",
+                "format": "hardcover",
+                "label": "Hardcover",
+                "year": 1991,
+                "source": "https://www.abebooks.com/9780393029895/Altitude-Zero-Searls-Hank-0393029891/plp"
+          },
+          {
+                "file": "hank-searls-altitude-zero-paperback.jpg",
+                "format": "paperback",
+                "label": "Mass Market",
+                "year": 1993,
+                "source": "https://openlibrary.org/books/OL24512858M/Altitude_zero"
+          }
+    ],
+  "Hank Searls::Blood Song": [
+          {
+                "file": "hank-searls-blood-song-hardcover.jpg",
+                "format": "hardcover",
+                "label": "Hardcover",
+                "year": 1984,
+                "source": "https://www.abebooks.com/9780394535869/Blood-Song-Searls-Hank-0394535863/plp"
+          }
+    ],
+  "Hank Searls::Firewind": [
+          {
+                "file": "hank-searls-firewind-hardcover.jpg",
+                "format": "hardcover",
+                "label": "Hardcover",
+                "year": 1981,
+                "source": "https://www.abebooks.com/9780385170840/Firewind-Searls-Hank-038517084X/plp"
+          },
+          {
+                "file": "hank-searls-firewind-paperback.jpg",
+                "format": "paperback",
+                "label": "Mass Market",
+                "year": 1982,
+                "source": "https://www.bookstores.com/books/firewind-hank-searls/9780425053980"
+          }
+    ],
+  "Hank Searls::Jaws 2": [
+          {
+                "file": "hank-searls-jaws-2-hardcover.jpg",
+                "format": "hardcover",
+                "label": "Hardcover",
+                "year": 1978,
+                "source": "https://www.isfdb.org/cgi-bin/pl.cgi?282710"
+          },
+          {
+                "file": "hank-searls-jaws-2-paperback.jpg",
+                "format": "paperback",
+                "label": "Mass Market",
+                "year": 1978,
+                "source": "https://www.isfdb.org/cgi-bin/pl.cgi?282710"
+          }
+    ],
+  "Hank Searls::Jaws: The Revenge": [
+          {
+                "file": "hank-searls-jaws-the-revenge-paperback.jpg",
+                "format": "paperback",
+                "label": "Mass Market",
+                "year": 1987,
+                "source": "https://www.isfdb.org/cgi-bin/pl.cgi?287425"
+          }
+    ],
+  "Hank Searls::Kataki": [
+          {
+                "file": "hank-searls-kataki-hardcover.jpg",
+                "format": "hardcover",
+                "label": "Hardcover",
+                "year": 1987,
+                "source": "https://www.publishersweekly.com/978-0-07-056031-4"
+          },
+          {
+                "file": "hank-searls-kataki-paperback.jpg",
+                "format": "paperback",
+                "label": "Mass Market",
+                "year": 1988,
+                "source": "https://archive.org/details/kataki00hank"
+          }
+    ],
+  "Hank Searls::Never Kill a Cop": [
+          {
+                "file": "hank-searls-never-kill-a-cop-paperback.jpg",
+                "format": "paperback",
+                "label": "Mass Market",
+                "year": 1959,
+                "source": "https://www.orielisbooks.com/product/9315/Never-Kill-a-Cop"
+          }
+    ],
+  "Hank Searls::Overboard": [
+          {
+                "file": "hank-searls-overboard-hardcover.jpg",
+                "format": "hardcover",
+                "label": "Hardcover",
+                "year": 1977,
+                "source": "https://www.biblio.com/9780393083644"
+          },
+          {
+                "file": "hank-searls-overboard-paperback.jpg",
+                "format": "paperback",
+                "label": "Mass Market",
+                "year": 1978,
+                "source": "https://openlibrary.org/books/OL11076461M/Overboard"
+          }
+    ],
+  "Hank Searls::Pentagon": [
+          {
+                "file": "hank-searls-pentagon-hardcover.jpg",
+                "format": "hardcover",
+                "label": "Hardcover",
+                "year": 1971,
+                "source": "https://www.boekmeter.nl/book/35625/info/"
+          },
+          {
+                "file": "hank-searls-pentagon-paperback.jpg",
+                "format": "paperback",
+                "label": "Mass Market",
+                "year": 1972,
+                "source": "https://archive.org/details/pentagonfirstpri0000hank"
+          }
+    ],
+  "Hank Searls::Sounding": [
+          {
+                "file": "hank-searls-sounding-hardcover.jpg",
+                "format": "hardcover",
+                "label": "Hardcover",
+                "year": 1982,
+                "source": "https://www.kirkusreviews.com/book-reviews/a/hank-searls-8/sounding/"
+          },
+          {
+                "file": "hank-searls-sounding-paperback.jpg",
+                "format": "paperback",
+                "label": "Trade",
+                "year": 1982,
+                "source": "https://openlibrary.org/books/OL3785861M/Sounding"
+          }
+    ],
+  "Hank Searls::The Adventures of Mike Blair": [
+          {
+                "file": "hank-searls-the-adventures-of-mike-blair-paperback.jpg",
+                "format": "paperback",
+                "label": "Trade",
+                "year": 1988,
+                "source": "https://openlibrary.org/books/OL2402908M/The_adventures_of_Mike_Blair"
+          }
+    ],
+  "Hank Searls::The Astronaut": [
+          {
+                "file": "hank-searls-the-astronaut-paperback.jpg",
+                "format": "paperback",
+                "label": "Mass Market",
+                "year": 1962,
+                "source": "https://www.isfdb.org/cgi-bin/pl.cgi?995590"
+          }
+    ],
+  "Hank Searls::The Big X": [
+          {
+                "file": "hank-searls-the-big-x-hardcover.jpg",
+                "format": "hardcover",
+                "label": "Hardcover",
+                "year": 1959,
+                "source": "https://www.isfdb.org/cgi-bin/pl.cgi?35975"
+          },
+          {
+                "file": "hank-searls-the-big-x-paperback.jpg",
+                "format": "paperback",
+                "label": "Mass Market",
+                "year": 1960,
+                "source": "https://www.isfdb.org/cgi-bin/pl.cgi?333976"
+          }
+    ],
+  "Hank Searls::The Complete Cases of Mike Blair": [
+          {
+                "file": "hank-searls-the-complete-cases-of-mike-blair-paperback.jpg",
+                "format": "paperback",
+                "label": "Trade",
+                "year": 2020,
+                "source": "https://steegerbooks.com/shop/the-complete-cases-of-mike-blair-the-dime-detective-library-hank-searls/"
+          }
+    ],
+  "Hank Searls::The Crowded Sky": [
+          {
+                "file": "hank-searls-the-crowded-sky-hardcover.jpg",
+                "format": "hardcover",
+                "label": "Hardcover",
+                "year": 1960,
+                "source": "https://openlibrary.org/books/OL5795599M"
+          },
+          {
+                "file": "hank-searls-the-crowded-sky-paperback.jpg",
+                "format": "paperback",
+                "label": "Mass Market",
+                "year": 1960,
+                "source": "https://openlibrary.org/books/OL47767237M"
+          }
+    ],
+  "Hank Searls::The Hero Ship": [
+          {
+                "file": "hank-searls-the-hero-ship-hardcover.jpg",
+                "format": "hardcover",
+                "label": "Hardcover",
+                "year": 1969,
+                "source": "https://www.iberlibro.com/primera-edicion/HERO-SHIP-Searls-Hank-Cleveland-World/30026622438/bd"
+          },
+          {
+                "file": "hank-searls-the-hero-ship-paperback.jpg",
+                "format": "paperback",
+                "label": "Mass Market",
+                "year": 1970,
+                "source": "https://www.biblio.com/booksearch/author/searls-hank/title/the-hero-ship"
+          }
+    ],
+  "Hank Searls::The Lost Prince: Young Joe, the Forgotten Kennedy": [
+          {
+                "file": "hank-searls-the-lost-prince-young-joe-the-forgotten-kennedy-hardcover.jpg",
+                "format": "hardcover",
+                "label": "Hardcover",
+                "year": 1969,
+                "source": "https://www.biblio.com/book/lost-prince-young-joe-forgotten-kennedy/d/1471408371"
+          },
+          {
+                "file": "hank-searls-the-lost-prince-young-joe-the-forgotten-kennedy-paperback.jpg",
+                "format": "paperback",
+                "label": "Mass Market",
+                "year": 1971,
+                "source": "https://www.abebooks.com/LOST-PRINCE-Young-Joe-Forgotten-Kennedy/13914431323/bd"
+          }
+    ],
+  "Hank Searls::The New Breed": [
+          {
+                "file": "hank-searls-the-new-breed-paperback.jpg",
+                "format": "paperback",
+                "label": "Mass Market",
+                "year": 1962,
+                "source": "https://www.readinkbooks.com/product/22737/The-New-Breed"
+          }
+    ],
+  "Hank Searls::The Penetrators": [
+          {
+                "file": "hank-searls-the-penetrators-paperback.jpg",
+                "format": "paperback",
+                "label": "Mass Market",
+                "year": 1966,
+                "source": "https://www.isfdb.org/cgi-bin/pl.cgi?365040"
+          }
+    ],
+  "Hank Searls::The Pilgrim Project": [
+          {
+                "file": "hank-searls-the-pilgrim-project-hardcover.jpg",
+                "format": "hardcover",
+                "label": "Hardcover",
+                "year": 1964,
+                "source": "https://www.isfdb.org/cgi-bin/pl.cgi?45308"
+          },
+          {
+                "file": "hank-searls-the-pilgrim-project-paperback.jpg",
+                "format": "paperback",
+                "label": "Mass Market",
+                "year": 1965,
+                "source": "https://www.isfdb.org/cgi-bin/pl.cgi?210105"
+          }
+    ],
   "Michael Crichton::A Case of Need": [
     {
       "file": "michael-crichton-a-case-of-need-hardcover.jpg",
