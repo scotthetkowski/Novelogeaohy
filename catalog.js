@@ -3599,7 +3599,7 @@ for(const [title,year,publisher,format,isbn,date,source,pages] of [
  add("Star Light, Star Bright: The Great Short Stories of Alfred Bester, Volume II","first-paperback",1979,"Fontana","Paperback",gallery,"UK",{isbn:"0006154069",verification:"provisional"});
  add("Starburst","additional-standard",1968,"Sphere Books","Paperback",gallery,"UK",{isbn:"0722116071"});
  add("The Dark Side of the Earth","additional-standard",1969,"Pan Books","Paperback",gallery,"UK",{isbn:"0330023934"});
- add("The Deceivers","first-paperback",1982,"Tor Books","Mass market paperback","https://www.abebooks.com/book-search/title/deceivers/author/bester-alfred/","US",{isbn:"0523485247",catalogNumber:"48-524-7",printingNote:"First identified mass market printing; cover price $2.50."});
+ add("The Deceivers","first-paperback",1982,"Tor Books","Mass market paperback","https://www.abebooks.com/book-search/title/deceivers/author/bester-alfred/","US",{isbn:"0523485247",catalogNumber:"48-524-7",coverSource:"https://www.abebooks.com/9780523485249/Deceivers-Bester-Alfred-0523485247/plp",coverLabel:"1982 Tor edition; ISBN-matched cover reference",printingNote:"First identified mass market printing; cover price $2.50. Cover image not yet independently verified."});
  add("The Deceivers","first-hardcover",1984,"Severn House","Hardcover",bib,"UK",{verification:"provisional"});
  for(const [year,t,note,publisher,format,source,country,desc,genres] of [
  [1966,"The Life and Death of a Satellite","Nonfiction","Little, Brown","Hardcover",bib,"US","A nonfiction book about artificial satellites and their life cycles.",{"Nonfiction":["Science"]}],
