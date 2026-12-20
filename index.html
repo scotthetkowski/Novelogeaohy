@@ -61,7 +61,7 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 /* A quiet reference-library introduction and author profiles. */
 .home-intro{padding:8px 12px 4px}
 .home-intro .intro{text-align:left}
-.home-intro h2{margin-top:0;font-size:clamp(18px,5.8vw,32px);white-space:nowrap}
+.home-intro h2{margin-top:0;font-size:32px}
 .home-intro .intro:last-child{margin-bottom:0}
 @media(max-width:480px){.home-intro{padding-inline:6px}}
 .intro{font-size:15px;line-height:1.5;margin:0 0 10px}
@@ -265,6 +265,15 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 
 /* Keep navigation tabs flush with the masthead. */
 header{border-bottom-width:0}
+
+/* One masthead size on every view; stop mobile text autosizing from
+   inflating the header differently depending on the page content. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+header{padding:18px max(5vw,20px)}
+header h1{font-size:36px}
+header p{font-size:16px}
+.site-nav a{font-size:16px}
+@media(max-width:600px){.site-nav a{font-size:13px}}
 
 
 /* Price-point timeline */
