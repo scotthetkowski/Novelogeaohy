@@ -4256,3 +4256,264 @@ function renderCovers(target,work) {
   }
   return photos;
 }
+
+/* Scott's site-wide policy fixes (2026-12-20): nonfiction covers removed
+   with their catalog entries; trade paperback covers replaced by the
+   first US mass-market edition where one exists. */
+{
+ const removedNonfiction = {
+ "Michael Crichton": [
+  "Five Patients",
+  "Jasper Johns",
+  "Electronic Life",
+  "Travels"
+ ],
+ "Arthur Herzog III": [
+  "Smoking and the Public Interest",
+  "The War-Peace Establishment",
+  "The Church Trap",
+  "McCarthy for President",
+  "The B.S. Factor",
+  "Vesco",
+  "How to Write Almost Anything Better",
+  "The Woodchipper Murder",
+  "17 Days: The Katie Beers Story",
+  "A Murder in Our Town"
+ ],
+ "Stephen King": [
+  "Danse Macabre",
+  "On Writing",
+  "Faithful",
+  "Guns"
+ ],
+ "Ingo Swann": [
+  "To Kiss Earth Good-Bye",
+  "Cosmic Art",
+  "What Will Happen to You When the Soviets Take Over",
+  "The Natural ESP",
+  "Your Nostradamus Factor",
+  "The Great Apparitions of Mary",
+  "Penetration: The Question of Extraterrestrial and Human Telepathy",
+  "Psychic Sexuality",
+  "Secrets of Power, Volume I",
+  "Secrets of Power, Volume II",
+  "Reality Boxes and Other Black Holes in Human Consciousness",
+  "The Wisdom Category",
+  "Psychic Literacy: & the Coming Psychic Renaissance",
+  "Preserving the Psychic Child",
+  "Resurrecting the Mysterious: Ingo Swann's 'Great Lost Work'",
+  "Stardust Highways: Ingo Swann's Art of Entertaining",
+  "Why Do We Feel There Is More to Us Than We, or Anyone, Knows?"
+ ],
+ "Hank Searls": [
+  "The Lost Prince: Young Joe, the Forgotten Kennedy"
+ ],
+ "Robert Byrne": [
+  "Writing Rackets",
+  "McGoorty: The Story of a Billiard Bum",
+  "Mrs. Byrne's Dictionary of Unusual, Obscure, and Preposterous Words",
+  "Byrne's Standard Book of Pool and Billiards",
+  "Byrne's Treasury of Trick Shots in Pool and Billiards",
+  "The 637 Best Things Anybody Ever Said",
+  "Cat Scan",
+  "The Other 637 Best Things Anybody Ever Said",
+  "The Third 637 Best Things Anybody Ever Said",
+  "Every Day Is Father's Day",
+  "The Fourth 637 Best Things Anybody Ever Said",
+  "Byrne's Advanced Technique in Pool and Billiards",
+  "The Fifth 637 Best Things Anybody Ever Said",
+  "Byrne's Wonderful World of Pool and Billiards",
+  "Byrne's New Standard Book of Pool and Billiards",
+  "Byrne's Complete Book of Pool Shots",
+  "Behold My Shorts",
+  "The 2,548 Wittiest Things Anybody Ever Said"
+ ],
+ "Alfred Bester": [
+  "The Life and Death of a Satellite"
+ ],
+ "Dan Simmons": [
+  "Going After the Rubber Chicken",
+  "Summer Sketches",
+  "Negative Spaces: Two Talks"
+ ]
+};
+ for (const [author, titles] of Object.entries(removedNonfiction))
+  for (const title of titles) delete bookCovers[author + '::' + title];
+ const massMarketCovers = {
+ "Michael Crichton::Twister": {"file": "michael-crichton-twister-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1996, "source": "https://www.abebooks.com/9780345408331/plp"},
+ "Dan Simmons::Carrion Comfort": {
+  "file": "dan-simmons-carrion-comfort-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1990,
+  "source": "https://ecx.images-amazon.com/images/P/0446359203.01._SX400_SY800_SCRM_.jpg"
+ },
+ "Dan Simmons::Hyperion": {
+  "file": "dan-simmons-hyperion-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1990,
+  "source": "https://ecx.images-amazon.com/images/P/0553283685.01._SX400_SY800_SCRM_.jpg"
+ },
+ "Dan Simmons::The Fall of Hyperion": {
+  "file": "dan-simmons-the-fall-of-hyperion-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1991,
+  "source": "https://pictures.abebooks.com/inventory/30163461289.jpg"
+ },
+ "Dan Simmons::Prayers to Broken Stones": {
+  "file": "dan-simmons-prayers-to-broken-stones-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1992,
+  "source": "https://cdn.booko.info/variants-production/829fbaf73dd1ca97/500x750.jpeg"
+ },
+ "Dan Simmons::Summer of Night": {
+  "file": "dan-simmons-summer-of-night-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1992,
+  "source": "https://ecx.images-amazon.com/images/P/0446362662.01._SX300_SY600_SCRM_.jpg"
+ },
+ "Dan Simmons::Children of the Night": {
+  "file": "dan-simmons-children-of-the-night-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1993,
+  "source": "https://bookshopapocalypse.com/cdn/shop/products/childrenofthenight-1.png?v=1589490075&width=1445"
+ },
+ "Dan Simmons::The Hollow Man": {
+  "file": "dan-simmons-the-hollow-man-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1993,
+  "source": "https://pictures.abebooks.com/inventory/30776841788.jpg"
+ },
+ "Dan Simmons::Lovedeath": {
+  "file": "dan-simmons-lovedeath-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1994,
+  "source": "https://b-assets.readersvibe.com/bookcover/67619c8459c21f2ed148a052.jpg"
+ },
+ "Dan Simmons::The Rise of Endymion": {
+  "file": "dan-simmons-the-rise-of-endymion-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1998,
+  "source": "https://nationalbookswap.com/pbs/xl/88/2988/9780553572988.jpg"
+ },
+ "Dan Simmons::Ilium": {
+  "file": "dan-simmons-ilium-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 2005,
+  "source": "https://ecx.images-amazon.com/images/P/0380817926.01._SX400_SY800_SCRM_.jpg"
+ },
+ "Dan Simmons::Olympos": {
+  "file": "dan-simmons-olympos-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 2006,
+  "source": "https://ecx.images-amazon.com/images/P/0380817934.01._SX600_SY1200_SCRM_.jpg"
+ },
+ "Dan Simmons::The Terror": {
+  "file": "dan-simmons-the-terror-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 2009,
+  "source": "https://pictures.abebooks.com/isbn/9780316008075-us.jpg"
+ },
+ "Dan Simmons::Drood": {
+  "file": "dan-simmons-drood-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 2011,
+  "source": "https://janusbooks.ca/cdn/shop/files/413529_1200x1200.jpg?v=1756316369"
+ },
+ "Dan Simmons::Black Hills": {
+  "file": "dan-simmons-black-hills-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 2011,
+  "source": "https://m.media-amazon.com/images/I/51bj3vwqybL.jpg"
+ },
+ "Dan Simmons::Flashback": {
+  "file": "dan-simmons-flashback-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 2013,
+  "source": "https://www.essef.nl/images/books//65194/cf46779929722f2013f419b07a8bbe84.jpg"
+ },
+ "Stephen King::Joyland": {
+  "file": "stephen-king-joyland-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 2014,
+  "source": "https://img9.artcom-venture.de/814653/cover/big/814653.jpg"
+ },
+ "Stephen King::Later": {
+  "file": "stephen-king-later-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 2026,
+  "source": "https://pictures.abebooks.com/isbn/9781789098761-us.jpg"
+ },
+ "Hank Searls::Sounding": {
+  "file": "hank-searls-sounding-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1985,
+  "source": "https://pictures.abebooks.com/isbn/9780345325266-us.jpg"
+ },
+ "Alfred Bester::The Deceivers": {
+  "file": "alfred-bester-the-deceivers-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1982,
+  "source": "https://ourheritage.ac.nz/files/original/e9b399398bac5c66e9e5ae11735ef493.jpg"
+ },
+ "Alfred Bester::Golem100": {
+  "file": "alfred-bester-golem100-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1981,
+  "source": "https://www.isfdb.org/wiki/images/3/32/GLMNHNDRD1981.jpg"
+ },
+ "Frank Herbert::God Emperor of Dune": {
+  "file": "frank-herbert-god-emperor-of-dune-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1983,
+  "source": "https://pictures.abebooks.com/isbn/9780425062333-us.jpg"
+ },
+ "Frank Herbert::Heretics of Dune": {
+  "file": "frank-herbert-heretics-of-dune-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1986,
+  "source": "https://isfdb.org/cgi-bin/title.cgi?1790"
+ },
+ "Frank Herbert::Direct Descent": {
+  "file": "frank-herbert-direct-descent-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1981,
+  "source": "https://m.media-amazon.com/images/I/51WrAt4l5bL.jpg"
+ },
+ "Frank Herbert::Eye": {
+  "file": "frank-herbert-eye-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1987,
+  "source": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1287292657l/1961543.jpg"
+ }
+};
+ for (const [workId, cover] of Object.entries(massMarketCovers)) {
+  const photos = bookCovers[workId] || (bookCovers[workId] = []);
+  const existing = photos.find(p => p.format === 'paperback');
+  if (existing) Object.assign(existing, cover);
+  else photos.push(cover);
+ }
+}

@@ -4587,3 +4587,397 @@ function shelfId(id){
  }
  for(let i=editions.length-1;i>=0;i--)if(!keep.has(editions[i]))editions.splice(i,1);
 }
+
+/* Scott's site-wide policy fixes (2026-12-20):
+   1. Fiction only — nonfiction titles (memoir, essay, quotation, how-to,
+      billiards, ESP, true crime, art/reference) are removed from the
+      catalog, works, editions, descriptions and genre tags. Fiction
+      collections, novellas, screenplays, poetry and the mixed
+      Redemolished stay. Owned shelfId aliases in index.html are harmless
+      and untouched.
+   2. No trade paperbacks where a US mass-market edition exists — the
+      paperback record shown is the first US mass-market edition. Trade
+      paperbacks remain only where no mass-market edition ever existed,
+      noted in the printing notes. */
+{
+ const removedNonfiction = {
+ "Michael Crichton": [
+  "Five Patients",
+  "Jasper Johns",
+  "Electronic Life",
+  "Travels"
+ ],
+ "Arthur Herzog III": [
+  "Smoking and the Public Interest",
+  "The War-Peace Establishment",
+  "The Church Trap",
+  "McCarthy for President",
+  "The B.S. Factor",
+  "Vesco",
+  "How to Write Almost Anything Better",
+  "The Woodchipper Murder",
+  "17 Days: The Katie Beers Story",
+  "A Murder in Our Town"
+ ],
+ "Stephen King": [
+  "Danse Macabre",
+  "On Writing",
+  "Faithful",
+  "Guns"
+ ],
+ "Ingo Swann": [
+  "To Kiss Earth Good-Bye",
+  "Cosmic Art",
+  "What Will Happen to You When the Soviets Take Over",
+  "The Natural ESP",
+  "Your Nostradamus Factor",
+  "The Great Apparitions of Mary",
+  "Penetration: The Question of Extraterrestrial and Human Telepathy",
+  "Psychic Sexuality",
+  "Secrets of Power, Volume I",
+  "Secrets of Power, Volume II",
+  "Reality Boxes and Other Black Holes in Human Consciousness",
+  "The Wisdom Category",
+  "Psychic Literacy: & the Coming Psychic Renaissance",
+  "Preserving the Psychic Child",
+  "Resurrecting the Mysterious: Ingo Swann's 'Great Lost Work'",
+  "Stardust Highways: Ingo Swann's Art of Entertaining",
+  "Why Do We Feel There Is More to Us Than We, or Anyone, Knows?"
+ ],
+ "Hank Searls": [
+  "The Lost Prince: Young Joe, the Forgotten Kennedy"
+ ],
+ "Robert Byrne": [
+  "Writing Rackets",
+  "McGoorty: The Story of a Billiard Bum",
+  "Mrs. Byrne's Dictionary of Unusual, Obscure, and Preposterous Words",
+  "Byrne's Standard Book of Pool and Billiards",
+  "Byrne's Treasury of Trick Shots in Pool and Billiards",
+  "The 637 Best Things Anybody Ever Said",
+  "Cat Scan",
+  "The Other 637 Best Things Anybody Ever Said",
+  "The Third 637 Best Things Anybody Ever Said",
+  "Every Day Is Father's Day",
+  "The Fourth 637 Best Things Anybody Ever Said",
+  "Byrne's Advanced Technique in Pool and Billiards",
+  "The Fifth 637 Best Things Anybody Ever Said",
+  "Byrne's Wonderful World of Pool and Billiards",
+  "Byrne's New Standard Book of Pool and Billiards",
+  "Byrne's Complete Book of Pool Shots",
+  "Behold My Shorts",
+  "The 2,548 Wittiest Things Anybody Ever Said"
+ ],
+ "Alfred Bester": [
+  "The Life and Death of a Satellite"
+ ],
+ "Dan Simmons": [
+  "Going After the Rubber Chicken",
+  "Summer Sketches",
+  "Negative Spaces: Two Talks"
+ ]
+};
+ const removedIds = new Set();
+ for (const [author, titles] of Object.entries(removedNonfiction)) {
+  for (const title of titles) removedIds.add(author + '::' + title);
+  if (data[author]) data[author] = data[author].filter(b => !titles.includes(b[1]));
+ }
+ for (let i = works.length - 1; i >= 0; i--) if (removedIds.has(works[i].id)) works.splice(i, 1);
+ for (let i = editions.length - 1; i >= 0; i--) if (removedIds.has(editions[i].workId)) editions.splice(i, 1);
+ if (typeof bookDescriptions !== 'undefined') for (const id of removedIds) delete bookDescriptions[id];
+ if (typeof additionalGenreTags !== 'undefined') {
+  for (const id of removedIds) delete additionalGenreTags[id];
+  const pool = additionalGenreTags["Robert Byrne::Byrne's Book of Great Pool Stories"];
+  if (pool) delete pool.Nonfiction;
+ }
+ const setPaperback = (workId, fields) => {
+  let e = editions.find(e => e.workId === workId && e.role === 'first-paperback')
+       || editions.find(e => e.workId === workId && /paperback/i.test(e.format || ''));
+  if (!e) { e = {id: workId + '::first-paperback', workId, role: 'first-paperback'}; editions.push(e); }
+  Object.assign(e, fields, {format: 'Mass market paperback', country: 'United States', verification: 'source-reviewed'});
+ };
+ const swaps = {
+ "Dan Simmons::Carrion Comfort": {
+  "year": 1990,
+  "publisher": "Warner Books",
+  "isbn": "0-446-35920-3",
+  "pages": 884,
+  "source": "https://www.isfdb.org/cgi-bin/title.cgi?2279",
+  "printingNote": "Oct 1990, $5.95, Don Brautigam skeleton cover. First US mass market; the UK Headline trade paperback (1990) is not shown per Scott\u2019s mass-market rule."
+ },
+ "Dan Simmons::Hyperion": {
+  "year": 1990,
+  "publisher": "Bantam Spectra",
+  "isbn": "0-553-28368-5",
+  "pages": 482,
+  "source": "https://www.isfdb.org/cgi-bin/title.cgi?1749",
+  "printingNote": "Mar 1990, $4.95, Gary Ruddell cover. First US mass market; the simultaneous Doubleday Foundation trade paperback (1989) shared the hardcover art and is not shown."
+ },
+ "Dan Simmons::The Fall of Hyperion": {
+  "year": 1991,
+  "publisher": "Bantam Spectra",
+  "isbn": "0-553-28820-2",
+  "pages": 517,
+  "source": "https://isfdb.org/cgi-bin/title.cgi?1970",
+  "printingNote": "Mar 1991, $5.95, Gary Ruddell cover. First US mass market; the Doubleday trade paperback (1990) is not shown."
+ },
+ "Dan Simmons::Prayers to Broken Stones": {
+  "year": 1992,
+  "publisher": "Bantam Spectra",
+  "isbn": "0-553-29665-5",
+  "pages": 403,
+  "source": "https://www.isfdb.org/cgi-bin/title.cgi?36907",
+  "printingNote": "May 1992, $5.99, Spectra Special Editions mass-market-size paperback, Gary Ruddell cover. First US mass market; UK Headline trade (1992) and later Bantam trade (1997) are not shown."
+ },
+ "Dan Simmons::Summer of Night": {
+  "year": 1992,
+  "publisher": "Warner Books",
+  "isbn": "0-446-36266-2",
+  "pages": 600,
+  "source": "https://www.isfdb.org/cgi-bin/title.cgi?1083",
+  "printingNote": "Mar 1992, $5.99, Peter Mueller cover. First US mass market; the UK Headline trade paperback (1991) is not shown. Later printings reuse the ISBN with updated banners."
+ },
+ "Dan Simmons::Children of the Night": {
+  "year": 1993,
+  "publisher": "Warner Books",
+  "isbn": "0-446-36475-4",
+  "pages": 453,
+  "source": "https://www.isfdb.org/cgi-bin/title.cgi?2246",
+  "printingNote": "Jun 1993, $5.99. First US mass market; the UK Headline trade paperback (1992) is not shown."
+ },
+ "Dan Simmons::The Hollow Man": {
+  "year": 1993,
+  "publisher": "Bantam Books",
+  "isbn": "0-553-56350-5",
+  "pages": 341,
+  "source": "https://www.isfdb.org/cgi-bin/title.cgi?1771",
+  "printingNote": "Oct 1993, $5.99, John Jude Palencar cover. First US mass market; the UK Headline trade paperback (1992) is not shown."
+ },
+ "Dan Simmons::Lovedeath": {
+  "year": 1994,
+  "publisher": "Warner Vision",
+  "isbn": "0-446-60077-6",
+  "pages": 354,
+  "source": "https://www.isfdb.org/cgi-bin/pubs_not_in_series.cgi?1883+1",
+  "printingNote": "Nov 1994, $5.99, John Jude Palencar cracked-statue cover. First US mass market; the UK Headline trade paperback (1993, neon-green lettering) is not shown."
+ },
+ "Dan Simmons::The Rise of Endymion": {
+  "year": 1998,
+  "publisher": "Bantam Spectra",
+  "isbn": "0-553-57298-9",
+  "pages": 709,
+  "source": "http://www.isfdb.org/cgi-bin/title.cgi?12",
+  "printingNote": "Jul 1998, $6.50, Gary Ruddell cover. First US mass market; the UK Headline trade paperback (1997) is not shown."
+ },
+ "Dan Simmons::Ilium": {
+  "year": 2005,
+  "publisher": "HarperTorch",
+  "isbn": "0-380-81792-6",
+  "pages": 731,
+  "source": "https://www.isfdb.org/cgi-bin/title.cgi?23854",
+  "printingNote": "Jul 2005, $7.99, Gary Ruddell cover. First US mass market; the UK Gollancz trade paperback (2003) is not shown."
+ },
+ "Dan Simmons::Olympos": {
+  "year": 2006,
+  "publisher": "HarperTorch",
+  "isbn": "0-380-81793-4",
+  "pages": 891,
+  "source": "https://www.publishersweekly.com/9780380978946",
+  "printingNote": "Jul 2006. First US mass market; the UK Gollancz trade paperback (2005) is not shown."
+ },
+ "Dan Simmons::The Terror": {
+  "year": 2009,
+  "publisher": "Little, Brown",
+  "isbn": "978-0-316-00807-5",
+  "pages": 960,
+  "source": "https://isfdb.org/cgi-bin/title.cgi?220141",
+  "printingNote": "Jan 2009, $7.99. First US mass market; the Back Bay trade paperback (2007) and UK Bantam Press trade are not shown. Later printings of this ISBN add an \u201cAuthor of Drood\u201d banner."
+ },
+ "Dan Simmons::Drood": {
+  "year": 2011,
+  "publisher": "Little, Brown",
+  "isbn": "978-0-316-12061-6",
+  "pages": 976,
+  "source": "https://www.abebooks.com/book-search/isbn/9780316120616/",
+  "printingNote": "Jan 2011, $9.99, silhouetted top-hat cover. First US mass market; the UK Quercus trade paperback (2009) and US trade paperback (2010) are not shown."
+ },
+ "Dan Simmons::Black Hills": {
+  "year": 2011,
+  "publisher": "Reagan Arthur / Little, Brown",
+  "isbn": "978-0-316-18665-0",
+  "pages": 640,
+  "source": "https://www.abebooks.com/book-search/isbn/9780316186650/",
+  "printingNote": "Nov 2011, $9.99. First US mass market; the UK Quercus trade paperback (2010) and US trade paperback are not shown."
+ },
+ "Dan Simmons::Flashback": {
+  "year": 2013,
+  "publisher": "Little, Brown",
+  "isbn": "978-0-316-00697-2",
+  "pages": 720,
+  "source": "https://www.publishersweekly.com/978-0-316-00696-5",
+  "printingNote": "Apr 2013. First US mass market; the UK Quercus trade paperback (2012) and US trade paperback (2012) are not shown."
+ },
+ "Michael Crichton::Twister": {
+  "year": 1996,
+  "publisher": "Ballantine Books",
+  "isbn": "0345408330",
+  "pages": 188,
+  "source": "https://www.abebooks.com/first-edition/Twister-Original-Screenplay-Michael-Crichton-Anne-Marie/32200402416/bd",
+  "printingNote": "Jul 1996 film-tie-in screenplay paperback; mass-market format (previously mislabeled trade)."
+ },
+ "Stephen King::Joyland": {
+  "year": 2014,
+  "publisher": "Hard Case Crime / Titan Books",
+  "isbn": "9781781167694",
+  "pages": 320,
+  "source": "https://www.abebooks.com/book-search/isbn/9781781167694/",
+  "printingNote": "May 2014 mass-market edition; the 2013 Hard Case Crime first issue was trade format and is not shown per Scott\u2019s mass-market rule."
+ },
+ "Stephen King::Later": {
+  "year": 2026,
+  "publisher": "Hard Case Crime / Titan Books",
+  "isbn": "9781789098761",
+  "pages": 272,
+  "source": "https://www.abebooks.com/book-search/isbn/9781789098761/",
+  "printingNote": "Jun 2026 mass-market edition, $8.99; the 2021 Hard Case Crime first issue was trade format and is not shown per Scott\u2019s mass-market rule."
+ },
+ "Hank Searls::Sounding": {
+  "year": 1985,
+  "publisher": "Ballantine Books",
+  "isbn": "0345325265",
+  "pages": 280,
+  "source": "https://www.abebooks.com/book-search/isbn/9780345325266/",
+  "printingNote": "1985 mass-market edition; the 1982 Ballantine paperback (0345298667) was larger-format/trade and is not shown."
+ },
+ "Alfred Bester::The Deceivers": {
+  "year": 1982,
+  "publisher": "Tor Books",
+  "isbn": "0523485247",
+  "pages": 304,
+  "source": "https://www.abebooks.com/book-search/isbn/0523485247/",
+  "printingNote": "Apr 1982, $2.50, cover states \u201cFirst Mass-Market Publication!\u201d The Wallaby trade paperback original (1981) is not shown per Scott\u2019s mass-market rule."
+ },
+ "Alfred Bester::Golem100": {
+  "year": 1981,
+  "publisher": "Pocket Books / Timescape",
+  "isbn": "0671820478",
+  "pages": 392,
+  "source": "https://www.isfdb.org/cgi-bin/title.cgi?1008",
+  "printingNote": "Feb 1981 first US mass market; the Pan paperback shown previously was the UK edition."
+ },
+ "Frank Herbert::God Emperor of Dune": {
+  "year": 1983,
+  "publisher": "Berkley Books",
+  "isbn": "0425062333",
+  "pages": 423,
+  "source": "https://www.abebooks.com/book-search/isbn/9780425062333/",
+  "printingNote": "May 1983, $3.95, Vincent Di Fate cover. First domestic US mass market; Berkley international (1981) and trade paperback (1982) issues are not shown."
+ },
+ "Frank Herbert::Heretics of Dune": {
+  "year": 1986,
+  "publisher": "Berkley Books",
+  "isbn": "0425087328",
+  "pages": 471,
+  "source": "https://isfdb.org/cgi-bin/title.cgi?1790",
+  "printingNote": "Apr 1986, $4.50, John Schoenherr cover. First US mass market; the Berkley trade paperback (1985) is not shown."
+ },
+ "Frank Herbert::Direct Descent": {
+  "year": 1981,
+  "publisher": "Ace Books",
+  "isbn": "0441149030",
+  "pages": 186,
+  "source": "https://www.abebooks.com/book-search/isbn/0441149030/",
+  "printingNote": "Oct 1981, $1.95 mass-market edition; the 1980 Ace illustrated paperback was trade format and is not shown."
+ },
+ "Frank Herbert::Eye": {
+  "year": 1987,
+  "publisher": "Ace Books",
+  "isbn": "0441223745",
+  "pages": 328,
+  "source": "https://www.abebooks.com/book-search/isbn/0441223745/",
+  "printingNote": "Nov 1987 mass-market edition; the 1985 Berkley illustrated paperback was trade format and is not shown."
+ }
+};
+ for (const [workId, fields] of Object.entries(swaps)) setPaperback(workId, fields);
+ const keptTrade = [
+ "Michael Crichton::Eruption",
+ "Michael Crichton::A Murder in Hollywood",
+ "Robin Cook::Night Shift",
+ "Robin Cook::Manner of Death",
+ "Robin Cook::Bellevue",
+ "John Saul::The Blackstone Chronicles",
+ "Arthur Herzog III::Make Us Happy",
+ "Arthur Herzog III::Glad to Be Here",
+ "Arthur Herzog III::The Village Buyers",
+ "Arthur Herzog III::Icetopia",
+ "Arthur Herzog III::Imortalon",
+ "Arthur Herzog III::The Town That Moved to Mexico",
+ "Arthur Herzog III::Body Parts",
+ "Arthur Herzog III::The Third State",
+ "Arthur Herzog III::Beyond Sci-Fi",
+ "Arthur Herzog III::Polar Swap",
+ "Arthur Herzog III::The Edge of Reality",
+ "Stephen King::Cycle of the Werewolf",
+ "Ingo Swann::Purple Fables: Quartet",
+ "Ingo Swann::The Windy Song",
+ "Ingo Swann::Master of Harmlessness",
+ "Hank Searls::The Adventures of Mike Blair",
+ "Hank Searls::The Complete Cases of Mike Blair",
+ "Robert Byrne::Byrne's Book of Great Pool Stories",
+ "Alfred Bester::Virtual Unrealities: The Short Fiction of Alfred Bester",
+ "Alfred Bester::Psychoshop",
+ "Alfred Bester::Redemolished",
+ "Frank Herbert::Songs of Muad'Dib",
+ "Frank Herbert::High-Opp",
+ "Frank Herbert::A Game of Authors",
+ "Frank Herbert::Angel's Fall",
+ "Frank Herbert::A Thorn in the Bush",
+ "Frank Herbert::Unpublished Stories",
+ "Frank Herbert::The Collected Stories of Frank Herbert",
+ "Dan Simmons::Worlds Enough & Time",
+ "Dan Simmons::The Abominable",
+ "Dan Simmons::The Fifth Heart"
+];
+ for (const workId of keptTrade) {
+  const e = editions.find(e => e.workId === workId && e.role === 'first-paperback')
+         || editions.find(e => e.workId === workId && /paperback/i.test(e.format || ''));
+  if (e && !(e.printingNote || '').includes('No mass-market edition'))
+   e.printingNote = ((e.printingNote ? e.printingNote + ' ' : '') + 'No mass-market edition; trade paperback shown.').trim();
+ }
+ for (const workId of keptTrade) {
+  const e = editions.find(e => e.workId === workId && /paperback/i.test(e.format || ''));
+  if (e && e.format === 'Paperback') e.format = 'Trade paperback';
+ }
+ const abominable = editions.find(e => e.workId === 'Dan Simmons::The Abominable' && e.role === 'first-paperback');
+ if (abominable) Object.assign(abominable, {year: 2014, publisher: 'Back Bay Books', format: 'Trade paperback', isbn: '978-0-316-19884-4', pages: 688});
+ const bloodSong = editions.find(e => e.workId === 'Hank Searls::Blood Song' && /paperback/i.test(e.format || ''));
+ if (bloodSong && !(bloodSong.printingNote || '').includes('unverified'))
+  bloodSong.printingNote = ((bloodSong.printingNote ? bloodSong.printingNote + ' ' : '') + 'Ballantine paperback record unverified online; no mass-market edition confirmed.').trim();
+ if (authorProfiles['Ingo Swann']) authorProfiles['Ingo Swann'].collector =
+  "Star Fire is Swann's only SF novel: Dell mass-market paperback, May 1978, John Berkey cover, with a Souvenir Press hardcover and Sphere paperback the same year in the UK. Earlier he published three Olympia Press erotic novels (1971) as Defence Eakens and Hero Haubold. His fiction is rounded out by the fable collection Purple Fables: Quartet (1994) and two posthumous estate publications, the 1976-written novel The Windy Song (2020) and the novella Master of Harmlessness (2021), both trade paperbacks with no mass-market edition. Novelography lists his fiction only; his ESP/remote-viewing nonfiction is not catalogued here.";
+ if (authorProfiles['Robert Byrne']) {
+  authorProfiles['Robert Byrne'].bio = authorProfiles['Robert Byrne'].bio.replace(
+   ' — alongside five 637 quotation collections, anthologies, and the billiards books that made him the best-known pool and carom teacher in English and a Billiard Congress of America Hall of Famer.',
+   '. He also wrote quotation collections and the billiards books that made him the best-known pool and carom teacher in English and a Billiard Congress of America Hall of Famer; Novelography lists his fiction only.');
+  authorProfiles['Robert Byrne'].collector = authorProfiles['Robert Byrne'].collector.replace(
+   " Byrne's Standard Book of Pool and Billiards (1978) reused its paperback ISBN for the 1987 Updated Edition, so check for the banner. The 1,911 and 2,548 Best Things volumes are omnibuses of the 637 collections, not separate works.",
+   " Byrne's Book of Great Pool Stories (1995), which he edited, collects thirty-one pool short stories from Pushkin and Tolstoy to Walter Tevis and Andrew Vachss; it is a trade paperback with no mass-market edition.");
+ }
+ if (authorProfiles['Arthur Herzog III']) authorProfiles['Arthur Herzog III'].bio =
+  authorProfiles['Arthur Herzog III'].bio.replace(
+   'A Stanford graduate and freelance magazine writer, he was also an early Eugene McCarthy campaign recruit, chronicled in McCarthy for President (1969).',
+   'A Stanford graduate and freelance magazine writer, he was also an early Eugene McCarthy campaign recruit.').replace(
+   'Later came computer-rule satire, true-crime books, and a final run of iUniverse novels and collections;',
+   'Later came computer-rule satire and a final run of iUniverse novels and collections;');
+ if (authorProfiles['Frank Herbert']) authorProfiles['Frank Herbert'].collector =
+  authorProfiles['Frank Herbert'].collector.replace(
+   'Berkley trade paperbacks of God Emperor and Heretics are scarcer than the mass markets.',
+   'God Emperor and Heretics reached US mass market from Berkley in 1983 and 1986 after earlier trade paperbacks; the mass markets are the ones shown here.');
+ if (authorProfiles['Dan Simmons']) authorProfiles['Dan Simmons'].collector =
+  authorProfiles['Dan Simmons'].collector
+   .replace('Doubleday Foundation hardcovers of Hyperion and The Fall of Hyperion, issued simultaneously with trade paperbacks — the Bantam mass markets are later.',
+            'Doubleday Foundation hardcovers of Hyperion and The Fall of Hyperion; the Bantam Spectra mass markets followed in 1990 and 1991.')
+   .replace('Several first paperbacks are UK Headline trade editions that beat the US mass markets, and limited editions',
+            'UK Headline trade paperbacks often beat the US mass markets to print, but the US mass markets are the paperbacks shown here; limited editions')
+   .replace('The later novels repeat the UK pattern: simultaneous Gollancz, Bantam Press, Quercus and Sphere trade paperbacks beat the US paperbacks, and Subterranean Press',
+            'The later novels repeat the UK pattern — Gollancz, Bantam Press, Quercus and Sphere trade paperbacks beat the US mass markets, which are shown here where they exist (Worlds Enough & Time, The Abominable and The Fifth Heart never had one) — and Subterranean Press');
+}
