@@ -50,3 +50,14 @@
 .community-shelf-sort{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:8px;margin:12px 0;font-size:14px;font-weight:600}
 .community-shelf-sort select{min-width:0;max-width:100%;width:auto}
 .community-actions a{display:inline-flex;align-items:center;padding:12px;border:1px solid var(--bookshop-border,#b47a36);border-radius:0;background:#f3e5c8;color:var(--bookshop-text,#372b21);font-weight:normal;text-decoration:none}
+
+/* Desktop shared bookshelf: cover grid, multiple per row (Scott, 2026-12-20).
+   Mobile keeps the one-book-per-row list exactly as-is. */
+@media(min-width:761px){
+.community-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:20px 16px;margin:14px 0}
+.community-list .community-book-line{border-top:0;padding:0;align-items:flex-start}
+.community-list .community-book-entry{flex-direction:column;align-items:stretch;gap:8px;width:100%}
+.community-list .community-book-thumb{width:100%;height:auto;aspect-ratio:2/3;flex:none}
+.community-list .community-book-text{font-size:14px;line-height:1.35;text-align:center}
+.community-list .community-book-text .muted{display:block}
+}

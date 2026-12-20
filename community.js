@@ -26,7 +26,7 @@ function collectorCommunity(client, account) {
   function select(values, empty) {const s=node('select');if(empty!==undefined){const o=node('option',empty);o.value='';s.append(o)}for(const v of values){const o=node('option',displayLabel(v));o.value=v;s.append(o)}return s;}
   function area(max) {const t=node('textarea');t.maxLength=max;t.rows=3;return t;}
   function img(src, alt, cls) {if(!isPhoto(src))return null;const i=node('img','',''+cls);i.src=src;i.alt=alt;i.loading='lazy';return i;}
-  function bookInfo(id) {const x=known(id)?books.get(shelfId(id)):null;return x?{title:x.b[1],author:x.a,year:x.b[0],genres:Object.keys(genresOf(x.a,x.b))}:null;}
+  function bookInfo(id) {const x=known(id)?books.get(shelfId(id)):null;return x?{title:x.b[1],author:x.a,year:x.b[0],genres:Object.keys(typeof normalizeGenres==='function'?normalizeGenres(genresOf(x.a,x.b)):genresOf(x.a,x.b))}:null;}
   function bookLabel(id) {const b=bookInfo(id);return b.title+(b.author?' — '+b.author:'');}
   // Use paperback-era artwork already cataloged for this work, not a generic book image.
   function bookThumbnail(id) {
