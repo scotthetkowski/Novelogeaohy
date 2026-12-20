@@ -89,7 +89,7 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 .site-nav{display:flex;flex-wrap:wrap;gap:0;padding:0 max(5vw,20px);background:#e1e7ef;border-bottom:1px solid #a9b8cb}
 .site-nav a{display:block;padding:9px 16px;font-weight:bold;color:#173e80;border-right:1px solid #a9b8cb;text-decoration:none}
 .site-nav a:first-child{border-left:0}
-.site-nav a[data-view="rack"]{border-right:0}
+.site-nav a[data-view="checker"]{border-right:0}
 .site-nav a[aria-current="page"]{background:#fff;color:#263f65;text-decoration:underline}
 .site-nav a:hover{background:#f4f6f8}
 #homeFeature h3,#homeRecent h3{font:bold 17px Arial,Helvetica,sans-serif;margin:0 0 10px}
@@ -361,7 +361,41 @@ header p{font-size:16px}
 @media(max-width:480px){.rack-frame{padding:26px 10px 16px}.rack-tier{gap:18px 12px;padding:12px 4px 18px;margin-bottom:42px}.rack-tier::after{bottom:-18px}.rack-book{padding:0 3px}.rack-book img{width:90%}.rack-caption{font-size:11px}.rack-caption strong{font-size:11.5px}.rack-controls label{flex:1 1 42%}.rack-controls select{width:100%}}
 @media(prefers-reduced-motion:reduce){.rack-frame.spinning{animation:none}.rack-book{transition:none}.rack-book:hover,.rack-book:focus-visible{transform:none}}
 @media print{.rack-controls{display:none!important}}
-</style><header><h1>novelography.</h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><a href="?view=home" data-view="home">Home</a><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=bookshelf" data-view="bookshelf" aria-label="My Bookshelf"><span class="nav-long">My Bookshelf</span><span class="nav-short">Bookshelf</span></a><a href="?view=timeline" data-view="timeline" aria-label="Price Timeline"><span class="nav-long">Price Timeline</span><span class="nav-short">Timeline</span></a><a href="?view=rack" data-view="rack" aria-label="Spinner Rack"><span class="nav-long">Spinner Rack</span><span class="nav-short">Rack</span></a></nav><main><section class="panel account-compact" id="account" hidden><div class="bar"><strong>My account</strong><button id="accountOpen">Sign in / Register</button><button id="profileOpen" hidden>My profile</button><button id="logout" hidden>Sign out</button></div><p id="accountStatus" class="muted" role="status">Guest mode · Your collection stays on this device.</p><button id="retrySync" hidden>Retry sync</button><button id="mergeGuest" hidden>Merge guest collection</button></section>
+
+/* Is This a First? checker */
+#checkerPage{max-width:100%;overflow-x:clip}
+.checker-intro{font-size:15px;line-height:1.55;max-width:68ch}
+.checker-step{border:2px solid var(--bookshop-border,#a47b53);border-radius:12px;background:var(--bookshop-panel,#fffaf1);padding:16px;margin:16px 0}
+.checker-step h3{margin:0 0 8px}
+.checker-step label{font-weight:700;font-size:14px;display:block;margin:10px 0 4px}
+.checker-results{display:flex;flex-direction:column;gap:6px;margin:8px 0}
+.checker-results button{text-align:left;padding:10px 12px;font-size:15px}
+.checker-results button small{display:block;color:var(--bookshop-muted,#6b574a);font-size:12px}
+.checker-covers{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0}
+.checker-covers figure{margin:0;flex:0 1 150px;max-width:170px;text-align:center}
+.checker-covers img{display:block;width:100%;aspect-ratio:2/3;object-fit:contain;background:var(--bookshop-bg,#f3ebdd);border:1px solid var(--bookshop-border,#a47b53);box-shadow:3px 5px 9px #38312c33}
+.checker-covers figcaption{font-size:12px;margin-top:6px;color:var(--bookshop-muted,#6b574a);line-height:1.35}
+.checker-record{font-size:14px;line-height:1.55;border-top:1px solid var(--bookshop-rule,#ddcba9);padding:10px 0}
+.checker-record strong{color:var(--bookshop-strong,#372b21)}
+.checker-note{font-size:13px;line-height:1.5;color:var(--bookshop-muted,#6b574a)}
+.checker-q{border:0;border-top:1px solid var(--bookshop-rule,#ddcba9);margin:0;padding:12px 0}
+.checker-q legend{font-weight:700;font-size:15px;padding-top:12px}
+.checker-q .checker-note{margin:4px 0 8px}
+.checker-opt{display:flex;gap:8px;align-items:flex-start;font-weight:400;font-size:15px;margin:7px 0;cursor:pointer}
+.checker-opt input{width:auto;margin:3px 0 0;flex:0 0 auto}
+.checker-q input[type=text],.checker-q input[type=number]{width:100%;max-width:340px;margin:4px 0}
+.checker-actions{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.checker-go{font-weight:700;background:var(--bookshop-header,#795048);color:var(--bookshop-on-dark,#fffaf1);border-color:var(--bookshop-header,#795048);padding:12px 18px}
+.checker-go:hover{background:var(--bookshop-link,#795048)}
+.checker-verdict{border:3px solid var(--bookshop-border,#a47b53);border-radius:12px;padding:16px;margin:16px 0;background:var(--bookshop-panel,#fffaf1)}
+.checker-verdict h3{margin:0 0 8px}
+.checker-verdict.match{border-color:#4c7a3f}
+.checker-verdict.later{border-color:#a52c29}
+.checker-verdict ul{margin:8px 0;padding-left:20px;line-height:1.55;font-size:15px}
+@media(max-width:700px){.site-nav a{padding:10px 5px;font-size:12.5px}.checker-covers figure{flex-basis:42%;max-width:46%}}
+@media(max-width:380px){.site-nav a{padding:10px 3px;font-size:11.5px}}
+@media print{.checker-actions,.checker-results{display:none!important}}
+</style><header><h1>novelography.</h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><a href="?view=home" data-view="home">Home</a><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=bookshelf" data-view="bookshelf" aria-label="My Bookshelf"><span class="nav-long">My Bookshelf</span><span class="nav-short">Shelf</span></a><a href="?view=timeline" data-view="timeline" aria-label="Price Timeline"><span class="nav-long">Price Timeline</span><span class="nav-short">Timeline</span></a><a href="?view=rack" data-view="rack" aria-label="Spinner Rack"><span class="nav-long">Spinner Rack</span><span class="nav-short">Rack</span></a><a href="?view=checker" data-view="checker" aria-label="Is This a First?"><span class="nav-long">Is This a First?</span><span class="nav-short">First?</span></a></nav><main><section class="panel account-compact" id="account" hidden><div class="bar"><strong>My account</strong><button id="accountOpen">Sign in / Register</button><button id="profileOpen" hidden>My profile</button><button id="logout" hidden>Sign out</button></div><p id="accountStatus" class="muted" role="status">Guest mode · Your collection stays on this device.</p><button id="retrySync" hidden>Retry sync</button><button id="mergeGuest" hidden>Merge guest collection</button></section>
 <dialog id="collector" aria-labelledby="profileTitle">
 <div class="bar"><strong>Private · Only you</strong><button id="dismissProfile">Close</button></div>
 <h2 id="profileTitle">Collector profile</h2>
@@ -632,6 +666,22 @@ header p{font-size:16px}
 <p class="rack-status" id="rackStatus" role="status"></p>
 <div class="rack-frame" id="rackFrame"><div class="rack-sign">Paperbacks</div><div id="rackTiers"></div></div>
 </section>
+
+<section id="checkerPage" hidden>
+<h2>Is This a First?</h2>
+<p class="checker-intro">Holding a copy in a thrift store and wondering? Pick the title, tell the checker what your copy shows — format, publisher, cover price, catalog number or ISBN, banners, number line — and it compares your answers against Novelography's verified first-hardcover and first-paperback records, with the traced first-edition covers beside you for comparison.</p>
+<p class="checker-note">Honest limits: the checker is only as good as the records behind it. Cover prices survive in our collector notes for some editions and not others; ISBNs identify an edition, not a printing, and publishers often reused them across printings. A verdict of “matches” means your copy is consistent with the first-edition record on every point you could check — it is strong evidence, not a certificate. When the record is thin, the checker says so and tells you what to look at instead. Background: <a href="?view=timeline" id="checkerTimelineLink">The Price on the Cover</a>.</p>
+<div class="checker-step">
+<h3>1. Which book?</h3>
+<label for="checkerSearch">Search title or author</label>
+<input id="checkerSearch" type="search" placeholder="Start typing a title or author…" autocomplete="off" aria-describedby="checkerSearchStatus">
+<p class="checker-note" id="checkerSearchStatus" role="status"></p>
+<div class="checker-results" id="checkerResults"></div>
+<div id="checkerSelected"></div>
+</div>
+<div id="checkerFlow"></div>
+<div id="checkerVerdict" aria-live="polite"></div>
+</section>
 <section id="authorsPage" hidden>
 <h2>Authors</h2>
 <input id="authorSearch" type="search" placeholder="Find an author or pen name…" aria-label="Find an author or pen name">
@@ -667,7 +717,7 @@ const allRows=Object.entries(data).flatMap(([a,bs])=>bs.map(b=>({a,b})));
 const authorURL=name=>'?author='+encodeURIComponent(name);
 function themeHref(href){const url=new URL(href,location.href);if(document.documentElement.dataset.theme)url.searchParams.set('theme',document.documentElement.dataset.theme);else url.searchParams.set('theme','');url.searchParams.delete('font');return url.pathname+url.search+url.hash;}
 function routeLink(label,href){const link=el('a',label);link.href=themeHref(href);link.onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate(href)};return link}
-function applyRoute(){const params=new URLSearchParams(location.search);applyPreviewTheme('disaster');for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);$('backAuthors').href=themeHref('?view=authors');const author=params.get('author'),view=params.get('view');active=author&&Object.hasOwn(data,author)?author:null;page=active?'author':params.has('q')?'books':['home','authors','books','bookshelf','timeline','rack'].includes(view)?view:'home';mine=page==='bookshelf';$('q').value=page==='books'?(params.get('q')||'').slice(0,200):'';$('authorSearch').value='';$('category').value='all';$('missing').checked=false;for(const id of ['decade','genre','publisher','format','publicationType'])setFilterValue(id,page==='books'?params.get(id):'');refreshSubgenres(page==='books'?params.get('subgenre'):'');render()}
+function applyRoute(){const params=new URLSearchParams(location.search);applyPreviewTheme('disaster');for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);$('backAuthors').href=themeHref('?view=authors');const author=params.get('author'),view=params.get('view');active=author&&Object.hasOwn(data,author)?author:null;page=active?'author':params.has('q')?'books':['home','authors','books','bookshelf','timeline','rack','checker'].includes(view)?view:'home';mine=page==='bookshelf';$('q').value=page==='books'?(params.get('q')||'').slice(0,200):'';$('authorSearch').value='';$('category').value='all';$('missing').checked=false;for(const id of ['decade','genre','publisher','format','publicationType'])setFilterValue(id,page==='books'?params.get(id):'');refreshSubgenres(page==='books'?params.get('subgenre'):'');render()}
 function navigate(href){history.pushState({},'',themeHref(href));applyRoute();window.scrollTo(0,0)}
 window.addEventListener('popstate',applyRoute);
 for(const link of $('siteNav').querySelectorAll('a'))link.onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate(link.getAttribute('href'))};
@@ -855,6 +905,358 @@ $('rackSpin').onclick=()=>{
 let rackResizeTimer=null;
 window.addEventListener('resize',()=>{if(page!=='rack')return;clearTimeout(rackResizeTimer);rackResizeTimer=setTimeout(()=>{const perTier=window.innerWidth<=900?3:6;if(rackCurrent.length&&rackCurrent.length!==Math.min(rackFiltered().length,perTier*4))drawRack()},180)});
 
+
+/* Is This a First? checker: compare a held copy against verified edition records. */
+let checkerWork=null,checkerFormat='';
+function checkerRecords(a,b){return editionsFor(key(a,b))}
+function checkerKind(e){const f=e&&e.format||'';return /hardcover|hardback/i.test(f)?'hc':/paperback/i.test(f)?'pb':'other'}
+function checkerSubtype(e){const f=e&&e.format||'';return /mass.market/i.test(f)?'mass':/trade paperback/i.test(f)?'trade':/paperback/i.test(f)?'paperback':checkerKind(e)}
+function checkerRoleLabel(e){
+ if(e.role==='first-paperback')return 'First paperback';
+ if(e.role==='first-hardcover')return 'First hardcover';
+ if(checkerKind(e)==='hc')return 'First hardcover';
+ if(checkerKind(e)==='pb')return 'First paperback (paperback original)';
+ return 'Original edition';
+}
+function checkerPrice(e){
+ if(!e||!e.printingNote)return null;
+ const m=e.printingNote.match(/\$\d+(?:\.\d{2})?|\d+¢/);
+ if(!m)return null;
+ const cents=m[0].endsWith('¢')?parseInt(m[0],10):Math.round(parseFloat(m[0].slice(1))*100);
+ return {label:m[0],cents};
+}
+function checkerIdentifiers(e){
+ const ids=[];
+ const push=(kind,value)=>{if(value&&!ids.some(x=>x.value===String(value)))ids.push({kind,value:String(value)})};
+ if(e.catalogNumber)push('catalog',e.catalogNumber);
+ if(e.isbn){
+  const v=String(e.isbn).replace(/[^0-9X]/gi,'');
+  push((v.length===10||v.length===13)?'isbn':'catalog',e.isbn);
+ }
+ if(e.printingNote){
+  const m=e.printingNote.match(/\bcatalog\s+([A-Z]{0,3}-?\d{3,5})\b/i);
+  if(m)push('catalog',m[1]);
+ }
+ return ids;
+}
+function checkerNormId(v){return String(v||'').toUpperCase().replace(/[^0-9A-Z]/g,'')}
+function checkerIdForms(v){
+ const n=checkerNormId(v),forms=new Set([n]);
+ if(/^978\d{10}$/.test(n)){
+  const core=n.slice(3,12);let sum=0;
+  for(let i=0;i<9;i++)sum+=Number(core[i])*(10-i);
+  const check=(11-(sum%11))%11;
+  forms.add(core+(check===10?'X':String(check)));
+ }
+ if(/^\d{9}[\dX]$/.test(n)){
+  const core='978'+n.slice(0,9);let sum=0;
+  for(let i=0;i<12;i++)sum+=Number(core[i])*(i%2?3:1);
+  forms.add(core+String((10-(sum%10))%10));
+ }
+ return forms;
+}
+function checkerIdMatch(user,recordValue){
+ const a=checkerIdForms(user),b=checkerIdForms(recordValue);
+ for(const x of a)if(b.has(x))return true;
+ // Catalog numbers are sometimes printed with the publisher name attached
+ // in our records ("Signet S1524"); compare the trailing code too.
+ const u=checkerNormId(user),r=checkerNormId(recordValue);
+ return (u.length>=4||/^[A-Z]\d{1,2}$/.test(u))&&r.endsWith(u);
+}
+function checkerParsePrice(v){
+ const t=String(v||'').trim().toLowerCase().replace(/,/g,'');
+ if(!t)return null;
+ let m=t.match(/(\d+(?:\.\d{1,2})?)\s*(?:¢|c\b|cents?\b)/);
+ if(m)return Math.round(parseFloat(m[1]));
+ m=t.match(/\$\s*(\d+(?:\.\d{1,2})?)/);
+ if(m)return Math.round(parseFloat(m[1])*100);
+ m=t.match(/^(\d+)\.(\d{2})$/);
+ if(m)return Number(m[1])*100+Number(m[2]);
+ m=t.match(/^(\d{1,3})$/);
+ if(m)return Number(m[1]); // bare number: treat as cents, the rack-book way
+ return null;
+}
+function checkerMoney(cents){return cents<100?cents+'¢':'$'+(cents/100).toFixed(2)}
+const checkerTrapRe=/banner|tie-in|movie|film still|redesign|author of|book-club|book club|reprint|later printing|reused|stolen|stripped/i;
+function checkerTargetRecords(){
+ if(!checkerWork)return [];
+ const recs=checkerRecords(checkerWork.a,checkerWork.b);
+ if(checkerFormat==='hc')return recs.filter(e=>checkerKind(e)==='hc');
+ if(checkerFormat==='mass'||checkerFormat==='trade'||checkerFormat==='pb'){
+  const pbs=recs.filter(e=>checkerKind(e)==='pb');
+  if(pbs.length>1&&(checkerFormat==='mass'||checkerFormat==='trade')){
+   const exact=pbs.filter(e=>checkerSubtype(e)===checkerFormat);
+   if(exact.length)return exact;
+  }
+  return pbs;
+ }
+ return [];
+}
+function checkerRecordLine(e){
+ const bits=[checkerRoleLabel(e),e.year,e.format,e.publisher,e.country].filter(Boolean).join(' · ');
+ const ids=checkerIdentifiers(e).map(x=>(x.kind==='isbn'?'ISBN ':'Catalog ')+x.value).join(' · ');
+ const price=checkerPrice(e);
+ return bits+(ids?' · '+ids:'')+(price?' · Cover price in collector note: '+price.label:'')+(e.pages?' · '+e.pages+' pp.':'');
+}
+function checkerShowSelected(){
+ const box=$('checkerSelected');box.replaceChildren();
+ if(!checkerWork)return;
+ const {a,b}=checkerWork;
+ const head=el('h3',b[1]+' — '+a+' ('+b[0]+')');
+ box.append(head);
+ const photos=typeof firstEditionCovers==='function'?firstEditionCovers(key(a,b)):[];
+ if(photos.length){
+  const wrap=el('div','','checker-covers');
+  for(const photo of photos){
+   const fig=el('figure','');
+   const img=el('img','');img.src='./first-editions/'+photo.file;img.loading='lazy';
+   img.alt=b[1]+' traced first-edition '+(photo.label||photo.format)+' cover';
+   img.onerror=()=>fig.remove();
+   const cap=el('figcaption','First Edition · '+(photo.label||photo.format)+(photo.year?' · '+photo.year:''));
+   fig.append(img,cap);wrap.append(fig);
+  }
+  box.append(el('p','Traced first-edition cover(s) — compare your copy against these:','checker-note'),wrap);
+ }else{
+  box.append(el('p','No traced first-edition cover in the catalog yet for this title, so cover comparison is not available here.','checker-note'));
+ }
+ for(const e of checkerRecords(a,b)){
+  const row=el('div','','checker-record');
+  row.append(el('strong',checkerRecordLine(e)));
+  if(e.printingNote)row.append(el('div',e.printingNote,'checker-note'));
+  if(e.verification==='provisional')row.append(el('div','This edition record is still provisional.','checker-note'));
+  box.append(row);
+ }
+}
+function checkerRadio(name,value,label){
+ const wrap=el('label','','checker-opt');
+ const input=el('input','');input.type='radio';input.name=name;input.value=value;
+ wrap.append(input,document.createTextNode(label));
+ return wrap;
+}
+function checkerQuestion(legend,note){
+ const fs=el('fieldset','','checker-q');
+ fs.append(el('legend',legend));
+ if(note)fs.append(el('p',note,'checker-note'));
+ return fs;
+}
+function checkerBuildFlow(){
+ const flow=$('checkerFlow');flow.replaceChildren();
+ $('checkerVerdict').replaceChildren();
+ if(!checkerWork)return;
+ const step=el('div','','checker-step');
+ step.append(el('h3','2. What does your copy show?'));
+ const fq=checkerQuestion('Format','The physical form in your hand. Mass market is the small rack book (about 4¼ × 6⅞ in, or 7½ in tall for later premium editions); trade is the larger bookstore paperback.');
+ fq.append(
+  checkerRadio('checkerFormat','hc','Hardcover'),
+  checkerRadio('checkerFormat','mass','Mass-market paperback'),
+  checkerRadio('checkerFormat','trade','Trade paperback'),
+  checkerRadio('checkerFormat','pb','Paperback, not sure which kind'),
+  checkerRadio('checkerFormat','other','Something else (ebook, large print, book-club, other)')
+ );
+ step.append(fq);
+ const rest=el('div','');rest.id='checkerRest';
+ step.append(rest);
+ flow.append(step);
+ for(const input of fq.querySelectorAll('input')){
+  input.checked=input.value===checkerFormat;
+  input.onchange=()=>{checkerFormat=input.value;checkerBuildQuestions();$('checkerVerdict').replaceChildren()};
+ }
+ if(checkerFormat)checkerBuildQuestions();
+}
+function checkerBuildQuestions(){
+ const rest=$('checkerRest');if(!rest)return;
+ rest.replaceChildren();
+ const targets=checkerTargetRecords();
+ const recs=checkerRecords(checkerWork.a,checkerWork.b);
+ if(checkerFormat==='other'){
+  rest.append(el('p','Our records cover the standard hardcover and paperback firsts. An ebook, large-print, or book-club copy is a different issue from those records — it may still be early or collectible, but it is not the trade first edition this checker can verify.','checker-note'));
+ }else if(!targets.length){
+  const what=checkerFormat==='hc'?'hardcover':'paperback';
+  rest.append(el('p','Novelography has no first-'+what+' record for this title. '+(checkerFormat==='hc'?'It may be a paperback original with no contemporary hardcover, or a hardcover that has not been traced yet; a hardcover copy could be a book-club issue or a later edition.':'No paperback first has been traced for it yet.')+' The questions below can still gather what your copy shows, but the verdict will be limited.','checker-note'));
+ }
+ const target=targets[0]||null;
+ // Publisher
+ const pubs=[...new Set(recs.map(e=>e.publisher).filter(Boolean))];
+ const pq=checkerQuestion('Publisher','As printed on the title page or spine. '+(target?'The '+(checkerFormat==='hc'?'first-hardcover':'first-paperback')+' record says '+target.publisher+'.':''));
+ for(const p of pubs)pq.append(checkerRadio('checkerPublisher',p,p));
+ pq.append(checkerRadio('checkerPublisher','__other','A different publisher'));
+ pq.append(checkerRadio('checkerPublisher','__unsure','Can’t tell'));
+ rest.append(pq);
+ // Year
+ const yq=checkerQuestion('Year on the copyright page','If a printing year or date is stated, enter it. A bare copyright year often stays the same across printings, so this is supporting evidence, not proof.'+(target?' Record year: '+target.year+'.':''));
+ const yearInput=el('input','');yearInput.type='number';yearInput.id='checkerYear';yearInput.min='1900';yearInput.max='2100';yearInput.placeholder='e.g. '+(target?target.year:'1975');
+ yearInput.setAttribute('aria-label','Year printed on the copyright page');
+ yq.append(yearInput,checkerRadio('checkerYearUnsure','unsure','No year shown / can’t tell'));
+ rest.append(yq);
+ // Price
+ const price=target?checkerPrice(target):null;
+ const prq=checkerQuestion('Cover price','The price printed on the cover or jacket flap. '+(price?'Our collector note records '+price.label+' for this edition. Prices usually only rose on reprintings, so a higher price is a later-printing tell.':'Our record for this edition does not carry a cover price, so the checker cannot compare this point — note what yours shows anyway; the era bands on the Price Timeline page can still date it.'));
+ const priceInput=el('input','');priceInput.type='text';priceInput.id='checkerPrice';priceInput.placeholder='e.g. 75¢ or $1.25';
+ priceInput.setAttribute('aria-label','Cover price printed on your copy');
+ prq.append(priceInput,checkerRadio('checkerPriceUnsure','unsure','No price shown (clipped flap, book-club, stripped) / can’t tell'));
+ rest.append(prq);
+ // Identifier
+ const ids=target?checkerIdentifiers(target):[];
+ const idKinds=[...new Set(ids.map(x=>x.kind))];
+ const iq=checkerQuestion(idKinds.includes('catalog')&&!idKinds.includes('isbn')?'Catalog number':'ISBN / catalog number',
+  ids.length?'Record: '+ids.map(x=>(x.kind==='isbn'?'ISBN ':'Catalog ')+x.value).join(' · ')+'. Pre-ISBN rack books carry a publisher catalog number on the spine or cover instead. Remember an ISBN can be reused across printings under the same edition.'
+  :'Our record carries no ISBN or catalog number for this edition, so this point cannot be compared. Enter what your copy shows anyway — a catalog number’s letter prefix often encodes the original price tier.');
+ const idInput=el('input','');idInput.type='text';idInput.id='checkerId';idInput.placeholder=ids.length?ids[0].value:'e.g. 0449227812 or Q4922';
+ idInput.setAttribute('aria-label','ISBN or catalog number on your copy');
+ iq.append(idInput,checkerRadio('checkerIdUnsure','unsure','None shown / can’t tell'));
+ rest.append(iq);
+ // Banner / trap note
+ if(target&&target.printingNote&&checkerTrapRe.test(target.printingNote)){
+  const bq=checkerQuestion('Cover banner / design','Collector note on this record: “'+target.printingNote+'” Later printings often add “author of…” banners for newer books, movie tie-in art, or a redesign under the same ISBN.');
+  bq.append(
+   checkerRadio('checkerBanner','match','My cover matches that description, with no later banners or tie-in art'),
+   checkerRadio('checkerBanner','later','My cover shows later banners, movie tie-in art, or a redesign'),
+   checkerRadio('checkerBanner','unsure','Not sure')
+  );
+  rest.append(bq);
+ }
+ // Number line / printing statement
+ const nq=checkerQuestion('Number line / printing statement','On the copyright page. Many houses printed a descending number line (10 9 8 … 1) and removed the lowest number at each reprinting, so a 1 still present points to a first printing of that edition — but lines were reset when a book changed format or publisher, so read it beside the printing history above it. Others simply state “First edition” or “First printing.”');
+ nq.append(
+  checkerRadio('checkerNumber','one','Number line present and 1 is still there'),
+  checkerRadio('checkerNumber','above','Number line present, lowest number is above 1'),
+  checkerRadio('checkerNumber','stated-first','“First edition” / “First printing” stated, no number line'),
+  checkerRadio('checkerNumber','stated-later','A later printing is stated (second printing, later date, etc.)'),
+  checkerRadio('checkerNumber','none','No number line or printing statement found'),
+  checkerRadio('checkerNumber','unsure','Can’t tell')
+ );
+ rest.append(nq);
+ const actions=el('div','','checker-actions');
+ const go=el('button','Check my copy','checker-go');go.type='button';go.onclick=checkerVerdict;
+ const reset=el('button','Start over');reset.type='button';
+ reset.onclick=()=>{checkerWork=null;checkerFormat='';$('checkerSearch').value='';$('checkerResults').replaceChildren();$('checkerSearchStatus').textContent='';checkerShowSelected();checkerBuildFlow();$('checkerSearch').focus()};
+ actions.append(go,reset);
+ rest.append(actions);
+}
+function checkerAnswer(name){
+ const picked=document.querySelector('input[name="'+name+'"]:checked');
+ return picked?picked.value:'';
+}
+function checkerVerdict(){
+ const box=$('checkerVerdict');box.replaceChildren();
+ if(!checkerWork||!checkerFormat){
+  box.append(el('p','Pick a title and a format first.','checker-note'));
+  return;
+ }
+ const targets=checkerTargetRecords(),target=targets[0]||null;
+ const evidence=[]; // {kind:'match'|'mismatch'|'info',strong,text}
+ const add=(kind,strong,text)=>evidence.push({kind,strong,text});
+ if(checkerFormat==='other'){
+  add('mismatch',true,'Format: your copy is not the standard hardcover or paperback in our records, so it is a different issue from the trade first edition.');
+ }else if(!target){
+  add('info',false,'Format: no first-'+(checkerFormat==='hc'?'hardcover':'paperback')+' record exists for this title in the catalog, so there is nothing verified to match against.');
+ }else{
+  add('match',false,'Format: '+(checkerFormat==='hc'?'hardcover':'paperback')+' is the form of the '+checkerRoleLabel(target).toLowerCase()+' record ('+target.year+', '+target.publisher+').');
+  if((checkerFormat==='mass'||checkerFormat==='trade')&&checkerSubtype(target)!==checkerFormat&&checkerSubtype(target)!=='paperback'){
+   add('mismatch',true,'Paperback kind: the first-paperback record is a '+(checkerSubtype(target)==='mass'?'mass-market':'trade')+' paperback; yours is the other kind, which points to a different, usually later, edition.');
+  }
+ }
+ const publisher=checkerAnswer('checkerPublisher');
+ if(target&&publisher&&publisher!=='__unsure'){
+  if(publisher===target.publisher)add('match',false,'Publisher: '+publisher+' matches the record.');
+  else if(publisher==='__other')add('mismatch',true,'Publisher: a different publisher from the record ('+target.publisher+'). That is a different edition — possibly another country’s first, a book-club issue, or a reprint — but not the recorded first.');
+  else add('info',false,'Publisher: '+publisher+' is another edition in our records for this title, not the '+(checkerFormat==='hc'?'first hardcover':'first paperback')+' ('+target.publisher+'). Check the format again — you may be holding the other first.');
+ }
+ const yearRaw=($('checkerYear')?.value||'').trim();
+ const yearUnsure=checkerAnswer('checkerYearUnsure');
+ if(target&&yearRaw&&!yearUnsure){
+  const y=Number(yearRaw);
+  if(y===target.year)add('match',false,'Year: '+y+' matches the record year.');
+  else if(y>target.year)add('mismatch',true,'Year: '+y+' is after the record year '+target.year+', which points to a later printing or edition (unless it is only a later copyright renewal line — read the full printing history).');
+  else add('mismatch',false,'Year: '+y+' predates the record year '+target.year+', so it does not match this record; it may be an earlier issue we have not traced, or a copyright year rather than a printing year.');
+ }
+ const priceRaw=($('checkerPrice')?.value||'').trim();
+ const priceUnsure=checkerAnswer('checkerPriceUnsure');
+ const recPrice=target?checkerPrice(target):null;
+ if(priceRaw&&!priceUnsure){
+  const cents=checkerParsePrice(priceRaw);
+  if(cents==null)add('info',false,'Cover price: could not read “'+priceRaw+'” as a price, so this point was not compared.');
+  else if(!recPrice)add('info',false,'Cover price: yours shows '+checkerMoney(cents)+'; our record carries no cover price to compare. The Price Timeline era bands can still bracket the printing.');
+  else if(cents===recPrice.cents)add('match',true,'Cover price: '+checkerMoney(cents)+' matches the price in our collector note ('+recPrice.label+').');
+  else if(cents>recPrice.cents)add('mismatch',true,'Cover price: '+checkerMoney(cents)+' is higher than the recorded '+recPrice.label+'. Rack prices rose on reprintings, so this is a later-printing tell.');
+  else add('mismatch',false,'Cover price: '+checkerMoney(cents)+' is lower than the recorded '+recPrice.label+', so it does not match this record — possibly a different edition or a price variant worth a closer look.');
+ }
+ const idRaw=($('checkerId')?.value||'').trim();
+ const idUnsure=checkerAnswer('checkerIdUnsure');
+ const ids=target?checkerIdentifiers(target):[];
+ if(idRaw&&!idUnsure){
+  if(!ids.length)add('info',false,'ISBN/catalog: yours shows '+idRaw+'; our record carries no identifier to compare.');
+  else if(ids.some(x=>checkerIdMatch(idRaw,x.value)))add('match',true,'ISBN/catalog: '+idRaw+' matches the record ('+ids.map(x=>x.value).join(' · ')+'). Note an ISBN alone does not prove a first printing; publishers reused them.');
+  else add('mismatch',true,'ISBN/catalog: '+idRaw+' does not match the record ('+ids.map(x=>x.value).join(' · ')+'), so this is a different edition or issue.');
+ }
+ const banner=checkerAnswer('checkerBanner');
+ if(banner==='match')add('match',true,'Cover design: matches the collector-note description, with no later banners or tie-in art.');
+ else if(banner==='later')add('mismatch',true,'Cover design: later banners, tie-in art, or a redesign point to a later printing, even under the same ISBN.');
+ const number=checkerAnswer('checkerNumber');
+ if(number==='one')add('match',true,'Number line: 1 still present, pointing to a first printing of this edition (read beside the printing history; lines reset across formats/publishers).');
+ else if(number==='above')add('mismatch',true,'Number line: lowest number above 1 means a later printing of this edition.');
+ else if(number==='stated-first')add('match',true,'Printing statement: “First edition / First printing” stated on the copyright page.');
+ else if(number==='stated-later')add('mismatch',true,'Printing statement: a later printing is stated.');
+ else if(number==='none')add('info',false,'Number line: none found. That was common before the 1970s and on some houses later; lean on price, catalog number, publisher, and cover instead.');
+ const mismatches=evidence.filter(e=>e.kind==='mismatch');
+ const matches=evidence.filter(e=>e.kind==='match');
+ const strongMatches=matches.filter(e=>e.strong);
+ let cls,title,summary;
+ if(mismatches.length){
+  cls='later';title='Later printing / different edition indicators';
+  summary='At least one point on your copy disagrees with the first-edition record. The deciding evidence is listed first below.';
+ }else if(target&&matches.length>=2&&strongMatches.length>=1){
+  cls='match';title='Matches our first-edition record';
+  summary='Every point you could check agrees with the '+(checkerRoleLabel(target).toLowerCase())+' record ('+target.year+', '+target.publisher+'), including at least one strong point (price, identifier, number line, or stated first). Compare the cover art above as a final check, and remember this is consistency with our record, not a certificate.';
+ }else if(matches.length){
+  cls='';title='Consistent so far — not enough to call it';
+  summary='Nothing disagrees yet, but the agreeing points are weak or few. Check one strong point — cover price, catalog number/ISBN, number line, or a stated first printing — before calling it a first.';
+ }else{
+  cls='';title='Not enough information';
+  summary='Too little could be compared to judge this copy. Work through the questions with the book in hand, especially publisher, cover price, and the copyright page.';
+ }
+ const panel=el('div','','checker-verdict '+cls);
+ panel.append(el('h3',title),el('p',summary));
+ const ordered=[...mismatches,...matches,...evidence.filter(e=>e.kind==='info')];
+ if(ordered.length){
+  const list=el('ul','');
+  for(const e of ordered)list.append(el('li',(e.kind==='mismatch'?'✗ ':e.kind==='match'?'✓ ':'· ')+e.text));
+  panel.append(el('p','Evidence, deciding points first:','checker-note'),list);
+ }
+ if(target&&target.verification==='provisional')panel.append(el('p','Caution: this edition record is still provisional in the catalog.','checker-note'));
+ if(target&&!checkerPrice(target))panel.append(el('p','Record gap: no cover price in our collector note for this edition, so price could not decide anything here.','checker-note'));
+ if(target&&!ids.length)panel.append(el('p','Record gap: no ISBN or catalog number in our record for this edition.','checker-note'));
+ panel.append(el('p','Only as good as the records: if your copy disagrees on a point you are sure of, it may be a variant or an edition Novelography has not traced yet — that is worth reporting, not discarding.','checker-note'));
+ box.append(panel);
+ panel.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function checkerSearch(){
+ const q=$('checkerSearch').value.trim().toLowerCase();
+ const box=$('checkerResults');box.replaceChildren();
+ if(q.length<2){$('checkerSearchStatus').textContent=q?'Keep typing…':'';return}
+ const hits=allRows.filter(({a,b})=>(b[1]+' '+a+' '+(b[2]||'')).toLowerCase().includes(q)).slice(0,12);
+ $('checkerSearchStatus').textContent=hits.length?hits.length+' match'+(hits.length===1?'':'es')+' — pick your title:':'No catalog title matches yet. The checker only covers titles already in Novelography.';
+ for(const {a,b} of hits){
+  const btn=el('button','');btn.type='button';
+  btn.append(document.createTextNode(b[1]),el('small',a+' · '+b[0]));
+  btn.onclick=()=>{
+   checkerWork={a,b};checkerFormat='';
+   $('checkerSearch').value=b[1];
+   box.replaceChildren();$('checkerSearchStatus').textContent='Selected: '+b[1]+' by '+a+'.';
+   checkerShowSelected();checkerBuildFlow();
+  };
+  box.append(btn);
+ }
+}
+let checkerReady=false;
+function renderChecker(){
+ if(checkerReady)return;checkerReady=true;
+ $('checkerSearch').addEventListener('input',checkerSearch);
+ const link=$('checkerTimelineLink');
+ if(link){link.href=themeHref('?view=timeline');link.onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate('?view=timeline')}}
+}
+
+
 function renderHome(){const names=Object.keys(profiles),feature=$('homeFeature'),recent=$('homeRecent');feature.replaceChildren();recent.replaceChildren();if(!names.length){feature.hidden=true;recent.hidden=true;return};const pick=names[Math.floor(Date.now()/86400000)%names.length],info=profiles[pick];feature.hidden=false;feature.append(el('h3','Featured Author'));const title=el('h2','');title.append(routeLink(pick,authorURL(pick)));feature.append(title);addAuthorPortrait(feature,pick);feature.append(el('p',info.years,'muted'),el('p',info.bio));const others=names.slice().reverse().filter(n=>n!==pick).slice(0,10);recent.hidden=!others.length;recent.append(el('h3','Recent Author Profiles'));for(const name of others){const line=el('div','','recent-author');
   const link=routeLink(name,authorURL(name));
   link.replaceChildren(el('span',name));
@@ -866,9 +1268,9 @@ function renderAuthors(){const target=$('authors');target.replaceChildren();let 
 function compareBookOrder(x,y,order){const title=(a,b)=>a.b[1].localeCompare(b.b[1],undefined,{sensitivity:'base',ignorePunctuation:true});return order==='az'||order==='za'?(order==='az'?1:-1)*title(x,y)||x.b[0]-y.b[0]||x.a.localeCompare(y.a):(order==='desc'?-1:1)*(x.b[0]-y.b[0])||title(x,y)||x.a.localeCompare(y.a)}
 function render(){
  mine=page==='bookshelf';const authorPage=page==='author',booksPage=page==='books',catalog=authorPage||booksPage||mine;
- $('homePage').hidden=page!=='home';$('timelinePage').hidden=page!=='timeline';$('rackPage').hidden=page!=='rack';$('authorsPage').hidden=page!=='authors';$('booksSearch').hidden=!booksPage;$('catalogPage').hidden=!catalog;$('account').hidden=!mine;
+ $('homePage').hidden=page!=='home';$('timelinePage').hidden=page!=='timeline';$('rackPage').hidden=page!=='rack';$('checkerPage').hidden=page!=='checker';$('authorsPage').hidden=page!=='authors';$('booksSearch').hidden=!booksPage;$('catalogPage').hidden=!catalog;$('account').hidden=!mine;
  for(const link of $('siteNav').querySelectorAll('a')){const selected=link.dataset.view===(authorPage?'authors':page);if(selected)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')}
- if(page==='home'){renderHome();return}if(page==='timeline'){return}if(page==='rack'){renderRack();return}if(page==='authors'){renderAuthors();return}
+ if(page==='home'){renderHome();return}if(page==='timeline'){return}if(page==='rack'){renderRack();return}if(page==='checker'){renderChecker();return}if(page==='authors'){renderAuthors();return}
  $('backAuthors').hidden=!authorPage;
  $('bibliographyFilters').hidden=!authorPage;$('missingLabel').hidden=mine;$('export').hidden=!mine;$('import').hidden=!mine;$('print').hidden=booksPage;$('collectionTools').hidden=false;
  let q=booksPage?$('q').value.trim().toLowerCase():'';
