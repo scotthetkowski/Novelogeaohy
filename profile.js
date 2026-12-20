@@ -13,8 +13,8 @@ function collectorProfile(client, account) {
   fields.profile_public.onchange=applyPrivacy;
   function showVisibility() {
     visibility.textContent = fields.profile_public.checked
-      ? (fields.shelf_public.checked ? 'Public profile · Shared bookshelf' : 'Public profile · Private bookshelf')
-      : 'Private · Only you';
+      ? (fields.shelf_public.checked ? 'Public Profile · Shared Bookshelf' : 'Public Profile · Private Bookshelf')
+      : 'Private · Only You';
   }
 
   function portrait(url) {
