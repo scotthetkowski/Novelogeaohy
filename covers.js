@@ -325,6 +325,62 @@ const bookCovers = {
       "source": "https://www.iuniverse.com/en/bookstore/bookdetails/110601-The-Village-Buyers"
     }
   ],
+  "Frank Herbert::A Game of Authors": [
+    {
+      "file": "frank-herbert-a-game-of-authors-paperback.jpg",
+      "format": "paperback",
+      "year": 2013,
+      "source": "https://www.isfdb.org/cgi-bin/title.cgi?1986506"
+    }
+  ],
+  "Frank Herbert::A Thorn in the Bush": [
+    {
+      "file": "frank-herbert-a-thorn-in-the-bush-paperback.jpg",
+      "format": "paperback",
+      "year": 2014,
+      "source": "https://www.isfdb.org/cgi-bin/title.cgi?1986507"
+    }
+  ],
+  "Frank Herbert::Angel's Fall": [
+    {
+      "file": "frank-herbert-angels-fall-paperback.jpg",
+      "format": "paperback",
+      "year": 2013,
+      "source": "https://en.wikipedia.org/wiki/Angels'_Fall"
+    }
+  ],
+  "Frank Herbert::Chapterhouse: Dune": [
+    {
+      "file": "frank-herbert-chapterhouse-dune-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1985,
+      "source": "https://www.isfdb.org/cgi-bin/title.cgi?2259+1"
+    }
+  ],
+  "Frank Herbert::Children of Dune": [
+    {
+      "file": "frank-herbert-children-of-dune-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1976,
+      "source": "https://en.wikipedia.org/wiki/Children_of_Dune"
+    }
+  ],
+  "Frank Herbert::Destination: Void": [
+    {
+      "file": "frank-herbert-destination-void-paperback.jpg",
+      "format": "paperback",
+      "year": 1966,
+      "source": "https://en.wikipedia.org/wiki/Destination:_Void"
+    }
+  ],
+  "Frank Herbert::Direct Descent": [
+    {
+      "file": "frank-herbert-direct-descent-paperback.jpg",
+      "format": "paperback",
+      "year": 1980,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?10218+f"
+    }
+  ],
   "Frank Herbert::Dune": [
     {
       "file": "frank-herbert-dune-hardcover.jpg",
@@ -333,12 +389,212 @@ const bookCovers = {
       "source": "https://en.wikipedia.org/wiki/Dune_(novel)"
     }
   ],
+  "Frank Herbert::Dune Messiah": [
+    {
+      "file": "frank-herbert-dune-messiah-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1969,
+      "source": "https://en.wikipedia.org/wiki/Dune_Messiah"
+    }
+  ],
+  "Frank Herbert::Eye": [
+    {
+      "file": "frank-herbert-eye-paperback.jpg",
+      "format": "paperback",
+      "year": 1985,
+      "source": "https://en.wikipedia.org/wiki/Eye_(short_story_collection)"
+    }
+  ],
+  "Frank Herbert::God Emperor of Dune": [
+    {
+      "file": "frank-herbert-god-emperor-of-dune-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1981,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?15597"
+    }
+  ],
+  "Frank Herbert::Hellstrom's Hive": [
+    {
+      "file": "frank-herbert-hellstroms-hive-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1973,
+      "source": "https://en.wikipedia.org/wiki/Hellstrom%27s_Hive"
+    }
+  ],
+  "Frank Herbert::Heretics of Dune": [
+    {
+      "file": "frank-herbert-heretics-of-dune-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1984,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?127111"
+    }
+  ],
+  "Frank Herbert::High-Opp": [
+    {
+      "file": "frank-herbert-high-opp-paperback.jpg",
+      "format": "paperback",
+      "year": 2012,
+      "source": "https://en.wikipedia.org/wiki/High-Opp"
+    }
+  ],
+  "Frank Herbert::Man of Two Worlds": [
+    {
+      "file": "frank-herbert-man-of-two-worlds-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1986,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?21314+c"
+    }
+  ],
   "Frank Herbert::Soul Catcher": [
     {
       "file": "frank-herbert-soul-catcher-hardcover.jpg",
       "format": "hardcover",
       "year": 1972,
       "source": "https://en.wikipedia.org/wiki/Soul_Catcher_(novel)"
+    }
+  ],
+  "Frank Herbert::The Ascension Factor": [
+    {
+      "file": "frank-herbert-the-ascension-factor-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1988,
+      "source": "https://www.isfdb.org/cgi-bin/title.cgi?2256"
+    }
+  ],
+  "Frank Herbert::The Best of Frank Herbert": [
+    {
+      "file": "frank-herbert-the-best-of-frank-herbert-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1975,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?35782+f"
+    }
+  ],
+  "Frank Herbert::The Book of Frank Herbert": [
+    {
+      "file": "frank-herbert-the-book-of-frank-herbert-paperback.jpg",
+      "format": "paperback",
+      "year": 1973,
+      "source": "https://en.wikipedia.org/wiki/The_Book_of_Frank_Herbert"
+    }
+  ],
+  "Frank Herbert::The Collected Stories of Frank Herbert": [
+    {
+      "file": "frank-herbert-the-collected-stories-of-frank-herbert-hardcover.jpg",
+      "format": "hardcover",
+      "year": 2014,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?482914+c"
+    }
+  ],
+  "Frank Herbert::The Dosadi Experiment": [
+    {
+      "file": "frank-herbert-the-dosadi-experiment-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1977,
+      "source": "https://en.wikipedia.org/wiki/The_Dosadi_Experiment"
+    }
+  ],
+  "Frank Herbert::The Dragon in the Sea": [
+    {
+      "file": "frank-herbert-the-dragon-in-the-sea-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1956,
+      "source": "http://www.isfdb.org/cgi-bin/pl.cgi?245633"
+    }
+  ],
+  "Frank Herbert::The Eyes of Heisenberg": [
+    {
+      "file": "frank-herbert-the-eyes-of-heisenberg-paperback.jpg",
+      "format": "paperback",
+      "year": 1966,
+      "source": "https://en.wikipedia.org/wiki/The_Eyes_of_Heisenberg"
+    }
+  ],
+  "Frank Herbert::The God Makers": [
+    {
+      "file": "frank-herbert-the-god-makers-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1972,
+      "source": "https://en.wikipedia.org/wiki/The_Godmakers_(novel)"
+    }
+  ],
+  "Frank Herbert::The Green Brain": [
+    {
+      "file": "frank-herbert-the-green-brain-paperback.jpg",
+      "format": "paperback",
+      "year": 1966,
+      "source": "https://en.wikipedia.org/wiki/The_Green_Brain"
+    }
+  ],
+  "Frank Herbert::The Heaven Makers": [
+    {
+      "file": "frank-herbert-the-heaven-makers-paperback.jpg",
+      "format": "paperback",
+      "year": 1968,
+      "source": "https://en.wikipedia.org/wiki/The_Heaven_Makers"
+    }
+  ],
+  "Frank Herbert::The Jesus Incident": [
+    {
+      "file": "frank-herbert-the-jesus-incident-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1979,
+      "source": "https://en.wikipedia.org/wiki/The_Jesus_Incident"
+    }
+  ],
+  "Frank Herbert::The Lazarus Effect": [
+    {
+      "file": "frank-herbert-the-lazarus-effect-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1983,
+      "source": "https://isfdb.org/cgi-bin/pl.cgi?228897"
+    }
+  ],
+  "Frank Herbert::The Priests of Psi": [
+    {
+      "file": "frank-herbert-the-priests-of-psi-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1980,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?80163"
+    }
+  ],
+  "Frank Herbert::The Santaroga Barrier": [
+    {
+      "file": "frank-herbert-the-santaroga-barrier-paperback.jpg",
+      "format": "paperback",
+      "year": 1968,
+      "source": "https://en.wikipedia.org/wiki/The_Santaroga_Barrier"
+    }
+  ],
+  "Frank Herbert::The White Plague": [
+    {
+      "file": "frank-herbert-the-white-plague-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1982,
+      "source": "https://en.wikipedia.org/wiki/The_White_Plague"
+    }
+  ],
+  "Frank Herbert::The Worlds of Frank Herbert": [
+    {
+      "file": "frank-herbert-the-worlds-of-frank-herbert-paperback.jpg",
+      "format": "paperback",
+      "year": 1970,
+      "source": "http://www.isfdb.org/cgi-bin/pl.cgi?50549"
+    }
+  ],
+  "Frank Herbert::Unpublished Stories": [
+    {
+      "file": "frank-herbert-unpublished-stories-paperback.jpg",
+      "format": "paperback",
+      "year": 2016,
+      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?580877"
+    }
+  ],
+  "Frank Herbert::Whipping Star": [
+    {
+      "file": "frank-herbert-whipping-star-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1970,
+      "source": "https://en.wikipedia.org/wiki/Whipping_Star"
     }
   ],
   "Michael Crichton::A Case of Need": [
