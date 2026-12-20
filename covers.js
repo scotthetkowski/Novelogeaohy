@@ -1462,140 +1462,6 @@ const bookCovers = {
       "source": "https://www.indigo.ca/products/why-do-we-feel-there-is-more-to-us-than-we-or-anyone-knows"
     }
   ],
-  "Michael Crichton::A Case of Need": [
-    {
-      "file": "michael-crichton-a-case-of-need-hardcover.jpg",
-      "format": "hardcover",
-      "year": 1968,
-      "source": "https://en.wikipedia.org/wiki/A_Case_of_Need"
-    }
-  ],
-  "Michael Crichton::Congo": [
-    {
-      "file": "michael-crichton-congo-hardcover.jpg",
-      "format": "hardcover",
-      "year": 1980,
-      "source": "https://en.wikipedia.org/wiki/Congo_(novel)"
-    }
-  ],
-  "Michael Crichton::Dealing": [
-    {
-      "file": "michael-crichton-dealing-hardcover.jpg",
-      "format": "hardcover",
-      "year": 1971,
-      "source": "https://en.wikipedia.org/wiki/Dealing%3A_or_the_Berkeley-to-Boston_Forty-Brick_Lost-Bag_Blues"
-    }
-  ],
-  "Michael Crichton::Drug of Choice": [
-    {
-      "file": "michael-crichton-drug-of-choice-paperback.jpg",
-      "format": "paperback",
-      "year": 1970,
-      "source": "https://en.wikipedia.org/wiki/Drug_of_Choice"
-    }
-  ],
-  "Michael Crichton::Easy Go": [
-    {
-      "file": "michael-crichton-easy-go-paperback.jpg",
-      "format": "paperback",
-      "year": 1968,
-      "source": "https://en.wikipedia.org/wiki/Easy_Go_(novel)"
-    }
-  ],
-  "Michael Crichton::Grave Descend": [
-    {
-      "file": "michael-crichton-grave-descend-paperback.jpg",
-      "format": "paperback",
-      "year": 1970,
-      "source": "https://en.wikipedia.org/wiki/Grave_Descend"
-    }
-  ],
-  "Michael Crichton::Odds On": [
-    {
-      "file": "michael-crichton-odds-on-paperback.jpg",
-      "format": "paperback",
-      "year": 1966,
-      "source": "https://en.wikipedia.org/wiki/Odds_On"
-    }
-  ],
-  "Michael Crichton::Prey": [
-    {
-      "file": "michael-crichton-prey-hardcover.jpg",
-      "format": "hardcover",
-      "year": 2002,
-      "source": "https://en.wikipedia.org/wiki/Prey_(novel)"
-    }
-  ],
-  "Michael Crichton::Rising Sun": [
-    {
-      "file": "michael-crichton-rising-sun-hardcover.jpg",
-      "format": "hardcover",
-      "year": 1992,
-      "source": "https://en.wikipedia.org/wiki/Rising_Sun_(Crichton_novel)"
-    }
-  ],
-  "Michael Crichton::Scratch One": [
-    {
-      "file": "michael-crichton-scratch-one-paperback.jpg",
-      "format": "paperback",
-      "year": 1967,
-      "source": "https://en.wikipedia.org/wiki/Scratch_One"
-    }
-  ],
-  "Michael Crichton::Sphere": [
-    {
-      "file": "michael-crichton-sphere-hardcover.jpg",
-      "format": "hardcover",
-      "year": 1987,
-      "source": "https://en.wikipedia.org/wiki/Sphere_(novel)"
-    },
-    {
-      "file": "michael-crichton-sphere-paperback.jpg",
-      "format": "paperback",
-      "year": 1988,
-      "source": "https://www.abebooks.com/first-edition/Sphere-Crichton-Michael-Ballantine-Books-New/32290779404/bd"
-    }
-  ],
-  "Michael Crichton::The Andromeda Strain": [
-    {
-      "file": "michael-crichton-the-andromeda-strain-hardcover.jpg",
-      "format": "hardcover",
-      "year": 1969,
-      "source": "https://en.wikipedia.org/wiki/The_Andromeda_Strain"
-    }
-  ],
-  "Michael Crichton::The Terminal Man": [
-    {
-      "file": "michael-crichton-the-terminal-man-hardcover.jpg",
-      "format": "hardcover",
-      "year": 1972,
-      "source": "https://en.wikipedia.org/wiki/The_Terminal_Man"
-    }
-  ],
-  "Michael Crichton::The Venom Business": [
-    {
-      "file": "michael-crichton-the-venom-business-hardcover.jpg",
-      "format": "hardcover",
-      "year": 1969,
-      "source": "https://en.wikipedia.org/wiki/The_Venom_Business"
-    }
-  ],
-  "Michael Crichton::Timeline": [
-    {
-      "file": "michael-crichton-timeline-paperback.jpg",
-      "format": "paperback",
-      "year": 2000,
-      "source": "https://www.abebooks.com/first-edition/Timeline-Crichton-Michael-Ballantine-Books-New/32475538276/bd"
-    }
-  ],
-  "Michael Crichton::Zero Cool": [
-    {
-      "file": "michael-crichton-zero-cool-paperback.jpg",
-      "format": "paperback",
-      "year": 1969,
-      "source": "https://en.wikipedia.org/wiki/Zero_Cool"
-    }
-  ],
   "Robin Cook::Acceptable Risk": [
     {
       "file": "robin-cook-acceptable-risk-hardcover.jpg",
@@ -2955,7 +2821,515 @@ const bookCovers = {
       "year": 1992,
       "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31961356552"
     }
-  ]
+  ],
+  "Michael Crichton::Odds On": [
+      {
+          "file": "michael-crichton-odds-on-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1966,
+          "source": "https://en.wikipedia.org/wiki/Odds_On"
+      }
+  ],
+  "Michael Crichton::Scratch One": [
+      {
+          "file": "michael-crichton-scratch-one-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1967,
+          "source": "https://en.wikipedia.org/wiki/Scratch_One"
+      }
+  ],
+  "Michael Crichton::Easy Go": [
+      {
+          "file": "michael-crichton-easy-go-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1968,
+          "source": "https://en.wikipedia.org/wiki/Easy_Go_(novel)"
+      }
+  ],
+  "Michael Crichton::A Case of Need": [
+      {
+          "file": "michael-crichton-a-case-of-need-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1968,
+          "source": "https://en.wikipedia.org/wiki/A_Case_of_Need"
+      }
+  ],
+  "Michael Crichton::Zero Cool": [
+      {
+          "file": "michael-crichton-zero-cool-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1969,
+          "source": "https://en.wikipedia.org/wiki/Zero_Cool"
+      }
+  ],
+  "Michael Crichton::The Andromeda Strain": [
+      {
+          "file": "michael-crichton-the-andromeda-strain-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1969,
+          "source": "https://www.abebooks.com/9780394415257/plp"
+      },
+      {
+          "file": "michael-crichton-the-andromeda-strain-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1970,
+          "source": "https://myreadingvintage.com/products/the-andromeda-strain-a-novel-by-michael-crichton-1970-paperback"
+      }
+  ],
+  "Michael Crichton::The Venom Business": [
+      {
+          "file": "michael-crichton-the-venom-business-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1969,
+          "source": "https://en.wikipedia.org/wiki/The_Venom_Business"
+      }
+  ],
+  "Michael Crichton::Drug of Choice": [
+      {
+          "file": "michael-crichton-drug-of-choice-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1970,
+          "source": "https://en.wikipedia.org/wiki/Drug_of_Choice"
+      }
+  ],
+  "Michael Crichton::Grave Descend": [
+      {
+          "file": "michael-crichton-grave-descend-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1970,
+          "source": "https://en.wikipedia.org/wiki/Grave_Descend"
+      }
+  ],
+  "Michael Crichton::Five Patients": [
+      {
+          "file": "michael-crichton-five-patients-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1970,
+          "source": "https://www.abebooks.com/9780394425089/plp"
+      },
+      {
+          "file": "michael-crichton-five-patients-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1971,
+          "source": "https://asylumbookstore.com/products/five-patients-vintage-paperback-by-michael-crichton"
+      }
+  ],
+  "Michael Crichton::Dealing": [
+      {
+          "file": "michael-crichton-dealing-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1971,
+          "source": "https://www.abebooks.com/9780394421685/plp"
+      }
+  ],
+  "Michael Crichton::Binary": [
+      {
+          "file": "michael-crichton-binary-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1972,
+          "source": "https://picclick.co.uk/3-BOOK-LOT-Zero-Cool-Michael-Crichton-John-Lange-225890703826.html"
+      },
+      {
+          "file": "michael-crichton-binary-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1973,
+          "source": "https://www.abebooks.com/first-edition/Binary-First-PB-Edition-pseudonym-Michael/31717586766/bd"
+      }
+  ],
+  "Michael Crichton::The Terminal Man": [
+      {
+          "file": "michael-crichton-the-terminal-man-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1972,
+          "source": "https://www.abebooks.com/9780394447685/plp"
+      },
+      {
+          "file": "michael-crichton-the-terminal-man-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1973,
+          "source": "https://www.isfdb.org/wiki/images/2/2d/THTRMNLMNC1973.jpg"
+      }
+  ],
+  "Michael Crichton::Westworld": [
+      {
+          "file": "michael-crichton-westworld-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1974,
+          "source": "https://www.abebooks.com/9780553084412/plp"
+      }
+  ],
+  "Michael Crichton::The Great Train Robbery": [
+      {
+          "file": "michael-crichton-the-great-train-robbery-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1975,
+          "source": "https://www.parigibooks.com/advSearchResults.php?authorField=Michael+Crichton&action=search"
+      },
+      {
+          "file": "michael-crichton-the-great-train-robbery-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1976,
+          "source": "https://www.abebooks.com/9780553024247/plp"
+      }
+  ],
+  "Michael Crichton::Eaters of the Dead": [
+      {
+          "file": "michael-crichton-eaters-of-the-dead-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1976,
+          "source": "https://en.wikipedia.org/wiki/Eaters_of_the_Dead"
+      },
+      {
+          "file": "michael-crichton-eaters-of-the-dead-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1977,
+          "source": "https://www.abebooks.com/9780553102374/plp"
+      }
+  ],
+  "Michael Crichton::Jasper Johns": [
+      {
+          "file": "michael-crichton-jasper-johns-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1977,
+          "source": "https://baseec-img-mng.akamaized.net/images/item/origin/3cd47ec4909a2446d9c0a99346c3017d.jpg"
+      },
+      {
+          "file": "michael-crichton-jasper-johns-paperback.jpg",
+          "format": "paperback",
+          "label": "Trade",
+          "year": 1977,
+          "source": "https://s1.img.bidsquare.com/item/m/3515/35155233.jpeg"
+      }
+  ],
+  "Michael Crichton::Congo": [
+      {
+          "file": "michael-crichton-congo-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1980,
+          "source": "https://www.abebooks.com/9780394513922/plp"
+      },
+      {
+          "file": "michael-crichton-congo-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1981,
+          "source": "https://www.isfdb.org/cgi-bin/pl.cgi?238505"
+      }
+  ],
+  "Michael Crichton::Electronic Life": [
+      {
+          "file": "michael-crichton-electronic-life-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1983,
+          "source": "https://www.goodreads.com/book/show/341780.Electronic_Life"
+      },
+      {
+          "file": "michael-crichton-electronic-life-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1983,
+          "source": "https://www.abebooks.com/9780345317398/plp"
+      }
+  ],
+  "Michael Crichton::Sphere": [
+      {
+          "file": "michael-crichton-sphere-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1987,
+          "source": "https://isfdb.stoecker.eu/images/e/ed/BKTG074.jpg"
+      },
+      {
+          "file": "michael-crichton-sphere-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1988,
+          "source": "https://isfdb.stoecker.eu/images/7/78/BKTG00706.jpg"
+      }
+  ],
+  "Michael Crichton::Travels": [
+      {
+          "file": "michael-crichton-travels-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1988,
+          "source": "https://isfdb.stoecker.eu/images/4/4b/TRVLSWVNKH1988.jpg"
+      },
+      {
+          "file": "michael-crichton-travels-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1989,
+          "source": "https://isfdb.stoecker.eu/images/f/f7/TRVLSHTSBN1989.jpg"
+      }
+  ],
+  "Michael Crichton::Jurassic Park": [
+      {
+          "file": "michael-crichton-jurassic-park-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1990,
+          "source": "https://isfdb.stoecker.eu/images/3/38/JRSSCPRK1990.jpg"
+      },
+      {
+          "file": "michael-crichton-jurassic-park-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1991,
+          "source": "https://isfdb.stoecker.eu/images/4/4a/JRSSCPRKVH1991.jpg"
+      }
+  ],
+  "Michael Crichton::Rising Sun": [
+      {
+          "file": "michael-crichton-rising-sun-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1992,
+          "source": "https://isfdb.stoecker.eu/images/a/a3/RSNGSNMXSZ1992.jpg"
+      },
+      {
+          "file": "michael-crichton-rising-sun-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1993,
+          "source": "https://isfdb.stoecker.eu/images/8/8d/RSNGSNQKTH1993.jpg"
+      }
+  ],
+  "Michael Crichton::Disclosure": [
+      {
+          "file": "michael-crichton-disclosure-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1994,
+          "source": "https://isfdb.stoecker.eu/images/6/6f/DSCLSRMTVV1994.jpg"
+      },
+      {
+          "file": "michael-crichton-disclosure-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1994,
+          "source": "https://openlibrary.org/books/OL25638459M/Disclosure"
+      }
+  ],
+  "Michael Crichton::The Lost World": [
+      {
+          "file": "michael-crichton-the-lost-world-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1995,
+          "source": "https://isfdb.stoecker.eu/images/4/4c/TLSTWRL1996.jpg"
+      },
+      {
+          "file": "michael-crichton-the-lost-world-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1996,
+          "source": "https://isfdb.stoecker.eu/images/3/3c/BKTG00701.jpg"
+      }
+  ],
+  "Michael Crichton::Airframe": [
+      {
+          "file": "michael-crichton-airframe-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1996,
+          "source": "https://isfdb.stoecker.eu/downloads/images-eu.ssl-images-amazon.com/images/I/51BDNYPCPTL.jpg"
+      },
+      {
+          "file": "michael-crichton-airframe-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1997,
+          "source": "https://isfdb.stoecker.eu/downloads/images-eu.ssl-images-amazon.com/images/I/51MMZIElCFL.jpg"
+      }
+  ],
+  "Michael Crichton::Twister": [
+      {
+          "file": "michael-crichton-twister-paperback.jpg",
+          "format": "paperback",
+          "label": "Trade",
+          "year": 1996,
+          "source": "https://www.abebooks.com/9780345408331/plp"
+      }
+  ],
+  "Michael Crichton::Timeline": [
+      {
+          "file": "michael-crichton-timeline-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 1999,
+          "source": "https://isfdb.stoecker.eu/downloads/images-eu.ssl-images-amazon.com/images/I/51yFYlfRPBL.jpg"
+      },
+      {
+          "file": "michael-crichton-timeline-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 2000,
+          "source": "https://isfdb.stoecker.eu/downloads/images-eu.ssl-images-amazon.com/images/P/0345417623.jpg"
+      }
+  ],
+  "Michael Crichton::Prey": [
+      {
+          "file": "michael-crichton-prey-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 2002,
+          "source": "https://www.abebooks.com/9780066214122/plp"
+      },
+      {
+          "file": "michael-crichton-prey-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 2003,
+          "source": "https://www.abebooks.com/9780061015724/plp"
+      }
+  ],
+  "Michael Crichton::State of Fear": [
+      {
+          "file": "michael-crichton-state-of-fear-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 2004,
+          "source": "https://images.pangobooks.com/images/c5f7f567-af2e-4569-88d5-314e467bf45f?width=800&quality=85&crop=1%3A1"
+      },
+      {
+          "file": "michael-crichton-state-of-fear-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 2005,
+          "source": "https://www.abebooks.com/9780061015731/plp"
+      }
+  ],
+  "Michael Crichton::Next": [
+      {
+          "file": "michael-crichton-next-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 2006,
+          "source": "https://i.etsystatic.com/27804919/r/il/be0ba7/6790031818/il_794xN.6790031818_l02z.jpg"
+      },
+      {
+          "file": "michael-crichton-next-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 2007,
+          "source": "https://www.abebooks.com/9780060873165/plp"
+      }
+  ],
+  "Michael Crichton::Pirate Latitudes": [
+      {
+          "file": "michael-crichton-pirate-latitudes-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 2009,
+          "source": "https://www.abebooks.com/9780061929373/plp"
+      },
+      {
+          "file": "michael-crichton-pirate-latitudes-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 2010,
+          "source": "https://www.abebooks.com/9780061929380/plp"
+      }
+  ],
+  "Michael Crichton::Micro": [
+      {
+          "file": "michael-crichton-micro-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 2011,
+          "source": "https://www.studioremarkable.com/wp-content/uploads/2012/05/Micro-by-Michael-Crichton-Cover-678x1024.jpg"
+      },
+      {
+          "file": "michael-crichton-micro-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 2012,
+          "source": "https://www.abebooks.com/9780060873172/plp"
+      }
+  ],
+  "Michael Crichton::Dragon Teeth": [
+      {
+          "file": "michael-crichton-dragon-teeth-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 2017,
+          "source": "https://www.abebooks.com/9780062473356/plp"
+      },
+      {
+          "file": "michael-crichton-dragon-teeth-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 2017,
+          "source": "https://www.abebooks.com/9780062473363/plp"
+      }
+  ],
+  "Michael Crichton::The Andromeda Evolution": [
+      {
+          "file": "michael-crichton-the-andromeda-evolution-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 2019,
+          "source": "https://www.abebooks.com/9780062473271/plp"
+      },
+      {
+          "file": "michael-crichton-the-andromeda-evolution-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 2020,
+          "source": "https://books.google.com/books?vid=ISBN9780062473349"
+      }
+  ],
+  "Michael Crichton::Eruption": [
+      {
+          "file": "michael-crichton-eruption-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 2024,
+          "source": "https://www.abebooks.com/9780316565073/plp"
+      },
+      {
+          "file": "michael-crichton-eruption-paperback.jpg",
+          "format": "paperback",
+          "label": "Trade",
+          "year": 2025,
+          "source": "https://www.abebooks.com/9781538743157/plp"
+      }
+  ],
+  "Michael Crichton::A Murder in Hollywood": [
+      {
+          "file": "michael-crichton-a-murder-in-hollywood-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 2026,
+          "source": "https://books.google.com/books?vid=ISBN9798212514309"
+      }
+  ],
 };
 function firstEditionCovers(work) {
   return (bookCovers[work] || []).filter(photo =>
