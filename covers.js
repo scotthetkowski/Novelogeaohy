@@ -22,7 +22,7 @@ const bookCovers = {
       "format": "paperback",
       "label": "Mass Market",
       "year": 1981,
-      "source": "https://www.isfdb.org/cgi-bin/pl.cgi?280841"
+      "source": "https://bearalley.blogspot.com/2011/08/alfred-bester-cover-gallery.html"
     }
   ],
   "Alfred Bester::Psychoshop": [
@@ -124,7 +124,7 @@ const bookCovers = {
       "format": "hardcover",
       "label": "Hardcover",
       "year": 1953,
-      "source": "https://sciencefiction.loa.org/biographies/bester_other.php"
+      "source": "https://en.wikipedia.org/wiki/The_Demolished_Man"
     },
     {
       "file": "alfred-bester-the-demolished-man-paperback.jpg",
@@ -165,7 +165,7 @@ const bookCovers = {
       "format": "hardcover",
       "label": "Hardcover",
       "year": 1956,
-      "source": "https://sf-encyclopedia.com/gallery.php?id=Bester-TigerTiger.jpg"
+      "source": "https://www.the-saleroom.com/en-gb/auction-catalogues/david-lay-f-r-i-c-s/catalogue-id-srdavid10175/lot-e358e1db-10fa-43c6-b3c6-af900114f818"
     },
     {
       "file": "alfred-bester-tiger-tiger-paperback.jpg",
@@ -180,7 +180,7 @@ const bookCovers = {
     {
       "file": "alfred-bester-virtual-unrealities-paperback.jpg",
       "format": "paperback",
-      "label": "Mass Market",
+      "label": "Trade",
       "year": 1997,
       "source": "https://www.isfdb.org/cgi-bin/pl.cgi?53392"
     }
@@ -191,7 +191,7 @@ const bookCovers = {
       "format": "hardcover",
       "label": "Hardcover",
       "year": 1953,
-      "source": "https://sciencefiction.loa.org/biographies/bester_other.php"
+      "source": "https://www.gfwilkinsonbooks.com/product/5476/Who-He"
     },
     {
       "file": "alfred-bester-who-he-paperback.jpg",

@@ -325,7 +325,7 @@ header{border-bottom-width:0}
 <div id="progress" hidden></div><div id="list"></div>
 </section><footer>A growing reference for collectors of classic paperback-era fiction and its overlooked authors.</footer></main><dialog id="detail"><div id="info"></div><button onclick="document.getElementById('detail').close()">Close</button></dialog><script>
 </script><script src="./catalog.js?v=herzog-editions-1"></script>
-<script src="./covers.js?v=first-editions-12"></script><script>
+<script src="./covers.js?v=first-editions-13"></script><script>
 let owned=new Set(),storageOK=true;try{owned=new Set(JSON.parse(localStorage.getItem('novelography-owned-v1')||'[]').map(shelfId))}catch(e){storageOK=false}let mine=false;const collapsed=new Set(),revealMissing=new Set();const surname=a=>a.replace(/\s+(III|II|IV|Jr\.?|Sr\.?)$/i,'').split(' ').pop();const key=(a,b)=>a+'::'+b[1];function save(){if(window.accountSave){window.accountSave();return}try{localStorage.setItem('novelography-owned-v1',JSON.stringify([...owned]))}catch(e){storageOK=false}}let active=null,page='home';const kind=b=>/related novel by|estate-authorized sequel/i.test(b[2]||'')?'related':/nonfiction|memoir|screenplay|collection|essay|poem/i.test(b[2]||'')?'other':/#\d/.test(b[2]||'')?'series':'standalone';function sourceLink(url,label){const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}function isbnValid(isbn){const v=String(isbn||'').replace(/[^0-9X]/gi,'');if(v.length===10)return [...v].reduce((n,c,i)=>n+(c.toUpperCase()==='X'?10:Number(c))*(10-i),0)%11===0;if(v.length===13)return [...v].reduce((n,c,i)=>n+Number(c)*(i%2?3:1),0)%10===0;return false}const $=id=>document.getElementById(id);function el(tag,txt,cls){let e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;return e}
 const profiles=typeof authorProfiles!=='undefined'?authorProfiles:{};
 const allRows=Object.entries(data).flatMap(([a,bs])=>bs.map(b=>({a,b})));
@@ -408,7 +408,7 @@ fillOptions('genre',[...new Set(allRows.flatMap(({a,b})=>Object.keys(genresOf(a,
 fillOptions('publisher',[...new Set(allRows.flatMap(({a,b})=>catalogEditions(a,b).map(e=>e.publisher)).filter(Boolean))].sort((a,b)=>a.localeCompare(b)).map(s=>[s,s]));
 const fictionSource=slug=>'https://www.fantasticfiction.com/'+slug.split('-').pop()[0]+'/'+slug+'/';
 const authorPortraits={
-  'Alfred Bester':['bester',fictionSource('alfred-bester'),'Fantastic Fiction',105,-3,0],
+  'Alfred Bester':['bester','https://sciencefiction.loa.org/biographies/bester.php','Jay Garfield, 1975 · Library of America',110,-5,-3],
   'John Saul':['saul-signing','https://johnsaul.com/photos/','First signing of Suffer the Children · John Saul’s archive',300,-94,-14],
   'Arthur Herzog III':['herzog',fictionSource('arthur-herzog'),'Fantastic Fiction',125,-3,0],
   'Arthur Hailey':['hailey',fictionSource('arthur-hailey'),'Fantastic Fiction',108,-4,0],
