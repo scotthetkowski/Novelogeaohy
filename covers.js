@@ -2850,6 +2850,13 @@ const bookCovers = {
           "label": "Mass Market",
           "year": 1966,
           "source": "https://en.wikipedia.org/wiki/Odds_On"
+      },
+      {
+          "file": "michael-crichton-odds-on-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 2023,
+          "source": "https://www.blackstonepublishing.com/products/book-fxy3"
       }
   ],
   "Michael Crichton::Scratch One": [
@@ -2859,6 +2866,13 @@ const bookCovers = {
           "label": "Mass Market",
           "year": 1967,
           "source": "https://en.wikipedia.org/wiki/Scratch_One"
+      },
+      {
+          "file": "michael-crichton-scratch-one-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 2023,
+          "source": "https://www.blackstonepublishing.com/products/book-fxxz"
       }
   ],
   "Michael Crichton::Easy Go": [
@@ -2868,6 +2882,13 @@ const bookCovers = {
           "label": "Mass Market",
           "year": 1968,
           "source": "https://en.wikipedia.org/wiki/Easy_Go_(novel)"
+      },
+      {
+          "file": "michael-crichton-easy-go-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 2023,
+          "source": "https://www.blackstonepublishing.com/products/book-fxy0"
       }
   ],
   "Michael Crichton::A Case of Need": [
@@ -2886,6 +2907,13 @@ const bookCovers = {
           "label": "Mass Market",
           "year": 1969,
           "source": "https://en.wikipedia.org/wiki/Zero_Cool"
+      },
+      {
+          "file": "michael-crichton-zero-cool-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 2023,
+          "source": "https://www.blackstonepublishing.com/products/book-fxy5"
       }
   ],
   "Michael Crichton::The Andromeda Strain": [
@@ -2920,6 +2948,13 @@ const bookCovers = {
           "label": "Mass Market",
           "year": 1970,
           "source": "https://en.wikipedia.org/wiki/Drug_of_Choice"
+      },
+      {
+          "file": "michael-crichton-drug-of-choice-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 2023,
+          "source": "https://www.blackstonepublishing.com/products/book-fxy6"
       }
   ],
   "Michael Crichton::Grave Descend": [
@@ -2929,6 +2964,13 @@ const bookCovers = {
           "label": "Mass Market",
           "year": 1970,
           "source": "https://en.wikipedia.org/wiki/Grave_Descend"
+      },
+      {
+          "file": "michael-crichton-grave-descend-hardcover.jpg",
+          "format": "hardcover",
+          "label": "Hardcover",
+          "year": 2023,
+          "source": "https://www.blackstonepublishing.com/products/book-fxy1"
       }
   ],
   "Michael Crichton::Five Patients": [
