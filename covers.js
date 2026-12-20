@@ -2943,6 +2943,13 @@ const bookCovers = {
   ],
   "Michael Crichton::A Case of Need": [
       {
+          "file": "michael-crichton-a-case-of-need-paperback.jpg",
+          "format": "paperback",
+          "label": "Mass Market",
+          "year": 1969,
+          "source": "Scott's copy"
+      },
+      {
           "file": "michael-crichton-a-case-of-need-hardcover.jpg",
           "format": "hardcover",
           "label": "Hardcover",
