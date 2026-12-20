@@ -5203,3 +5203,1248 @@ Object.assign(bookCovers,{
   }
  ]
 });
+
+// Stephen King cover audit: traced first hardcover + first paperback only.
+for(const k of Object.keys(bookCovers))if(k.startsWith("Stephen King::"))delete bookCovers[k];
+Object.assign(bookCovers,{
+ "Stephen King::Carrie": [
+  {
+   "file": "stephen-king-carrie-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1974,
+   "source": "https://www.stephenkingcollector.com/1st/carrie.html"
+  },
+  {
+   "file": "stephen-king-carrie-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1975,
+   "source": "https://www.abebooks.com/first-edition/CARRIE-Signet-E6410-1st-Paperback-1975/32230715528/bd"
+  }
+ ],
+ "Stephen King::'Salem's Lot": [
+  {
+   "file": "stephen-king-salem-s-lot-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1975,
+   "source": "https://www.stephenkingcollector.com/1st/salemslot.html"
+  },
+  {
+   "file": "stephen-king-salem-s-lot-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1976,
+   "source": "https://www.abebooks.com/first-edition/Salems-Lot-Signet-First-Printing-%241.95/32371959788/bd"
+  }
+ ],
+ "Stephen King::The Shining": [
+  {
+   "file": "stephen-king-the-shining-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1977,
+   "source": "https://www.stephenkingcollector.com/1st/shining.html"
+  },
+  {
+   "file": "stephen-king-the-shining-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1978,
+   "source": "https://www.abebooks.com/first-edition/Shining-Rare-Promotional-Bookmark-1st-Printing/32433590695/bd"
+  }
+ ],
+ "Stephen King::Rage": [
+  {
+   "file": "stephen-king-rage-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1977,
+   "source": "https://www.stephenkingcollector.com/1st/rage.html"
+  }
+ ],
+ "Stephen King::The Stand": [
+  {
+   "file": "stephen-king-the-stand-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1978,
+   "source": "https://www.stephenkingcollector.com/1st/stand.html"
+  }
+ ],
+ "Stephen King::Night Shift": [
+  {
+   "file": "stephen-king-night-shift-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1978,
+   "source": "https://www.stephenkingcollector.com/1st/nightshift.html"
+  },
+  {
+   "file": "stephen-king-night-shift-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1979,
+   "source": "https://www.abebooks.com/first-edition/Night-Shift-King-Stephen-Signet/32487205922/bd"
+  }
+ ],
+ "Stephen King::The Long Walk": [
+  {
+   "file": "stephen-king-the-long-walk-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1979,
+   "source": "https://www.stephenkingcollector.com/1st/longwalk.html"
+  }
+ ],
+ "Stephen King::The Dead Zone": [
+  {
+   "file": "stephen-king-the-dead-zone-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1979,
+   "source": "https://www.stephenkingcollector.com/1st/deadzone.html"
+  },
+  {
+   "file": "stephen-king-the-dead-zone-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1980,
+   "source": "https://www.abebooks.com/first-edition/Dead-Zone-Signet-E9338-August-1980/32230718408/bd"
+  }
+ ],
+ "Stephen King::Firestarter": [
+  {
+   "file": "stephen-king-firestarter-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1980,
+   "source": "https://www.stephenkingcollector.com/1st/firestarter.html"
+  },
+  {
+   "file": "stephen-king-firestarter-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1981,
+   "source": "https://www.abebooks.com/book-search/isbn/9780451099648/"
+  }
+ ],
+ "Stephen King::Cujo": [
+  {
+   "file": "stephen-king-cujo-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1981,
+   "source": "https://www.stephenkingcollector.com/1st/cujo.html"
+  },
+  {
+   "file": "stephen-king-cujo-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1982,
+   "source": "https://www.abebooks.com/first-edition/CUJO-Signet-AE1729-August-1982-1st/32230719329/bd"
+  }
+ ],
+ "Stephen King::Roadwork": [
+  {
+   "file": "stephen-king-roadwork-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1981,
+   "source": "https://www.stephenkingcollector.com/1st/roadwork.html"
+  }
+ ],
+ "Stephen King::The Running Man": [
+  {
+   "file": "stephen-king-the-running-man-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1982,
+   "source": "https://www.stephenkingcollector.com/1st/runningman.html"
+  }
+ ],
+ "Stephen King::The Dark Tower: The Gunslinger": [
+  {
+   "file": "stephen-king-the-dark-tower-the-gunslinger-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1982,
+   "source": "https://www.abebooks.com/book-search/isbn/9780937986509/n/100121502"
+  },
+  {
+   "file": "stephen-king-the-dark-tower-the-gunslinger-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1989,
+   "source": "https://www.abebooks.com/first-edition/Dark-Tower-Gunslinger-1st-Printing-$4.95/32116080672/bd"
+  }
+ ],
+ "Stephen King::Different Seasons": [
+  {
+   "file": "stephen-king-different-seasons-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1982,
+   "source": "https://www.stephenkingcollector.com/1st/differentseasons.html"
+  },
+  {
+   "file": "stephen-king-different-seasons-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1983,
+   "source": "https://www.abebooks.com/first-edition/Different-Seasons-First-Printing-%243.95-Signet/32371955696/bd"
+  }
+ ],
+ "Stephen King::Christine": [
+  {
+   "file": "stephen-king-christine-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1983,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31310221009"
+  },
+  {
+   "file": "stephen-king-christine-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1983,
+   "source": "https://www.abebooks.com/first-edition/CHRISTINE-King-Stephen-Signet-NY/32502801092/bd"
+  }
+ ],
+ "Stephen King::Pet Sematary": [
+  {
+   "file": "stephen-king-pet-sematary-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1983,
+   "source": "https://www.stephenkingcollector.com/1st/petsematary.html"
+  },
+  {
+   "file": "stephen-king-pet-sematary-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1984,
+   "source": "https://www.abebooks.com/9780451132376/Pet-Sematary-King-Stephen-9780451137/plp"
+  }
+ ],
+ "Stephen King::Cycle of the Werewolf": [
+  {
+   "file": "stephen-king-cycle-of-the-werewolf-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1983,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32479896943"
+  },
+  {
+   "file": "stephen-king-cycle-of-the-werewolf-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 1985,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=30814132619"
+  }
+ ],
+ "Stephen King::The Talisman": [
+  {
+   "file": "stephen-king-the-talisman-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1984,
+   "source": "https://www.stephenkingcollector.com/1st/talisman.html"
+  },
+  {
+   "file": "stephen-king-the-talisman-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1985,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32576553875"
+  }
+ ],
+ "Stephen King::Thinner": [
+  {
+   "file": "stephen-king-thinner-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1984,
+   "source": "https://www.stephenkingcollector.com/1st/thinner.html"
+  },
+  {
+   "file": "stephen-king-thinner-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1985,
+   "source": "https://www.abebooks.com/book-search/title/thinner/author/richard-bachman/first-edition/"
+  }
+ ],
+ "Stephen King::The Eyes of the Dragon": [
+  {
+   "file": "stephen-king-the-eyes-of-the-dragon-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1987,
+   "source": "https://www.abebooks.com/first-edition/Eyes-Dragon-Story-First-Edition-Printing/32543341704/bd"
+  },
+  {
+   "file": "stephen-king-the-eyes-of-the-dragon-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1988,
+   "source": "https://www.abebooks.com/first-edition/Eyes-Dragon-1st-Printing-$4.50-Signet/32202373914/bd"
+  }
+ ],
+ "Stephen King::Skeleton Crew": [
+  {
+   "file": "stephen-king-skeleton-crew-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1985,
+   "source": "https://www.stephenkingcollector.com/1st/skeletoncrew.html"
+  },
+  {
+   "file": "stephen-king-skeleton-crew-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1986,
+   "source": "https://www.abebooks.com/book-search/title/skeleton-crew/author/stephen-king/first-edition/"
+  }
+ ],
+ "Stephen King::It": [
+  {
+   "file": "stephen-king-it-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1986,
+   "source": "https://www.stephenkingcollector.com/1st/it.html"
+  },
+  {
+   "file": "stephen-king-it-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1987,
+   "source": "https://www.abebooks.com/first-edition/King-Stephen-Signet/32573225162/bd"
+  }
+ ],
+ "Stephen King::The Dark Tower: The Drawing of the Three": [
+  {
+   "file": "stephen-king-the-dark-tower-the-drawing-of-the-three-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1987,
+   "source": "https://www.stephenkingcollector.com/limited/dt2.html"
+  },
+  {
+   "file": "stephen-king-the-dark-tower-the-drawing-of-the-three-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1990,
+   "source": "https://pictures.abebooks.com/isbn/9780451163523-us.jpg"
+  }
+ ],
+ "Stephen King::Misery": [
+  {
+   "file": "stephen-king-misery-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1987,
+   "source": "https://www.stephenkingcollector.com/1st/misery.html"
+  },
+  {
+   "file": "stephen-king-misery-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1988,
+   "source": "https://www.abebooks.com/first-edition/Misery-King-Stephen-Signet/31444026993/bd"
+  }
+ ],
+ "Stephen King::The Tommyknockers": [
+  {
+   "file": "stephen-king-the-tommyknockers-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1987,
+   "source": "https://www.stephenkingcollector.com/1st/tommyknockers.html"
+  },
+  {
+   "file": "stephen-king-the-tommyknockers-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1988,
+   "source": "https://pictures.abebooks.com/isbn/9780451156600-us.jpg"
+  }
+ ],
+ "Stephen King::The Dark Half": [
+  {
+   "file": "stephen-king-the-dark-half-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1989,
+   "source": "https://www.stephenkingcollector.com/1st/darkhalf.html"
+  },
+  {
+   "file": "stephen-king-the-dark-half-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1990,
+   "source": "https://www.abebooks.com/first-edition/Dark-Half-King-Stephen-Signet/31523527983/bd"
+  }
+ ],
+ "Stephen King::Four Past Midnight": [
+  {
+   "file": "stephen-king-four-past-midnight-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1990,
+   "source": "https://www.stephenkingcollector.com/1st/fourpastmidnight.html"
+  },
+  {
+   "file": "stephen-king-four-past-midnight-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1991,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?432099"
+  }
+ ],
+ "Stephen King::The Dark Tower: The Waste Lands": [
+  {
+   "file": "stephen-king-the-dark-tower-the-waste-lands-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1991,
+   "source": "https://www.stephenkingcollector.com/limited/dt3.html"
+  },
+  {
+   "file": "stephen-king-the-dark-tower-the-waste-lands-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1993,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?2163"
+  }
+ ],
+ "Stephen King::Needful Things": [
+  {
+   "file": "stephen-king-needful-things-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1991,
+   "source": "https://www.stephenkingcollector.com/1st/needfulthings.html"
+  },
+  {
+   "file": "stephen-king-needful-things-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1992,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?1481"
+  }
+ ],
+ "Stephen King::Gerald's Game": [
+  {
+   "file": "stephen-king-gerald-s-game-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1992,
+   "source": "https://www.stephenkingcollector.com/1st/geraldsgame.html"
+  },
+  {
+   "file": "stephen-king-gerald-s-game-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1993,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?425837"
+  }
+ ],
+ "Stephen King::Dolores Claiborne": [
+  {
+   "file": "stephen-king-dolores-claiborne-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1993,
+   "source": "https://www.stephenkingcollector.com/1st/doloresclaiborne.html"
+  },
+  {
+   "file": "stephen-king-dolores-claiborne-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1993,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?10528"
+  }
+ ],
+ "Stephen King::Nightmares & Dreamscapes": [
+  {
+   "file": "stephen-king-nightmares-dreamscapes-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1993,
+   "source": "https://www.stephenkingcollector.com/1st/nightmares.html"
+  },
+  {
+   "file": "stephen-king-nightmares-dreamscapes-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1994,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?425840+c"
+  }
+ ],
+ "Stephen King::Insomnia": [
+  {
+   "file": "stephen-king-insomnia-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1994,
+   "source": "https://pictures.abebooks.com/isbn/9780670855032-us.jpg"
+  },
+  {
+   "file": "stephen-king-insomnia-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1995,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?18311+c"
+  }
+ ],
+ "Stephen King::Rose Madder": [
+  {
+   "file": "stephen-king-rose-madder-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1995,
+   "source": "https://www.stephenkingcollector.com/1st/rosemadder.html"
+  },
+  {
+   "file": "stephen-king-rose-madder-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1996,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?28512"
+  }
+ ],
+ "Stephen King::The Green Mile": [
+  {
+   "file": "stephen-king-the-green-mile-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2000,
+   "source": "https://pictures.abebooks.com/isbn/9780743210898-us.jpg"
+  },
+  {
+   "file": "stephen-king-the-green-mile-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1996,
+   "source": "https://pictures.abebooks.com/isbn/9780451190499-us.jpg"
+  }
+ ],
+ "Stephen King::Desperation": [
+  {
+   "file": "stephen-king-desperation-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1996,
+   "source": "https://www.stephenkingcollector.com/1st/desperation.html"
+  },
+  {
+   "file": "stephen-king-desperation-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1997,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?425885"
+  }
+ ],
+ "Stephen King::The Regulators": [
+  {
+   "file": "stephen-king-the-regulators-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1996,
+   "source": "https://www.stephenkingcollector.com/1st/regulators.html"
+  },
+  {
+   "file": "stephen-king-the-regulators-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1997,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?187971"
+  }
+ ],
+ "Stephen King::The Dark Tower: Wizard and Glass": [
+  {
+   "file": "stephen-king-the-dark-tower-wizard-and-glass-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1997,
+   "source": "https://pictures.abebooks.com/isbn/9781880418383-us.jpg"
+  },
+  {
+   "file": "stephen-king-the-dark-tower-wizard-and-glass-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1998,
+   "source": "https://pictures.abebooks.com/isbn/9780451194862-us.jpg"
+  }
+ ],
+ "Stephen King::Bag of Bones": [
+  {
+   "file": "stephen-king-bag-of-bones-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1998,
+   "source": "https://www.stephenkingcollector.com/1st/bagofbones.html"
+  },
+  {
+   "file": "stephen-king-bag-of-bones-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1999,
+   "source": "https://pictures.abebooks.com/isbn/9780671024239-us.jpg"
+  }
+ ],
+ "Stephen King::The Girl Who Loved Tom Gordon": [
+  {
+   "file": "stephen-king-the-girl-who-loved-tom-gordon-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1999,
+   "source": "https://www.stephenkingcollector.com/1st/tomgordon.html"
+  },
+  {
+   "file": "stephen-king-the-girl-who-loved-tom-gordon-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2000,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?20335"
+  }
+ ],
+ "Stephen King::Hearts in Atlantis": [
+  {
+   "file": "stephen-king-hearts-in-atlantis-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1999,
+   "source": "https://www.stephenkingcollector.com/1st/heartsinatlantis.html"
+  },
+  {
+   "file": "stephen-king-hearts-in-atlantis-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2000,
+   "source": "https://pictures.abebooks.com/isbn/9780671024246-us.jpg"
+  }
+ ],
+ "Stephen King::Dreamcatcher": [
+  {
+   "file": "stephen-king-dreamcatcher-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2001,
+   "source": "https://locusmag.com/index/yr2001/t24.htm"
+  },
+  {
+   "file": "stephen-king-dreamcatcher-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2001,
+   "source": "https://www.abebooks.com/9780743436274/Dreamcatcher-King-Stephen-074343627X/plp"
+  }
+ ],
+ "Stephen King::Black House": [
+  {
+   "file": "stephen-king-black-house-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2001,
+   "source": "https://www.publishersweekly.com/9780375504396"
+  },
+  {
+   "file": "stephen-king-black-house-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2002,
+   "source": "https://pictures.abebooks.com/isbn/9780345441034-us.jpg"
+  }
+ ],
+ "Stephen King::From a Buick 8": [
+  {
+   "file": "stephen-king-from-a-buick-8-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2002,
+   "source": "https://www.stephenkingcollector.com/1st/buick8.html"
+  },
+  {
+   "file": "stephen-king-from-a-buick-8-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2003,
+   "source": "https://rezised-images.knhbt.cz/1920x1920/69152157.jpg"
+  }
+ ],
+ "Stephen King::Everything's Eventual": [
+  {
+   "file": "stephen-king-everything-s-eventual-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2002,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?40037"
+  },
+  {
+   "file": "stephen-king-everything-s-eventual-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2003,
+   "source": "https://i.ebayimg.com/images/g/4jAAAOSwOape8CS8/s-l640.jpg"
+  }
+ ],
+ "Stephen King::The Dark Tower: Wolves of the Calla": [
+  {
+   "file": "stephen-king-the-dark-tower-wolves-of-the-calla-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2003,
+   "source": "https://www.publishersweekly.com/9781880418567"
+  },
+  {
+   "file": "stephen-king-the-dark-tower-wolves-of-the-calla-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2006,
+   "source": "https://www.locusmag.com/index/yr2006/b28.htm"
+  }
+ ],
+ "Stephen King::The Dark Tower: Song of Susannah": [
+  {
+   "file": "stephen-king-the-dark-tower-song-of-susannah-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2004,
+   "source": "https://www.publishersweekly.com/9781880418598"
+  },
+  {
+   "file": "stephen-king-the-dark-tower-song-of-susannah-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2006,
+   "source": "https://www.locusmag.com/index/yr2006/b28.htm"
+  }
+ ],
+ "Stephen King::The Dark Tower": [
+  {
+   "file": "stephen-king-the-dark-tower-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2004,
+   "source": "https://www.publishersweekly.com/9781880418628"
+  },
+  {
+   "file": "stephen-king-the-dark-tower-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2006,
+   "source": "https://www.locusmag.com/index/yr2006/b28.htm"
+  }
+ ],
+ "Stephen King::The Colorado Kid": [
+  {
+   "file": "stephen-king-the-colorado-kid-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2007,
+   "source": "https://veryfinebooks.com/stephen-king-colorado-kid-first-edition-PS-Publishing-2007/"
+  },
+  {
+   "file": "stephen-king-the-colorado-kid-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2005,
+   "source": "https://www.stephenkingcollector.com/1st/coloradokid.html"
+  }
+ ],
+ "Stephen King::Cell": [
+  {
+   "file": "stephen-king-cell-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2006,
+   "source": "https://www.stephenkingcollector.com/1st/cell.html"
+  },
+  {
+   "file": "stephen-king-cell-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2006,
+   "source": "https://www.locusmag.com/index/yr2006/b28.htm"
+  }
+ ],
+ "Stephen King::Lisey's Story": [
+  {
+   "file": "stephen-king-lisey-s-story-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2006,
+   "source": "https://www.publishersweekly.com/9780743289412"
+  },
+  {
+   "file": "stephen-king-lisey-s-story-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2007,
+   "source": "https://www.thriftbooks.com/w/liseys-story_stephen-king/284664/?isbn=1416523359"
+  }
+ ],
+ "Stephen King::Blaze": [
+  {
+   "file": "stephen-king-blaze-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2007,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?886539"
+  },
+  {
+   "file": "stephen-king-blaze-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2008,
+   "source": "https://pictures.abebooks.com/isbn/9781416555049-us.jpg"
+  }
+ ],
+ "Stephen King::Duma Key": [
+  {
+   "file": "stephen-king-duma-key-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2008,
+   "source": "https://www.stephenkingcollector.com/1st/dumakey.html"
+  },
+  {
+   "file": "stephen-king-duma-key-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2008,
+   "source": "https://pictures.abebooks.com/isbn/9781416552963-us.jpg"
+  }
+ ],
+ "Stephen King::Just After Sunset": [
+  {
+   "file": "stephen-king-just-after-sunset-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2008,
+   "source": "https://www.stephenkingcollector.com/1st/justaftersunset.html"
+  },
+  {
+   "file": "stephen-king-just-after-sunset-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2009,
+   "source": "https://pictures.abebooks.com/isbn/9781416586654-us.jpg"
+  }
+ ],
+ "Stephen King::Under the Dome": [
+  {
+   "file": "stephen-king-under-the-dome-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2009,
+   "source": "https://www.stephenkingcollector.com/1st/underthedome.html"
+  },
+  {
+   "file": "stephen-king-under-the-dome-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2014,
+   "source": "https://pictures.abebooks.com/isbn/9781476767277-us.jpg"
+  }
+ ],
+ "Stephen King::Blockade Billy": [
+  {
+   "file": "stephen-king-blockade-billy-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2010,
+   "source": "https://www.stephenkingcollector.com/1st/blockadebilly.html"
+  }
+ ],
+ "Stephen King::Full Dark, No Stars": [
+  {
+   "file": "stephen-king-full-dark-no-stars-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2010,
+   "source": "https://www.publishersweekly.com/9781439192566"
+  },
+  {
+   "file": "stephen-king-full-dark-no-stars-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2011,
+   "source": "https://pictures.abebooks.com/isbn/9781439192603-us.jpg"
+  }
+ ],
+ "Stephen King::11/22/63": [
+  {
+   "file": "stephen-king-11-22-63-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2011,
+   "source": "https://www.stephenkingcollector.com/1st/112263.html"
+  },
+  {
+   "file": "stephen-king-11-22-63-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2016,
+   "source": "https://i.ebayimg.com/images/g/zWsAAeSw0Idp9lVL/s-l500.jpg"
+  }
+ ],
+ "Stephen King::The Dark Tower: The Wind Through the Keyhole": [
+  {
+   "file": "stephen-king-the-dark-tower-the-wind-through-the-keyhole-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2012,
+   "source": "https://pictures.abebooks.com/isbn/9781451658903-us.jpg"
+  },
+  {
+   "file": "stephen-king-the-dark-tower-the-wind-through-the-keyhole-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2013,
+   "source": "https://pictures.abebooks.com/isbn/9781451658095-us.jpg"
+  }
+ ],
+ "Stephen King::Joyland": [
+  {
+   "file": "stephen-king-joyland-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2013,
+   "source": "https://veryfinebooks.com/stephen-king-joyland-signed-limited-first-edition-724-DOLSO-Case-Titan-Books/"
+  },
+  {
+   "file": "stephen-king-joyland-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2014,
+   "source": "https://pictures.abebooks.com/isbn/9781781167694-us.jpg"
+  }
+ ],
+ "Stephen King::Doctor Sleep": [
+  {
+   "file": "stephen-king-doctor-sleep-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2013,
+   "source": "https://www.stephenkingcollector.com/1st/doctorsleep.html"
+  },
+  {
+   "file": "stephen-king-doctor-sleep-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2016,
+   "source": "https://www.vinted.ie/items/9706448057-stephen-king-doctor-sleep-novel-the-shining-sequel-pocket-books-paperback-2016"
+  }
+ ],
+ "Stephen King::The Dark Man": [
+  {
+   "file": "stephen-king-the-dark-man-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2013,
+   "source": "https://bookshopapocalypse.com/products/the-dark-man-by-stephen-king-glenn-chadbourne-first-edition-2013-cemetery-dance"
+  }
+ ],
+ "Stephen King::Mr. Mercedes": [
+  {
+   "file": "stephen-king-mr-mercedes-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2014,
+   "source": "https://pictures.abebooks.com/isbn/9781476754451-us.jpg"
+  },
+  {
+   "file": "stephen-king-mr-mercedes-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2015,
+   "source": "https://pictures.abebooks.com/isbn/9781501125607-us.jpg"
+  }
+ ],
+ "Stephen King::Revival": [
+  {
+   "file": "stephen-king-revival-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2014,
+   "source": "https://pictures.abebooks.com/isbn/9781476770383-us.jpg"
+  },
+  {
+   "file": "stephen-king-revival-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2017,
+   "source": "https://pictures.abebooks.com/isbn/9781501168901-us.jpg"
+  }
+ ],
+ "Stephen King::Finders Keepers": [
+  {
+   "file": "stephen-king-finders-keepers-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2015,
+   "source": "https://pictures.abebooks.com/isbn/9781501100079-us.jpg"
+  },
+  {
+   "file": "stephen-king-finders-keepers-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2016,
+   "source": "https://pictures.abebooks.com/isbn/9781501100123-us.jpg"
+  }
+ ],
+ "Stephen King::The Bazaar of Bad Dreams": [
+  {
+   "file": "stephen-king-the-bazaar-of-bad-dreams-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2015,
+   "source": "https://pictures.abebooks.com/isbn/9781501111679-us.jpg"
+  },
+  {
+   "file": "stephen-king-the-bazaar-of-bad-dreams-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2016,
+   "source": "https://pictures.abebooks.com/isbn/9781501127878-us.jpg"
+  }
+ ],
+ "Stephen King::End of Watch": [
+  {
+   "file": "stephen-king-end-of-watch-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2016,
+   "source": "https://pictures.abebooks.com/isbn/9781501129742-us.jpg"
+  },
+  {
+   "file": "stephen-king-end-of-watch-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2017,
+   "source": "https://pictures.abebooks.com/isbn/9781501134135-us.jpg"
+  }
+ ],
+ "Stephen King::Sleeping Beauties": [
+  {
+   "file": "stephen-king-sleeping-beauties-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2017,
+   "source": "https://pictures.abebooks.com/isbn/9781501163401-us.jpg"
+  },
+  {
+   "file": "stephen-king-sleeping-beauties-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2018,
+   "source": "https://pictures.abebooks.com/isbn/9781501163418-us.jpg"
+  }
+ ],
+ "Stephen King::Gwendy's Button Box": [
+  {
+   "file": "stephen-king-gwendy-s-button-box-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2017,
+   "source": "https://pictures.abebooks.com/isbn/9781587676109-us.jpg"
+  },
+  {
+   "file": "stephen-king-gwendy-s-button-box-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2017,
+   "source": "https://pictures.abebooks.com/isbn/9781501188299-us.jpg"
+  }
+ ],
+ "Stephen King::The Outsider": [
+  {
+   "file": "stephen-king-the-outsider-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2018,
+   "source": "https://pictures.abebooks.com/isbn/9781501180989-us.jpg"
+  },
+  {
+   "file": "stephen-king-the-outsider-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2020,
+   "source": "https://pictures.abebooks.com/isbn/9781501180996-us.jpg"
+  }
+ ],
+ "Stephen King::Elevation": [
+  {
+   "file": "stephen-king-elevation-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2018,
+   "source": "https://pictures.abebooks.com/isbn/9781982102319-us.jpg"
+  },
+  {
+   "file": "stephen-king-elevation-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2019,
+   "source": "https://pictures.abebooks.com/isbn/9781982102326-us.jpg"
+  }
+ ],
+ "Stephen King::The Institute": [
+  {
+   "file": "stephen-king-the-institute-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2019,
+   "source": "https://pictures.abebooks.com/isbn/9781982110567-us.jpg"
+  },
+  {
+   "file": "stephen-king-the-institute-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2021,
+   "source": "https://pictures.abebooks.com/isbn/9781982110574-us.jpg"
+  }
+ ],
+ "Stephen King::If It Bleeds": [
+  {
+   "file": "stephen-king-if-it-bleeds-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2020,
+   "source": "https://pictures.abebooks.com/isbn/9781982137977-us.jpg"
+  },
+  {
+   "file": "stephen-king-if-it-bleeds-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2022,
+   "source": "https://pictures.abebooks.com/isbn/9781982138004-us.jpg"
+  }
+ ],
+ "Stephen King::Later": [
+  {
+   "file": "stephen-king-later-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2021,
+   "source": "https://pictures.abebooks.com/isbn/9781789096552-us.jpg"
+  },
+  {
+   "file": "stephen-king-later-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2021,
+   "source": "https://pictures.abebooks.com/isbn/9781789096491-us.jpg"
+  }
+ ],
+ "Stephen King::Billy Summers": [
+  {
+   "file": "stephen-king-billy-summers-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2021,
+   "source": "https://pictures.abebooks.com/isbn/9781982173616-us.jpg"
+  },
+  {
+   "file": "stephen-king-billy-summers-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2023,
+   "source": "https://pictures.abebooks.com/isbn/9781668010129-us.jpg"
+  }
+ ],
+ "Stephen King::Gwendy's Final Task": [
+  {
+   "file": "stephen-king-gwendy-s-final-task-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2022,
+   "source": "https://pictures.abebooks.com/isbn/9781587678011-us.jpg"
+  },
+  {
+   "file": "stephen-king-gwendy-s-final-task-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2022,
+   "source": "https://pictures.abebooks.com/isbn/9781982191559-us.jpg"
+  }
+ ],
+ "Stephen King::Fairy Tale": [
+  {
+   "file": "stephen-king-fairy-tale-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2022,
+   "source": "https://pictures.abebooks.com/isbn/9781668002179-us.jpg"
+  },
+  {
+   "file": "stephen-king-fairy-tale-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2024,
+   "source": "https://pictures.abebooks.com/isbn/9781668052679-us.jpg"
+  }
+ ],
+ "Stephen King::Holly": [
+  {
+   "file": "stephen-king-holly-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2023,
+   "source": "https://pictures.abebooks.com/isbn/9781668016138-us.jpg"
+  },
+  {
+   "file": "stephen-king-holly-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2025,
+   "source": "https://pictures.abebooks.com/isbn/9781668087824-us.jpg"
+  }
+ ],
+ "Stephen King::You Like It Darker": [
+  {
+   "file": "stephen-king-you-like-it-darker-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2024,
+   "source": "https://pictures.abebooks.com/isbn/9781668037713-us.jpg"
+  },
+  {
+   "file": "stephen-king-you-like-it-darker-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2025,
+   "source": "https://pictures.abebooks.com/isbn/9781668037720-us.jpg"
+  }
+ ],
+ "Stephen King::Never Flinch": [
+  {
+   "file": "stephen-king-never-flinch-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2025,
+   "source": "https://pictures.abebooks.com/isbn/9781668089330-us.jpg"
+  },
+  {
+   "file": "stephen-king-never-flinch-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2026,
+   "source": "https://pictures.abebooks.com/isbn/9781668089347-us.jpg"
+  }
+ ],
+ "Stephen King::Other Worlds Than These": [
+  {
+   "file": "stephen-king-other-worlds-than-these-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2026,
+   "source": "https://pictures.abebooks.com/isbn/9781668233092-us.jpg"
+  }
+ ]
+});
