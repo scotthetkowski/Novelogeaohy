@@ -89,7 +89,7 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 .site-nav{display:flex;flex-wrap:wrap;gap:0;padding:0 max(5vw,20px);background:#e1e7ef;border-bottom:1px solid #a9b8cb}
 .site-nav a{display:block;padding:9px 16px;font-weight:bold;color:#173e80;border-right:1px solid #a9b8cb;text-decoration:none}
 .site-nav a:first-child{border-left:0}
-.site-nav a[data-view="timeline"]{border-right:0}
+.site-nav a[data-view="rack"]{border-right:0}
 .site-nav a[aria-current="page"]{background:#fff;color:#263f65;text-decoration:underline}
 .site-nav a:hover{background:#f4f6f8}
 #homeFeature h3,#homeRecent h3{font:bold 17px Arial,Helvetica,sans-serif;margin:0 0 10px}
@@ -331,7 +331,37 @@ header p{font-size:16px}
 @media(max-width:1100px){.price-era{grid-template-columns:minmax(0,1fr);gap:8px;padding:16px 0}.price-era .price-tag{font-size:30px}.price-era .price-years{margin-top:3px}.price-era .price-real{margin-top:4px}.price-cover{flex-basis:105px;max-width:150px}.price-cover figcaption{font-size:11px}.price-cover figcaption strong{font-size:12px}.timeline-intro{max-width:100%}}
 @media(max-width:600px){.price-covers{justify-content:center}.price-cover{flex-basis:42%;max-width:42%}}
 @media(min-width:1101px){.price-covers{justify-content:flex-start}.price-cover{flex:0 1 92px;max-width:92px}.price-cover figcaption{font-size:11px}.price-cover figcaption strong{font-size:12px}}
-</style><header><h1>novelography.</h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><a href="?view=home" data-view="home">Home</a><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=bookshelf" data-view="bookshelf">My Bookshelf</a><a href="?view=timeline" data-view="timeline">Price Timeline</a></nav><main><section class="panel account-compact" id="account" hidden><div class="bar"><strong>My account</strong><button id="accountOpen">Sign in / Register</button><button id="profileOpen" hidden>My profile</button><button id="logout" hidden>Sign out</button></div><p id="accountStatus" class="muted" role="status">Guest mode · Your collection stays on this device.</p><button id="retrySync" hidden>Retry sync</button><button id="mergeGuest" hidden>Merge guest collection</button></section>
+
+/* Spinner Rack prototype: tiered wire-rack shelves, CSS only. */
+.nav-short{display:none}
+@media(max-width:700px){.nav-long{display:none}.nav-short{display:inline}.site-nav a{padding:10px 7px;font-size:13px}}
+@media(max-width:380px){.site-nav a{padding:10px 4px;font-size:12px}}
+#rackPage{max-width:100%;overflow-x:clip}
+.rack-intro{font-size:15px;line-height:1.55;max-width:68ch}
+.rack-controls{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:16px 0 6px}
+.rack-controls label{font-size:12px;font-weight:700;display:flex;flex-direction:column;gap:4px}
+.rack-controls select,.rack-controls button{padding:8px 10px;font-size:14px}
+.rack-spin{font-weight:700;background:var(--bookshop-header,#795048);color:var(--bookshop-on-dark,#fffaf1);border-color:var(--bookshop-header,#795048)}
+.rack-spin:hover{background:var(--bookshop-link,#795048)}
+.rack-status{font-size:13px;color:var(--bookshop-muted,#6b574a);margin:4px 0 14px}
+.rack-frame{position:relative;padding:26px 18px 10px;border:3px solid var(--bookshop-border,#a47b53);border-radius:14px;background:linear-gradient(180deg,color-mix(in srgb,var(--bookshop-panel,#fffaf1) 72%,transparent),color-mix(in srgb,var(--bookshop-nav,#d9c9b0) 45%,transparent));box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--bookshop-border,#a47b53) 35%,transparent),0 10px 24px #38312c22;perspective:1100px}
+.rack-frame::before{content:"";position:absolute;left:50%;top:8px;bottom:8px;width:6px;transform:translateX(-50%);border-radius:3px;background:linear-gradient(90deg,#0002,var(--bookshop-border,#a47b53),#fff5,var(--bookshop-border,#a47b53),#0002);opacity:.55;pointer-events:none}
+.rack-sign{position:relative;z-index:1;width:fit-content;max-width:100%;margin:-42px auto 18px;padding:5px 18px;border:2px solid var(--bookshop-border,#a47b53);border-radius:999px;background:var(--bookshop-panel,#fffaf1);font:900 15px Fraunces,Georgia,serif;letter-spacing:.08em;text-transform:uppercase;color:var(--bookshop-header,#795048);text-align:center}
+.rack-tier{position:relative;z-index:1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px 14px;padding:8px 6px 0;margin:0 0 30px}
+.rack-tier::after{content:"";position:absolute;left:-4px;right:-4px;bottom:-13px;height:14px;border-top:3px solid var(--bookshop-border,#a47b53);border-bottom:2px solid color-mix(in srgb,var(--bookshop-border,#a47b53) 65%,transparent);background:repeating-linear-gradient(90deg,transparent 0 26px,color-mix(in srgb,var(--bookshop-border,#a47b53) 55%,transparent) 26px 28px);transform:skewX(-8deg);pointer-events:none}
+.rack-book{min-width:0;text-decoration:none;color:var(--bookshop-text,#38312c);transform:rotate(var(--tilt,0deg));transform-origin:50% 100%;transition:transform .18s ease}
+.rack-book:hover,.rack-book:focus-visible{transform:rotate(0deg) translateY(-5px) scale(1.03);z-index:2}
+.rack-book img{display:block;width:100%;aspect-ratio:2/3;object-fit:contain;background:var(--bookshop-bg,#f3ebdd);border:1px solid var(--bookshop-border,#a47b53);box-shadow:3px 5px 9px #38312c33}
+.rack-caption{display:block;margin-top:6px;font-size:11px;line-height:1.3;text-align:center;color:var(--bookshop-muted,#6b574a);overflow-wrap:break-word}
+.rack-caption strong{display:block;font-size:12px;color:var(--bookshop-text,#38312c)}
+.rack-empty{position:relative;z-index:1;text-align:center;padding:28px 10px;color:var(--bookshop-muted,#6b574a)}
+@keyframes rackSpin{0%{transform:rotateY(0)}45%{transform:rotateY(72deg) scale(.985)}100%{transform:rotateY(0)}}
+.rack-frame.spinning{animation:rackSpin .62s ease-in-out;transform-origin:50% 50%}
+@media(max-width:900px){.rack-tier{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:480px){.rack-frame{padding:24px 10px 4px}.rack-tier{gap:14px 10px;padding-inline:2px}.rack-caption{font-size:10px}.rack-caption strong{font-size:11px}.rack-controls label{flex:1 1 42%}.rack-controls select{width:100%}}
+@media(prefers-reduced-motion:reduce){.rack-frame.spinning{animation:none}.rack-book{transition:none}.rack-book:hover,.rack-book:focus-visible{transform:none}}
+@media print{.rack-controls{display:none!important}}
+</style><header><h1>novelography.</h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><a href="?view=home" data-view="home">Home</a><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=bookshelf" data-view="bookshelf" aria-label="My Bookshelf"><span class="nav-long">My Bookshelf</span><span class="nav-short">Bookshelf</span></a><a href="?view=timeline" data-view="timeline" aria-label="Price Timeline"><span class="nav-long">Price Timeline</span><span class="nav-short">Timeline</span></a><a href="?view=rack" data-view="rack" aria-label="Spinner Rack"><span class="nav-long">Spinner Rack</span><span class="nav-short">Rack</span></a></nav><main><section class="panel account-compact" id="account" hidden><div class="bar"><strong>My account</strong><button id="accountOpen">Sign in / Register</button><button id="profileOpen" hidden>My profile</button><button id="logout" hidden>Sign out</button></div><p id="accountStatus" class="muted" role="status">Guest mode · Your collection stays on this device.</p><button id="retrySync" hidden>Retry sync</button><button id="mergeGuest" hidden>Merge guest collection</button></section>
 <dialog id="collector" aria-labelledby="profileTitle">
 <div class="bar"><strong>Private · Only you</strong><button id="dismissProfile">Close</button></div>
 <h2 id="profileTitle">Collector profile</h2>
@@ -590,6 +620,18 @@ header p{font-size:16px}
 <li>Late-era $10.99 and $11.99 mass-market prices from publisher catalog listings, Simon &amp; Schuster. Further reading: Paula Rabinowitz, <em>American Pulp: How Paperbacks Brought Modernism to Main Street</em>; Thomas L. Bonn, <em>Under Cover: An Illustrated History of American Mass Market Paperbacks</em>; Piet Schreuders, <em>Paperbacks, U.S.A.</em></li>
 </ul>
 </section>
+<section id="rackPage" hidden>
+<h2>The Spinner Rack</h2>
+<p class="rack-intro">Face-out, the way the drugstore rack showed them. Every cover here is a traced first edition from the catalog; spin the rack for a fresh handful, or narrow it by decade and genre. Tap a cover to open that author's page.</p>
+<div class="rack-controls">
+<label>Decade<select id="rackDecade"><option value="">All decades</option></select></label>
+<label>Genre<select id="rackGenre"><option value="">All genres</option></select></label>
+<button id="rackShuffle" type="button">Shuffle rack</button>
+<button id="rackSpin" class="rack-spin" type="button">Spin the rack</button>
+</div>
+<p class="rack-status" id="rackStatus" role="status"></p>
+<div class="rack-frame" id="rackFrame"><div class="rack-sign">Paperbacks</div><div id="rackTiers"></div></div>
+</section>
 <section id="authorsPage" hidden>
 <h2>Authors</h2>
 <input id="authorSearch" type="search" placeholder="Find an author or pen name…" aria-label="Find an author or pen name">
@@ -625,7 +667,7 @@ const allRows=Object.entries(data).flatMap(([a,bs])=>bs.map(b=>({a,b})));
 const authorURL=name=>'?author='+encodeURIComponent(name);
 function themeHref(href){const url=new URL(href,location.href);if(document.documentElement.dataset.theme)url.searchParams.set('theme',document.documentElement.dataset.theme);else url.searchParams.set('theme','');url.searchParams.delete('font');return url.pathname+url.search+url.hash;}
 function routeLink(label,href){const link=el('a',label);link.href=themeHref(href);link.onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate(href)};return link}
-function applyRoute(){const params=new URLSearchParams(location.search);applyPreviewTheme('disaster');for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);$('backAuthors').href=themeHref('?view=authors');const author=params.get('author'),view=params.get('view');active=author&&Object.hasOwn(data,author)?author:null;page=active?'author':params.has('q')?'books':['home','authors','books','bookshelf','timeline'].includes(view)?view:'home';mine=page==='bookshelf';$('q').value=page==='books'?(params.get('q')||'').slice(0,200):'';$('authorSearch').value='';$('category').value='all';$('missing').checked=false;for(const id of ['decade','genre','publisher','format','publicationType'])setFilterValue(id,page==='books'?params.get(id):'');refreshSubgenres(page==='books'?params.get('subgenre'):'');render()}
+function applyRoute(){const params=new URLSearchParams(location.search);applyPreviewTheme('disaster');for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);$('backAuthors').href=themeHref('?view=authors');const author=params.get('author'),view=params.get('view');active=author&&Object.hasOwn(data,author)?author:null;page=active?'author':params.has('q')?'books':['home','authors','books','bookshelf','timeline','rack'].includes(view)?view:'home';mine=page==='bookshelf';$('q').value=page==='books'?(params.get('q')||'').slice(0,200):'';$('authorSearch').value='';$('category').value='all';$('missing').checked=false;for(const id of ['decade','genre','publisher','format','publicationType'])setFilterValue(id,page==='books'?params.get(id):'');refreshSubgenres(page==='books'?params.get('subgenre'):'');render()}
 function navigate(href){history.pushState({},'',themeHref(href));applyRoute();window.scrollTo(0,0)}
 window.addEventListener('popstate',applyRoute);
 for(const link of $('siteNav').querySelectorAll('a'))link.onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate(link.getAttribute('href'))};
@@ -751,6 +793,68 @@ function addAuthorPortrait(target,name){
   figure.append(portraitPrint(name),caption);
   target.append(figure);
 }
+
+/* Spinner Rack: random face-out tiers from traced first-edition covers. */
+const rackPriceEra=y=>y<1950?'25¢ era':y<1960?'25–50¢ era':y<1970?'60–95¢ era':y<1980?'$1.25–$2.50 era':y<1990?'$2.95–$4.95 era':y<2000?'$5.99–$6.99 era':y<2006?'$7.99 era':'$9.99+ tall-rack era';
+let rackPool=null,rackCurrent=[];
+function buildRackPool(){
+ if(rackPool)return rackPool;
+ rackPool=[];
+ for(const {a,b} of allRows){
+  const photos=typeof firstEditionCovers==='function'?firstEditionCovers(key(a,b)):[];
+  if(!photos.length)continue;
+  const photo=photos.find(x=>x.label==='Mass Market')||photos.find(x=>x.format==='paperback')||photos[0];
+  const genres=Object.keys(genresOf(a,b)).filter(g=>g!=='Unclassified');
+  rackPool.push({a,b,photo,genres,decade:Math.floor((photo.year||b[0])/10)*10});
+ }
+ const decades=[...new Set(rackPool.map(x=>x.decade))].sort((x,y)=>x-y);
+ fillOptions('rackDecade',decades.map(y=>[String(y),y+'s']));
+ const genres=[...new Set(rackPool.flatMap(x=>x.genres))].sort();
+ fillOptions('rackGenre',genres.map(g=>[g,g]));
+ return rackPool;
+}
+function rackFiltered(){
+ const pool=buildRackPool(),d=$('rackDecade').value,g=$('rackGenre').value;
+ return pool.filter(x=>(!d||x.decade===Number(d))&&(!g||x.genres.includes(g)));
+}
+function shuffled(list){const a=list.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function drawRack(){
+ const pool=rackFiltered(),perTier=window.innerWidth<=900?3:6,tiers=4,count=Math.min(pool.length,perTier*tiers);
+ rackCurrent=shuffled(pool).slice(0,count);
+ const target=$('rackTiers');target.replaceChildren();
+ if(!rackCurrent.length){target.append(el('p','No covered titles match that combination yet. Try another decade or genre.','rack-empty'))}
+ for(let t=0;t<tiers;t++){
+  const row=rackCurrent.slice(t*perTier,(t+1)*perTier);if(!row.length)break;
+  const tier=el('div','','rack-tier');
+  row.forEach((item,i)=>{
+   const link=routeLink('',authorURL(item.a));link.className='rack-book';
+   link.style.setProperty('--tilt',(((t*7+i*3)%5)-2)*.7+'deg');
+   const era=rackPriceEra(item.photo.year||item.b[0]);
+   link.title=item.b[1]+' — '+item.a+' · '+(item.photo.label||'First edition')+', '+(item.photo.year||item.b[0])+' · '+era;
+   link.setAttribute('aria-label',link.title);
+   const img=el('img','');img.src='./first-editions/'+item.photo.file;img.loading='lazy';img.alt=item.b[1]+' first-edition cover';img.onerror=()=>{link.remove()};
+   const cap=el('span','','rack-caption');cap.append(el('strong',item.b[1]),document.createTextNode(item.a+' · '+(item.photo.year||item.b[0])+' · '+era));
+   link.append(img,cap);tier.append(link);
+  });
+  target.append(tier);
+ }
+ $('rackStatus').textContent=pool.length?('Showing '+rackCurrent.length+' of '+pool.length+' covered titles'+($('rackDecade').value||$('rackGenre').value?' matching your filters':'')+'.'):'';
+}
+let rackDrawn=false;
+function renderRack(){buildRackPool();if(!rackDrawn){drawRack();rackDrawn=true}}
+$('rackDecade').onchange=drawRack;
+$('rackGenre').onchange=drawRack;
+$('rackShuffle').onclick=drawRack;
+$('rackSpin').onclick=()=>{
+ const frame=$('rackFrame'),reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(reduced){drawRack();return}
+ frame.classList.remove('spinning');void frame.offsetWidth;frame.classList.add('spinning');
+ setTimeout(drawRack,300);
+ frame.addEventListener('animationend',()=>frame.classList.remove('spinning'),{once:true});
+};
+let rackResizeTimer=null;
+window.addEventListener('resize',()=>{if(page!=='rack')return;clearTimeout(rackResizeTimer);rackResizeTimer=setTimeout(()=>{const perTier=window.innerWidth<=900?3:6;if(rackCurrent.length&&rackCurrent.length!==Math.min(rackFiltered().length,perTier*4))drawRack()},180)});
+
 function renderHome(){const names=Object.keys(profiles),feature=$('homeFeature'),recent=$('homeRecent');feature.replaceChildren();recent.replaceChildren();if(!names.length){feature.hidden=true;recent.hidden=true;return};const pick=names[Math.floor(Date.now()/86400000)%names.length],info=profiles[pick];feature.hidden=false;feature.append(el('h3','Featured Author'));const title=el('h2','');title.append(routeLink(pick,authorURL(pick)));feature.append(title);addAuthorPortrait(feature,pick);feature.append(el('p',info.years,'muted'),el('p',info.bio));const others=names.slice().reverse().filter(n=>n!==pick).slice(0,10);recent.hidden=!others.length;recent.append(el('h3','Recent Author Profiles'));for(const name of others){const line=el('div','','recent-author');
   const link=routeLink(name,authorURL(name));
   link.replaceChildren(el('span',name));
@@ -762,9 +866,9 @@ function renderAuthors(){const target=$('authors');target.replaceChildren();let 
 function compareBookOrder(x,y,order){const title=(a,b)=>a.b[1].localeCompare(b.b[1],undefined,{sensitivity:'base',ignorePunctuation:true});return order==='az'||order==='za'?(order==='az'?1:-1)*title(x,y)||x.b[0]-y.b[0]||x.a.localeCompare(y.a):(order==='desc'?-1:1)*(x.b[0]-y.b[0])||title(x,y)||x.a.localeCompare(y.a)}
 function render(){
  mine=page==='bookshelf';const authorPage=page==='author',booksPage=page==='books',catalog=authorPage||booksPage||mine;
- $('homePage').hidden=page!=='home';$('timelinePage').hidden=page!=='timeline';$('authorsPage').hidden=page!=='authors';$('booksSearch').hidden=!booksPage;$('catalogPage').hidden=!catalog;$('account').hidden=!mine;
+ $('homePage').hidden=page!=='home';$('timelinePage').hidden=page!=='timeline';$('rackPage').hidden=page!=='rack';$('authorsPage').hidden=page!=='authors';$('booksSearch').hidden=!booksPage;$('catalogPage').hidden=!catalog;$('account').hidden=!mine;
  for(const link of $('siteNav').querySelectorAll('a')){const selected=link.dataset.view===(authorPage?'authors':page);if(selected)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')}
- if(page==='home'){renderHome();return}if(page==='timeline'){return}if(page==='authors'){renderAuthors();return}
+ if(page==='home'){renderHome();return}if(page==='timeline'){return}if(page==='rack'){renderRack();return}if(page==='authors'){renderAuthors();return}
  $('backAuthors').hidden=!authorPage;
  $('bibliographyFilters').hidden=!authorPage;$('missingLabel').hidden=mine;$('export').hidden=!mine;$('import').hidden=!mine;$('print').hidden=booksPage;$('collectionTools').hidden=false;
  let q=booksPage?$('q').value.trim().toLowerCase():'';
