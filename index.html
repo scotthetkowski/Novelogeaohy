@@ -530,7 +530,7 @@ for(let {a,b} of rows){
   for(const e of alternate)addEdition(e,false);
   const bookDescription=typeof bookDescriptions!=='undefined'?bookDescriptions[key(a,b)]:null;
   if(bookDescription)c.append(el('p',bookDescription,'book-description'));
-  if(context)c.append(el('p',context,'book-context'));
+  if(context){const cx=el('p',context,'book-context');cx.style.fontStyle='italic';c.append(cx)}
   const sources=el('details','','book-source');
   sources.append(el('summary','Sources'));
   let hasSources=false;
