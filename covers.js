@@ -205,12 +205,124 @@ const bookCovers = {
       "source": "https://en.wikipedia.org/wiki/Wheels_(novel)"
     }
   ],
+  "Arthur Herzog III::Aries Rising": [
+    {
+      "file": "arthur-herzog-iii-aries-rising-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1980,
+      "source": "https://openlibrary.org/isbn/9780399900884"
+    }
+  ],
+  "Arthur Herzog III::Earthsound": [
+    {
+      "file": "arthur-herzog-iii-earthsound-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1975,
+      "source": "https://www.abebooks.com/first-edition/Earthsound-Arthur-Herzog-Simon-Schuster/31475575393/bd"
+    }
+  ],
+  "Arthur Herzog III::Glad to Be Here": [
+    {
+      "file": "arthur-herzog-iii-glad-to-be-here-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1979,
+      "source": "https://openlibrary.org/isbn/9780690018189"
+    }
+  ],
   "Arthur Herzog III::Heat": [
     {
       "file": "arthur-herzog-iii-heat-hardcover.jpg",
       "format": "hardcover",
       "year": 1977,
       "source": "https://www.abebooks.com/first-edition/Heat-Arthur-Herzog-Simon-Schuster/31242192019/bd"
+    }
+  ],
+  "Arthur Herzog III::Icetopia": [
+    {
+      "file": "arthur-herzog-iii-icetopia-paperback.jpg",
+      "format": "paperback",
+      "year": 2004,
+      "source": "https://www.iuniverse.com/en/bookstore/bookdetails/125682-icetopia"
+    }
+  ],
+  "Arthur Herzog III::Imortalon": [
+    {
+      "file": "arthur-herzog-iii-imortalon-paperback.jpg",
+      "format": "paperback",
+      "year": 2004,
+      "source": "https://www.iuniverse.com/en/bookstore/bookdetails/125680-imortalon"
+    }
+  ],
+  "Arthur Herzog III::IQ 83": [
+    {
+      "file": "arthur-herzog-iii-iq-83-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1978,
+      "source": "https://openlibrary.org/isbn/9780671229061"
+    }
+  ],
+  "Arthur Herzog III::L*S*I*T*T": [
+    {
+      "file": "arthur-herzog-iii-l-s-i-t-t-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1983,
+      "source": "https://www.abebooks.com/9780877954705/LSITT-Herzog-Arthur-9780877959/plp"
+    }
+  ],
+  "Arthur Herzog III::Make Us Happy": [
+    {
+      "file": "arthur-herzog-iii-make-us-happy-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1978,
+      "source": "https://openlibrary.org/books/OL4718037M"
+    }
+  ],
+  "Arthur Herzog III::Orca": [
+    {
+      "file": "arthur-herzog-iii-orca-paperback.jpg",
+      "format": "paperback",
+      "year": 1977,
+      "source": "https://sf-encyclopedia.com/entry/herzog_arthur"
+    }
+  ],
+  "Arthur Herzog III::Polar Swap": [
+    {
+      "file": "arthur-herzog-iii-polar-swap-paperback.jpg",
+      "format": "paperback",
+      "year": 2008,
+      "source": "https://www.waterstones.com/book/9781440108280"
+    }
+  ],
+  "Arthur Herzog III::The Craving": [
+    {
+      "file": "arthur-herzog-iii-the-craving-paperback.jpg",
+      "format": "paperback",
+      "year": 1982,
+      "source": "https://openlibrary.org/isbn/9780440110149"
+    }
+  ],
+  "Arthur Herzog III::The Swarm": [
+    {
+      "file": "arthur-herzog-iii-the-swarm-hardcover.jpg",
+      "format": "hardcover",
+      "year": 1974,
+      "source": "https://openlibrary.org/isbn/9780671217099"
+    }
+  ],
+  "Arthur Herzog III::The Town That Moved to Mexico": [
+    {
+      "file": "arthur-herzog-iii-the-town-that-moved-to-mexico-paperback.jpg",
+      "format": "paperback",
+      "year": 2004,
+      "source": "https://openlibrary.org/isbn/9780595309542"
+    }
+  ],
+  "Arthur Herzog III::The Village Buyers": [
+    {
+      "file": "arthur-herzog-iii-the-village-buyers-paperback.jpg",
+      "format": "paperback",
+      "year": 2003,
+      "source": "https://www.iuniverse.com/en/bookstore/bookdetails/110601-The-Village-Buyers"
     }
   ],
   "Frank Herbert::Dune": [
