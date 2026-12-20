@@ -4,6 +4,7 @@ function collectorProfile(client, account) {
   const fields = form.elements;
   const message = $('profileMessage');
   const photo = $('portrait');
+  const visibility = $('profileVisibility');
   let revision = 0;
 
   function portrait(url) {
@@ -19,6 +20,7 @@ function collectorProfile(client, account) {
     form.hidden = true;
     portrait(null);
     message.textContent = $('membership').textContent = $('statistics').textContent = '';
+    visibility.textContent = '';
   }
   dialog.oncancel = () => clear();
   $('dismissProfile').onclick = clear;
@@ -43,12 +45,15 @@ function collectorProfile(client, account) {
     message.textContent = 'Loading profile…';
     try {
       const {data: row, error} = await client.from('collector_profiles')
-        .select('username,display_name,bio,favorite_authors,avatar').eq('user_id', user.id).maybeSingle();
+        .select('username,bio,favorite_authors,avatar,profile_public,shelf_public').eq('user_id', user.id).maybeSingle();
       if (request !== revision) return;
       if (error) throw error;
-      for (const field of ['username','display_name','bio','favorite_authors'])
+      for (const field of ['username','bio','favorite_authors'])
         fields[field].value = row?.[field] || '';
       portrait(row?.avatar);
+      visibility.textContent = row?.profile_public
+        ? (row.shelf_public ? 'Public profile · Public bookshelf' : 'Public profile · Private bookshelf')
+        : 'Private · Only you';
       fields.editor.disabled = false;
       form.hidden = false;
       message.textContent = '';
@@ -90,13 +95,15 @@ function collectorProfile(client, account) {
     if (!user) return;
     const request = revision;
     const row = {user_id:user.id, avatar:photo.getAttribute('src')};
-    for (const field of ['username','display_name','bio','favorite_authors'])
+    for (const field of ['username','bio','favorite_authors'])
       row[field] = fields[field].value.trim();
     row.username = row.username.toLowerCase();
-    if (!row.display_name) {
-      message.textContent = 'Enter a display name.';
+    if (!/^[a-z0-9_]{3,24}$/.test(row.username)) {
+      message.textContent = 'Choose a username with 3–24 letters, numbers or underscores.';
       return;
     }
+    // The legacy required column mirrors the username; it is never a separate identity.
+    row.display_name = row.username;
     fields.editor.disabled = true;
     message.textContent = 'Saving…';
     try {
@@ -104,10 +111,10 @@ function collectorProfile(client, account) {
       if (request !== revision) return;
       if (error) throw error;
       fields.username.value = row.username;
-      message.textContent = 'Private profile saved.';
+      message.textContent = 'Profile saved.';
     } catch (error) {
       if (request === revision) message.textContent = error.code === '23505'
-        ? 'Username or display name unavailable.' : 'Could not save. Please try again.';
+        ? 'That username is already taken.' : 'Could not save. Please try again.';
     } finally {
       if (request === revision) fields.editor.disabled = false;
     }
