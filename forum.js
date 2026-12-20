@@ -1,7 +1,7 @@
 /* A classic public message board. The database enforces identity, ownership and moderation. */
 function collectorForum(client, account) {
   const root=$('forumContent'), message=$('forumMessage');
-  const categories=['General Discussion','Vintage Paperbacks','First Editions & Identification','Rare Finds & Collections','Authors & Books','Catalog Suggestions'];
+  const categories=['General Discussion','Authors & Books','Vintage Paperbacks','First Editions & Identification','Rare Finds & Collections','Catalog Suggestions'];
   const topicColumns='id,author_username,category,title,body,created_at,edited_at,locked';
   const replyColumns='id,topic_id,author_username,body,created_at,edited_at';
   const size=25, route='?view=forum';
