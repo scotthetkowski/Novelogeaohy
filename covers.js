@@ -6773,3 +6773,617 @@ Object.assign(bookCovers, {
   }
  ]
 });
+
+// Greg Bear first-edition covers, traced per edition record.
+Object.assign(bookCovers, {
+ "Greg Bear::Hegira": [
+  {
+   "file": "greg-bear-hegira-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1988,
+   "source": "https://pictures.abebooks.com/inventory/31764410089._SL500_.jpg"
+  },
+  {
+   "file": "greg-bear-hegira-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1979,
+   "source": "https://pictures.abebooks.com/inventory/30304981041._SL500_.jpg"
+  }
+ ],
+ "Greg Bear::Psychlone": [
+  {
+   "file": "greg-bear-psychlone-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1990,
+   "source": "https://d3525k1ryd2155.cloudfront.net/h/971/039/249039971.0.m.1.jpg"
+  },
+  {
+   "file": "greg-bear-psychlone-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1979,
+   "source": "https://pictures.abebooks.com/inventory/31839549437._SL500_.jpg"
+  }
+ ],
+ "Greg Bear::Beyond Heaven's River": [
+  {
+   "file": "greg-bear-beyond-heavens-river-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1989,
+   "source": "https://pictures.abebooks.com/inventory/32035320777._SL500_.jpg"
+  },
+  {
+   "file": "greg-bear-beyond-heavens-river-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1980,
+   "source": "https://pictures.abebooks.com/inventory/30796113494._SL500_.jpg"
+  }
+ ],
+ "Greg Bear::Strength of Stones": [
+  {
+   "file": "greg-bear-strength-of-stones-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1991,
+   "source": "https://robertgavora.cdn.bibliopolis.com/pictures/48308.jpg?width=800&height=1067&fit=bounds&auto=webp&v=1603144549"
+  },
+  {
+   "file": "greg-bear-strength-of-stones-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1981,
+   "source": "https://pictures.abebooks.com/inventory/30902641775._SL500_.jpg"
+  }
+ ],
+ "Greg Bear::The Wind from a Burning Woman": [
+  {
+   "file": "greg-bear-the-wind-from-a-burning-woman-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1983,
+   "source": "https://pictures.abebooks.com/inventory/32562375049._SL500_.jpg"
+  },
+  {
+   "file": "greg-bear-the-wind-from-a-burning-woman-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1984,
+   "source": "https://d3525k1ryd2155.cloudfront.net/h/212/604/1386604212.0.l.jpg"
+  }
+ ],
+ "Greg Bear::Corona": [
+  {
+   "file": "greg-bear-corona-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1985,
+   "source": "https://pictures.abebooks.com/inventory/31847173612._SL500_.jpg"
+  },
+  {
+   "file": "greg-bear-corona-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1984,
+   "source": "https://pictures.abebooks.com/inventory/22487095375._SL500_.jpg"
+  }
+ ],
+ "Greg Bear::The Infinity Concerto": [
+  {
+   "file": "greg-bear-the-infinity-concerto-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1988,
+   "source": "https://d3525k1ryd2155.cloudfront.net/h/977/038/1602038977.0.l.jpg"
+  },
+  {
+   "file": "greg-bear-the-infinity-concerto-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1984,
+   "source": "https://d3525k1ryd2155.cloudfront.net/h/908/899/1451899908.0.m.jpg"
+  }
+ ],
+ "Greg Bear::Blood Music": [
+  {
+   "file": "greg-bear-blood-music-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1985,
+   "source": "https://pictures.abebooks.com/inventory/32413815010._SL500_.jpg"
+  },
+  {
+   "file": "greg-bear-blood-music-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1986,
+   "source": "https://pictures.abebooks.com/inventory/32482922183._SL500_.jpg"
+  }
+ ],
+ "Greg Bear::Eon": [
+  {
+   "file": "greg-bear-eon-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1985,
+   "source": "https://pictures.abebooks.com/inventory/32396843372._SL500_.jpg"
+  },
+  {
+   "file": "greg-bear-eon-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1986,
+   "source": "https://d3525k1ryd2155.cloudfront.net/h/410/940/1383940410.0.l.jpg"
+  }
+ ],
+ "Greg Bear::The Serpent Mage": [
+  {
+   "file": "greg-bear-the-serpent-mage-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1988,
+   "source": "https://pictures.abebooks.com/inventory/30744912919._SL500_.jpg"
+  },
+  {
+   "file": "greg-bear-the-serpent-mage-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1986,
+   "source": "https://pictures.abebooks.com/inventory/22598032205._SL500_.jpg"
+  }
+ ],
+ "Greg Bear::The Forge of God": [
+  {
+   "file": "greg-bear-the-forge-of-god-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1987,
+   "source": "https://pictures.abebooks.com/inventory/1389944182._SL1500_.jpg"
+  },
+  {
+   "file": "greg-bear-the-forge-of-god-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1988,
+   "source": "https://pictures.abebooks.com/isbn/9780812531671-us.jpg"
+  }
+ ],
+ "Greg Bear::Eternity": [
+  {
+   "file": "greg-bear-eternity-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1988,
+   "source": "https://pictures.abebooks.com/isbn/9780446514026-us._SL300_.jpg"
+  },
+  {
+   "file": "greg-bear-eternity-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1989,
+   "source": "https://pictures.abebooks.com/isbn/9780445205475-us.jpg"
+  }
+ ],
+ "Greg Bear::Tangents": [
+  {
+   "file": "greg-bear-tangents-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1989,
+   "source": "https://pictures.abebooks.com/inventory/30773963086._SL300_.jpg"
+  },
+  {
+   "file": "greg-bear-tangents-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1990,
+   "source": "https://pictures.abebooks.com/inventory/7382520033._SL300_.jpg"
+  }
+ ],
+ "Greg Bear::Queen of Angels": [
+  {
+   "file": "greg-bear-queen-of-angels-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1990,
+   "source": "https://pictures.abebooks.com/isbn/9780446514002-us.jpg"
+  }
+ ],
+ "Greg Bear::Heads": [
+  {
+   "file": "greg-bear-heads-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1990,
+   "source": "https://pictures.abebooks.com/isbn/9780712636780-us.jpg"
+  },
+  {
+   "file": "greg-bear-heads-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1992,
+   "source": "https://pictures.abebooks.com/isbn/9780812519969-us._SL300_.jpg"
+  }
+ ],
+ "Greg Bear::Anvil of Stars": [
+  {
+   "file": "greg-bear-anvil-of-stars-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1992,
+   "source": "https://pictures.abebooks.com/isbn/9780712638852-us.jpg"
+  },
+  {
+   "file": "greg-bear-anvil-of-stars-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1993,
+   "source": "https://pictures.abebooks.com/isbn/9780446364034-us.jpg"
+  }
+ ],
+ "Greg Bear::Moving Mars": [
+  {
+   "file": "greg-bear-moving-mars-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1993,
+   "source": "https://pictures.abebooks.com/inventory/32505182501._SL300_.jpg"
+  },
+  {
+   "file": "greg-bear-moving-mars-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1994,
+   "source": "https://pictures.abebooks.com/isbn/9780812524802-us.jpg"
+  }
+ ],
+ "Greg Bear::Legacy": [
+  {
+   "file": "greg-bear-legacy-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1995,
+   "source": "https://pictures.abebooks.com/isbn/9780312855161-us.jpg"
+  },
+  {
+   "file": "greg-bear-legacy-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1996,
+   "source": "https://pictures.abebooks.com/isbn/9780812524819-us.jpg"
+  }
+ ],
+ "Greg Bear::Slant": [
+  {
+   "file": "greg-bear-slant-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1997,
+   "source": "https://pictures.abebooks.com/inventory/22880389513._SL300_.jpg"
+  },
+  {
+   "file": "greg-bear-slant-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1998,
+   "source": "https://pictures.abebooks.com/isbn/9780812524826-us.jpg"
+  }
+ ],
+ "Greg Bear::Foundation and Chaos": [
+  {
+   "file": "greg-bear-foundation-and-chaos-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1998,
+   "source": "https://pictures.abebooks.com/isbn/9780061052422-us.jpg"
+  },
+  {
+   "file": "greg-bear-foundation-and-chaos-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1999,
+   "source": "https://pictures.abebooks.com/isbn/9780061056406-us.jpg"
+  }
+ ],
+ "Greg Bear::Dinosaur Summer": [
+  {
+   "file": "greg-bear-dinosaur-summer-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1998,
+   "source": "https://www.abebooks.com/book-search/isbn/9780446520980/"
+  },
+  {
+   "file": "greg-bear-dinosaur-summer-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1999,
+   "source": "https://www.abebooks.com/book-search/isbn/9780446606660/"
+  }
+ ],
+ "Greg Bear::Darwin's Radio": [
+  {
+   "file": "greg-bear-darwins-radio-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1999,
+   "source": "https://www.abebooks.com/book-search/isbn/9780002257312/"
+  },
+  {
+   "file": "greg-bear-darwins-radio-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2000,
+   "source": "https://books.google.com/books/content?id=pUvpqHx_AdIC&printsec=frontcover&img=1&zoom=0"
+  }
+ ],
+ "Greg Bear::Rogue Planet": [
+  {
+   "file": "greg-bear-rogue-planet-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2000,
+   "source": "https://www.abebooks.com/book-search/isbn/9780345435385/"
+  },
+  {
+   "file": "greg-bear-rogue-planet-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2001,
+   "source": "https://isfdb.stoecker.eu/images/5/5f/RGPLNTSTRW2001.jpg"
+  }
+ ],
+ "Greg Bear::Vitals": [
+  {
+   "file": "greg-bear-vitals-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2002,
+   "source": "https://www.abebooks.com/book-search/isbn/9780345435286/"
+  },
+  {
+   "file": "greg-bear-vitals-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2003,
+   "source": "https://www.gregbear.com/covers/large/vitals_alt5.jpg"
+  }
+ ],
+ "Greg Bear::The Collected Stories of Greg Bear": [
+  {
+   "file": "greg-bear-the-collected-stories-of-greg-bear-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2002,
+   "source": "https://www.abebooks.com/book-search/isbn/9780765301604/"
+  },
+  {
+   "file": "greg-bear-the-collected-stories-of-greg-bear-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2003,
+   "source": "https://www.abebooks.com/book-search/isbn/9780765301611/"
+  }
+ ],
+ "Greg Bear::Darwin's Children": [
+  {
+   "file": "greg-bear-darwins-children-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2003,
+   "source": "https://www.gregbear.com/covers/large/darwinschildren.jpg"
+  },
+  {
+   "file": "greg-bear-darwins-children-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2004,
+   "source": "https://isfdb.stoecker.eu/images/e/e6/DRWNSCHLD2004.jpg"
+  }
+ ],
+ "Greg Bear::Dead Lines": [
+  {
+   "file": "greg-bear-dead-lines-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2004,
+   "source": "https://pictures.abebooks.com/inventory/30818168022._SL500_.jpg"
+  },
+  {
+   "file": "greg-bear-dead-lines-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2005,
+   "source": "https://www.abebooks.com/book-search/isbn/9780345448385/"
+  }
+ ],
+ "Greg Bear::Quantico": [
+  {
+   "file": "greg-bear-quantico-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2005,
+   "source": "https://www.abebooks.com/book-search/isbn/9780007129782/"
+  },
+  {
+   "file": "greg-bear-quantico-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2008,
+   "source": "https://pictures.abebooks.com/isbn/9781593154738-us.jpg"
+  }
+ ],
+ "Greg Bear::City at the End of Time": [
+  {
+   "file": "greg-bear-city-at-the-end-of-time-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2008,
+   "source": "https://www.abebooks.com/book-search/isbn/9780575081888/"
+  },
+  {
+   "file": "greg-bear-city-at-the-end-of-time-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2008,
+   "source": "https://www.abebooks.com/book-search/isbn/9780575081895/"
+  }
+ ],
+ "Greg Bear::Mariposa": [
+  {
+   "file": "greg-bear-mariposa-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2009,
+   "source": "https://pictures.abebooks.com/isbn/9781593154974-us.jpg"
+  },
+  {
+   "file": "greg-bear-mariposa-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2010,
+   "source": "https://pictures.abebooks.com/isbn/9781593155926-us.jpg"
+  }
+ ],
+ "Greg Bear::Hull Zero Three": [
+  {
+   "file": "greg-bear-hull-zero-three-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2010,
+   "source": "https://pictures.abebooks.com/isbn/9780316072816-us.jpg"
+  },
+  {
+   "file": "greg-bear-hull-zero-three-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2011,
+   "source": "https://pictures.abebooks.com/isbn/9780316072809-us.jpg"
+  }
+ ],
+ "Greg Bear::Halo: Cryptum": [
+  {
+   "file": "greg-bear-halo-cryptum-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2011,
+   "source": "https://pictures.abebooks.com/isbn/9780765323965-us.jpg"
+  },
+  {
+   "file": "greg-bear-halo-cryptum-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2011,
+   "source": "https://pictures.abebooks.com/isbn/9780765330048-us.jpg"
+  }
+ ],
+ "Greg Bear::Halo: Primordium": [
+  {
+   "file": "greg-bear-halo-primordium-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2012,
+   "source": "https://pictures.abebooks.com/isbn/9780765323972-us.jpg"
+  }
+ ],
+ "Greg Bear::The Mongoliad: Book One": [
+  {
+   "file": "greg-bear-the-mongoliad-book-one-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2012,
+   "source": "https://pictures.abebooks.com/isbn/9781612184692-us.jpg"
+  },
+  {
+   "file": "greg-bear-the-mongoliad-book-one-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2012,
+   "source": "https://pictures.abebooks.com/isbn/9781612182360-us.jpg"
+  }
+ ],
+ "Greg Bear::Halo: Silentium": [
+  {
+   "file": "greg-bear-halo-silentium-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2013,
+   "source": "https://pictures.abebooks.com/isbn/9780765323989-us.jpg"
+  },
+  {
+   "file": "greg-bear-halo-silentium-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2014,
+   "source": "https://pictures.abebooks.com/isbn/9780765337344-us.jpg"
+  }
+ ],
+ "Greg Bear::War Dogs": [
+  {
+   "file": "greg-bear-war-dogs-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2014,
+   "source": "https://pictures.abebooks.com/isbn/9780316072830-us.jpg"
+  },
+  {
+   "file": "greg-bear-war-dogs-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2015,
+   "source": "https://pictures.abebooks.com/isbn/9780316072823-us.jpg"
+  }
+ ],
+ "Greg Bear::Killing Titan": [
+  {
+   "file": "greg-bear-killing-titan-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2015,
+   "source": "https://pictures.abebooks.com/isbn/9780316224000-us.jpg"
+  },
+  {
+   "file": "greg-bear-killing-titan-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2016,
+   "source": "https://pictures.abebooks.com/isbn/9780316223980-us.jpg"
+  }
+ ],
+ "Greg Bear::Take Back the Sky": [
+  {
+   "file": "greg-bear-take-back-the-sky-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2016,
+   "source": "https://pictures.abebooks.com/isbn/9780316223973-us.jpg"
+  },
+  {
+   "file": "greg-bear-take-back-the-sky-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2017,
+   "source": "https://pictures.abebooks.com/isbn/9780316223959-us.jpg"
+  }
+ ],
+ "Greg Bear::The Unfinished Land": [
+  {
+   "file": "greg-bear-the-unfinished-land-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2021,
+   "source": "https://pictures.abebooks.com/isbn/9781328589903-us.jpg"
+  },
+  {
+   "file": "greg-bear-the-unfinished-land-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2022,
+   "source": "https://pictures.abebooks.com/isbn/9780358645504-us.jpg"
+  }
+ ]
+});
