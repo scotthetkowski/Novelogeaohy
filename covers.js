@@ -4531,3 +4531,654 @@ function renderCovers(target,work) {
   else photos.push(cover);
  }
 }
+
+// Robin Cook first-edition covers (traced; gaps: Year of the Intern PB, Mindbend PB,
+// Invasion/Abduction no genuine hardcover, Spasm/Bleed paperback unpublished).
+Object.assign(bookCovers,{
+ "Robin Cook::The Year of the Intern": [
+  {
+   "file": "robin-cook-the-year-of-the-intern-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1972,
+   "source": "https://pictures.abebooks.com/isbn/9780151997404-us.jpg"
+  }
+ ],
+ "Robin Cook::Coma": [
+  {
+   "file": "robin-cook-coma-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1977,
+   "source": "https://en.wikipedia.org/wiki/Coma_(novel)"
+  },
+  {
+   "file": "robin-cook-coma-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1977,
+   "source": "https://pictures.abebooks.com/isbn/9780451078810-us.jpg"
+  }
+ ],
+ "Robin Cook::Sphinx": [
+  {
+   "file": "robin-cook-sphinx-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1979,
+   "source": "https://pictures.abebooks.com/isbn/9780399123283-us.jpg"
+  },
+  {
+   "file": "robin-cook-sphinx-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1980,
+   "source": "https://pictures.abebooks.com/isbn/9780451091949-us.jpg"
+  }
+ ],
+ "Robin Cook::Brain": [
+  {
+   "file": "robin-cook-brain-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1981,
+   "source": "https://pictures.abebooks.com/isbn/9780399125638-us.jpg"
+  },
+  {
+   "file": "robin-cook-brain-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1982,
+   "source": "https://pictures.abebooks.com/isbn/9780451112606-us.jpg"
+  }
+ ],
+ "Robin Cook::Fever": [
+  {
+   "file": "robin-cook-fever-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1982,
+   "source": "https://en.wikipedia.org/wiki/Fever_(Cook_novel)"
+  },
+  {
+   "file": "robin-cook-fever-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1983,
+   "source": "https://pictures.abebooks.com/isbn/9780451119933-us.jpg"
+  }
+ ],
+ "Robin Cook::Godplayer": [
+  {
+   "file": "robin-cook-godplayer-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1983,
+   "source": "https://pictures.abebooks.com/isbn/9780399127649-us.jpg"
+  },
+  {
+   "file": "robin-cook-godplayer-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1984,
+   "source": "https://pictures.abebooks.com/isbn/9780451129505-us.jpg"
+  }
+ ],
+ "Robin Cook::Mindbend": [
+  {
+   "file": "robin-cook-mindbend-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1985,
+   "source": "https://pictures.abebooks.com/isbn/9780399129667-us.jpg"
+  }
+ ],
+ "Robin Cook::Outbreak": [
+  {
+   "file": "robin-cook-outbreak-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1987,
+   "source": "https://en.wikipedia.org/wiki/Outbreak_(novel)"
+  },
+  {
+   "file": "robin-cook-outbreak-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1988,
+   "source": "https://pictures.abebooks.com/isbn/9780425106877-us.jpg"
+  }
+ ],
+ "Robin Cook::Mortal Fear": [
+  {
+   "file": "robin-cook-mortal-fear-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1988,
+   "source": "https://pictures.abebooks.com/isbn/9780399133183-us.jpg"
+  },
+  {
+   "file": "robin-cook-mortal-fear-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1989,
+   "source": "https://pictures.abebooks.com/isbn/9780425113882-us.jpg"
+  }
+ ],
+ "Robin Cook::Mutation": [
+  {
+   "file": "robin-cook-mutation-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1989,
+   "source": "https://pictures.abebooks.com/isbn/9780399134029-us.jpg"
+  },
+  {
+   "file": "robin-cook-mutation-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1990,
+   "source": "https://pictures.abebooks.com/isbn/9780425119655-us.jpg"
+  }
+ ],
+ "Robin Cook::Harmful Intent": [
+  {
+   "file": "robin-cook-harmful-intent-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1990,
+   "source": "https://pictures.abebooks.com/isbn/9780399134814-us.jpg"
+  },
+  {
+   "file": "robin-cook-harmful-intent-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1991,
+   "source": "https://pictures.abebooks.com/isbn/9780425125465-us.jpg"
+  }
+ ],
+ "Robin Cook::Vital Signs": [
+  {
+   "file": "robin-cook-vital-signs-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1991,
+   "source": "https://pictures.abebooks.com/isbn/9780399135750-us.jpg"
+  },
+  {
+   "file": "robin-cook-vital-signs-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1992,
+   "source": "https://pictures.abebooks.com/isbn/9780425131763-us.jpg"
+  }
+ ],
+ "Robin Cook::Blindsight": [
+  {
+   "file": "robin-cook-blindsight-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1992,
+   "source": "https://pictures.abebooks.com/isbn/9780399136450-us.jpg"
+  },
+  {
+   "file": "robin-cook-blindsight-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1993,
+   "source": "https://pictures.abebooks.com/isbn/9780425136195-us.jpg"
+  }
+ ],
+ "Robin Cook::Terminal": [
+  {
+   "file": "robin-cook-terminal-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1993,
+   "source": "https://pictures.abebooks.com/isbn/9780399137716-us._SL500_.jpg"
+  },
+  {
+   "file": "robin-cook-terminal-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1994,
+   "source": "https://pictures.abebooks.com/isbn/9780425140949-us._SL500_.jpg"
+  }
+ ],
+ "Robin Cook::Fatal Cure": [
+  {
+   "file": "robin-cook-fatal-cure-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1994,
+   "source": "https://pictures.abebooks.com/isbn/9780399138799-us._SL500_.jpg"
+  },
+  {
+   "file": "robin-cook-fatal-cure-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1995,
+   "source": "https://pictures.abebooks.com/isbn/9780425145630-us._SL500_.jpg"
+  }
+ ],
+ "Robin Cook::Acceptable Risk": [
+  {
+   "file": "robin-cook-acceptable-risk-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1995,
+   "source": "https://pictures.abebooks.com/isbn/9780399139710-us._SL500_.jpg"
+  },
+  {
+   "file": "robin-cook-acceptable-risk-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1996,
+   "source": "https://pictures.abebooks.com/isbn/9780425151860-us._SL500_.jpg"
+  }
+ ],
+ "Robin Cook::Contagion": [
+  {
+   "file": "robin-cook-contagion-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1996,
+   "source": "https://pictures.abebooks.com/isbn/9780399141065-us._SL500_.jpg"
+  },
+  {
+   "file": "robin-cook-contagion-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1996,
+   "source": "https://pictures.abebooks.com/isbn/9780425155943-us._SL500_.jpg"
+  }
+ ],
+ "Robin Cook::Chromosome 6": [
+  {
+   "file": "robin-cook-chromosome-6-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1997,
+   "source": "https://pictures.abebooks.com/isbn/9780399142079-us._SL500_.jpg"
+  },
+  {
+   "file": "robin-cook-chromosome-6-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1998,
+   "source": "https://pictures.abebooks.com/isbn/9780425161241-us._SL500_.jpg"
+  }
+ ],
+ "Robin Cook::Invasion": [
+  {
+   "file": "robin-cook-invasion-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1997,
+   "source": "https://pictures.abebooks.com/isbn/9780425155400-us._SL500_.jpg"
+  }
+ ],
+ "Robin Cook::Toxin": [
+  {
+   "file": "robin-cook-toxin-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1998,
+   "source": "https://pictures.abebooks.com/isbn/9780399143168-us._SL500_.jpg"
+  },
+  {
+   "file": "robin-cook-toxin-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1999,
+   "source": "https://pictures.abebooks.com/isbn/9780425166611-us._SL500_.jpg"
+  }
+ ],
+ "Robin Cook::Vector": [
+  {
+   "file": "robin-cook-vector-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1999,
+   "source": "https://pictures.abebooks.com/isbn/9780399144714-us._SL500_.jpg"
+  },
+  {
+   "file": "robin-cook-vector-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2000,
+   "source": "https://pictures.abebooks.com/isbn/9780425172995-us._SL500_.jpg"
+  }
+ ],
+ "Robin Cook::Abduction": [
+  {
+   "file": "robin-cook-abduction-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2000,
+   "source": "https://pictures.abebooks.com/isbn/9780425177365-us._SL500_.jpg"
+  }
+ ],
+ "Robin Cook::Shock": [
+  {
+   "file": "robin-cook-shock-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2001,
+   "source": "https://pictures.abebooks.com/isbn/9780399146008-us._SL500_.jpg"
+  },
+  {
+   "file": "robin-cook-shock-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2002,
+   "source": "https://pictures.abebooks.com/isbn/9780425182864-us._SL500_.jpg"
+  }
+ ],
+ "Robin Cook::Seizure": [
+  {
+   "file": "robin-cook-seizure-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2003,
+   "source": "https://pictures.abebooks.com/isbn/9780399148767-us._SL500_.jpg"
+  },
+  {
+   "file": "robin-cook-seizure-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2004,
+   "source": "https://pictures.abebooks.com/isbn/9780425197943-us._SL500_.jpg"
+  }
+ ],
+ "Robin Cook::Marker": [
+  {
+   "file": "robin-cook-marker-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2005,
+   "source": "https://pictures.abebooks.com/isbn/9780399152931-us._SL500_.jpg"
+  },
+  {
+   "file": "robin-cook-marker-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2006,
+   "source": "https://pictures.abebooks.com/isbn/9780425207345-us._SL500_.jpg"
+  }
+ ],
+ "Robin Cook::Crisis": [
+  {
+   "file": "robin-cook-crisis-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2006,
+   "source": "https://pictures.abebooks.com/isbn/9780399153570-us._SL500_.jpg"
+  },
+  {
+   "file": "robin-cook-crisis-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2007,
+   "source": "https://pictures.abebooks.com/isbn/9780425216576-us._SL500_.jpg"
+  }
+ ],
+ "Robin Cook::Critical": [
+  {
+   "file": "robin-cook-critical-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2007,
+   "source": "https://pictures.abebooks.com/isbn/9780399154232-us._SL500_.jpg"
+  },
+  {
+   "file": "robin-cook-critical-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2008,
+   "source": "https://pictures.abebooks.com/isbn/9780425222881-us._SL500_.jpg"
+  }
+ ],
+ "Robin Cook::Foreign Body": [
+  {
+   "file": "robin-cook-foreign-body-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2008,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780399155024"
+  },
+  {
+   "file": "robin-cook-foreign-body-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2009,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780425228951"
+  }
+ ],
+ "Robin Cook::Intervention": [
+  {
+   "file": "robin-cook-intervention-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2009,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780399155703"
+  },
+  {
+   "file": "robin-cook-intervention-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2010,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780425235386"
+  }
+ ],
+ "Robin Cook::Cure": [
+  {
+   "file": "robin-cook-cure-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2010,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780399156625"
+  },
+  {
+   "file": "robin-cook-cure-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2011,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780425242605"
+  }
+ ],
+ "Robin Cook::Death Benefit": [
+  {
+   "file": "robin-cook-death-benefit-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2011,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780399157462"
+  },
+  {
+   "file": "robin-cook-death-benefit-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2012,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780425250365"
+  }
+ ],
+ "Robin Cook::Nano": [
+  {
+   "file": "robin-cook-nano-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2012,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780399160820"
+  },
+  {
+   "file": "robin-cook-nano-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2013,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780425261347"
+  }
+ ],
+ "Robin Cook::Cell": [
+  {
+   "file": "robin-cook-cell-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2014,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780399166303"
+  },
+  {
+   "file": "robin-cook-cell-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2014,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780425273852"
+  }
+ ],
+ "Robin Cook::Host": [
+  {
+   "file": "robin-cook-host-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2015,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780399172144"
+  },
+  {
+   "file": "robin-cook-host-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2016,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780425279687"
+  }
+ ],
+ "Robin Cook::Charlatans": [
+  {
+   "file": "robin-cook-charlatans-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2017,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780735212480"
+  },
+  {
+   "file": "robin-cook-charlatans-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2018,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780735212503"
+  }
+ ],
+ "Robin Cook::Pandemic": [
+  {
+   "file": "robin-cook-pandemic-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2018,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780525535331"
+  },
+  {
+   "file": "robin-cook-pandemic-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2019,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780525535355"
+  }
+ ],
+ "Robin Cook::Genesis": [
+  {
+   "file": "robin-cook-genesis-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2019,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780525542155"
+  },
+  {
+   "file": "robin-cook-genesis-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2020,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780525542179"
+  }
+ ],
+ "Robin Cook::Viral": [
+  {
+   "file": "robin-cook-viral-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2021,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780593328293"
+  },
+  {
+   "file": "robin-cook-viral-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2022,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780593328316"
+  }
+ ],
+ "Robin Cook::Night Shift": [
+  {
+   "file": "robin-cook-night-shift-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2022,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780593540183"
+  },
+  {
+   "file": "robin-cook-night-shift-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2023,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780593717189"
+  }
+ ],
+ "Robin Cook::Manner of Death": [
+  {
+   "file": "robin-cook-manner-of-death-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2023,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780593713891"
+  },
+  {
+   "file": "robin-cook-manner-of-death-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2024,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780593713921"
+  }
+ ],
+ "Robin Cook::Bellevue": [
+  {
+   "file": "robin-cook-bellevue-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2024,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780593718834"
+  },
+  {
+   "file": "robin-cook-bellevue-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2025,
+   "source": "https://images1.penguinrandomhouse.com/cover/9780593718841"
+  }
+ ],
+ "Robin Cook::Spasm": [
+  {
+   "file": "robin-cook-spasm-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2025,
+   "source": "https://images1.penguinrandomhouse.com/cover/9798217044931"
+  }
+ ],
+ "Robin Cook::Bleed": [
+  {
+   "file": "robin-cook-bleed-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2026,
+   "source": "https://images1.penguinrandomhouse.com/cover/9798217184125"
+  }
+ ]
+});
