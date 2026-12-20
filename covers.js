@@ -6641,3 +6641,135 @@ Object.assign(bookCovers, {
   }
  ]
 });
+
+// Peter Benchley first-edition covers, traced per edition record.
+Object.assign(bookCovers, {
+ "Peter Benchley::Jaws": [
+  {
+   "file": "peter-benchley-jaws-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1974,
+   "source": "https://pictures.abebooks.com/inventory/32296037760.jpg"
+  },
+  {
+   "file": "peter-benchley-jaws-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1975,
+   "source": "https://pictures.abebooks.com/inventory/32309143018.jpg"
+  }
+ ],
+ "Peter Benchley::The Deep": [
+  {
+   "file": "peter-benchley-the-deep-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1976,
+   "source": "https://pictures.abebooks.com/inventory/32539512165.jpg"
+  },
+  {
+   "file": "peter-benchley-the-deep-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1977,
+   "source": "https://pictures.abebooks.com/inventory/32245526900.jpg"
+  }
+ ],
+ "Peter Benchley::The Island": [
+  {
+   "file": "peter-benchley-the-island-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1979,
+   "source": "https://pictures.abebooks.com/inventory/9906635620.jpg"
+  },
+  {
+   "file": "peter-benchley-the-island-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1980,
+   "source": "https://pictures.abebooks.com/inventory/31887039945.jpg"
+  }
+ ],
+ "Peter Benchley::The Girl of the Sea of Cortez": [
+  {
+   "file": "peter-benchley-the-girl-of-the-sea-of-cortez-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1982,
+   "source": "https://pictures.abebooks.com/inventory/32243881754.jpg"
+  },
+  {
+   "file": "peter-benchley-the-girl-of-the-sea-of-cortez-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1983,
+   "source": "https://pictures.abebooks.com/inventory/31201574936.jpg"
+  }
+ ],
+ "Peter Benchley::Q Clearance": [
+  {
+   "file": "peter-benchley-q-clearance-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1986,
+   "source": "https://pictures.abebooks.com/isbn/9780394553603-us.jpg"
+  },
+  {
+   "file": "peter-benchley-q-clearance-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1987,
+   "source": "https://www.abebooks.com/book-search/isbn/9780441694006/"
+  }
+ ],
+ "Peter Benchley::Rummies": [
+  {
+   "file": "peter-benchley-rummies-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1989,
+   "source": "https://www.abebooks.com/book-search/isbn/9780394576671/"
+  },
+  {
+   "file": "peter-benchley-rummies-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1990,
+   "source": "https://pictures.abebooks.com/isbn/9780449219454-us.jpg"
+  }
+ ],
+ "Peter Benchley::Beast": [
+  {
+   "file": "peter-benchley-beast-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1991,
+   "source": "https://www.abebooks.com/book-search/isbn/9780679403555/"
+  },
+  {
+   "file": "peter-benchley-beast-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1992,
+   "source": "https://www.abebooks.com/book-search/isbn/9780449220894/"
+  }
+ ],
+ "Peter Benchley::White Shark": [
+  {
+   "file": "peter-benchley-white-shark-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1994,
+   "source": "https://pictures.abebooks.com/isbn/9780679403562-us.jpg"
+  },
+  {
+   "file": "peter-benchley-white-shark-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1995,
+   "source": "https://www.abebooks.com/book-search/isbn/9780312955731/"
+  }
+ ]
+});
