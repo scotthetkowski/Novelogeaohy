@@ -74,7 +74,3 @@
 .community-book-text{display:flex;flex-direction:column;gap:3px;line-height:1.4}
 .community-book-text .muted{display:block}
 }
-
-/* The private want list opens a dedicated page rather than expanding in the account. */
-.community-page-link{display:block;font-weight:700;color:var(--bookshop-strong,#372b21);text-decoration:none;padding-top:13px;padding-bottom:13px}
-.community-page-link:hover{text-decoration:underline}
