@@ -1742,11 +1742,13 @@ $('artistSearch').addEventListener('input',()=>{if(page==='artists')renderArtist
    in the caption when it differs from the house name. */
 let publisherGroups=null;
 function publisherCanonical(raw){
+ if(typeof raw!=='string'||!raw.trim())return null;
+ raw=raw.trim();
  const houses=typeof publisherHouses!=='undefined'?publisherHouses:[];
  const house=houses.find(h=>(h.match||[]).includes(raw));
  if(house)return house.name;
  const aliases=typeof publisherAliases!=='undefined'?publisherAliases:{};
- return aliases[raw]||raw;
+ return Object.hasOwn(aliases,raw)?aliases[raw]:raw;
 }
 function buildPublisherGroups(){
  if(publisherGroups)return publisherGroups;
@@ -1758,9 +1760,12 @@ function buildPublisherGroups(){
  };
  for(const house of houses)groupFor(house.name);
  for(const edition of editions){
+  // Pending editions without publication details are not publisher directory entries.
+  const name=publisherCanonical(edition.publisher);
+  if(!name||typeof edition.workId!=='string'||!edition.workId.includes('::'))continue;
   const sep=edition.workId.indexOf('::');
   const author=edition.workId.slice(0,sep),title=edition.workId.slice(sep+2);
-  groupFor(publisherCanonical(edition.publisher)).items.push({author,title,edition});
+  groupFor(name).items.push({author,title,edition});
  }
  publisherGroups=[...byName.values()].filter(g=>g.items.length);
  for(const group of publisherGroups){
@@ -1796,7 +1801,7 @@ function renderPublishers(){
  const shownEditions=[...shownMajor,...shownOther].reduce((n,g)=>n+g.items.length,0);
  status.textContent=q
   ? (shownMajor.length+shownOther.length)+' publisher'+(shownMajor.length+shownOther.length===1?'':'s')+' · '+shownEditions+' catalog editions matching “'+$('publisherSearch').value.trim()+'”'
-  : major.length+' major mass-market houses · '+groups.length+' publishers in all · '+editions.length+' catalog editions';
+  : major.length+' major mass-market houses · '+groups.length+' publishers in all · '+groups.reduce((total,g)=>total+g.items.length,0)+' catalog editions with known publishers';
  list.replaceChildren();
  if(!shownMajor.length&&!shownOther.length){list.append(el('p','No publisher or imprint matches that name yet.','publishers-empty'));return}
  const section=(heading,shown)=>{
