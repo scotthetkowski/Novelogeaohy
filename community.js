@@ -123,7 +123,7 @@ function collectorCommunity(client, account) {
     const order=bookSortControl(parent,'Sort Shared Bookshelf',sharedShelfOrder);
     const list=node('div','','community-list');collectionViewControls(parent,list);
     let shown=0,sorted=[];const more=btn('Show More',draw);parent.append(more);
-    function draw(){for(const entry of sorted.slice(shown,shown+60))list.append(bookLine(entry.id));shown+=60;more.hidden=shown>=sorted.length;}
+    function draw(){for(const entry of sorted.slice(shown,shown+30))list.append(bookLine(entry.id));shown+=30;more.hidden=shown>=sorted.length;}
     function reset(){sharedShelfOrder=order.value;sorted=entries.slice().sort((a,b)=>compareBooks(a,b,order.value));shown=0;list.replaceChildren();draw()}
     order.onchange=reset;reset();
   }

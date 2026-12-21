@@ -1,7 +1,7 @@
 /* Paperback-era forum: aligned with the existing site panels, without a separate theme. */
 #forumPage{min-width:0;overflow-wrap:anywhere}
 #forumPage h3{margin:16px 0 8px}
-#forumPage .forum-thread-title{font-size:clamp(22px,4vw,30px);margin:5px 0 12px}
+#forumPage .forum-thread-title{font-size:clamp(1.375rem,calc(4vw * var(--type-scale, 1)),1.875rem);margin:5px 0 12px}
 #forumMessage:empty,.forum-form-status:empty{display:none}
 .forum-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:12px 0}
 .forum-filter{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0;max-width:100%}
@@ -15,19 +15,19 @@
 .forum-list{border:1px solid var(--bookshop-rule,#ddcba9);margin:14px 0}
 .forum-list-header,.forum-topic-row{display:grid;grid-template-columns:minmax(0,1fr) 65px;gap:12px;padding:11px 12px;align-items:center}
 .forum-list-header{background:var(--bookshop-nav,#e7b94f)}
-.forum-list-header span,.forum-count{text-align:center;font-size:14px}
+.forum-list-header span,.forum-count{text-align:center;font-size:0.875rem}
 .forum-topic-row{border-top:1px solid var(--bookshop-rule,#ddcba9)}
-.forum-topic-main>a{font-weight:bold;font-size:18px}
-.forum-topic-main>.muted{font-size:14px}
+.forum-topic-main>a{font-weight:bold;font-size:1.125rem}
+.forum-topic-main>.muted{font-size:0.875rem}
 .forum-list>p{padding:0 12px}
 .forum-post{border:1px solid var(--bookshop-rule,#ddcba9);margin:10px 0 16px;background:var(--bookshop-panel,#fffaf1)}
 .forum-post-meta{display:flex;flex-wrap:wrap;gap:7px 15px;justify-content:space-between;align-items:center;border-bottom:1px solid var(--bookshop-rule,#ddcba9);background:var(--bookshop-bg,#f3ebdd);padding:9px 12px;font:inherit;color:inherit;text-align:left}
-.forum-post-meta .muted{font-size:13px}
+.forum-post-meta .muted{font-size:0.8125rem}
 .forum-post-body{white-space:pre-wrap;overflow-wrap:anywhere;padding:14px 12px;line-height:1.6}
 .forum-post-actions{display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px;padding:0 12px 10px}
 .forum-post-actions .forum-disclosure{margin:0;padding:6px 9px}
 .forum-post-actions .forum-disclosure[open]{width:100%}
-.forum-post-actions button{font-size:14px}
+.forum-post-actions button{font-size:0.875rem}
 .forum-reply-form{margin-top:16px;border-top:1px solid var(--bookshop-rule,#ddcba9)}
-@media(max-width:480px){.forum-list-header,.forum-topic-row{grid-template-columns:minmax(0,1fr) 48px;gap:8px;padding:10px 8px}.forum-list-header span{font-size:12px}.forum-topic-main>a{font-size:16px}.forum-disclosure{padding:8px}}
+@media(max-width:480px){.forum-list-header,.forum-topic-row{grid-template-columns:minmax(0,1fr) 48px;gap:8px;padding:10px 8px}.forum-list-header span{font-size:0.75rem}.forum-topic-main>a{font-size:1rem}.forum-disclosure{padding:8px}}
 @media print{#forumPage{display:none!important}}
