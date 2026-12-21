@@ -13097,13 +13097,6 @@ Object.assign(bookCovers,{
    "label": "Hardcover",
    "year": 1983,
    "source": "https://www.isfdb.org/cgi-bin/title.cgi?7660"
-  },
-  {
-   "file": "ursula-k-le-guin-the-eye-of-the-heron-paperback.jpg",
-   "format": "paperback",
-   "label": "Mass Market",
-   "year": 1991,
-   "source": "https://www.isfdb.org/cgi-bin/publisheryear.cgi?421+1991"
   }
  ],
  "Ursula K. Le Guin::Always Coming Home": [
