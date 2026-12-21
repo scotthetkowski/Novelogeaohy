@@ -211,12 +211,6 @@ function collectorCommunity(client, account) {
       const stitle=label(sf,'Title',input('text',100,'e.g. Vintage paperback collection'));stitle.required=true;const caption=label(sf,'Caption (Optional)',area(500));const file=label(sf,'Your Own Photo',input('file',0));file.accept='image/jpeg,image/png,image/webp';file.required=true;sf.append(ss);
       gallery(show,photos,id=>{if(confirm('Remove this photograph?'))void mutate(rev,uid,()=>get(client.from('collector_showcases').delete().eq('user_id',uid).eq('id',id)),'Photograph removed.')});
       if(photos.length===30)note(show,'Showing your most recent 30 photos.');
-      const extra=details(holder,'Extra Tools'),extraActions=node('div','','community-actions');
-      extraActions.append(
-        btn('Print Checklist',()=>{if(!window.collectionOwner?.())return;navigate('?view=bookshelf');window.print();}),
-        btn('Export Collection',()=>{if(window.collectionOwner?.())$('export').click();}),
-        btn('Import Backup',()=>{if(window.collectionOwner?.()&&!$('import').disabled)$('import').click();})
-      );extra.append(extraActions);
       const contrib=details(holder,'Contribute to the Catalog');
       note(contrib,'Submit missing cover artwork, publication details, or corrections for editorial review. Nothing is automatically published.');
       const {f:cf,submit:cs}=guardedForm(contrib,'Submit for Review',async()=>{
@@ -226,6 +220,12 @@ function collectorCommunity(client, account) {
       },rev,uid);
       const ckind=label(cf,'Contribution Type',select(['Cover artwork','Publication information','Correction','Missing book or edition']));const ctitle=label(cf,'Book Title and Author',input('text',240));ctitle.required=true;const description=label(cf,'Edition Details or Correction',area(2500));description.required=true;const evidence=label(cf,'Source URL (Optional)',input('url',1000,'https://'));const cfile=label(cf,'Own Photo or Scan (Optional)',input('file',0));cfile.accept='image/jpeg,image/png,image/webp';cf.append(cs);
       if(submissions.length){contrib.append(node('h4','My Submissions'));for(const row of submissions){const line=node('div','','community-line');line.append(node('span',displayLabel(row.kind)+' — '+row.title+' · '+displayLabel(row.status)));if(row.status==='pending')line.append(btn('Withdraw',()=>{if(confirm('Withdraw this pending submission?'))void mutate(rev,uid,()=>get(client.from('collector_contributions').delete().eq('user_id',uid).eq('id',row.id)),'Submission withdrawn.')}));contrib.append(line)}}else note(contrib,'No submissions yet.');
+      const extra=details(holder,'Extra Tools'),extraActions=node('div','','community-actions');
+      extraActions.append(
+        btn('Print Checklist',()=>{if(!window.collectionOwner?.())return;navigate('?view=bookshelf');window.print();}),
+        btn('Export Collection',()=>{if(window.collectionOwner?.())$('export').click();}),
+        btn('Import Backup',()=>{if(window.collectionOwner?.()&&!$('import').disabled)$('import').click();})
+      );extra.append(extraActions);
     }catch(error){if(revision===rev)loading.textContent='Collector tools could not be loaded. Refresh to retry.';}
   }
   async function directory(parent,user,rev) {
