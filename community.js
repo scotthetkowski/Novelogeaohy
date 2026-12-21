@@ -127,10 +127,16 @@ function collectorCommunity(client, account) {
     }
     order.onchange=draw;draw();
   }
-  function gallery(parent, rows, remove) {
+  function gallery(parent, rows, remove, edit) {
     if(!rows.length){note(parent,'No collection photos yet.');return}
     const grid=node('div','','community-gallery');
-    for(const row of rows){const figure=node('figure');const photo=img(row.photo,row.title,'community-photo');if(photo)figure.append(photo);const cap=node('figcaption');cap.append(node('strong',row.title));if(row.caption)cap.append(node('p',row.caption));if(remove)cap.append(btn('Remove',()=>remove(row.id)));figure.append(cap);grid.append(figure)}parent.append(grid);
+    for(const row of rows){
+      const figure=node('figure'),photo=img(row.photo,row.title,'community-photo');
+      if(photo){const open=btn('',()=>{const d=node('dialog','','community-photo-dialog'),large=img(row.photo,row.title,'community-photo-large'),close=btn('Close',()=>d.close());d.append(close,large,node('p',row.title));document.body.append(d);d.addEventListener('close',()=>d.remove(),{once:true});d.showModal()});open.className='community-photo-open';open.setAttribute('aria-label','Enlarge '+row.title);open.append(photo);figure.append(open)}
+      const cap=node('figcaption');cap.append(node('strong',row.title));if(row.caption)cap.append(node('p',row.caption));
+      if(remove){const actions=node('div','','community-photo-actions');if(edit){const b=btn('✎',()=>edit(row));b.title='Edit photograph';b.setAttribute('aria-label','Edit '+row.title);actions.append(b)}const b=btn('×',()=>remove(row.id));b.title='Remove photograph';b.setAttribute('aria-label','Remove '+row.title);actions.append(b);cap.append(actions)}
+      figure.append(cap);grid.append(figure)
+    }parent.append(grid);
   }
   async function get(query){const {data,error}=await query;if(error)throw error;return data;}
   async function pages(makeQuery, size=200){const result=[];for(let start=0;;start+=size){const rows=await get(makeQuery().range(start,start+size-1));result.push(...rows);if(rows.length<size)return result;}}
@@ -215,13 +221,13 @@ function collectorCommunity(client, account) {
       note(show,p?.profile_public&&p.showcase_public?'Your showcase photos are publicly visible. Share only images you are comfortable making public.':'Photos remain private unless you enable showcase sharing in your profile.');
       const {f:sf,submit:ss}=guardedForm(show,'Add Photograph',async()=>{const photo=await photoData(file.files[0]);if(!photo)throw Error('Choose a photograph.');if(revision!==rev||account()?.id!==uid)return;await get(client.from('collector_showcases').insert({user_id:uid,title:stitle.value.trim(),caption:caption.value.trim(),photo}))},rev,uid);
       const stitle=label(sf,'Title',input('text',100,'e.g. Vintage paperback collection'));stitle.required=true;const caption=label(sf,'Caption (Optional)',area(500));const file=label(sf,'Your Own Photo',input('file',0));file.accept='image/jpeg,image/png,image/webp';file.required=true;sf.append(ss);
-      const extra=details(holder,'Utilities'),extraActions=node('div','','community-actions');
+      const extra=details(holder,'Utilities'),extraActions=node('div','','community-actions community-utilities');
       extraActions.append(
         btn('Print Checklist',()=>{if(!window.collectionOwner?.())return;navigate('?view=bookshelf');window.print();}),
         btn('Export Collection',()=>{if(window.collectionOwner?.())$('export').click();}),
         btn('Import Backup',()=>{if(window.collectionOwner?.()&&!$('import').disabled)$('import').click();})
       );extra.append(extraActions);
-      const contrib=details(holder,'Contribute to the Catalog');
+      const contrib=details(holder,'Contribute');
       note(contrib,'Submit missing cover artwork, publication details, or corrections for editorial review. Nothing is automatically published.');
       const {f:cf,submit:cs}=guardedForm(contrib,'Submit for Review',async()=>{
         const url=evidence.value.trim();if(url&&!/^https?:\/\//i.test(url))throw Error('Provide an HTTP or HTTPS source link.');
@@ -310,7 +316,7 @@ function collectorCommunity(client, account) {
       const photos=await get(client.from('collector_showcases').select('id,title,caption,photo').eq('user_id',uid).order('created_at',{ascending:false}).limit(30));
       if(revision!==rev||account()?.id!==uid)return;
       loading.remove();
-      gallery(parent,photos,id=>{if(confirm('Remove this photograph?'))void mutate(rev,uid,()=>get(client.from('collector_showcases').delete().eq('user_id',uid).eq('id',id)),'Photograph removed.')});
+      gallery(parent,photos,id=>{if(confirm('Remove this photograph?'))void mutate(rev,uid,()=>get(client.from('collector_showcases').delete().eq('user_id',uid).eq('id',id)),'Photograph removed.')},row=>{const title=prompt('Photograph title',row.title);if(title===null||!title.trim())return;const caption=prompt('Photograph caption',row.caption||'');if(caption===null)return;void mutate(rev,uid,()=>get(client.from('collector_showcases').update({title:title.trim().slice(0,120),caption:caption.trim().slice(0,500)}).eq('user_id',uid).eq('id',row.id)),'Photograph updated.')});
       if(photos.length===30)note(parent,'Showing your most recent 30 photos.');
     }catch(error){if(revision===rev){loading.textContent='Your showcase could not be loaded.';parent.append(btn('Retry',()=>void refresh(true)))}}
   }
