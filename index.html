@@ -709,10 +709,10 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
   #list.catalog-grid .edition-cover .cover{width:100%;height:auto;aspect-ratio:2/3;box-sizing:border-box;display:flex;align-items:center;justify-content:center}
   #list.catalog-grid .edition-cover .cover img{width:100%;height:100%;object-fit:contain}
   #list.catalog-grid .edition-cover .cover-note{font-size:0.625rem;white-space:normal;overflow-wrap:anywhere;line-height:1.25}
-  #list.catalog-grid .inline-book-title{font-size:var(--grid-caption-title-size);line-height:1.3;text-align:center;margin:0;overflow-wrap:anywhere}
-  #list.catalog-grid .catalog-grid-year{display:block;color:var(--bookshop-muted);font-size:var(--grid-caption-meta-size);line-height:1.4;margin:2px 0 0}
+  #list.catalog-grid .inline-book-title{font-size:0.875rem;line-height:1.3;text-align:center;margin:0;overflow-wrap:anywhere}
+  #list.catalog-grid .catalog-grid-year{display:block;color:var(--bookshop-muted);font-size:0.75rem;line-height:1.4;margin:2px 0 0}
   #list.catalog-grid .edition-info,#list.catalog-grid .book-source,#list.catalog-grid .book-description,#list.catalog-grid .book-byline,#list.catalog-grid .book>div:first-child>p:not(.catalog-grid-author){display:none}
-  #list.catalog-grid .catalog-grid-author{margin:2px 0 0;font-size:var(--grid-caption-meta-size);line-height:1.4}
+  #list.catalog-grid .catalog-grid-author{margin:2px 0 0;font-size:0.75rem;line-height:1.4}
   #list.catalog-grid .book-collection-actions{display:flex;flex-direction:row;justify-content:center;align-items:center;gap:12px;width:100%;margin-top:auto}
   #list.catalog-grid .book-collection-actions .checklabel{display:flex;flex-direction:row;align-items:center;gap:4px;font-size:0.75rem;margin:0}
   #list.catalog-grid .book-collection-actions input{width:18px;height:18px;margin:0}
@@ -745,10 +745,6 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 @media(max-width:1100px){.site-nav.nav-open .nav-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start}.site-nav .nav-links a{display:flex;align-items:center;justify-content:center;text-align:center;min-width:0;min-height:48px;padding:13px 8px}.site-nav .nav-links a:nth-child(2){border-top:0}.site-nav .nav-links a:nth-child(odd):not(:last-child){border-right:1px solid var(--bookshop-rule,#ddcba9)}.site-nav .nav-links a:last-child:nth-child(odd){grid-column:1/-1}}
 
 #list.catalog-grid .catalog-grid-year{order:1}
-/* Catalog and collector grids share the same caption type scale. */
-:root{--grid-caption-title-size:0.875rem;--grid-caption-meta-size:0.875rem}
-.community-grid .community-book-text>.community-book-title{display:block;font-size:var(--grid-caption-title-size);line-height:1.3}
-.community-grid .community-book-text>a:not(.community-book-title),.community-grid .community-book-text>.community-book-year{display:block;font-size:var(--grid-caption-meta-size);line-height:1.4}
 
 /* List captions use plain bold book titles; grid retains its clickable titles. */
 .community-list .community-book-title-list{display:none}
