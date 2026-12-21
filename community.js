@@ -185,9 +185,9 @@ function collectorCommunity(client, account) {
       if(p?.profile_public&&p.shelf_public){share.append(btn('Publish Current Bookshelf Snapshot',()=>{if(confirm('Publish all '+ownedRows.length+' currently owned catalog titles and format totals? Private notes and email will not be shared.'))void mutate(rev,uid,()=>get(client.rpc('publish_collector_shelf')),'Public bookshelf updated.')}))}
       const want=details(holder,'Want List');
       note(want,p?.profile_public&&p.wants_public?'Your want list and edition notes appear on your public profile.':'Your want list is private unless you enable sharing.');
-      const {f:wf,submit:ws}=guardedForm(want,'Add to Want List',async()=>get(client.from('collector_wants').upsert({user_id:uid,book_id:wbook.value,edition:edition.value.trim()},{onConflict:'user_id,book_id'})),rev,uid);
+      const {f:wf,submit:ws}=guardedForm(want,'Add to Want List',async()=>{const id=wbook.value;await get(client.from('collector_wants').upsert({user_id:uid,book_id:id,edition:edition.value.trim()},{onConflict:'user_id,book_id'}));window.collectionUpdateWanted?.(uid,id,true)},rev,uid);
       const wbook=picker(wf,catalog.map(([id])=>[id,bookLabel(id)]),'Wanted Title');const edition=label(wf,'Desired Edition or Printing (Optional)',input('text',160,'e.g. First mass market paperback'));wf.append(ws);
-      wantsList(want,wants,id=>void mutate(rev,uid,()=>get(client.from('collector_wants').delete().eq('user_id',uid).eq('book_id',id)),'Want removed.'));
+      wantsList(want,wants,id=>void mutate(rev,uid,async()=>{await get(client.from('collector_wants').delete().eq('user_id',uid).eq('book_id',id));window.collectionUpdateWanted?.(uid,id,false)},'Want removed.'));
       const show=details(holder,'Collection Showcase');
       note(show,p?.profile_public&&p.showcase_public?'Your showcase photos are publicly visible. Share only images you are comfortable making public.':'Photos remain private unless you enable showcase sharing in your profile.');
       const {f:sf,submit:ss}=guardedForm(show,'Add Photograph',async()=>{const photo=await photoData(file.files[0]);if(!photo)throw Error('Choose a photograph.');if(revision!==rev||account()?.id!==uid)return;await get(client.from('collector_showcases').insert({user_id:uid,title:stitle.value.trim(),caption:caption.value.trim(),photo}))},rev,uid);

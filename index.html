@@ -57,6 +57,10 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 .book-source summary{cursor:pointer;color:#173e80;width:fit-content}
 .book-source p{margin:4px 0;overflow-wrap:anywhere}
 .book .checklabel{justify-self:end;margin-top:3px;white-space:nowrap}
+.book .book-collection-actions{display:flex;flex-direction:column;align-items:center;justify-self:end;gap:9px;min-width:0}
+.book .book-collection-actions .checklabel{flex-direction:column;gap:2px;margin:3px 0 0;line-height:1.2;cursor:pointer}
+.book .book-collection-actions input:disabled{cursor:wait}
+#retryWantList{margin-inline-start:4px}
 @media(max-width:600px){.book{grid-template-columns:68px minmax(0,1fr) 47px;gap:9px}.book .cover-wrap,.book .cover{width:68px}.book .cover{height:100px}.book .inline-book-title{font-size:16px}.book .checklabel{flex-direction:column;gap:2px}}
 
 
@@ -669,7 +673,7 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 <p id="profileMessage" role="status"></p>
 </dialog>
 <script src="./profile.js?v=oxford-1"></script>
-<script src="./community.js?v=13"></script>
+<script src="./community.js?v=want-checkbox-1"></script>
 <script src="./forum.js?v=2"></script>
 <dialog id="authDialog"><h2>Welcome to Novelography</h2><form id="authForm"><label>Email<input id="email" type="email" required autocomplete="email"></label><label>Password<input id="password" type="password" minlength="8" required autocomplete="current-password"></label><div class="tools"><button type="submit" value="login">Sign In</button><button type="submit" value="signup">Register</button><button type="button" id="resetPassword">Reset Password</button><button type="button" id="closeAuth">Close</button></div></form><p id="authStatus" role="status"></p></dialog><section class="panel" id="forumPage" hidden><h2>Forum</h2><p id="forumMessage" role="status" aria-live="polite"></p><div id="forumContent"><p class="muted">Loading forum…</p></div></section><section class="panel" id="communityPage" hidden><h2 id="communityHeading">My Account</h2><p id="communityMessage" role="status" aria-live="polite"></p><div id="communityContent"><details open class="community-details"><summary>My Collector Tools</summary><p class="muted">Sign in or register to start your bookshelf.</p></details><p class="muted">Loading collectors…</p></div></section>
 <section id="homePage" hidden>
@@ -992,7 +996,7 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 <div class="bar"><div><h2 id="heading"></h2><div class="muted" id="count"></div></div><select id="sort" aria-label="Sort books"><option value="asc">Oldest First</option><option value="desc">Newest First</option><option value="az">Title A–Z</option><option value="za">Title Z–A</option></select></div>
 <div id="authorProfile" class="author-profile" hidden></div>
 <div class="bibliography-filters" id="bibliographyFilters"><label for="category">Show:</label><select id="category"><option value="all">All Books</option><option value="fiction">Fiction Only</option><option value="standalone">Standalone Novels</option><option value="series">Series Novels</option><option value="other">Nonfiction &amp; Other Works</option><option value="related">Related Books by Other Authors</option></select></div>
-<div class="tools" id="collectionTools"><button id="collectionSignIn" type="button">Sign In to Save Books</button><label class="checklabel" id="missingLabel"><input type="checkbox" id="missing"> Missing Only</label><button id="print">Print Checklist</button><button id="export">Export Collection</button><button id="import">Import Backup</button><input id="file" type="file" accept="application/json" hidden></div>
+<div class="tools" id="collectionTools"><button id="collectionSignIn" type="button">Sign In to Save Books</button><button id="retryWantList" type="button" hidden>Retry Want List</button><label class="checklabel" id="missingLabel"><input type="checkbox" id="missing"> Missing Only</label><button id="print">Print Checklist</button><button id="export">Export Collection</button><button id="import">Import Backup</button><input id="file" type="file" accept="application/json" hidden></div>
 <div id="progress" hidden></div><div id="list"></div><div id="bookResultsMore" class="book-results-more" hidden><button id="bookShowMore" type="button">Show More</button></div>
 </section><footer>A growing reference for collectors of classic paperback-era fiction and its overlooked authors. We work hard to keep Novelography as accurate as possible, but it may contain errors. Always verify edition details before buying or selling.</footer></main><dialog id="detail"><div id="info"></div><button onclick="document.getElementById('detail').close()">Close</button></dialog><script>
 </script><script src="./catalog.js?v=mmpb-priority-2"></script>
@@ -2108,9 +2112,17 @@ for(let {a,b} of rows){
   if(pb&&pb.verification==='provisional'&&!photos.some(photo=>photo.format==='paperback')){sources.append(el('p','Early paperback edition documented by the linked source; first-edition priority and artwork are not yet confirmed.'));hasSources=true}
   if(hasSources)c.append(sources);
   r.append(c);
-  if(canCollect){const cb=el('input','');cb.type='checkbox';cb.className='owned';cb.checked=owned.has(shelfId(key(a,b)));cb.setAttribute('aria-label','Own '+b[1]);
-    cb.onchange=()=>{if(!window.collectionOwner?.())return;if(cb.checked)owned.add(shelfId(key(a,b)));else owned.delete(shelfId(key(a,b)));save();render()};
-    const label=el('label','','checklabel');label.append(cb,document.createTextNode('Owned'));r.append(label);}
+  if(canCollect){
+    const id=shelfId(key(a,b)),actions=el('div','','book-collection-actions');
+    const cb=el('input','');cb.type='checkbox';cb.className='owned';cb.checked=owned.has(id);cb.setAttribute('aria-label','Own '+b[1]);
+    cb.onchange=()=>{if(!window.collectionOwner?.())return;if(cb.checked)owned.add(id);else owned.delete(id);save();render()};
+    const label=el('label','','checklabel');label.append(cb,document.createTextNode('Owned'));actions.append(label);
+    const wc=el('input','');wc.type='checkbox';wc.className='owned';wc.setAttribute('aria-label','Want '+b[1]);wc.checked=window.collectionIsWanted?.(id)===true;
+    wc.disabled=!window.collectionWantReady?.()||window.collectionWantPending?.(id)===true;
+    const wl=el('label','','checklabel');wl.append(wc,document.createTextNode('Want'));if(wc.disabled&&!window.collectionWantReady?.())wl.title='Want list is loading or unavailable';
+    wc.onchange=()=>{if(!window.collectionOwner?.())return;const checked=wc.checked;wc.disabled=true;void window.collectionSetWanted?.(id,checked)};
+    actions.append(wl);r.append(actions);
+  }
   (groups.get(a)||destination).append(r)
 }}$('bookShowMore').onclick=()=>{bookResultLimit+=bookResultBatch;render()};$('missing').onchange=()=>{bookResultLimit=bookResultBatch;render()};$('print').onclick=()=>window.print();$('export').onclick=()=>{if(!window.collectionOwner?.())return;let url=URL.createObjectURL(new Blob([JSON.stringify({version:1,owned:[...catalogIdsOnly(owned)]},null,2)],{type:'application/json'}));let a=el('a','');a.href=url;a.download='novelography-collection.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};$('import').onclick=()=>{if(window.collectionOwner?.())$('file').click()};$('file').onchange=async()=>{const owner=window.collectionOwner?.(),file=$('file').files[0];try{if(!owner||!file)return;let d=JSON.parse(await file.text());if(window.collectionOwner?.()!==owner)return;if(d.version!==1||!Array.isArray(d.owned)||!d.owned.every(x=>typeof x==='string'))throw Error();owned=catalogIdsOnly([...owned,...d.owned]);save();render();alert('Collection merged successfully.')}catch(e){alert('Invalid backup file.')}finally{$('file').value=''}};
 $('collectionSignIn').onclick=()=>$('accountOpen').click();
@@ -2122,7 +2134,64 @@ applyRoute();</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supaba
 const status=$('accountStatus'), msg=$('authStatus'), dialog=$('authDialog');
 let client,user=null, baseline=new Set(), busy=false, ready=false, loading=false, recovery=false;
 let generation=0;
+let wantRows=new Set(), wantPending=new Set(), wantReady=false, wantLoading=false, wantChanges=new Map();
+const renderCatalog=()=>{if(['author','books','bookshelf'].includes(page))render()};
+const wantedId=id=>shelfId(id);
+function resetWants(){wantRows=new Set();wantPending=new Set();wantReady=false;wantLoading=false;wantChanges=new Map();$('retryWantList').hidden=true;}
+window.collectionIsWanted=id=>[...wantRows].some(raw=>wantedId(raw)===wantedId(id));
+window.collectionWantReady=()=>Boolean(user&&ready&&wantReady);
+window.collectionWantPending=id=>wantPending.has(wantedId(id));
+function updateWantRow(uid,id,value){
+  if(!user||user.id!==uid)return;
+  if(value)wantRows.add(id);else wantRows.delete(id);
+  if(wantLoading)wantChanges.set(id,value);
+}
+window.collectionUpdateWanted=updateWantRow;
+async function loadWantList(u){
+  if(!u||!ready||wantLoading||user?.id!==u.id)return;
+  const current=generation;wantLoading=true;wantReady=false;wantChanges=new Map();$('retryWantList').hidden=true;renderCatalog();
+  try{
+    const rows=new Set();
+    for(let start=0;;start+=500){
+      const {data,error}=await client.from('collector_wants').select('book_id').eq('user_id',u.id).order('book_id').range(start,start+499);
+      if(current!==generation)return;
+      if(error)throw error;
+      for(const row of data||[])if(inCatalog(row.book_id))rows.add(row.book_id);
+      if((data||[]).length<500)break;
+    }
+    for(const [id,value] of wantChanges){if(value)rows.add(id);else rows.delete(id)}
+    wantRows=rows;wantReady=true;
+  }catch(error){if(current!==generation)return;$('retryWantList').hidden=false;$('retryWantList').title='Could not load your want list. Try again.'}
+  finally{if(current===generation){wantLoading=false;wantChanges.clear();renderCatalog()}}
+}
+$('retryWantList').onclick=()=>{if(user&&ready)void loadWantList(user)};
+window.collectionSetWanted=async(id,value)=>{
+  id=wantedId(id);
+  if(!user||!ready||!wantReady||wantPending.has(id)||!inCatalog(id)){renderCatalog();return}
+  const current=generation,uid=user.id;
+  wantPending.add(id);
+  try{
+    if(value){
+      // Do not overwrite an existing desired-edition note.
+      const {error}=await client.from('collector_wants').upsert({user_id:uid,book_id:id,edition:''},{onConflict:'user_id,book_id',ignoreDuplicates:true});
+      if(current!==generation)return;
+      if(error)throw error;
+      updateWantRow(uid,id,true);
+    }else{
+      const ids=[...wantRows].filter(raw=>wantedId(raw)===id);
+      if(ids.length){
+        const {error}=await client.from('collector_wants').delete().eq('user_id',uid).in('book_id',ids);
+        if(current!==generation)return;
+        if(error)throw error;
+        for(const raw of ids)updateWantRow(uid,raw,false);
+      }
+    }
+    if(page==='collectors')void window.communityRefresh?.(true);
+  }catch(error){if(current===generation)alert('Could not update your Want List. '+(error.message||'Please try again.'))}
+  finally{if(current===generation){wantPending.delete(id);renderCatalog()}}
+};
 function resetProfile(){
+  resetWants();
   clearProfile();
   $('profileOpen').hidden=true;
   busy=false;
@@ -2139,8 +2208,8 @@ function syncDiff(){const canonicalBaseline=catalogIdsOnly(baseline);return{addi
 function pending(){const diff=syncDiff();return diff.additions.length>0||diff.removals.length>0}
 async function sync(){if(!user||!ready||busy)return;const current=generation;busy=true;$('retrySync').hidden=true;status.textContent='Saving collection…';try{while(pending()){const {additions,removals}=syncDiff();for(let i=0;i<additions.length;i+=100){const batch=additions.slice(i,i+100);const {error}=await client.from('bookshelves').upsert(batch.map(book_id=>({user_id:user.id,book_id,owned:true})),{onConflict:'user_id,book_id'});if(current!==generation)return;if(error)throw error;batch.forEach(x=>baseline.add(x))}for(let i=0;i<removals.length;i+=100){const batch=removals.slice(i,i+100);const {error}=await client.from('bookshelves').delete().eq('user_id',user.id).in('book_id',batch);if(current!==generation)return;if(error)throw error;batch.forEach(x=>baseline.delete(x))}}status.textContent='Signed in as '+user.email+' · Collection saved';if(page==='collectors'&&window.communityRefresh)void window.communityRefresh(true);}catch(e){if(current!==generation)return;status.textContent='Sync failed: '+e.message+' · Export a backup before leaving.';$('retrySync').hidden=false}finally{if(current!==generation)return;busy=false;$('logout').disabled=false}}
 window.accountSave=()=>{if(user&&ready){$('logout').disabled=true;void sync()}};
-window.addEventListener('beforeunload',e=>{if(user&&ready&&pending()){e.preventDefault();e.returnValue=''}});
-async function load(u){resetProfile();const current=generation;user=u;ready=false;loading=true;owned=new Set();render();lock(true);$('accountOpen').hidden=true;$('logout').hidden=false;status.textContent='Loading cloud collection…';try{let all=[];for(let start=0;;start+=500){const {data,error}=await client.from('bookshelves').select('book_id,owned').eq('user_id',u.id).order('book_id').range(start,start+499);if(error)throw error;if(current!==generation)return;all.push(...data);if(data.length<500)break}baseline=new Set(all.filter(x=>x.owned).map(x=>x.book_id));owned=catalogIdsOnly(baseline);ready=true;loading=false;$('profileOpen').hidden=false;render();$('mergeGuest').hidden=!readGuest().size;$('retrySync').hidden=true;status.textContent='Signed in as '+u.email+' · Collection loaded';lock(false);if(pending())void sync()}catch(e){if(current!==generation)return;loading=false;render();lock(false);status.textContent='Could not load collection: '+e.message;$('retrySync').hidden=false;$('logout').disabled=false}}
+window.addEventListener('beforeunload',e=>{if(user&&ready&&(pending()||wantPending.size)){e.preventDefault();e.returnValue=''}});
+async function load(u){resetProfile();const current=generation;user=u;ready=false;loading=true;owned=new Set();render();lock(true);$('accountOpen').hidden=true;$('logout').hidden=false;status.textContent='Loading cloud collection…';try{let all=[];for(let start=0;;start+=500){const {data,error}=await client.from('bookshelves').select('book_id,owned').eq('user_id',u.id).order('book_id').range(start,start+499);if(error)throw error;if(current!==generation)return;all.push(...data);if(data.length<500)break}baseline=new Set(all.filter(x=>x.owned).map(x=>x.book_id));owned=catalogIdsOnly(baseline);ready=true;loading=false;$('profileOpen').hidden=false;render();$('mergeGuest').hidden=!readGuest().size;$('retrySync').hidden=true;status.textContent='Signed in as '+u.email+' · Collection loaded';lock(false);void loadWantList(u);if(pending())void sync()}catch(e){if(current!==generation)return;loading=false;render();lock(false);status.textContent='Could not load collection: '+e.message;$('retrySync').hidden=false;$('logout').disabled=false}}
 function guest(){resetProfile();user=null;ready=false;loading=false;owned=new Set();baseline=new Set();$('accountOpen').hidden=false;$('logout').hidden=true;$('mergeGuest').hidden=true;$('retrySync').hidden=true;status.textContent='Browse as a guest. Sign in or register to save your collection.'+(readGuest().size?' Your previous guest collection is preserved and can be imported after sign-in.':'');lock(false);render()}
 $('accountOpen').onclick=()=>{msg.textContent='';dialog.showModal()};$('closeAuth').onclick=()=>dialog.close();
 try{client=supabase.createClient('https://txmcrnvllqrilsredngr.supabase.co','sb_publishable_aJdjnQGwBTCgxdT_wqbMPg_bmnJHVBd')}catch(e){status.textContent='Account service unavailable. You can still browse the catalog.';$('accountOpen').disabled=true;$('collectionSignIn').disabled=true;$('collectionSignIn').textContent='Sign-In Unavailable';$('communityMessage').textContent='Collector service unavailable. Refresh to retry.';$('forumContent').textContent='Forum service unavailable. Refresh to retry.';return}
@@ -2151,7 +2220,7 @@ if(page==='collectors')void window.communityRefresh();
 if(page==='forum')void window.forumRefresh();
 $('authForm').onsubmit=async e=>{e.preventDefault();const button=e.submitter;const email=$('email').value.trim(),password=$('password').value;button.disabled=true;msg.textContent='Please wait…';try{let result;if(recovery){result=await client.auth.updateUser({password});}else if(button.value==='signup'){result=await client.auth.signUp({email,password,options:{emailRedirectTo:location.origin+location.pathname}})}else{result=await client.auth.signInWithPassword({email,password})}if(result.error)throw result.error;if(recovery){recovery=false;dialog.close()}else if(result.data.session){dialog.close()}else{msg.textContent='Check your email for a confirmation link.'}}catch(err){msg.textContent=err.message}finally{button.disabled=false}};
 $('resetPassword').onclick=async()=>{const email=$('email').value.trim();if(!email){msg.textContent='Enter your email first.';return}try{const {error}=await client.auth.resetPasswordForEmail(email,{redirectTo:location.origin+location.pathname});if(error)throw error;msg.textContent='If an account exists, check your email for a reset link.'}catch(e){msg.textContent=e.message}};
-$('logout').onclick=async()=>{if(busy||ready&&pending()){alert('Save or export your collection before signing out.');return}const {error}=await client.auth.signOut();if(error)status.textContent=error.message};
+$('logout').onclick=async()=>{if(busy||ready&&(pending()||wantPending.size)){alert('Please wait for your collection and want list to finish saving before signing out.');return}const {error}=await client.auth.signOut();if(error)status.textContent=error.message};
 $('mergeGuest').onclick=()=>{if(!ready)return;if(confirm('Import your previous guest collection from this device into your account? Your original backup will remain intact.')){owned=catalogIdsOnly([...owned,...readGuest()]);render();window.accountSave()}};
 $('retrySync').onclick=()=>{if(ready)void sync();else if(user)void load(user)};
 client.auth.onAuthStateChange((event,session)=>{setTimeout(()=>{if(event==='PASSWORD_RECOVERY'){recovery=true;$('email').value=session.user.email;msg.textContent='Enter a new password and press Sign In to save it.';if(!dialog.open)dialog.showModal()}if(session?.user){if(user?.id!==session.user.id)void load(session.user)}else if(event==='SIGNED_OUT'||event==='INITIAL_SESSION')guest()},0)});
