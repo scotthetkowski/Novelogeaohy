@@ -1240,6 +1240,7 @@ fillOptions('genre',[...new Set(allRows.flatMap(({a,b})=>Object.keys(genresOf(a,
 fillOptions('publisher',[...new Set(allRows.flatMap(({a,b})=>catalogEditions(a,b).map(e=>e.publisher)).filter(Boolean))].sort((a,b)=>a.localeCompare(b)).map(s=>[s,s]));
 const fictionSource=slug=>'https://www.fantasticfiction.com/'+slug.split('-').pop()[0]+'/'+slug+'/';
 const authorPortraits={
+  'John Wyndham':['wyndham-archive','https://libguides.liverpool.ac.uk/library/sca/wyndham','John Wyndham Archive · University of Liverpool, photographer uncredited',100,0,0],
 'John D. MacDonald':['macdonald','https://en.wikipedia.org/wiki/File:John_D._MacDonald_c._1970%E2%80%931983.jpeg','Joseph Janney Steinmetz, c. 1970\u20131983 \u00b7 John D. MacDonald Collection, University of Florida',120,0,0],
   'Alfred Bester':['bester','https://sciencefiction.loa.org/biographies/bester.php','Jay Garfield, 1975 · Library of America',110,-5,-3],
   'John Saul':['saul-signing','https://johnsaul.com/photos/','First autograph gig, Bellevue, Washington, c. 1977 · John Saul’s archive',300,-94,-14],
