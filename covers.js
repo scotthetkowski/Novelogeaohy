@@ -4291,7 +4291,7 @@ function firstEditionCovers(work) {
   return (bookCovers[work] || []).filter(photo =>
     ['hardcover','paperback'].includes(photo.format) &&
     Number.isInteger(photo.year) && (photo.source?.startsWith('https://') || photo.source === "Scott's copy") &&
-    photo.file?.endsWith('-' + photo.format + '.jpg'));
+    /^[a-z0-9][a-z0-9._-]*\.jpg$/i.test(photo.file || ''));
 }
 function coverLabel(photo) {
   return 'First Edition\n' + (photo.label || (photo.format==='hardcover'?'Hardcover':'Paperback'));
