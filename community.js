@@ -132,7 +132,7 @@ function collectorCommunity(client, account) {
     const grid=node('div','','community-gallery');
     for(const row of rows){
       const figure=node('figure'),photo=img(row.photo,row.title,'community-photo');
-      if(photo){const open=btn('',()=>{const d=node('dialog','','community-photo-dialog'),large=img(row.photo,row.title,'community-photo-large'),close=btn('Close',()=>d.close());d.append(close,large,node('p',row.title));document.body.append(d);d.addEventListener('close',()=>d.remove(),{once:true});d.showModal()});open.className='community-photo-open';open.setAttribute('aria-label','Enlarge '+row.title);open.append(photo);figure.append(open)}
+      if(photo){const open=btn('',()=>{const d=node('dialog','','community-photo-dialog'),large=img(row.photo,row.title,'community-photo-large'),close=btn('Close',()=>d.close());d.append(node('h3',row.title),large,close);document.body.append(d);d.addEventListener('close',()=>d.remove(),{once:true});d.showModal()});open.className='community-photo-open';open.setAttribute('aria-label','Enlarge '+row.title);open.append(photo);figure.append(open)}
       const cap=node('figcaption');cap.append(node('strong',row.title));if(row.caption)cap.append(node('p',row.caption));
       if(remove){const actions=node('div','','community-photo-actions');if(edit){const b=btn('✎',()=>edit(row));b.title='Edit photograph';b.setAttribute('aria-label','Edit '+row.title);actions.append(b)}const b=btn('×',()=>remove(row.id));b.title='Remove photograph';b.setAttribute('aria-label','Remove '+row.title);actions.append(b);cap.append(actions)}
       figure.append(cap);grid.append(figure)
