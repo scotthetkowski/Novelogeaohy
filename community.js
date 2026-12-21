@@ -196,7 +196,7 @@ function collectorCommunity(client, account) {
       const {f:wf,submit:ws}=guardedForm(want,'Add to Want List',async()=>{const id=wbook.value;await get(client.from('collector_wants').upsert({user_id:uid,book_id:id,edition:edition.value.trim()},{onConflict:'user_id,book_id'}));window.collectionUpdateWanted?.(uid,id,true)},rev,uid);
       const wbook=picker(wf,catalog.map(([id])=>[id,bookLabel(id)]),'Wanted Title');const edition=label(wf,'Desired Edition or Printing (Optional)',input('text',160,'e.g. First mass market paperback'));wf.append(ws);
       wbook.onchange=()=>{edition.value=wants.find(row=>shelfId(row.book_id)===shelfId(wbook.value))?.edition||''};
-      const stat=details(holder,'Collection Statistics');
+      const stat=details(holder,'Statistics');
       showStatsSummary(stat,collectionStatsData(ownedRows.map(r=>r.book_id),ownedFormatCounts(ownedRows)));
       const statActions=node('div','','community-actions');statActions.append(routeLink('View My Statistics','?view=statistics'));stat.append(statActions);
       note(stat,'Record one collected format per title for format statistics. This is optional; your private bookshelf stays unchanged.');
@@ -210,11 +210,17 @@ function collectorCommunity(client, account) {
       const snapshotCount=knownIds(snapshot?.book_ids).length;
       note(share,snapshot?'Last shared snapshot: '+snapshotCount+(snapshotCount===1?' work':' works')+(snapshot.published_at?' · '+new Date(snapshot.published_at).toLocaleDateString():'')+'. Updates are manual.':'No snapshot published.');
       if(p?.profile_public&&p.shelf_public){share.append(btn('Publish Current Bookshelf Snapshot',()=>{if(confirm('Publish all '+ownedRows.length+' currently owned catalog titles and format totals? Private notes and email will not be shared.'))void mutate(rev,uid,()=>get(client.rpc('publish_collector_shelf')),'Public bookshelf updated.')}))}
-      const show=details(holder,'Collection Showcase');
+      const show=details(holder,'Showcase');
       const showActions=node('div','','community-actions');showActions.append(routeLink('My Showcase','?view=showcase'));show.append(showActions);
       note(show,p?.profile_public&&p.showcase_public?'Your showcase photos are publicly visible. Share only images you are comfortable making public.':'Photos remain private unless you enable showcase sharing in your profile.');
       const {f:sf,submit:ss}=guardedForm(show,'Add Photograph',async()=>{const photo=await photoData(file.files[0]);if(!photo)throw Error('Choose a photograph.');if(revision!==rev||account()?.id!==uid)return;await get(client.from('collector_showcases').insert({user_id:uid,title:stitle.value.trim(),caption:caption.value.trim(),photo}))},rev,uid);
       const stitle=label(sf,'Title',input('text',100,'e.g. Vintage paperback collection'));stitle.required=true;const caption=label(sf,'Caption (Optional)',area(500));const file=label(sf,'Your Own Photo',input('file',0));file.accept='image/jpeg,image/png,image/webp';file.required=true;sf.append(ss);
+      const extra=details(holder,'Utilities'),extraActions=node('div','','community-actions');
+      extraActions.append(
+        btn('Print Checklist',()=>{if(!window.collectionOwner?.())return;navigate('?view=bookshelf');window.print();}),
+        btn('Export Collection',()=>{if(window.collectionOwner?.())$('export').click();}),
+        btn('Import Backup',()=>{if(window.collectionOwner?.()&&!$('import').disabled)$('import').click();})
+      );extra.append(extraActions);
       const contrib=details(holder,'Contribute to the Catalog');
       note(contrib,'Submit missing cover artwork, publication details, or corrections for editorial review. Nothing is automatically published.');
       const {f:cf,submit:cs}=guardedForm(contrib,'Submit for Review',async()=>{
@@ -224,12 +230,6 @@ function collectorCommunity(client, account) {
       },rev,uid);
       const ckind=label(cf,'Contribution Type',select(['Cover artwork','Publication information','Correction','Missing book or edition']));const ctitle=label(cf,'Book Title and Author',input('text',240));ctitle.required=true;const description=label(cf,'Edition Details or Correction',area(2500));description.required=true;const evidence=label(cf,'Source URL (Optional)',input('url',1000,'https://'));const cfile=label(cf,'Own Photo or Scan (Optional)',input('file',0));cfile.accept='image/jpeg,image/png,image/webp';cf.append(cs);
       if(submissions.length){contrib.append(node('h4','My Submissions'));for(const row of submissions){const line=node('div','','community-line');line.append(node('span',displayLabel(row.kind)+' — '+row.title+' · '+displayLabel(row.status)));if(row.status==='pending')line.append(btn('Withdraw',()=>{if(confirm('Withdraw this pending submission?'))void mutate(rev,uid,()=>get(client.from('collector_contributions').delete().eq('user_id',uid).eq('id',row.id)),'Submission withdrawn.')}));contrib.append(line)}}else note(contrib,'No submissions yet.');
-      const extra=details(holder,'Extra Tools'),extraActions=node('div','','community-actions');
-      extraActions.append(
-        btn('Print Checklist',()=>{if(!window.collectionOwner?.())return;navigate('?view=bookshelf');window.print();}),
-        btn('Export Collection',()=>{if(window.collectionOwner?.())$('export').click();}),
-        btn('Import Backup',()=>{if(window.collectionOwner?.()&&!$('import').disabled)$('import').click();})
-      );extra.append(extraActions);
     }catch(error){if(revision===rev)loading.textContent='Collector tools could not be loaded. Refresh to retry.';}
   }
   async function directory(parent,user,rev) {
