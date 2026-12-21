@@ -100,6 +100,7 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 .author-profile,#homeFeature{display:flow-root}
 @media(max-width:480px){.author-portrait{width:104px;margin-right:10px}}
 .author-profile .author-dates{color:#555e6b;font-weight:bold;margin-top:0}
+.book-synopsis .book-description{color:var(--bookshop-text);font-size:inherit;line-height:1.55}
 .book-description{font-size:13px;line-height:1.45;margin:7px 0 4px;max-width:560px}
 @media print{.featured,.intro{display:none!important}.author-profile{border:0}}
 
@@ -2222,7 +2223,7 @@ for(let {a,b} of rows){
     editionRows.append(editionRow);
   }
   const bookDescription=typeof bookDescriptions!=='undefined'?bookDescriptions[key(a,b)]:null;
-  if(bookDescription){const ph=el('p','Plot Summary');ph.style.cssText='font-weight:bold;font-size:13px;margin:7px 0 0';c.append(ph);const pd=el('p',bookDescription,'book-description');pd.style.marginTop='2px';c.append(pd)}
+  if(bookDescription){const synopsis=el('details','','book-source book-synopsis');synopsis.append(el('summary','Synopsis'),el('p',bookDescription,'book-description'));c.append(synopsis)}
   if(context){const cx=el('p',context,'book-context');cx.style.fontStyle='italic';c.append(cx)}
   const sources=el('details','','book-source');
   sources.append(el('summary','Sources'));
