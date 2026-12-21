@@ -1082,9 +1082,6 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 <section id="publishersPage" hidden>
 <h2>Publishers</h2>
 <p class="publishers-intro">The houses behind the rack. Each major mass-market publisher gets its history, imprints, catalog numbering, and letter-prefix price ladder where it used one — plus every edition in this catalog that it published, covers included. Read a letter against its publisher, never on its own: A is 75 cents at Ace and 35 cents at Bantam.</p>
-<div class="publishers-controls">
-<label>Search Publisher<input id="publisherSearch" type="search" placeholder="Start typing a publisher or imprint…" autocomplete="off" aria-describedby="publishersStatus"></label>
-</div>
 <p class="publishers-status" id="publishersStatus" role="status"></p>
 <div id="publishersList"></div>
 </section>
@@ -1929,13 +1926,8 @@ function renderPublishers(){
  const groups=buildPublisherGroups();
  const major=groups.filter(g=>g.house).sort((x,y)=>y.items.length-x.items.length||x.name.localeCompare(y.name));
  const other=groups.filter(g=>!g.house).sort((x,y)=>x.name.localeCompare(y.name));
- const q=$('publisherSearch').value.trim().toLowerCase();
- const matches=g=>!q||(g.name+' '+(g.house?.imprints||[]).join(' ')+' '+(g.house?.match||[]).join(' ')).toLowerCase().includes(q);
- const shownMajor=major.filter(matches),shownOther=other.filter(matches);
- const shownEditions=[...shownMajor,...shownOther].reduce((n,g)=>n+g.items.length,0);
- status.textContent=q
-  ? (shownMajor.length+shownOther.length)+' publisher'+(shownMajor.length+shownOther.length===1?'':'s')+' · '+shownEditions+' catalog editions matching “'+$('publisherSearch').value.trim()+'”'
-  : major.length+' major mass-market houses · '+groups.length+' publishers in all · '+groups.reduce((total,g)=>total+g.items.length,0)+' catalog editions with known publishers';
+ const shownMajor=major,shownOther=other;
+ status.textContent=major.length+' major mass-market houses · '+groups.length+' publishers in all · '+groups.reduce((total,g)=>total+g.items.length,0)+' catalog editions with known publishers';
  list.replaceChildren();
  if(!shownMajor.length&&!shownOther.length){list.append(el('p','No publisher or imprint matches that name yet.','publishers-empty'));return}
  const section=(heading,shown)=>{
@@ -1949,7 +1941,6 @@ function renderPublishers(){
  section('Major Mass-Market Houses',shownMajor);
  section('Other Houses in the Catalog',shownOther);
 }
-$('publisherSearch').addEventListener('input',()=>{if(page==='publishers')renderPublishers()});
 $('backPublishers').onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate('?view=publishers')};
 function publisherCover(item){
  const photos=typeof firstEditionCovers==='function'?firstEditionCovers(item.edition.workId):[];
