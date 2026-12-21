@@ -9817,6 +9817,15 @@ Object.assign(bookCovers, {
    "source": "https://www.ebay.ie/itm/227555659626"
   }
  ],
+ "Dean Koontz::The Door to December": [
+  {
+   "file": "dean-koontz-the-door-to-december-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1985,
+   "source": "Scott's copy"
+  }
+ ],
  "Robert Ludlum::The Hades Factor": [
   {
    "file": "robert-ludlum-the-hades-factor-paperback.jpg",
