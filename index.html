@@ -482,7 +482,7 @@ header p{font-size:calc(1rem / var(--type-scale, 1))}
 @media(max-width:600px){.spotlight-grid{grid-template-columns:1fr}.spotlight-media figure,.spotlight-entry{flex-basis:92px}.spotlight-media .portrait-print,.spotlight-entry img{width:92px}}
 @media(prefers-reduced-motion:reduce){.spotlight-entry img{transition:none}.spotlight-entry:hover img{transform:none}}
 
-/* First Edition? checker */
+/* First Editions checker */
 #checkerPage{max-width:100%;overflow-x:clip}
 .checker-intro{font-size:0.9375rem;line-height:1.55;}
 .checker-step{border:2px solid var(--bookshop-border,#a47b53);border-radius:12px;background:var(--bookshop-panel,#fffaf1);padding:16px;margin:16px 0}
@@ -712,7 +712,7 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
   #list.catalog-grid .inline-book-title{font-size:0.875rem;line-height:1.3;text-align:center;margin:0;overflow-wrap:anywhere}
   #list.catalog-grid .catalog-grid-year{display:block;color:var(--bookshop-muted);font-size:0.75rem;line-height:1.4;margin:2px 0 0}
   #list.catalog-grid .edition-info,#list.catalog-grid .book-source,#list.catalog-grid .book-description,#list.catalog-grid .book-byline,#list.catalog-grid .book>div:first-child>p:not(.catalog-grid-author){display:none}
-  #list.catalog-grid .catalog-grid-author{margin:2px 0 0;font-size:0.75rem;line-height:1.4}
+  #list.catalog-grid .catalog-grid-author{margin:2px 0 0;font-size:0.875rem;font-weight:400;line-height:1.4}
   #list.catalog-grid .book-collection-actions{display:flex;flex-direction:row;justify-content:center;align-items:center;gap:12px;width:100%;margin-top:auto}
   #list.catalog-grid .book-collection-actions .checklabel{display:flex;flex-direction:row;align-items:center;gap:4px;font-size:0.75rem;margin:0}
   #list.catalog-grid .book-collection-actions input{width:18px;height:18px;margin:0}
@@ -731,8 +731,35 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 @media print{:is(#catalogViewControls,.community-view-controls){display:none!important}.catalog-grid-year{display:none!important}}
 
 /* Consistent reading text for biographies, edition notes and synopses. */
-.author-profile .author-bio-content,.author-profile .author-bio-content p,.book .edition-points,.book .book-synopsis,.book .book-synopsis .book-description,.book .book-source{font-size:0.75rem}
-</style><link rel="stylesheet" href="./community.css?v=pohl-chase-1"><link rel="stylesheet" href="./forum.css?v=pohl-chase-1"><header><h1><a id="brandHome" href="?view=home" aria-label="Novelography home">novelography.</a></h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation menu"><span class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-current" id="navCurrent">Menu</span><span class="nav-chevron" aria-hidden="true">&#9662;</span></button><div class="nav-links" id="navLinks"><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=spotlights" data-view="spotlights">Spotlights</a><a href="?view=artists" data-view="artists" aria-label="Cover Artists"><span class="nav-long">Cover Artists</span><span class="nav-short">Artists</span></a><a href="?view=publishers" data-view="publishers">Publishers</a><a href="?view=rack" data-view="rack" aria-label="Spinner Rack"><span class="nav-long">Spinner Rack</span><span class="nav-short">Rack</span></a><a href="?view=timeline" data-view="timeline" aria-label="Cover Price"><span class="nav-long">Cover Price</span><span class="nav-short">Cover Price</span></a><a href="?view=checker" data-view="checker" aria-label="First Edition?"><span class="nav-long">First Edition?</span><span class="nav-short">First Edition?</span></a><a href="?view=directory" data-view="directory">Collector Directory</a><a href="?view=forum" data-view="forum">Forum</a><a href="?view=collectors" data-view="collectors">My Account</a></div></nav><script>
+:root{--catalog-reading-size:0.875rem}
+.author-profile .author-profile-section,.author-profile .author-profile-section p,.author-profile .author-bio-content,.book .edition-line,.book .edition-biblio,.book .edition-year,.book .edition-points,.book .book-source,.book .book-source p,.book .book-synopsis .book-description{font-size:var(--catalog-reading-size);line-height:1.55}
+
+/* List view is for bibliographic research; grid view manages collections. */
+#list:not(.catalog-grid) .book{grid-template-columns:minmax(0,1fr)}
+#list:not(.catalog-grid) .book-collection-actions{display:none}
+
+/* Keep author toolbar controls compact without reducing reading text. */
+@media(max-width:600px){#collectionTools:has(>#count){justify-content:space-between;column-gap:4px}#collectionTools:has(>#count) .author-toolbar-dot{display:none}#collectionTools>#count{white-space:nowrap;overflow-wrap:normal}#collectionTools:has(>#count) #missingLabel{gap:4px;margin:0}#collectionTools:has(>#count) #missingLabel input{margin:0;flex:none}}
+
+/* Two-column hamburger menu, preserving desktop navigation. */
+@media(max-width:1100px){.site-nav.nav-open .nav-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start}.site-nav .nav-links a{display:flex;align-items:center;justify-content:center;text-align:center;min-width:0;min-height:48px;padding:13px 8px}.site-nav .nav-links a:nth-child(2){border-top:0}.site-nav .nav-links a:nth-child(odd):not(:last-child){border-right:1px solid var(--bookshop-rule,#ddcba9)}.site-nav .nav-links a:last-child:nth-child(odd){grid-column:1/-1}}
+
+#list.catalog-grid .catalog-grid-year{order:1}
+
+/* List captions use plain bold book titles; grid retains its clickable titles. */
+.community-list .community-book-title-list{display:none}
+.community-list:not(.community-grid) .community-book-title{display:none}
+.community-list:not(.community-grid) .community-book-title-list{display:block;font-weight:700;color:var(--bookshop-strong,var(--bookshop-text))}
+.community-grid .community-book-text>a{font-size:0.875rem}
+.community-list .community-book-text>.community-book-year,#list .book .edition-year,#list.catalog-grid .catalog-grid-year{font-size:0.75rem}
+#communityPage .community-section:has(>.community-collector) .community-list:not(.community-grid) .community-book-text>.community-book-title-list{font-size:0.875rem;font-weight:700}
+#communityPage .community-section:has(>.community-collector) .community-list:not(.community-grid) .community-book-text>a:not(.community-book-title){font-size:0.875rem;font-weight:400}
+#communityPage .community-section:has(>.community-collector) .community-list:not(.community-grid) .community-book-text>.community-book-year{font-size:0.75rem;font-weight:400}
+.community-wants .community-book-text>:is(.community-book-title,.community-book-title-list){font-size:0.875rem;font-weight:700}
+.community-wants .community-book-text>a:not(.community-book-title){font-size:0.875rem;font-weight:400}
+.community-wants .community-book-text>.community-book-year{font-size:0.75rem;font-weight:400}
+#list:not(.catalog-grid) .book :is(.inline-book-title,.catalog-grid-author,.edition-year){font-size:0.875rem}
+</style><link rel="stylesheet" href="./community.css?v=bookshelf-caption-2"><link rel="stylesheet" href="./forum.css?v=pohl-chase-1"><header><h1><a id="brandHome" href="?view=home" aria-label="Novelography home">novelography.</a></h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation menu"><span class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-current" id="navCurrent">Menu</span><span class="nav-chevron" aria-hidden="true">&#9662;</span></button><div class="nav-links" id="navLinks"><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=spotlights" data-view="spotlights">Spotlights</a><a href="?view=artists" data-view="artists" aria-label="Cover Artists"><span class="nav-long">Cover Artists</span><span class="nav-short">Artists</span></a><a href="?view=publishers" data-view="publishers">Publishers</a><a href="?view=rack" data-view="rack" aria-label="Spinner Rack"><span class="nav-long">Spinner Rack</span><span class="nav-short">Rack</span></a><a href="?view=timeline" data-view="timeline" aria-label="Cover Price"><span class="nav-long">Cover Price</span><span class="nav-short">Cover Price</span></a><a href="?view=checker" data-view="checker" aria-label="First Editions"><span class="nav-long">First Editions</span><span class="nav-short">First Editions</span></a><a href="?view=directory" data-view="directory">Collector Directory</a><a href="?view=forum" data-view="forum">Forum</a><a href="?view=collectors" data-view="collectors">My Account</a></div></nav><script>
 (()=>{const nav=document.getElementById('siteNav');if(!nav)return;const fit=()=>{const v=window.visualViewport;const bottom=v?v.offsetTop+v.height:window.innerHeight;nav.style.setProperty('--nav-available-height',Math.max(0,bottom-nav.getBoundingClientRect().bottom-8)+'px')};new MutationObserver(fit).observe(nav,{attributes:true,attributeFilter:['class']});window.addEventListener('resize',fit);window.addEventListener('scroll',fit,{passive:true});if(window.visualViewport){window.visualViewport.addEventListener('resize',fit);window.visualViewport.addEventListener('scroll',fit)}fit()})();
 </script><style>
 #globalSearch{position:relative;max-width:600px;width:calc(100% - 40px);margin:12px auto 0;z-index:20}
@@ -772,7 +799,7 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 <p id="profileMessage" role="status"></p>
 </dialog>
 <script src="./profile.js?v=pohl-chase-1"></script>
-<script src="./community.js?v=book-batch-30"></script>
+<script src="./community.js?v=pohl-chase-1"></script>
 <script src="./forum.js?v=2"></script>
 <dialog id="authDialog"><h2>Welcome to Novelography</h2><form id="authForm"><label>Email<input id="email" type="email" required autocomplete="email"></label><label>Password<input id="password" type="password" minlength="8" required autocomplete="current-password"></label><div class="tools"><button type="submit" value="login">Sign In</button><button type="submit" value="signup">Register</button><button type="button" id="resetPassword">Reset Password</button><button type="button" id="closeAuth">Close</button></div></form><p id="authStatus" role="status"></p></dialog><section class="panel" id="forumPage" hidden><h2>Forum</h2><p id="forumMessage" role="status" aria-live="polite"></p><div id="forumContent"><p class="muted">Loading forum…</p></div></section><section class="panel" id="communityPage" hidden><a href="?view=collectors" id="backWantAccount" class="back-link" hidden>My Account</a><a href="?view=directory" id="backDirectory" class="back-link" hidden>Collector Directory</a><h2 id="communityHeading">My Account</h2><p id="communityMessage" role="status" aria-live="polite"></p><div id="communityContent"><details open class="community-details"><summary>My Collector Tools</summary><p class="muted">Sign in or register to start your bookshelf.</p></details><p class="muted">Loading collectors…</p></div></section>
 <section id="homePage" hidden>
@@ -781,7 +808,7 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 <p class="intro">Novelography.com is a bibliographic reference devoted to the American mass-market paperback: the softcover editions that filled drugstore spinner racks, newsstands, and airport lounges for more than eight decades. From Pocket Books' 25-cent launch in 1939 to the format's final years, ending when ReaderLink, the distributor controlling most remaining rack accounts, withdrew from mass-market distribution in 2025, these books changed what America read and how it read.</p>
 <p class="intro">We document first editions and first printings, original cover art and the artists who created it, for both popular and overlooked authors whose work often survives nowhere else. Authors are cataloged alphabetically; their books are listed chronologically, first mass-market edition first. Each entry records traced first-edition cover art, cover price, publisher catalog number or ISBN, pagination, and the first-printing points, including number lines, gutter codes, jacket prices, and book-club indicators, that distinguish a true first printing from a later reprint.</p>
 <p class="intro">What separates Novelography from other book websites is the object of the catalog. Goodreads catalogs the story, the reader, and the relationships between readers. LibraryThing catalogs bibliographic metadata. StoryGraph catalogs mood, pace, and reading taste. Fantastic Fiction catalogs series and reading order. ISFDB catalogs genre bibliography, and Open Library catalogs library holdings. Novelography catalogs the physical book itself. Our focus is what theirs is not: verified first-edition artwork rather than stock images of later reprints, printing identification, cover-artist attribution, paperback originals that never received a hardcover edition, and the publishing history of the format, from the 25-cent Pocket Book to the final tall-rack premium editions.</p>
-<p class="intro">Novelography is designed for portability and field use while actively shopping for first editions, whether in a used bookstore, at a library sale, or in a thrift-store aisle, phone in one hand and a possible first printing in the other. The interface is intentionally mobile-first; on desktop it may appear unconventional, and that is by design. Browse the Cover Artists gallery, spin Spinner Rack, read Cover Price, verify a copy with First Edition?, maintain your collection and want list on My Bookshelf, and discuss paperbacks with other collectors in the Forum. The catalog remains a growing work in progress, built by collectors and verified against physical copies. Its purpose is simple: to help great books find their way back into the hands of readers.</p>
+<p class="intro">Novelography is designed for portability and field use while actively shopping for first editions, whether in a used bookstore, at a library sale, or in a thrift-store aisle, phone in one hand and a possible first printing in the other. The interface is intentionally mobile-first; on desktop it may appear unconventional, and that is by design. Browse the Cover Artists gallery, spin Spinner Rack, read Cover Price, verify a copy with First Editions, maintain your collection and want list on My Bookshelf, and discuss paperbacks with other collectors in the Forum. The catalog remains a growing work in progress, built by collectors and verified against physical copies. Its purpose is simple: to help great books find their way back into the hands of readers.</p>
 </div>
 <div class="panel" id="homeSpotlight"></div>
 <div class="panel" id="homeFeature"></div>
@@ -1029,7 +1056,7 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 </section>
 
 <section id="checkerPage" hidden>
-<h2>First Edition?</h2>
+<h2>First Editions</h2>
 <p class="checker-intro">Holding a copy in a thrift store and wondering? Pick the title, tell the checker what your copy shows — format, publisher, cover price, catalog number or ISBN, banners, number line — and it compares your answers against Novelography's verified first-hardcover and first-paperback records, with the traced first-edition covers beside you for comparison.</p>
 <p class="checker-note">Honest limits: the checker is only as good as the records behind it. Cover prices survive in our collector notes for some editions and not others; ISBNs identify an edition, not a printing, and publishers often reused them across printings. A verdict of “matches” means your copy is consistent with the first-edition record on every point you could check — it is strong evidence, not a certificate. When the record is thin, the checker says so and tells you what to look at instead. Background: <a href="?view=timeline" id="checkerTimelineLink">Cover Price</a>.</p>
 <div class="checker-step">
@@ -1436,7 +1463,7 @@ let rackResizeTimer=null;
 window.addEventListener('resize',()=>{if(page!=='rack')return;clearTimeout(rackResizeTimer);rackResizeTimer=setTimeout(()=>{const perTier=window.innerWidth<=900?3:6;if(rackCurrent.length&&rackCurrent.length!==Math.min(rackFiltered().length,perTier*4))drawRack()},180)});
 
 
-/* First Edition? checker: compare a held copy against verified edition records. */
+/* First Editions checker: compare a held copy against verified edition records. */
 let checkerWork=null,checkerFormat='';
 function checkerRecords(a,b){return editionsFor(key(a,b))}
 function checkerKind(e){const f=e&&e.format||'';return /hardcover|hardback/i.test(f)?'hc':/paperback/i.test(f)?'pb':'other'}
@@ -2158,7 +2185,7 @@ function render(){
    if(authorInfo.collector){const notes=profileSection('notes','Notes');notes.append(el('p',authorInfo.collector))}
    const refs=profileSection('references','Author References');for(const [label,url] of authorInfo.links||[]){const p=el('p','');p.append(sourceLink(url,label));refs.append(p)}
  }
- $('count').textContent=authorPage&&canCollect&&$('missing').checked?rows.length+' missing of '+total+' works':booksPage?rows.length+' of '+allRows.length+' works':rows.length+(mine?' owned ':' ')+(rows.length===1?'work':'works');
+ $('count').textContent=authorPage&&canCollect&&$('missing').checked?rows.length+' of '+total+' works':booksPage?rows.length+' of '+allRows.length+' works':rows.length+(mine?' owned ':' ')+(rows.length===1?'work':'works');
  $('list').replaceChildren();if(!rows.length)$('list').append(el('p',mine?'Your bookshelf is empty. Mark books as Owned to add them.':authorPage&&canCollect&&$('missing').checked&&total?'Collection Complete!':booksPage?'No documented matches yet. Try removing a filter; some edition and genre records are still incomplete.':'No matching books.'));
  const matchedCount=rows.length;
  if(booksPage&&matchedCount>bookResultLimit){rows=rows.slice(0,bookResultLimit);$('count').textContent='Showing '+rows.length+' of '+matchedCount+' matching works · '+allRows.length+' in catalog';$('bookResultsMore').hidden=false;$('bookShowMore').textContent='Show More ('+Math.min(bookResultBatch,matchedCount-rows.length)+' of '+(matchedCount-rows.length)+' remaining)';}
@@ -2196,7 +2223,7 @@ for(let {a,b} of rows){
       if(matched){matched.used=true;coverAssignments.set(entry,matched)}
     }
   }
-  c.append(el('h3',b[1],'inline-book-title'),el('div',String(b[0]||''),'catalog-grid-year'));
+  c.append(el('h3',b[1],'inline-book-title'),el('div',b[0]?'('+b[0]+')':'','catalog-grid-year'));
   const byline=typeof bookBylines!=='undefined'?bookBylines[key(a,b)]:null;
   if(byline)c.append(el('p','First published as '+byline,'book-byline'));
   if(booksPage){const by=el('p','','book-context catalog-grid-author');by.append(routeLink(a,authorURL(a)));c.append(by);const tags=genresOf(a,b),labels=Object.entries(tags).filter(([g])=>g!=='Unclassified').map(([g,subs])=>g+(subs.length?' — '+subs.join(', '):''));if(labels.length)c.append(el('p',labels.join(' · '),'book-context'))}
@@ -2228,8 +2255,8 @@ for(let {a,b} of rows){
     if(record){
       const price=checkerPrice(record);
       const biblio=[record.pages?record.pages+' pp.':null,...checkerIdentifiers(record).map(x=>(x.kind==='isbn'?'ISBN ':'Catalog ')+x.value),price?'Cover price '+price.label:null].filter(Boolean).join(' · ');
-      if(biblio)info.append(el('div',biblio,'edition-biblio'));
-      if(record.points)info.append(el('div','First printing points: '+record.points,'edition-points'));
+      if(biblio)row.append(document.createTextNode(' · '+biblio));
+      if(record.points){const points=el('div','','edition-points');points.append(el('strong','Notes:'),document.createTextNode(' '+record.points));info.append(points)}
     }
     editionRow.append(info);
     editionRows.append(editionRow);
