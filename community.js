@@ -60,7 +60,7 @@ function collectorCommunity(client, account) {
       const box=node('div');box.append(node('h4',title));if(!values.length)note(box,'None recorded.');else{const list=node('ul');for(const [name,n] of values){list.append(node('li',displayLabel(name)+': '+n))}box.append(list)}grid.append(box);
     }
     group('Authors',authors.slice(0,8));
-    group('Original Publication Decade',countBy(unique,b=>[Number.isFinite(Number(b.year))&&Number(b.year)>0?Math.floor(Number(b.year)/10)*10+'s':'Unknown']));
+    group('Original Publication Decade',countBy(unique,b=>[Number.isFinite(Number(b.year))&&Number(b.year)>0?Math.floor(Number(b.year)/10)*10+'s':'Unknown']).sort(([a],[b])=>a==='Unknown'?(b==='Unknown'?0:1):b==='Unknown'?-1:parseInt(a,10)-parseInt(b,10)));
     group('Genres',countBy(unique,b=>b.genres).slice(0,10));
     let counts=Object.entries(formatCounts||{}).filter(([name,n])=>(formats.includes(name)||name==='Unspecified')&&Number.isInteger(n)&&n>0);
     if(counts.reduce((sum,[,n])=>sum+n,0)>unique.length)counts=[];
