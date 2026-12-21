@@ -2102,13 +2102,6 @@ function renderHomeSpotlight(){
  spotlightIndex=((spotlightIndex%spots.length)+spots.length)%spots.length;
  target.append(el('h3','Overlooked Author Spotlight'));
  target.append(spotlightCard(spots[spotlightIndex]));
- const controls=el('div','','spotlight-controls');
- const prev=el('button','Previous spotlight');prev.type='button';
- prev.onclick=()=>{spotlightIndex--;renderHome()};
- const next=el('button','Next spotlight');next.type='button';
- next.onclick=()=>{spotlightIndex++;renderHome()};
- controls.append(prev,next);
- target.append(controls);
  return spots[spotlightIndex].author;
 }
 
