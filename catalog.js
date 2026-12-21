@@ -7840,3 +7840,1088 @@ Object.assign(authorSources,{"Robert Bloch":"https://www.isfdb.org/cgi-bin/ea.cg
   additionalGenreTags[workId]=genres;
  }
 }
+// Ursula K. Le Guin: fiction bibliography (adult/YA novels, collections, and separately published novella).
+{
+  const author="Ursula K. Le Guin";
+  const bibliography=[
+ [
+  1966,
+  "Rocannon's World",
+  "Hainish Cycle #1",
+  "An ethnologist stranded on a remote planet seeks help against an invading force.",
+  {
+   "Science Fiction": [
+    "Planetary Romance"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1966,
+    "publisher": "Ace Books",
+    "format": "Mass Market Paperback",
+    "country": "US",
+    "printingNote": "Ace Double G-574; first published with Avram Davidson’s The Kar-Chee Reign. 1977 hardcover has revised text; earlier Garland library facsimile not a trade edition. Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Rocannon.jpg"
+   },
+   {
+    "role": "first-hardcover",
+    "year": 1977,
+    "publisher": "Harper & Row",
+    "format": "Hardcover",
+    "country": "US",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Rocannon77.jpg",
+    "printingNote": null
+   }
+  ]
+ ],
+ [
+  1966,
+  "Planet of Exile",
+  "Hainish Cycle #2",
+  "Human colonists and native inhabitants face a lethal winter and a common enemy.",
+  {
+   "Science Fiction": [
+    "Planetary Romance"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1966,
+    "publisher": "Ace Books",
+    "format": "Mass Market Paperback",
+    "country": "US",
+    "printingNote": "Ace Double G-597, paired with Thomas M. Disch’s Mankind Under the Leash; earlier Garland facsimile excluded. Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Exile.jpg"
+   },
+   {
+    "role": "first-hardcover",
+    "year": 1978,
+    "publisher": "Harper & Row",
+    "format": "Hardcover",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247",
+    "printingNote": null
+   }
+  ]
+ ],
+ [
+  1967,
+  "City of Illusions",
+  "Hainish Cycle #3",
+  "An amnesiac traverses a transformed Earth to uncover his identity.",
+  {
+   "Science Fiction": [
+    "Far Future"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1967,
+    "publisher": "Ace Books",
+    "format": "Mass Market Paperback",
+    "country": "US",
+    "printingNote": "Ace G-626, 50¢; UK hardcover 1971, US trade hardcover 1978. Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Illusions.jpg",
+    "catalogNumber": "G-626",
+    "coverPrice": "$0.50"
+   },
+   {
+    "role": "first-hardcover",
+    "year": 1978,
+    "publisher": "Harper & Row",
+    "format": "Hardcover",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247",
+    "printingNote": null
+   }
+  ]
+ ],
+ [
+  1968,
+  "A Wizard of Earthsea",
+  "Earthsea #1",
+  "A talented young wizard must confront the shadow he releases through pride.",
+  {
+   "Fantasy": [
+    "Epic Fantasy",
+    "Coming of Age"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1968,
+    "publisher": "Parnassus Press",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=149064.jpg"
+   },
+   {
+    "role": "first-paperback",
+    "year": 1970,
+    "publisher": "Ace Books",
+    "format": "Mass Market Paperback",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247",
+    "printingNote": null
+   }
+  ]
+ ],
+ [
+  1969,
+  "The Left Hand of Darkness",
+  "Hainish Cycle #4",
+  "An envoy to a winterbound world confronts political intrigue and cultural difference.",
+  {
+   "Science Fiction": [
+    "Social Science Fiction"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1969,
+    "publisher": "Ace Books",
+    "format": "Mass Market Paperback",
+    "country": "US",
+    "printingNote": "Ace paperback original and Walker hardcover both appeared in 1969. Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Left.jpeg"
+   },
+   {
+    "role": "first-hardcover",
+    "year": 1969,
+    "publisher": "Walker & Company",
+    "format": "Hardcover",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247",
+    "printingNote": null
+   }
+  ]
+ ],
+ [
+  1971,
+  "The Tombs of Atuan",
+  "Earthsea #2",
+  "A young priestess questions the dark powers she serves when a stranger reaches the forbidden tombs.",
+  {
+   "Fantasy": [
+    "Epic Fantasy"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1971,
+    "publisher": "Atheneum",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Shorter magazine version in Worlds of Fantasy, winter 1970–71. Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=150264.jpg"
+   },
+   {
+    "role": "first-paperback",
+    "year": 1975,
+    "publisher": "Bantam Books",
+    "format": "Mass Market Paperback",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247",
+    "printingNote": null
+   }
+  ]
+ ],
+ [
+  1971,
+  "The Lathe of Heaven",
+  "Serialized in Amazing Stories in 1971",
+  "A man whose dreams alter reality is manipulated by a psychiatrist seeking to reshape the world.",
+  {
+   "Science Fiction": [
+    "Alternate Reality",
+    "Dystopian"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1971,
+    "publisher": "Charles Scribner's Sons",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=150263.jpg",
+    "isbn": "0-684-12529-3",
+    "pages": 184
+   },
+   {
+    "role": "first-paperback",
+    "year": 1973,
+    "publisher": "Avon Books",
+    "format": "Mass Market Paperback",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247",
+    "printingNote": null
+   }
+  ]
+ ],
+ [
+  1972,
+  "The Farthest Shore",
+  "Earthsea #3",
+  "Ged and a young prince seek the source of a mysterious loss of magic.",
+  {
+   "Fantasy": [
+    "Epic Fantasy"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1972,
+    "publisher": "Atheneum",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Farthest.jpg"
+   },
+   {
+    "role": "first-paperback",
+    "year": 1975,
+    "publisher": "Bantam Books",
+    "format": "Mass Market Paperback",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247",
+    "printingNote": null
+   }
+  ]
+ ],
+ [
+  1974,
+  "The Dispossessed",
+  "Hainish Cycle #5; subtitle: An Ambiguous Utopia",
+  "A physicist raised on an anarchist moon travels to its wealthy neighboring planet.",
+  {
+   "Science Fiction": [
+    "Social Science Fiction",
+    "Utopian"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1974,
+    "publisher": "Harper & Row",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Dispossessed.jpg"
+   },
+   {
+    "role": "first-paperback",
+    "year": 1975,
+    "publisher": "Avon Books",
+    "format": "Mass Market Paperback",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247",
+    "printingNote": null
+   }
+  ]
+ ],
+ [
+  1975,
+  "The Wind's Twelve Quarters",
+  "Short fiction collection",
+  "Early speculative stories spanning imagined worlds, ethics and the boundaries of freedom.",
+  {
+   "Science Fiction": [
+    "Collection"
+   ],
+   "Fantasy": [
+    "Collection"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1975,
+    "publisher": "Harper & Row",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-12q.jpg"
+   },
+   {
+    "role": "first-paperback",
+    "year": 1976,
+    "publisher": "Bantam Books",
+    "format": "Mass Market Paperback",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247",
+    "printingNote": null
+   }
+  ]
+ ],
+ [
+  1976,
+  "The Word for World Is Forest",
+  "Hainish Cycle #6; first appeared in Again, Dangerous Visions (1972)",
+  "Forest-dwelling inhabitants of Athshe resist a human colonial occupation.",
+  {
+   "Science Fiction": [
+    "Ecological",
+    "Social Science Fiction"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1976,
+    "publisher": "Berkley/Putnam",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=114612.jpg"
+   },
+   {
+    "role": "first-paperback",
+    "year": 1976,
+    "publisher": "Berkley Books",
+    "format": "Mass Market Paperback",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247",
+    "printingNote": null
+   }
+  ]
+ ],
+ [
+  1976,
+  "Very Far Away from Anywhere Else",
+  "Also titled A Very Long Way from Anywhere Else",
+  "A teenage aspiring scientist and a musician form a friendship while confronting expectations about their futures.",
+  {
+   "Literary Fiction": [
+    "Coming of Age"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1976,
+    "publisher": "Atheneum",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Paperback appeared under the alternate title A Very Long Way from Anywhere Else. Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-VeryFar.jpg"
+   },
+   {
+    "role": "first-paperback",
+    "year": 1978,
+    "publisher": "Bantam Books",
+    "format": "Mass Market Paperback",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247",
+    "printingNote": null,
+    "title": "A Very Long Way from Anywhere Else"
+   }
+  ]
+ ],
+ [
+  1976,
+  "Orsinian Tales",
+  "Orsinia; linked fiction collection",
+  "Interconnected stories describe the lives of people in an imaginary Central European nation.",
+  {
+   "Literary Fiction": [
+    "Collection"
+   ],
+   "Historical Fiction": []
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1976,
+    "publisher": "Harper & Row",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Orsinian.jpg"
+   }
+  ]
+ ],
+ [
+  1979,
+  "Malafrena",
+  "Orsinia",
+  "An idealistic young man joins a nineteenth-century struggle for political reform in an imagined European country.",
+  {
+   "Historical Fiction": [],
+   "Literary Fiction": []
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1979,
+    "publisher": "G. P. Putnam's Sons",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=168722.jpg",
+    "isbn": "0-399-12410-1",
+    "pages": 369
+   },
+   {
+    "role": "first-paperback",
+    "year": 1980,
+    "publisher": "Berkley Books",
+    "format": "Mass Market Paperback",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247",
+    "printingNote": null
+   }
+  ]
+ ],
+ [
+  1980,
+  "The Beginning Place",
+  "UK title: Threshold",
+  "Two troubled young people find a hidden realm beyond their ordinary lives.",
+  {
+   "Fantasy": [
+    "Portal Fantasy"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1980,
+    "publisher": "Harper & Row",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Beginning.jpg"
+   },
+   {
+    "role": "first-paperback",
+    "year": 1981,
+    "publisher": "Bantam Books",
+    "format": "Mass Market Paperback",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247",
+    "printingNote": null
+   },
+   {
+    "role": "alternate-title",
+    "title": "Threshold",
+    "year": 1980,
+    "publisher": "Victor Gollancz",
+    "format": "Hardcover",
+    "country": "UK",
+    "source": "https://sf-encyclopedia.com/entry/le_guin_ursula_k"
+   }
+  ]
+ ],
+ [
+  1982,
+  "The Compass Rose",
+  "Short fiction collection",
+  "A group of speculative tales explores language, perception and the social consequences of strange ideas.",
+  {
+   "Science Fiction": [
+    "Collection"
+   ],
+   "Fantasy": [
+    "Collection"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1982,
+    "publisher": "Pendragon House / Underwood-Miller",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "A Harper & Row trade hardcover also appeared in 1982. Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Compass.jpg"
+   },
+   {
+    "role": "first-paperback",
+    "year": 1983,
+    "publisher": "Bantam Books",
+    "format": "Mass Market Paperback",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247",
+    "printingNote": null
+   }
+  ]
+ ],
+ [
+  1982,
+  "The Eye of the Heron",
+  "First appeared in Millennial Women (1978); first separate UK hardcover 1982",
+  "Settlers on a distant planet struggle over violence, class and the possibility of peaceful resistance.",
+  {
+   "Science Fiction": [
+    "Social Science Fiction"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1983,
+    "publisher": "Harper & Row",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "First US standalone hardcover Harper & Row, 1983.",
+    "source": "https://www.ursulakleguin.com/bibliography"
+   },
+   {
+    "role": "first-paperback",
+    "year": 1991,
+    "publisher": "HarperPaperbacks",
+    "format": "Paperback",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247",
+    "printingNote": null
+   }
+  ]
+ ],
+ [
+  1985,
+  "Always Coming Home",
+  "Experimental novel; originally issued in multiple formats with an optional music cassette",
+  "An imagined future culture in California is described through stories, songs, rituals and a woman's life.",
+  {
+   "Science Fiction": [
+    "Post-Apocalyptic",
+    "Social Science Fiction"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1985,
+    "publisher": "Harper & Row",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Original boxed paperbound issue with cassette, alongside hardcover issues; Bantam Spectra mass market in 1987.",
+    "source": "https://www.ursulakleguin.com/bibliography"
+   },
+   {
+    "role": "first-paperback",
+    "year": 1985,
+    "publisher": "Harper & Row",
+    "format": "Trade Paperback",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247",
+    "printingNote": "First paperbound issue was boxed with a cassette of Kesh music."
+   },
+   {
+    "role": "additional-standard",
+    "idSuffix": "mass-market",
+    "year": 1987,
+    "publisher": "Bantam Spectra",
+    "format": "Mass Market Paperback",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247"
+   }
+  ]
+ ],
+ [
+  1987,
+  "Buffalo Gals and Other Animal Presences",
+  "Fiction collection with poetry",
+  "Stories and poems imagine the lives and perspectives of animals and the natural world.",
+  {
+   "Fantasy": [
+    "Collection"
+   ],
+   "Science Fiction": [
+    "Collection"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1987,
+    "publisher": "Capra Press",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Buffalo.jpg"
+   },
+   {
+    "role": "first-paperback",
+    "year": 1988,
+    "publisher": "New American Library / Plume",
+    "format": "Trade Paperback",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247",
+    "printingNote": null
+   }
+  ]
+ ],
+ [
+  1989,
+  "The New Atlantis",
+  "First appeared in The New Atlantis anthology (1975); first separate paperback Tor Double with Kim Stanley Robinson's The Blind Geometer",
+  "A future America faces environmental collapse and political repression as new land rises from the sea.",
+  {
+   "Science Fiction": [
+    "Dystopian",
+    "Ecological"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1989,
+    "publisher": "Tor Books",
+    "format": "Mass Market Paperback",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Atlantis-T2.jpg"
+   }
+  ]
+ ],
+ [
+  1990,
+  "Tehanu",
+  "Earthsea #4; original subtitle: The Last Book of Earthsea",
+  "Tenar cares for a badly injured child and confronts the limits of power in Earthsea.",
+  {
+   "Fantasy": [
+    "Epic Fantasy"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1990,
+    "publisher": "Atheneum",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=145725.jpg"
+   },
+   {
+    "role": "first-paperback",
+    "year": 1991,
+    "publisher": "Bantam Books",
+    "format": "Mass Market Paperback",
+    "country": "US",
+    "source": "https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247",
+    "printingNote": null
+   }
+  ]
+ ],
+ [
+  1991,
+  "Searoad: Chronicles of Klatsand",
+  "Linked fiction collection",
+  "Stories of generations of residents in a small Oregon coastal town.",
+  {
+   "Literary Fiction": [
+    "Collection"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1991,
+    "publisher": "HarperCollins",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Searoad.jpg"
+   }
+  ]
+ ],
+ [
+  1994,
+  "A Fisherman of the Inland Sea",
+  "Short fiction collection",
+  "Stories of distant worlds, time, travel and the social consequences of technology.",
+  {
+   "Science Fiction": [
+    "Collection"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1994,
+    "publisher": "HarperPrism",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Fisherman.jpg"
+   }
+  ]
+ ],
+ [
+  1995,
+  "Four Ways to Forgiveness",
+  "Hainish Cycle; linked novellas",
+  "Four interlinked stories explore slavery, liberation and reconciliation across two worlds.",
+  {
+   "Science Fiction": [
+    "Collection",
+    "Social Science Fiction"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1995,
+    "publisher": "HarperPrism",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-4Ways.jpg"
+   }
+  ]
+ ],
+ [
+  1996,
+  "Unlocking the Air and Other Stories",
+  "Short fiction collection",
+  "Literary and speculative stories explore ordinary lives, imaginative encounters and political transformation.",
+  {
+   "Literary Fiction": [
+    "Collection"
+   ],
+   "Fantasy": [
+    "Collection"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 1996,
+    "publisher": "HarperCollins",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Unlocking.jpg"
+   }
+  ]
+ ],
+ [
+  2000,
+  "The Telling",
+  "Hainish Cycle #7",
+  "An envoy investigates the suppressed traditions of a planet undergoing ideological transformation.",
+  {
+   "Science Fiction": [
+    "Social Science Fiction"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 2000,
+    "publisher": "Harcourt",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Telling.jpg"
+   }
+  ]
+ ],
+ [
+  2001,
+  "Tales from Earthsea",
+  "Earthsea #5; fiction collection",
+  "Five stories illuminate the history and inhabitants of Earthsea.",
+  {
+   "Fantasy": [
+    "Collection",
+    "Epic Fantasy"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 2001,
+    "publisher": "Harcourt",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-TalesEarthsea.jpg"
+   }
+  ]
+ ],
+ [
+  2001,
+  "The Other Wind",
+  "Earthsea #6",
+  "A sorcerer haunted by the dead joins Ged, Tenar and others in confronting a rupture between worlds.",
+  {
+   "Fantasy": [
+    "Epic Fantasy"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 2001,
+    "publisher": "Harcourt",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-OtherWind.jpg",
+    "isbn": "0-15-100684-9",
+    "pages": 246
+   }
+  ]
+ ],
+ [
+  2002,
+  "The Birthday of the World and Other Stories",
+  "Short fiction collection",
+  "Stories exploring family, sexuality and society on invented worlds.",
+  {
+   "Science Fiction": [
+    "Collection",
+    "Social Science Fiction"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 2002,
+    "publisher": "HarperCollins",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Birthday.jpg"
+   }
+  ]
+ ],
+ [
+  2003,
+  "Changing Planes",
+  "Linked fiction collection",
+  "An unusual form of travel opens access to societies on alternate planes of existence.",
+  {
+   "Science Fiction": [
+    "Collection"
+   ],
+   "Fantasy": [
+    "Collection"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 2003,
+    "publisher": "Harcourt",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Changing.jpg"
+   }
+  ]
+ ],
+ [
+  2004,
+  "Gifts",
+  "Annals of the Western Shore #1",
+  "Two young people raised among clans with inherited magical powers question how their gifts should be used.",
+  {
+   "Fantasy": [
+    "Coming of Age"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 2004,
+    "publisher": "Harcourt",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": null,
+    "source": "https://www.ursulakleguin.com/bibliography"
+   }
+  ]
+ ],
+ [
+  2006,
+  "Voices",
+  "Annals of the Western Shore #2",
+  "A young woman in an occupied city discovers the power of forbidden books and storytelling.",
+  {
+   "Fantasy": [
+    "Coming of Age"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 2006,
+    "publisher": "Harcourt",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": null,
+    "source": "https://www.ursulakleguin.com/bibliography"
+   }
+  ]
+ ],
+ [
+  2007,
+  "Powers",
+  "Annals of the Western Shore #3",
+  "An enslaved boy with extraordinary memory and foresight escapes in search of freedom.",
+  {
+   "Fantasy": [
+    "Coming of Age"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 2007,
+    "publisher": "Harcourt",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": null,
+    "source": "https://www.ursulakleguin.com/bibliography"
+   }
+  ]
+ ],
+ [
+  2008,
+  "Lavinia",
+  "",
+  "The nearly silent heroine of Virgil's Aeneid tells her own story.",
+  {
+   "Historical Fiction": [],
+   "Fantasy": [
+    "Mythology"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 2008,
+    "publisher": "Harcourt",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-Lavinia.jpg"
+   }
+  ]
+ ],
+ [
+  2011,
+  "The Wild Girls",
+  "Outspoken Authors series; fiction-led collection with nonfiction extras",
+  "A novella follows two captive sisters in a rigidly stratified society.",
+  {
+   "Science Fiction": [
+    "Social Science Fiction"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 2011,
+    "publisher": "PM Press",
+    "format": "Trade Paperback",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-WildGirls.jpg"
+   }
+  ]
+ ],
+ [
+  2012,
+  "The Unreal and the Real: Where on Earth",
+  "Selected Stories, Volume One",
+  "A retrospective selection of stories grounded in Earth and imagined local settings.",
+  {
+   "Literary Fiction": [
+    "Collection"
+   ],
+   "Fantasy": [
+    "Collection"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 2012,
+    "publisher": "Small Beer Press",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=160037.jpg"
+   }
+  ]
+ ],
+ [
+  2012,
+  "The Unreal and the Real: Outer Space, Inner Lands",
+  "Selected Stories, Volume Two",
+  "A companion selection of science fiction and fantastical stories.",
+  {
+   "Science Fiction": [
+    "Collection"
+   ],
+   "Fantasy": [
+    "Collection"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 2012,
+    "publisher": "Small Beer Press",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": null,
+    "source": "https://www.ursulakleguin.com/bibliography"
+   }
+  ]
+ ],
+ [
+  2016,
+  "The Found and the Lost",
+  "Collected Novellas",
+  "A career-spanning selection of Le Guin's novella-length fiction.",
+  {
+   "Science Fiction": [
+    "Collection"
+   ],
+   "Fantasy": [
+    "Collection"
+   ]
+  },
+  [
+   {
+    "role": "original-candidate",
+    "year": 2016,
+    "publisher": "Saga Press",
+    "format": "Hardcover",
+    "country": "US",
+    "printingNote": "Dated jacket or cover reference in the SFE Picture Gallery; local image pending.",
+    "source": "https://sf-encyclopedia.com/gallery.php?id=LeGuin-FoundLost.jpg"
+   }
+  ]
+ ]
+];
+  data[author]=[];
+  authorProfiles[author]={"years":"1929–2018","location":"Portland, Oregon, USA","bio":"Ursula Kroeber Le Guin was born in Berkeley, California, on October 21, 1929, to anthropologist Alfred Kroeber and writer Theodora Kroeber. She studied at Radcliffe and Columbia and settled in Portland, Oregon. Beginning with her 1960s Ace paperback originals, she became a major voice in science fiction and fantasy, exploring social organization, ecology, language, gender and individual responsibility. Her novels The Left Hand of Darkness and The Dispossessed both received the Hugo and Nebula Awards. She also wrote the Earthsea and Annals of the Western Shore fantasy series, and the Orsinian fiction. In 2014 the National Book Foundation honored her lifetime contribution to American letters. She died on January 22, 2018.","collector":"Chronological fiction bibliography: the separately issued adult and young-adult novels, distinct fiction collections, and the 1989 Tor Double of The New Atlantis. The first two Hainish works were Ace Doubles; City of Illusions was a single-volume Ace paperback. The earliest US trade hardcover reissues are recorded separately where traced; institutional Garland facsimiles and book-club omnibuses are excluded. The Word for World Is Forest first appeared in an anthology in 1972; The Eye of the Heron in 1978, with separate UK publication in 1982 and US publication in 1983. Always Coming Home was issued with and without a music cassette in 1985. Excluded: edited anthologies, poetry, nonfiction, illustrated children's books, individual limited chapbooks, and duplicate omnibus editions. Cover scans, printing points and additional paperback records remain under review.","links":[["Official bibliography","https://www.ursulakleguin.com/bibliography"],["Official biography","https://www.ursulakleguin.com/biography"],["Encyclopedia of Science Fiction","https://sf-encyclopedia.com/entry/le_guin_ursula_k"],["ISFDB bibliography","https://www.isfdb.org/cgi-bin/ea.cgi?37"],["L. W. Currey bibliographic checklist","https://manifestolibrary.noblogs.org/files/2018/10/Ursula-K.-Le-Guin-The-Language-of-the-Night_-Essays-on-Fantasy-and-Science-Fiction-1993-HarperPerennial.pdf#page=247"]]};
+  authorSources[author]="https://www.ursulakleguin.com/bibliography";
+  for(const [year,title,note,description,genres,records] of bibliography){
+    data[author].push([year,title,note]);
+    const workId=author+"::"+title;
+    works.push({id:workId,author,title,year,note,verification:"source-reviewed"});
+    for(const fields of records){const {idSuffix,...record}=fields;editions.push({id:workId+"::"+record.role+(idSuffix?"::"+idSuffix:""),workId,title,year:record.year,publisher:record.publisher,format:record.format,country:record.country,pages:null,isbn:null,cover:null,coverSource:null,coverLabel:null,verification:"source-reviewed",...record});}
+    bookDescriptions[workId]=description;
+    additionalGenreTags[workId]=genres;
+  }
+}
