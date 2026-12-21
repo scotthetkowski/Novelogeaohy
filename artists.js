@@ -3593,3 +3593,28 @@ Object.assign(coverArtists,{
   ]
  ]
 });
+
+Object.assign(coverArtists,{
+ "ian-fleming-casino-royale-hardcover.jpg": [["Leo Manso", "https://www.baumanrarebooks.com/rare-books/fleming-ian/casino-royale/85073.aspx", "illustration"]],
+ "ian-fleming-live-and-let-die-hardcover.jpg": [["Leo Manso", "https://www.harringtonbooks.co.uk/pages/books/65972/ian-lancaster-fleming/live-and-let-die", "illustration"]],
+ "ian-fleming-live-and-let-die-paperback.jpg": [["James Meese", "https://www.007magazine.co.uk/factfiles/factfiles_us_paperbacks_appendix.htm", "illustration"]],
+ "ian-fleming-moonraker-hardcover.jpg": [["Leo Manso", "https://www.harringtonbooks.co.uk/pages/books/69337/ian-lancaster-fleming/moonraker", "illustration"]],
+ "ian-fleming-moonraker-paperback.jpg": [["Lou Marchetti", "https://www.007magazine.co.uk/factfiles/factfiles_us_paperbacks_appendix.htm", "illustration"]],
+ "ian-fleming-diamonds-are-forever-hardcover.jpg": [["H. Lawrence Hoffman", "https://www.abaa.org/book/1783360357", "illustration"]],
+ "ian-fleming-diamonds-are-forever-paperback.jpg": [["William Rose", "https://www.007magazine.co.uk/factfiles/factfiles_us_paperbacks_appendix.htm", "illustration"]],
+ "ian-fleming-from-russia-with-love-hardcover.jpg": [["Richard Chopping", "https://www.sothebys.com/en/buy/auction/2020/007-a-collection-of-books-and-manuscripts-the-property-of-a-gentleman/fleming-from-russia-with-love-1957-first-american", "illustration"]],
+ "ian-fleming-from-russia-with-love-paperback.jpg": [["Barye Phillips", "https://www.007magazine.co.uk/factfiles/factfiles_us_paperbacks_appendix.htm", "illustration"]],
+ "ian-fleming-dr-no-hardcover.jpg": [["H. Lawrence Hoffman", "https://www.abebooks.com/first-edition/Doctor-Ian-Fleming-Macmillan/32231649088/bd", "illustration"]],
+ "ian-fleming-dr-no-paperback.jpg": [["Barye Phillips", "https://www.007magazine.co.uk/factfiles/factfiles_us_paperbacks_appendix.htm", "illustration"]],
+ "ian-fleming-goldfinger-hardcover.jpg": [["Richard Chopping", "https://www.sothebys.com/en/buy/auction/2020/007-a-collection-of-books-and-manuscripts-the-property-of-a-gentleman/fleming-goldfinger-1959-first-american-edition", "illustration"]],
+ "ian-fleming-for-your-eyes-only-hardcover.jpg": [["Richard Chopping", "https://www.harringtonbooks.co.uk/pages/books/67504/ian-lancaster-fleming/for-your-eyes-only", "illustration"]],
+ "ian-fleming-thunderball-hardcover.jpg": [["S.A. Summit, Inc.", "https://www.abebooks.com/first-edition/Thunderball-Ian-Fleming-Viking-Press-New/31374246516/bd", "design"]],
+ "ian-fleming-thunderball-paperback.jpg": [["Barye Phillips", "https://www.007magazine.co.uk/factfiles/factfiles_us_paperbacks_appendix.htm", "illustration"]],
+ "ian-fleming-the-spy-who-loved-me-hardcover.jpg": [["Richard Chopping", "https://www.harringtonbooks.co.uk/pages/books/67506/ian-lancaster-fleming/the-spy-who-loved-me", "illustration"]],
+ "ian-fleming-on-her-majestys-secret-service-paperback.jpg": [["Paul Bacon", "https://www.pazbooks.com/pages/books/171802/ian-fleming/on-her-majestys-secret-service", "design"]],
+ "ian-fleming-you-only-live-twice-paperback.jpg": [["Paul Bacon", "https://www.007magazine.co.uk/factfiles/factfiles_us_paperbacks_appendix.htm", "design"]],
+ "ian-fleming-the-man-with-the-golden-gun-paperback.jpg": [["Barye Phillips", "https://www.007magazine.co.uk/factfiles/factfiles_us_paperbacks_appendix.htm", "illustration"]],
+ "ian-fleming-octopussy-and-the-living-daylights-hardcover.jpg": [["Paul Bacon", "https://www.harringtonbooks.co.uk/pages/books/67511/ian-lancaster-fleming/octopussy", "design"]],
+ "ian-fleming-chitty-chitty-bang-bang-hardcover.jpg": [["John Burningham", "https://www.abebooks.com/first-edition/Chitty-Chitty-Bang-Bang-Magical-Ian-Fleming-Random/31579138289/bd", "illustration"]],
+ "ian-fleming-colonel-sun-hardcover.jpg": [["Tom Adams", "https://www.biblio.com/col-sun-by-amis-kingsley/work/1666979813", "illustration"]]
+});

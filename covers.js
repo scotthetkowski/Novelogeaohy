@@ -10076,3 +10076,65 @@ Object.assign(bookCovers, {
   }
  ]
 });
+
+Object.assign(bookCovers,{
+ "Ian Fleming::Casino Royale": [
+  {"format": "hardcover", "file": "ian-fleming-casino-royale-hardcover.jpg", "source": "https://www.abebooks.com/Casino-Royale-Fleming-Ian-Macmillan-New/32231722500/bd", "year": 1954, "label": "Hardcover"},
+  {"format": "paperback", "file": "ian-fleming-casino-royale-paperback.jpg", "source": "https://www.biblio.com/book/casino-royale-fleming-ian/d/1563028372", "year": 1955, "label": "Mass Market"}
+ ],
+ "Ian Fleming::Live and Let Die": [
+  {"format": "hardcover", "file": "ian-fleming-live-and-let-die-hardcover.jpg", "source": "https://www.biblio.com/book/live-die-fleming-ian/d/1575117078", "year": 1955, "label": "Hardcover"},
+  {"format": "paperback", "file": "ian-fleming-live-and-let-die-paperback.jpg", "source": "https://www.abebooks.com/first-edition/Live-FLEMING-Ian-Perma-Books/31207207829/bd", "year": 1956, "label": "Mass Market"}
+ ],
+ "Ian Fleming::Moonraker": [
+  {"format": "hardcover", "file": "ian-fleming-moonraker-hardcover.jpg", "source": "https://www.abebooks.com/Moonraker-Fleming-Ian-Macmillan-New-York/32091368438/bd", "year": 1955, "label": "Hardcover"},
+  {"format": "paperback", "file": "ian-fleming-moonraker-paperback.jpg", "source": "https://www.abebooks.com/first-edition/Moonraker-Fleming-Ian-Permabooks-New-York/32342750833/bd", "year": 1957, "label": "Mass Market"}
+ ],
+ "Ian Fleming::Diamonds Are Forever": [
+  {"format": "hardcover", "file": "ian-fleming-diamonds-are-forever-hardcover.jpg", "source": "https://www.abebooks.co.uk/Diamonds-Forever-Fleming-Ian-Macmillan-Company/32520066505/bd", "year": 1956, "label": "Hardcover"},
+  {"format": "paperback", "file": "ian-fleming-diamonds-are-forever-paperback.jpg", "source": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Diamonds_Are_Forever_%281st_pb_ed%29.jpg", "year": 1957, "label": "Mass Market"}
+ ],
+ "Ian Fleming::From Russia, With Love": [
+  {"format": "hardcover", "file": "ian-fleming-from-russia-with-love-hardcover.jpg", "source": "https://www.biblio.com/book/russia-love-fleming-ian/d/1433297831", "year": 1957, "label": "Hardcover"},
+  {"format": "paperback", "file": "ian-fleming-from-russia-with-love-paperback.jpg", "source": "https://www.abebooks.com/first-edition/Russia-Love-Fleming-Ian-Signet-S1563/31021723078/bd", "year": 1958, "label": "Mass Market"}
+ ],
+ "Ian Fleming::Dr. No": [
+  {"format": "hardcover", "file": "ian-fleming-dr-no-hardcover.jpg", "source": "https://www.abebooks.com/first-edition/Doctor-Ian-Fleming-Macmillan/32231649088/bd", "year": 1958, "label": "Hardcover"},
+  {"format": "paperback", "file": "ian-fleming-dr-no-paperback.jpg", "source": "https://static.wixstatic.com/media/d5ac1c_ab99de6b084d4679b882c0e25999cf5e~mv2.png", "year": 1959, "label": "Mass Market"}
+ ],
+ "Ian Fleming::Goldfinger": [
+  {"format": "hardcover", "file": "ian-fleming-goldfinger-hardcover.jpg", "source": "https://www.abebooks.com/first-edition/Goldfinger-FLEMING-Ian-Lancaster-1908-1964-New/32380726471/bd", "year": 1959, "label": "Hardcover"}
+ ],
+ "Ian Fleming::For Your Eyes Only": [
+  {"format": "hardcover", "file": "ian-fleming-for-your-eyes-only-hardcover.jpg", "source": "https://www.abebooks.com/first-edition/Your-Eyes-Only-Ian-Fleming-Viking/32441653067/bd", "year": 1960, "label": "Hardcover"}
+ ],
+ "Ian Fleming::Thunderball": [
+  {"format": "hardcover", "file": "ian-fleming-thunderball-hardcover.jpg", "source": "https://www.abebooks.com/first-edition/Thunderball-Ian-Fleming-Viking-Press-New/31374246516/bd", "year": 1961, "label": "Hardcover"},
+  {"format": "paperback", "file": "ian-fleming-thunderball-paperback.jpg", "source": "https://i.ebayimg.com/images/g/rWcAAeSwrmVqK3Yy/s-l1600.jpg", "year": 1962, "label": "Mass Market"}
+ ],
+ "Ian Fleming::The Spy Who Loved Me": [
+  {"format": "hardcover", "file": "ian-fleming-the-spy-who-loved-me-hardcover.jpg", "source": "https://www.abebooks.com/first-edition/Spy-Loved-Ian-Fleming-Viking-Press/32381514463/bd", "year": 1962, "label": "Hardcover"}
+ ],
+ "Ian Fleming::On Her Majesty's Secret Service": [
+  {"format": "hardcover", "file": "ian-fleming-on-her-majestys-secret-service-hardcover.jpg", "source": "https://www.abebooks.com/first-edition/Her-Majestys-Secret-Service-Ian-Fleming/32505164217/bd", "year": 1963, "label": "Hardcover"},
+  {"format": "paperback", "file": "ian-fleming-on-her-majestys-secret-service-paperback.jpg", "source": "https://www.abebooks.com/first-edition/Her-Majestys-Secret-Service-Fleming-Ian/31671248035/bd", "year": 1964, "label": "Mass Market"}
+ ],
+ "Ian Fleming::You Only Live Twice": [
+  {"format": "hardcover", "file": "ian-fleming-you-only-live-twice-hardcover.jpg", "source": "https://www.abebooks.com/first-edition/You-Live-Twice-Fleming-Ian-New/21123201342/bd", "year": 1964, "label": "Hardcover"},
+  {"format": "paperback", "file": "ian-fleming-you-only-live-twice-paperback.jpg", "source": "https://www.harringtonbooks.co.uk/pages/books/73982/ian-lancaster-fleming/you-only-live-twice-2", "year": 1965, "label": "Mass Market"}
+ ],
+ "Ian Fleming::The Man with the Golden Gun": [
+  {"format": "hardcover", "file": "ian-fleming-the-man-with-the-golden-gun-hardcover.jpg", "source": "https://bibliopolis.com/pages/harringtonrarebooks/books/67456/ian-lancaster-fleming/the-man-with-the-golden-gun", "year": 1965, "label": "Hardcover"},
+  {"format": "paperback", "file": "ian-fleming-the-man-with-the-golden-gun-paperback.jpg", "source": "https://www.abebooks.com/first-edition/Man-Golden-Gun-Fleming-Ian-Signet/31688481044/bd", "year": 1966, "label": "Mass Market"}
+ ],
+ "Ian Fleming::Octopussy and The Living Daylights": [
+  {"format": "hardcover", "file": "ian-fleming-octopussy-and-the-living-daylights-hardcover.jpg", "source": "https://www.harringtonbooks.co.uk/pages/books/67511/ian-lancaster-fleming/octopussy", "year": 1966, "label": "Hardcover"},
+  {"format": "paperback", "file": "ian-fleming-octopussy-and-the-living-daylights-paperback.jpg", "source": "https://www.harringtonbooks.co.uk/pages/books/72812/ian-lancaster-fleming/octopussy-and-the-living-daylights", "year": 1967, "label": "Mass Market"}
+ ],
+ "Ian Fleming::Chitty-Chitty-Bang-Bang": [
+  {"format": "hardcover", "file": "ian-fleming-chitty-chitty-bang-bang-hardcover.jpg", "source": "https://www.abebooks.com/first-edition/Chitty-Chitty-Bang-Bang-Magical-Ian-Fleming-Random/31579138289/bd", "year": 1964, "label": "Hardcover"}
+ ],
+ "Ian Fleming::Colonel Sun": [
+  {"format": "hardcover", "file": "ian-fleming-colonel-sun-hardcover.jpg", "source": "https://www.abebooks.com/first-edition/Colonel-Sun-James-Bond-Adventure-Amis/31903869097/bd", "year": 1968, "label": "Hardcover"}
+ ]
+});
