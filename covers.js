@@ -13316,3 +13316,1312 @@ Object.assign(bookCovers,{"Gordon Williams::From Scenes Like These": [{"format":
 
 // ---- Christopher Hyde cover sweep + disaster-shelf stragglers (added 2026-12-21) ----
 Object.assign(bookCovers, {"Christopher Hyde::The Wave": [{"format": "hardcover", "file": "christopher-hyde-the-wave-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780385147620-us.jpg", "year": 1979, "label": "Hardcover"}, {"format": "paperback", "file": "christopher-hyde-the-wave-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780872168480-us.jpg", "year": 1981, "label": "Mass Market"}], "Christopher Hyde::The Icarus Seal": [{"format": "hardcover", "file": "christopher-hyde-the-icarus-seal-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780395320440-us.jpg", "year": 1982, "label": "Hardcover"}, {"format": "paperback", "file": "christopher-hyde-the-icarus-seal-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780553237856-us.jpg", "year": 1983, "label": "Mass Market"}], "Christopher Hyde::Styx": [{"format": "paperback", "file": "christopher-hyde-styx-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780867211733-us.jpg", "year": 1982, "label": "Mass Market"}], "Christopher Hyde::Locksley": [{"format": "hardcover", "file": "christopher-hyde-locksley-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780312494285-us.jpg", "year": 1983, "label": "Hardcover"}, {"format": "paperback", "file": "christopher-hyde-locksley-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780140069396-us.jpg", "year": 1985, "label": "Paperback"}], "Christopher Hyde::Maxwell's Train": [{"format": "hardcover", "file": "christopher-hyde-maxwells-train-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780002228442-us.jpg", "year": 1984, "label": "Hardcover"}], "Christopher Hyde::Jericho Falls": [{"format": "hardcover", "file": "christopher-hyde-jericho-falls-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780671699192-us.jpg", "year": 1988, "label": "Hardcover"}], "Christopher Hyde::Crestwood Heights": [{"format": "paperback", "file": "christopher-hyde-crestwood-heights-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780380753710-us.jpg", "year": 1988, "label": "Mass Market"}, {"format": "hardcover", "file": "christopher-hyde-crestwood-heights-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780671699420-uk.jpg", "year": 1989, "label": "Hardcover"}], "Christopher Hyde::Egypt Green": [{"format": "hardcover", "file": "christopher-hyde-egypt-green-hardcover.jpg", "source": "https://isfdb.org/cgi-bin/pl.cgi?288067", "year": 1989, "label": "Hardcover"}], "Christopher Hyde::White Lies": [{"format": "hardcover", "file": "christopher-hyde-white-lies-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780688090531-us.jpg", "year": 1991, "label": "Hardcover"}, {"format": "paperback", "file": "christopher-hyde-white-lies-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780380709007-us.jpg", "year": 1993, "label": "Mass Market"}], "Christopher Hyde::Black Dragon": [{"format": "hardcover", "file": "christopher-hyde-black-dragon-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780688108977-us.jpg", "year": 1992, "label": "Hardcover"}, {"format": "paperback", "file": "christopher-hyde-black-dragon-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780380718788-us.jpg", "year": 1993, "label": "Mass Market"}], "Christopher Hyde::A Gathering of Saints": [{"format": "hardcover", "file": "christopher-hyde-a-gathering-of-saints-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780671875800-us.jpg", "year": 1996, "label": "Hardcover"}, {"format": "paperback", "file": "christopher-hyde-a-gathering-of-saints-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780671875817-us.jpg", "year": 1997, "label": "Mass Market"}], "Christopher Hyde::The Second Assassin": [{"format": "paperback", "file": "christopher-hyde-the-second-assassin-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451410306-us.jpg", "year": 2002, "label": "Mass Market"}], "Christopher Hyde::Wisdom of the Bones": [{"format": "paperback", "file": "christopher-hyde-wisdom-of-the-bones-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451410658-us.jpg", "year": 2003, "label": "Mass Market"}], "Christopher Hyde::The House of Special Purpose": [{"format": "paperback", "file": "christopher-hyde-the-house-of-special-purpose-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451411082-us.jpg", "year": 2004, "label": "Mass Market"}], "Christopher Hyde::An American Spy": [{"format": "paperback", "file": "christopher-hyde-an-american-spy-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451214898-us.jpg", "year": 2005, "label": "Mass Market"}], "Christopher Hyde::Watch Me": [{"format": "paperback", "file": "christopher-hyde-watch-me-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780312959975-us.jpg", "year": 1996, "label": "Mass Market"}], "Christopher Hyde::Unforgiven": [{"format": "hardcover", "file": "christopher-hyde-unforgiven-hardcover.jpg", "source": "https://www.morgansrarebooks.com/products/unforgiven-by-a-j-holt", "year": 1997, "label": "Hardcover"}], "Christopher Hyde::Catch Me": [{"format": "hardcover", "file": "christopher-hyde-catch-me-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780312199722-us.jpg", "year": 1999, "label": "Hardcover"}, {"format": "paperback", "file": "christopher-hyde-catch-me-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780312971304-us.jpg", "year": 2001, "label": "Mass Market"}], "Christopher Hyde::Michelangelo's Notebook": [{"format": "paperback", "file": "christopher-hyde-michelangelos-notebook-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451411860-us.jpg", "year": 2005, "label": "Mass Market"}], "Christopher Hyde::The Lucifer Gospel": [{"format": "paperback", "file": "christopher-hyde-the-lucifer-gospel-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451412232-us.jpg", "year": 2006, "label": "Mass Market"}], "Christopher Hyde::Rembrandt's Ghost": [{"format": "paperback", "file": "christopher-hyde-rembrandts-ghost-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451221759-us.jpg", "year": 2007, "label": "Mass Market"}], "Christopher Hyde::The Aztec Heresy": [{"format": "paperback", "file": "christopher-hyde-the-aztec-heresy-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451224521-us.jpg", "year": 2008, "label": "Mass Market"}], "Christopher Hyde::The Sword of the Templars": [{"format": "paperback", "file": "christopher-hyde-the-sword-of-the-templars-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451227409-us.jpg", "year": 2009, "label": "Mass Market"}], "Christopher Hyde::The Templar Cross": [{"format": "paperback", "file": "christopher-hyde-the-templar-cross-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451228857-us.jpg", "year": 2010, "label": "Mass Market"}], "Christopher Hyde::The Templar Throne": [{"format": "paperback", "file": "christopher-hyde-the-templar-throne-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451230683-us.jpg", "year": 2010, "label": "Mass Market"}], "Christopher Hyde::The Templar Conspiracy": [{"format": "paperback", "file": "christopher-hyde-the-templar-conspiracy-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451231901-us.jpg", "year": 2011, "label": "Mass Market"}], "Christopher Hyde::The Templar Legion": [{"format": "paperback", "file": "christopher-hyde-the-templar-legion-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451233585-us.jpg", "year": 2011, "label": "Mass Market"}], "Christopher Hyde::Red Templar": [{"format": "paperback", "file": "christopher-hyde-red-templar-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451236302-us.jpg", "year": 2012, "label": "Mass Market"}], "Christopher Hyde::Valley of the Templars": [{"format": "paperback", "file": "christopher-hyde-valley-of-the-templars-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451237156-us.jpg", "year": 2012, "label": "Mass Market"}], "Christopher Hyde::Lost City of the Templars": [{"format": "paperback", "file": "christopher-hyde-lost-city-of-the-templars-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451238917-us.jpg", "year": 2013, "label": "Mass Market"}], "Christopher Hyde::Secret of the Templars": [{"format": "paperback", "file": "christopher-hyde-secret-of-the-templars-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451415707-us.jpg", "year": 2015, "label": "Mass Market"}], "Crawford Kilian::Icequake": [{"format": "hardcover", "file": "crawford-kilian-icequake-hardcover.jpg", "source": "https://isfdb.org/cgi-bin/pl.cgi?395161", "year": 1979, "label": "Hardcover"}, {"format": "paperback", "file": "crawford-kilian-icequake-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780553131147-us-300.jpg", "year": 1980, "label": "Mass Market"}], "Lawrence De Marino::The Odyssey Project": [{"format": "paperback", "file": "lawrence-de-marino-the-odyssey-project-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780517007006-us.jpg", "year": 1989, "label": "Mass Market"}]});
+
+// Live cover hunt 2026-12-21: seller-photo sweep (McBain, Matheson, MacDonald, Leonard, Bloch, Ballard, Forsyth, Hyde, Chase).
+Object.assign(bookCovers, {
+ "Ed McBain::Killer's Choice": [
+  {
+   "file": "ed-mcbain-killers-choice-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1957,
+   "source": "https://images.bookfever.com/production/11/70719---200.jpg?v=1727136307"
+  }
+ ],
+ "Ed McBain::Sadie When She Died": [
+  {
+   "file": "ed-mcbain-sadie-when-she-died-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1972,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=30885835799"
+  },
+  {
+   "file": "ed-mcbain-sadie-when-she-died-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1973,
+   "source": "https://pictures.abebooks.com/isbn/9780451055705-us.jpg"
+  }
+ ],
+ "Ed McBain::Let's Hear It for the Deaf Man": [
+  {
+   "file": "ed-mcbain-lets-hear-it-for-the-deaf-man-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1973,
+   "source": "https://pictures.abebooks.com/isbn/9780385016001-us.jpg"
+  },
+  {
+   "file": "ed-mcbain-lets-hear-it-for-the-deaf-man-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1974,
+   "source": "https://pictures.abebooks.com/isbn/9780451057945-us.jpg"
+  }
+ ],
+ "Ed McBain::So Long as You Both Shall Live": [
+  {
+   "file": "ed-mcbain-so-long-as-you-both-shall-live-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1976,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32408563802"
+  },
+  {
+   "file": "ed-mcbain-so-long-as-you-both-shall-live-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1977,
+   "source": "https://pictures.abebooks.com/isbn/9780451077493-us.jpg"
+  }
+ ],
+ "Richard Matheson::Someone Is Bleeding": [
+  {
+   "file": "richard-matheson-someone-is-bleeding-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1953,
+   "source": "https://pictures.abebooks.com/inventory/32024964825.jpg"
+  }
+ ],
+ "Richard Matheson::Fury on Sunday": [
+  {
+   "file": "richard-matheson-fury-on-sunday-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1953,
+   "source": "https://pictures.abebooks.com/inventory/31004474125.jpg"
+  }
+ ],
+ "Richard Matheson::Born of Man and Woman": [
+  {
+   "file": "richard-matheson-born-of-man-and-woman-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1954,
+   "source": "https://pictures.abebooks.com/inventory/31854774523.jpg"
+  }
+ ],
+ "Richard Matheson::Third from the Sun": [
+  {
+   "file": "richard-matheson-third-from-the-sun-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1955,
+   "source": "https://pictures.abebooks.com/inventory/31919786288.jpg"
+  }
+ ],
+ "Richard Matheson::The Shores of Space": [
+  {
+   "file": "richard-matheson-the-shores-of-space-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1957,
+   "source": "https://pictures.abebooks.com/inventory/953545840.jpg"
+  }
+ ],
+ "Richard Matheson::A Stir of Echoes": [
+  {
+   "file": "richard-matheson-a-stir-of-echoes-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1958,
+   "source": "https://pictures.abebooks.com/inventory/31732092003.jpg"
+  }
+ ],
+ "Richard Matheson::Ride the Nightmare": [
+  {
+   "file": "richard-matheson-ride-the-nightmare-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1959,
+   "source": "https://pictures.abebooks.com/inventory/30943091197.jpg"
+  }
+ ],
+ "Richard Matheson::The Beardless Warriors": [
+  {
+   "file": "richard-matheson-the-beardless-warriors-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1961,
+   "source": "https://pictures.abebooks.com/inventory/32296258638.jpg"
+  }
+ ],
+ "Richard Matheson::Shock!": [
+  {
+   "file": "richard-matheson-shock-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1961,
+   "source": "https://pictures.abebooks.com/inventory/31854780058.jpg"
+  }
+ ],
+ "Richard Matheson::Shock II": [
+  {
+   "file": "richard-matheson-shock-ii-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1964,
+   "source": "https://pictures.abebooks.com/inventory/32549360119.jpg"
+  }
+ ],
+ "Richard Matheson::Shock III": [
+  {
+   "file": "richard-matheson-shock-iii-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1966,
+   "source": "https://pictures.abebooks.com/inventory/31854776447.jpg"
+  }
+ ],
+ "Richard Matheson::Shock Waves": [
+  {
+   "file": "richard-matheson-shock-waves-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1970,
+   "source": "https://pictures.abebooks.com/inventory/32112410695.jpg"
+  }
+ ],
+ "Richard Matheson::The Shrinking Man": [
+  {
+   "file": "richard-matheson-the-shrinking-man-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1979,
+   "source": "https://pictures.abebooks.com/isbn/9780839825470-us.jpg",
+   "detail": "Gregg Press · binding · issued without a dust jacket"
+  },
+  {
+   "file": "richard-matheson-the-shrinking-man-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1956,
+   "source": "https://pictures.abebooks.com/inventory/31778661672.jpg"
+  }
+ ],
+ "Richard Matheson::Bid Time Return": [
+  {
+   "file": "richard-matheson-bid-time-return-paperback.jpg",
+   "format": "paperback",
+   "label": "Paperback",
+   "year": 1976,
+   "source": "https://pictures.abebooks.com/isbn/9780345248107-us.jpg",
+   "detail": "Ballantine · $1.75 · original title"
+  },
+  {
+   "file": "richard-matheson-bid-time-return-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1975,
+   "source": "https://www.biblio.com/book/bid-time-return-matheson-richard/d/1720069947"
+  }
+ ],
+ "Richard Matheson::Woman": [
+  {
+   "file": "richard-matheson-woman-paperback.jpg",
+   "format": "paperback",
+   "label": "Paperback",
+   "year": 2005,
+   "source": "https://pictures.abebooks.com/isbn/9781887368759-us.jpg",
+   "detail": "Gauntlet trade paperback · $12.95 · Harry O. Morris cover · no mass market exists"
+  },
+  {
+   "file": "richard-matheson-woman-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2005,
+   "source": "https://pictures.abebooks.com/inventory/30171629156.jpg"
+  }
+ ],
+ "John D. MacDonald::Weep for Me": [
+  {
+   "file": "john-d-macdonald-weep-for-me-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1951,
+   "source": "https://www.betweenthecovers.com/btc/reference_library/title/1014853"
+  }
+ ],
+ "John D. MacDonald::On the Run": [
+  {
+   "file": "john-d-macdonald-on-the-run-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1963,
+   "source": "https://www.rulit.me/data/programs/images/on-the-run-where-the-body-lies_1135677.jpg"
+  }
+ ],
+ "John D. MacDonald::The Scarlet Ruse": [
+  {
+   "file": "john-d-macdonald-the-scarlet-ruse-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1973,
+   "source": "https://quarterdeck.commanderbond.net/t/007-christmas-presents/1847?page=7"
+  }
+ ],
+ "John D. MacDonald::Other Times, Other Worlds": [
+  {
+   "file": "john-d-macdonald-other-times-other-worlds-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1978,
+   "source": "https://pictures.abebooks.com/isbn/9780449140376-us.jpg"
+  }
+ ],
+ "John D. MacDonald::Ballroom of the Skies": [
+  {
+   "file": "john-d-macdonald-ballroom-of-the-skies-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1952,
+   "source": "https://www.abebooks.com/first-edition/BALLROOM-SKIES-MacDonald-John-D-Greenberg/31329175616/bd"
+  },
+  {
+   "file": "john-d-macdonald-ballroom-of-the-skies-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1968,
+   "source": "https://www.auctionninja.com/waterbury-auction-gallery/product/ulp-fiction-era-classics-including-sci-fi-asimov-1191092.html"
+  }
+ ],
+ "John D. MacDonald::The Last One Left": [
+  {
+   "file": "john-d-macdonald-the-last-one-left-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1966,
+   "source": "https://www.abebooks.com/first-edition/32509189049/bd"
+  },
+  {
+   "file": "john-d-macdonald-the-last-one-left-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1968,
+   "source": "https://bookbot.pl/a/1434"
+  }
+ ],
+ "John D. MacDonald::Condominium": [
+  {
+   "file": "john-d-macdonald-condominium-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1977,
+   "source": "https://www.abebooks.com/signed-first-edition/Condominium-MacDonald-John-D-Lippincott-Philadelphia/31801140282/bd"
+  },
+  {
+   "file": "john-d-macdonald-condominium-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1977,
+   "source": "https://picclick.ca/A-Tan-and-Sandy-Silence-By-John-D-165666687532.html"
+  }
+ ],
+ "John D. MacDonald::One More Sunday": [
+  {
+   "file": "john-d-macdonald-one-more-sunday-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1984,
+   "source": "https://www.abebooks.com/signed-first-edition/Sunday-John-MacDonald-Knopf/31552606790/bd"
+  },
+  {
+   "file": "john-d-macdonald-one-more-sunday-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1985,
+   "source": "https://www.royalbooks.com/pages/books/109019/john-d-macdonald/one-more-sunday-softcover"
+  }
+ ],
+ "John D. MacDonald::Barrier Island": [
+  {
+   "file": "john-d-macdonald-barrier-island-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1986,
+   "source": "https://www.showlettwestbooks.com/products/author/MacDonald, John D."
+  },
+  {
+   "file": "john-d-macdonald-barrier-island-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1987,
+   "source": "https://picclick.com/Barrier-Island-3-by-John-D-364454553742.html"
+  }
+ ],
+ "John D. MacDonald::The Turquoise Lament": [
+  {
+   "file": "john-d-macdonald-the-turquoise-lament-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1973,
+   "source": "https://www.abebooks.com/first-edition/Turquoise-Lament-John-D-MacDonald-J.B/31711720612/bd"
+  },
+  {
+   "file": "john-d-macdonald-the-turquoise-lament-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1974,
+   "source": "https://bookbot.pl/a/1434"
+  }
+ ],
+ "John D. MacDonald::The Dreadful Lemon Sky": [
+  {
+   "file": "john-d-macdonald-the-dreadful-lemon-sky-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1975,
+   "source": "https://www.abebooks.com/first-edition/Dreadful-Lemon-Sky-MacDonald-John-D/31711049023/bd"
+  },
+  {
+   "file": "john-d-macdonald-the-dreadful-lemon-sky-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1976,
+   "source": "https://www.paperbackswap.com/Dreadful-Lemon-Sky-John-D-MacDonald/book/316515/"
+  }
+ ],
+ "John D. MacDonald::The Empty Copper Sea": [
+  {
+   "file": "john-d-macdonald-the-empty-copper-sea-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1978,
+   "source": "https://www.abebooks.com/first-edition/Empty-Copper-Sea-First-Edition-MacDonald/32538270534/bd"
+  },
+  {
+   "file": "john-d-macdonald-the-empty-copper-sea-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1978,
+   "source": "https://pictures.abebooks.com/isbn/9780449141496-us.jpg"
+  }
+ ],
+ "John D. MacDonald::The Green Ripper": [
+  {
+   "file": "john-d-macdonald-the-green-ripper-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1979,
+   "source": "https://www.showlettwestbooks.com/products/author/MacDonald, John D."
+  },
+  {
+   "file": "john-d-macdonald-the-green-ripper-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1980,
+   "source": "https://www.etsy.com/ca-fr/listing/4325004977/john-d-macdonald-the-green-ripper-travis"
+  }
+ ],
+ "John D. MacDonald::Free Fall in Crimson": [
+  {
+   "file": "john-d-macdonald-free-fall-in-crimson-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1981,
+   "source": "https://www.showlettwestbooks.com/products/author/MacDonald, John D."
+  },
+  {
+   "file": "john-d-macdonald-free-fall-in-crimson-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1982,
+   "source": "https://bananabooks.com/_next/image?url=https%3A%2F%2Fbananabooksblobstore.blob.core.windows.net%2Fbanana-prod%2F9780449144411&w=1080&q=75"
+  }
+ ],
+ "John D. MacDonald::Cinnamon Skin": [
+  {
+   "file": "john-d-macdonald-cinnamon-skin-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1982,
+   "source": "https://www.abebooks.com/signed-first-edition/Cinnamon-Skin-MacDonald-John-D-Harper/31096865311/bd"
+  },
+  {
+   "file": "john-d-macdonald-cinnamon-skin-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1983,
+   "source": "https://pictures.abebooks.com/isbn/9780449125052-us.jpg"
+  }
+ ],
+ "John D. MacDonald::The Good Old Stuff": [
+  {
+   "file": "john-d-macdonald-the-good-old-stuff-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1982,
+   "source": "https://www.showlettwestbooks.com/products/author/MacDonald, John D."
+  },
+  {
+   "file": "john-d-macdonald-the-good-old-stuff-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1983,
+   "source": "https://pictures.abebooks.com/isbn/9780449125632-us.jpg"
+  }
+ ],
+ "Elmore Leonard::Forty Lashes Less One": [
+  {
+   "file": "elmore-leonard-forty-lashes-less-one-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1972,
+   "source": "https://pictures.abebooks.com/isbn/9780552669283-us.jpg"
+  },
+  {
+   "file": "elmore-leonard-forty-lashes-less-one-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1990,
+   "source": "https://pictures.abebooks.com/isbn/9780896212435-us.jpg"
+  }
+ ],
+ "Elmore Leonard::The Switch": [
+  {
+   "file": "elmore-leonard-the-switch-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1978,
+   "source": "https://pictures.abebooks.com/isbn/9780553118858-us.jpg"
+  }
+ ],
+ "Elmore Leonard::Gunsights": [
+  {
+   "file": "elmore-leonard-gunsights-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1979,
+   "source": "https://pictures.abebooks.com/isbn/9780553128888-us.jpg"
+  },
+  {
+   "file": "elmore-leonard-gunsights-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1988,
+   "source": "https://pictures.abebooks.com/isbn/9780896211353-us.jpg"
+  }
+ ],
+ "Elmore Leonard::Cat Chaser": [
+  {
+   "file": "elmore-leonard-cat-chaser-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1982,
+   "source": "https://pictures.abebooks.com/isbn/9780877953982-us.jpg"
+  },
+  {
+   "file": "elmore-leonard-cat-chaser-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1983,
+   "source": "https://pictures.abebooks.com/isbn/9780380646425-us.jpg"
+  }
+ ],
+ "Elmore Leonard::Bandits": [
+  {
+   "file": "elmore-leonard-bandits-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1987,
+   "source": "https://pictures.abebooks.com/isbn/9780877958413-us.jpg"
+  }
+ ],
+ "Elmore Leonard::Touch": [
+  {
+   "file": "elmore-leonard-touch-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1987,
+   "source": "https://pictures.abebooks.com/isbn/9780877959052-us.jpg"
+  }
+ ],
+ "Elmore Leonard::Picket Line": [
+  {
+   "file": "elmore-leonard-picket-line-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2025,
+   "source": "https://pictures.abebooks.com/isbn/9780063389366-us.jpg"
+  },
+  {
+   "file": "elmore-leonard-picket-line-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2026,
+   "source": "https://pictures.abebooks.com/isbn/9780063389380-us.jpg"
+  }
+ ],
+ "Elmore Leonard::The Law at Randado": [
+  {
+   "format": "hardcover",
+   "file": "elmore-leonard-the-law-at-randado-hardcover.jpg",
+   "source": "https://www.bibliomania.ws/pages/books/95835/elmore-leonard/the-law-at-randado",
+   "year": 1954,
+   "label": "Hardcover"
+  },
+  {
+   "file": "elmore-leonard-the-law-at-randado-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1956,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=15396139194"
+  }
+ ],
+ "Elmore Leonard::Escape from Five Shadows": [
+  {
+   "format": "hardcover",
+   "file": "elmore-leonard-escape-from-five-shadows-hardcover.jpg",
+   "source": "https://www.vialibri.net/years/books/97436628/1956-leonard-elmore-escape-from-five-shadows",
+   "year": 1956,
+   "label": "Hardcover"
+  },
+  {
+   "file": "elmore-leonard-escape-from-five-shadows-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1957,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=30446721528"
+  }
+ ],
+ "Elmore Leonard::The Big Bounce": [
+  {
+   "format": "hardcover",
+   "file": "elmore-leonard-the-big-bounce-hardcover.jpg",
+   "source": "https://www.rrauction.com/auctions/lot-detail/346613906610479-elmore-leonard-2-signed-books/",
+   "year": 1989,
+   "label": "Hardcover"
+  },
+  {
+   "file": "elmore-leonard-the-big-bounce-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1969,
+   "source": "https://www.abebooks.com/first-edition/Big-Bounce-PBO-Literature-LEONARD-Elmore/30992251451/bd"
+  }
+ ],
+ "Elmore Leonard::Valdez Is Coming": [
+  {
+   "format": "paperback",
+   "file": "elmore-leonard-valdez-is-coming-paperback.jpg",
+   "source": "https://www.existentialennui.com/2013/08/book-review-valdez-is-coming-by-elmore.html",
+   "year": 1970,
+   "label": "Mass Market"
+  },
+  {
+   "file": "elmore-leonard-valdez-is-coming-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1987,
+   "source": "https://pictures.abebooks.com/isbn/9780896218079-us.jpg"
+  }
+ ],
+ "Elmore Leonard::Fifty-Two Pickup": [
+  {
+   "format": "hardcover",
+   "file": "elmore-leonard-fifty-two-pickup-hardcover.jpg",
+   "source": "https://www.whohou.com/listing/e/315970158531",
+   "year": 1974,
+   "label": "Hardcover"
+  },
+  {
+   "file": "elmore-leonard-fifty-two-pickup-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1975,
+   "source": "https://picclick.ca/track/306909529802"
+  }
+ ],
+ "Elmore Leonard::Mr. Majestyk": [
+  {
+   "format": "paperback",
+   "file": "elmore-leonard-mr-majestyk-paperback.jpg",
+   "source": "https://www.juliensauctions.com/",
+   "year": 1974,
+   "label": "Mass Market"
+  },
+  {
+   "file": "elmore-leonard-mr-majestyk-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2002,
+   "source": "https://pictures.abebooks.com/isbn/9781587243202-us.jpg"
+  }
+ ],
+ "Elmore Leonard::Unknown Man No. 89": [
+  {
+   "format": "hardcover",
+   "file": "elmore-leonard-unknown-man-no-89-hardcover.jpg",
+   "source": "https://en.wikipedia.org/wiki/Unknown_Man_No._89",
+   "year": 1977,
+   "label": "Hardcover"
+  },
+  {
+   "file": "elmore-leonard-unknown-man-no-89-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1978,
+   "source": "https://pictures.abebooks.com/isbn/9780440191353-us.jpg"
+  }
+ ],
+ "Elmore Leonard::LaBrava": [
+  {
+   "format": "hardcover",
+   "file": "elmore-leonard-labrava-hardcover.jpg",
+   "source": "https://en.wikipedia.org/wiki/La_Brava_(novel)",
+   "year": 1983,
+   "label": "Hardcover"
+  },
+  {
+   "file": "elmore-leonard-labrava-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1984,
+   "source": "https://pictures.abebooks.com/isbn/9780380692378-us.jpg"
+  }
+ ],
+ "Elmore Leonard::Glitz": [
+  {
+   "format": "hardcover",
+   "file": "elmore-leonard-glitz-hardcover.jpg",
+   "source": "https://en.wikipedia.org/wiki/Glitz_(novel)",
+   "year": 1985,
+   "label": "Hardcover"
+  },
+  {
+   "file": "elmore-leonard-glitz-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1986,
+   "source": "https://pictures.abebooks.com/isbn/9780446329200-us.jpg"
+  }
+ ],
+ "Elmore Leonard::Get Shorty": [
+  {
+   "format": "hardcover",
+   "file": "elmore-leonard-get-shorty-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780385301411-us.jpg",
+   "year": 1990,
+   "label": "Hardcover"
+  },
+  {
+   "file": "elmore-leonard-get-shorty-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1991,
+   "source": "https://pictures.abebooks.com/isbn/9780440209805-us.jpg"
+  }
+ ],
+ "Elmore Leonard::Tishomingo Blues": [
+  {
+   "format": "hardcover",
+   "file": "elmore-leonard-tishomingo-blues-hardcover.jpg",
+   "source": "https://elmoreleonard.com/index.php?/TheCompleteWorks",
+   "year": 2002,
+   "label": "Hardcover"
+  },
+  {
+   "file": "elmore-leonard-tishomingo-blues-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2003,
+   "source": "https://pictures.abebooks.com/isbn/9780060083946-us.jpg"
+  }
+ ],
+ "Elmore Leonard::A Coyote's in the House": [
+  {
+   "format": "hardcover",
+   "file": "elmore-leonard-a-coyotes-in-the-house-hardcover.jpg",
+   "source": "https://elmoreleonard.com/index.php?/TheCompleteWorks",
+   "year": 2004,
+   "label": "Hardcover"
+  },
+  {
+   "file": "elmore-leonard-a-coyotes-in-the-house-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2005,
+   "source": "https://pictures.abebooks.com/isbn/9780060544058-us.jpg"
+  }
+ ],
+ "Elmore Leonard::Mr. Paradise": [
+  {
+   "format": "paperback",
+   "file": "elmore-leonard-mr-paradise-paperback.jpg",
+   "source": "https://www.publishersweekly.com/9780060083953",
+   "year": 2005,
+   "label": "Mass Market"
+  },
+  {
+   "file": "elmore-leonard-mr-paradise-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2004,
+   "source": "https://pictures.abebooks.com/isbn/9780060083953-us.jpg"
+  }
+ ],
+ "Elmore Leonard::Djibouti": [
+  {
+   "format": "hardcover",
+   "file": "elmore-leonard-djibouti-hardcover.jpg",
+   "source": "https://en.wikipedia.org/wiki/Djibouti_(novel)",
+   "year": 2010,
+   "label": "Hardcover"
+  },
+  {
+   "file": "elmore-leonard-djibouti-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2011,
+   "source": "https://pictures.abebooks.com/isbn/9780061735219-us.jpg"
+  }
+ ],
+ "Elmore Leonard::Raylan": [
+  {
+   "format": "hardcover",
+   "file": "elmore-leonard-raylan-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780062119469-us.jpg",
+   "year": 2012,
+   "label": "Hardcover"
+  },
+  {
+   "file": "elmore-leonard-raylan-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2012,
+   "source": "https://pictures.abebooks.com/isbn/9780062119476-us.jpg"
+  }
+ ],
+ "Robert Bloch::Out of My Head": [
+  {
+   "file": "robert-bloch-out-of-my-head-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1986,
+   "source": "https://pictures.abebooks.com/isbn/9780915368303-us.jpg"
+  }
+ ],
+ "Robert Bloch::Lost in Time and Space with Lefty Feep, Volume One": [
+  {
+   "file": "robert-bloch-lost-in-time-and-space-with-lefty-feep-volume-one-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1987,
+   "source": "https://pictures.abebooks.com/isbn/9780940064027-us.jpg"
+  }
+ ],
+ "Robert Bloch::Psycho": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-psycho-hardcover.jpg",
+   "source": "https://www.jwkbooks.com/searchResults.php?action=browse&category_id=233&orderBy=author&recordsLength=25&p=5",
+   "year": 1959,
+   "label": "Hardcover"
+  },
+  {
+   "file": "robert-bloch-psycho-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1960,
+   "source": "https://pictures.abebooks.com/inventory/9961348086.jpg"
+  }
+ ],
+ "Robert Bloch::The Dead Beat": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-the-dead-beat-hardcover.jpg",
+   "source": "https://www.jwkbooks.com/searchResults.php?action=browse&category_id=214&orderBy=author&recordsLength=25&p=8",
+   "year": 1960,
+   "label": "Hardcover"
+  },
+  {
+   "file": "robert-bloch-the-dead-beat-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1961,
+   "source": "https://dpspbs.cdn.bibliopolis.com/pictures/3527.jpg"
+  }
+ ],
+ "Robert Bloch::Blood Runs Cold": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-blood-runs-cold-hardcover.jpg",
+   "source": "https://www.robertbloch.net/uploads/1/4/5/4/145484317/blood-runs-cold-cover.png",
+   "year": 1961,
+   "label": "Hardcover"
+  },
+  {
+   "file": "robert-bloch-blood-runs-cold-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1963,
+   "source": "https://pictures.abebooks.com/inventory/32316804975.jpg"
+  }
+ ],
+ "Robert Bloch::Dragons and Nightmares": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-dragons-and-nightmares-hardcover.jpg",
+   "source": "https://jwkbooks.cdn.bibliopolis.com/pictures/37176.jpg?width=1200&height=1600&fit=bounds&v=1681493500",
+   "year": 1969,
+   "label": "Hardcover"
+  },
+  {
+   "file": "robert-bloch-dragons-and-nightmares-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1969,
+   "source": "https://pictures.abebooks.com/isbn/9781500010607-us.jpg"
+  }
+ ],
+ "Robert Bloch::Night-World": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-night-world-hardcover.jpg",
+   "source": "https://www.robertbloch.net/night-world.html",
+   "year": 1972,
+   "label": "Hardcover"
+  },
+  {
+   "file": "robert-bloch-night-world-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1973,
+   "source": "https://pictures.abebooks.com/isbn/9780449018453-us.jpg"
+  }
+ ],
+ "Robert Bloch::American Gothic": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-american-gothic-hardcover.jpg",
+   "source": "https://www.robertbloch.net/novels.html",
+   "year": 1974,
+   "label": "Hardcover"
+  },
+  {
+   "file": "robert-bloch-american-gothic-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1975,
+   "source": "https://pictures.abebooks.com/isbn/9780449228272-us.jpg"
+  }
+ ],
+ "Robert Bloch::Strange Eons": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-strange-eons-hardcover.jpg",
+   "source": "https://www.robertbloch.net/novels.html",
+   "year": 1978,
+   "label": "Hardcover"
+  },
+  {
+   "file": "robert-bloch-strange-eons-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1979,
+   "source": "https://pictures.abebooks.com/isbn/9780523404479-us.jpg"
+  }
+ ],
+ "Robert Bloch::Psycho II": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-psycho-ii-hardcover.jpg",
+   "source": "https://www.robertbloch.net/psycho-ii.html",
+   "year": 1982,
+   "label": "Hardcover"
+  },
+  {
+   "file": "robert-bloch-psycho-ii-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1982,
+   "source": "https://pictures.abebooks.com/isbn/9780446908047-us.jpg"
+  }
+ ],
+ "Robert Bloch::The Night of the Ripper": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-the-night-of-the-ripper-hardcover.jpg",
+   "source": "https://www.robertbloch.net/night-of-the-ripper.html",
+   "year": 1984,
+   "label": "Hardcover"
+  },
+  {
+   "file": "robert-bloch-the-night-of-the-ripper-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1986,
+   "source": "https://pictures.abebooks.com/isbn/9780812500707-us.jpg"
+  }
+ ],
+ "Robert Bloch::Lori": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-lori-hardcover.jpg",
+   "source": "https://www.robertbloch.net/novels.html",
+   "year": 1989,
+   "label": "Hardcover"
+  },
+  {
+   "file": "robert-bloch-lori-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1990,
+   "source": "https://pictures.abebooks.com/isbn/9780812506105-us.jpg"
+  }
+ ],
+ "Robert Bloch::Psycho House": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-psycho-house-hardcover.jpg",
+   "source": "https://www.robertbloch.net/psycho-house.html",
+   "year": 1990,
+   "label": "Hardcover"
+  },
+  {
+   "file": "robert-bloch-psycho-house-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1991,
+   "source": "https://pictures.abebooks.com/isbn/9780812509199-us.jpg"
+  }
+ ],
+ "Robert Bloch::The Jekyll Legacy": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-the-jekyll-legacy-paperback.jpg",
+   "source": "https://www.robertbloch.net/novels.html",
+   "year": 1991,
+   "label": "Mass Market"
+  },
+  {
+   "file": "robert-bloch-the-jekyll-legacy-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1990,
+   "source": "https://pictures.abebooks.com/isbn/9780312850371-us.jpg"
+  }
+ ],
+ "J.G. Ballard::The Four-Dimensional Nightmare": [
+  {
+   "file": "j-g-ballard-the-four-dimensional-nightmare-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1963,
+   "source": "https://www.abebooks.com/first-edition/Four-Dimensional-Nightmare-J-G-Ballard-Victor/32496900275/bd"
+  }
+ ],
+ "J.G. Ballard::The Burning World": [
+  {
+   "file": "j-g-ballard-the-burning-world-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1964,
+   "source": "https://www.ebay.com.sg/itm/147656972785?itmmeta=01M6QB473QRVJ7756HREGGSPMP&hash=item22610a99f1:g:BpMAAeSwgfhq43E9"
+  }
+ ],
+ "J.G. Ballard::Terminal Beach": [
+  {
+   "file": "j-g-ballard-terminal-beach-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1964,
+   "source": "https://www.abebooks.com/signed-first-edition/Terminal-Beach-Ballard-J.G-Berkley/31920461220/bd"
+  }
+ ],
+ "J.G. Ballard::The Terminal Beach": [
+  {
+   "file": "j-g-ballard-the-terminal-beach-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1977,
+   "source": "https://www.ebay.ie/itm/276940404963?itmmeta=01KBXF2SVJW4XE74ZDSDHQK6Q1&hash=item407aef38e3:g:mBUAAOSwg6tn0SM1"
+  }
+ ],
+ "J.G. Ballard::The Day of Forever": [
+  {
+   "file": "j-g-ballard-the-day-of-forever-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1967,
+   "source": "https://www.ebay.ie/itm/198781637119?itmmeta=01M7G2X39VEA48WE79JYMCF61J&hash=item2e484f11ff:g:zB0AAeSwrX9qxlSH"
+  }
+ ],
+ "J.G. Ballard::The Disaster Area": [
+  {
+   "file": "j-g-ballard-the-disaster-area-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1967,
+   "source": "https://www.abebooks.com/first-edition/Disaster-Area-G-Ballard-Jonathan-Cape/31493496786/bd"
+  }
+ ],
+ "J.G. Ballard::The Overloaded Man": [
+  {
+   "file": "j-g-ballard-the-overloaded-man-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1967,
+   "source": "https://www.abebooks.com/first-edition/Overloaded-Man-Ballard-J.G-Panther/22671651894/bd"
+  }
+ ],
+ "J.G. Ballard::The Drowned World": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-the-drowned-world-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780871404060-us.jpg",
+   "year": 2012,
+   "label": "Hardcover"
+  },
+  {
+   "file": "j-g-ballard-the-drowned-world-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1962,
+   "source": "https://www.commoncrowbooks.com/searchResults.php?category_id=323&action=browse&orderBy"
+  }
+ ],
+ "J.G. Ballard::The Crystal World": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-the-crystal-world-hardcover.jpg",
+   "source": "https://www.abebooks.com/CRYSTAL-WORLD-Ballard-James-Graham-Farrar/31252762960/bd",
+   "year": 1966,
+   "label": "Hardcover"
+  },
+  {
+   "file": "j-g-ballard-the-crystal-world-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1967,
+   "source": "https://www.ebay.com.my/itm/206472138819?itmmeta=01M7Q8SEHDD7VNXJV4AZ8D0TZE&hash=item3012b2d043:g:fmgAAeSwsqlqdao0"
+  }
+ ],
+ "Frederick Forsyth::The Shepherd": [
+  {
+   "file": "frederick-forsyth-the-shepherd-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1976,
+   "source": "https://pictures.abebooks.com/isbn/9780670639694-us.jpg"
+  }
+ ],
+ "Frederick Forsyth::No Comebacks": [
+  {
+   "file": "frederick-forsyth-no-comebacks-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1982,
+   "source": "https://pictures.abebooks.com/isbn/9780670514205-us.jpg"
+  },
+  {
+   "file": "frederick-forsyth-no-comebacks-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1983,
+   "source": "https://pictures.abebooks.com/isbn/9780553231052-us.jpg"
+  }
+ ],
+ "Frederick Forsyth::The Fourth Protocol": [
+  {
+   "file": "frederick-forsyth-the-fourth-protocol-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1984,
+   "source": "https://archive.org/details/fourthprotocol00forsrich"
+  }
+ ],
+ "Frederick Forsyth::The Deceiver": [
+  {
+   "file": "frederick-forsyth-the-deceiver-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1991,
+   "source": "https://pictures.abebooks.com/isbn/9780553073195-us.jpg"
+  },
+  {
+   "file": "frederick-forsyth-the-deceiver-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1992,
+   "source": "https://archive.org/details/deceiver0000fred"
+  }
+ ],
+ "Frederick Forsyth::The Day of the Jackal": [
+  {
+   "format": "paperback",
+   "file": "frederick-forsyth-the-day-of-the-jackal-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780553142808-us.jpg",
+   "year": 1972,
+   "label": "Mass Market"
+  },
+  {
+   "file": "frederick-forsyth-the-day-of-the-jackal-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1971,
+   "source": "https://thefirstedition.com/product/the-day-of-the-jackal/"
+  }
+ ],
+ "Frederick Forsyth::The Odessa File": [
+  {
+   "format": "hardcover",
+   "file": "frederick-forsyth-the-odessa-file-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780670520428-us.jpg",
+   "year": 1972,
+   "label": "Hardcover"
+  },
+  {
+   "file": "frederick-forsyth-the-odessa-file-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1974,
+   "source": "https://archive.org/details/odessafilebantam0000fred"
+  }
+ ],
+ "Frederick Forsyth::The Dogs of War": [
+  {
+   "format": "hardcover",
+   "file": "frederick-forsyth-the-dogs-of-war-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780670277537-us.jpg",
+   "year": 1974,
+   "label": "Hardcover"
+  },
+  {
+   "file": "frederick-forsyth-the-dogs-of-war-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1975,
+   "source": "https://archive.org/details/dogsofwar00fors"
+  }
+ ],
+ "Frederick Forsyth::The Negotiator": [
+  {
+   "format": "hardcover",
+   "file": "frederick-forsyth-the-negotiator-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780553053616-us.jpg",
+   "year": 1989,
+   "label": "Hardcover"
+  },
+  {
+   "file": "frederick-forsyth-the-negotiator-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1990,
+   "source": "https://archive.org/details/negotiator0000fors"
+  }
+ ],
+ "Frederick Forsyth::The Veteran": [
+  {
+   "format": "paperback",
+   "file": "frederick-forsyth-the-veteran-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780312983420-us.jpg",
+   "year": 2003,
+   "label": "Mass Market"
+  },
+  {
+   "file": "frederick-forsyth-the-veteran-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2001,
+   "source": "https://archive.org/details/veteranfiveheart0000fors"
+  }
+ ],
+ "Christopher Hyde::The Tenth Crusade": [
+  {
+   "file": "christopher-hyde-the-tenth-crusade-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1983,
+   "source": "https://pictures.abebooks.com/inventory/15033986542._SL500_.jpg"
+  }
+ ],
+ "Christopher Hyde::Styx": [
+  {
+   "format": "paperback",
+   "file": "christopher-hyde-styx-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780867211733-us.jpg",
+   "year": 1982,
+   "label": "Mass Market"
+  },
+  {
+   "file": "christopher-hyde-styx-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1982,
+   "source": "https://pictures.abebooks.com/inventory/32330174169._SL500_.jpg"
+  }
+ ],
+ "Christopher Hyde::Maxwell's Train": [
+  {
+   "format": "hardcover",
+   "file": "christopher-hyde-maxwells-train-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780002228442-us.jpg",
+   "year": 1984,
+   "label": "Hardcover"
+  },
+  {
+   "file": "christopher-hyde-maxwells-train-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1986,
+   "source": "https://pictures.abebooks.com/isbn/9780553255713-us.jpg"
+  }
+ ],
+ "James Hadley Chase::Well Now, My Pretty": [
+  {
+   "file": "james-hadley-chase-well-now-my-pretty-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1972,
+   "source": "https://pictures.abebooks.com/isbn/9780671757205-us.jpg"
+  }
+ ],
+ "James Hadley Chase::You've Got It Coming": [
+  {
+   "file": "james-hadley-chase-youve-got-it-coming-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1973,
+   "source": "https://pictures.abebooks.com/isbn/9780671757397-us.jpg"
+  }
+ ],
+ "James Hadley Chase::The Guilty Are Afraid": [
+  {
+   "file": "james-hadley-chase-the-guilty-are-afraid-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1959,
+   "source": "https://www.abebooks.com/GUILTY-AFRAID-James-Hadley-Chase-Signet/31963740763/bd"
+  }
+ ],
+ "James Hadley Chase::Safer Dead": [
+  {
+   "file": "james-hadley-chase-safer-dead-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1955,
+   "source": "https://www.abebooks.com/Maid-Murder-Dead-Ringer-Ozaki-Milton/32365292820/bd"
+  }
+ ],
+ "James Hadley Chase::Not Safe to Be Free": [
+  {
+   "file": "james-hadley-chase-not-safe-to-be-free-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1958,
+   "source": "https://www.ebay.ie/itm/195428116526"
+  }
+ ],
+ "James Hadley Chase::I'll Bury My Dead": [
+  {
+   "file": "james-hadley-chase-ill-bury-my-dead-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1954,
+   "source": "https://jamesreasoner.blogspot.com/2023/07/ill-bury-my-dead-james-hadley-chase.html"
+  }
+ ]
+});

@@ -12390,3 +12390,13 @@ for (const [workId,role,fields] of [
 ]) {
  const e=editions.find(e=>e.workId===workId&&e.role===role); if(e) Object.assign(e,fields);
 }
+
+// Live cover hunt 2026-12-21: paperback years completed from verified first-paperback photos/bibliography (were blank).
+{const e=editionsFor("John D. MacDonald::The Dreadful Lemon Sky").find(x=>x.role==="first-paperback");if(e&&!e.year&&!e.date)e.year=1976;}
+{const e=editionsFor("John D. MacDonald::The Green Ripper").find(x=>x.role==="first-paperback");if(e&&!e.year&&!e.date)e.year=1980;}
+{const e=editionsFor("John D. MacDonald::Free Fall in Crimson").find(x=>x.role==="first-paperback");if(e&&!e.year&&!e.date)e.year=1982;}
+{const e=editionsFor("John D. MacDonald::Cinnamon Skin").find(x=>x.role==="first-paperback");if(e&&!e.year&&!e.date)e.year=1983;}
+{const e=editionsFor("Elmore Leonard::Cat Chaser").find(x=>x.role==="first-paperback");if(e&&!e.year&&!e.date)e.year=1983;}
+{const e=editionsFor("Elmore Leonard::Fifty-Two Pickup").find(x=>x.role==="first-paperback");if(e&&!e.year&&!e.date)e.year=1975;}
+{const e=editionsFor("James Hadley Chase::You've Got It Coming").find(x=>x.role==="first-paperback");if(e&&!e.year&&!e.date)e.year=1973;}
+{const e=editionsFor("James Hadley Chase::Safer Dead").find(x=>x.role==="first-paperback");if(e&&!e.year&&!e.date)e.year=1955;}
