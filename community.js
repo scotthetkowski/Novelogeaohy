@@ -5,15 +5,15 @@ function collectorCommunity(client, account) {
   const books = new Map(allRows.map(({a,b}) => [shelfId(key(a,b)), {a,b}]));
   const catalog = [...books].sort((x,y) => x[1].b[1].localeCompare(y[1].b[1]) || x[1].a.localeCompare(y[1].a));
   // IDs removed from the catalog (e.g. the nonfiction trim) may still persist
-  // in cloud rows and published snapshots; hide them everywhere. shelfId()
+  // in cloud rows and legacy snapshots; hide them everywhere. shelfId()
   // aliases for renamed titles still cataloged resolve to a known book.
   const known = id => typeof id === 'string' && books.has(shelfId(id));
   const knownIds = ids => [...new Set((ids || []).filter(known).map(shelfId))];
   const knownRows = rows => {const seen = new Map(); for (const row of rows || []) {if (!known(row.book_id)) continue; const id = shelfId(row.book_id); if (!seen.has(id) || seen.get(id).book_id !== id) seen.set(id, row);} return [...seen.values()];};
   const formats = ['Hardcover','Mass market paperback','Trade paperback','Other paperback','Other'];
   const displayLabel = value => ({'Mass market paperback':'Mass Market Paperback','Trade paperback':'Trade Paperback','Other paperback':'Other Paperback','Cover artwork':'Cover Artwork','Publication information':'Publication Information','Missing book or edition':'Missing Book or Edition',pending:'Pending',accepted:'Accepted',declined:'Declined'})[value] || value;
-  const columns = 'user_id,username,bio,favorite_authors,avatar,profile_public,shelf_public,wants_public,showcase_public';
-  let revision = 0, filter = '', followingOnly = false, offset = 0, lastUser = null;
+  const columns = 'user_id,username,bio,favorite_authors,avatar,profile_public,live_shelf_public,wants_public,showcase_public';
+  let revision = 0, filter = '', directoryFilter = 'all', offset = 0, lastUser = null;
   const expanded = new Set();
   const profileHref = name => '?view=directory&collector='+encodeURIComponent(name);
   const isPhoto = src => typeof src === 'string' && /^data:image\/jpeg;base64,[A-Za-z0-9+/]+=*$/.test(src);
@@ -72,7 +72,8 @@ function collectorCommunity(client, account) {
   function showStats(parent, ids, formatCounts, full=false) {
     const stats=collectionStatsData(ids,formatCounts),{unique,authors,decades,genres,counts}=stats;
     const block=node('div','','community-stats');
-    if(full)showStatsSummary(block,stats);else block.append(node('p',unique.length+(unique.length===1?' work · ':' works · ')+authors.length+(authors.length===1?' author':' authors'),'community-total'));
+    if(!full){block.append(node('p',unique.length+(unique.length===1?' work · ':' works · ')+authors.length+(authors.length===1?' author':' authors'),'community-total'));parent.append(block);return;}
+    showStatsSummary(block,stats);
     const grid=node('div','','community-stat-grid');
     function group(title, values) {
       const box=node('div');box.append(node('h4',title));if(!values.length)note(box,'None recorded.');else{const list=node('ul');for(const [name,n] of values){list.append(node('li',displayLabel(name)+': '+n))}box.append(list)}grid.append(box);
@@ -181,10 +182,9 @@ function collectorCommunity(client, account) {
     const shelfControls=node('div','','community-actions');shelfControls.append(routeLink('My Bookshelf','?view=bookshelf'));share.append(shelfControls);
     const loading=node('p','Loading your collection tools…','muted');holder.append(loading);
     try {
-      const [p,rawOwnedRows,snapshot,rawWants,submissions]=await Promise.all([
+      const [p,rawOwnedRows,rawWants,submissions]=await Promise.all([
         get(client.from('collector_profiles').select(columns).eq('user_id',uid).maybeSingle()),
         pages(()=>client.from('bookshelves').select('book_id,format').eq('user_id',uid).eq('owned',true).order('book_id')),
-        get(client.from('shared_shelves').select('book_ids,format_counts,published_at').eq('user_id',uid).maybeSingle()),
         pages(()=>client.from('collector_wants').select('book_id,edition').eq('user_id',uid).order('book_id')),
         get(client.from('collector_contributions').select('id,kind,title,status,created_at').eq('user_id',uid).order('created_at',{ascending:false}).limit(100))
       ]);
@@ -211,11 +211,7 @@ function collectorCommunity(client, account) {
         const chosen=picker(f,ownedRows.map(r=>[r.book_id,bookLabel(r.book_id)]),'Owned Title');
         const format=label(f,'Collected Format',select(formats,'Unspecified'));chosen.onchange=()=>{const r=ownedRows.find(x=>x.book_id===chosen.value);format.value=formats.includes(r?.format)?r.format:''};f.append(submit);
       }else note(stat,'Add books to your bookshelf to record collected formats.');
-      share.append(node('h4','Public Bookshelf'));
-      note(share,p?.profile_public&&p.shelf_public?'Your saved snapshot is visible on your public profile. Your live private bookshelf is never exposed.':'Sharing is off. Enable public profile and bookshelf sharing in your profile settings if desired.');
-      const snapshotCount=knownIds(snapshot?.book_ids).length;
-      note(share,snapshot?'Last shared snapshot: '+snapshotCount+(snapshotCount===1?' work':' works')+(snapshot.published_at?' · '+new Date(snapshot.published_at).toLocaleDateString():'')+'. Updates are manual.':'No snapshot published.');
-      if(p?.profile_public&&p.shelf_public){share.append(btn('Publish Current Bookshelf Snapshot',()=>{if(confirm('Publish all '+ownedRows.length+' currently owned catalog titles and format totals? Private notes and email will not be shared.'))void mutate(rev,uid,()=>get(client.rpc('publish_collector_shelf')),'Public bookshelf updated.')}))}
+      note(share,p?.profile_public&&p.live_shelf_public?'Your bookshelf is public and updates automatically as you add or remove books.':'Your bookshelf is private. Enable Make My Bookshelf Public in your profile settings to share it.');
       const show=details(holder,'Showcase');
       const showActions=node('div','','community-actions');showActions.append(routeLink('My Showcase','?view=showcase'));show.append(showActions);
       note(show,p?.profile_public&&p.showcase_public?'Your showcase photos are publicly visible. Share only images you are comfortable making public.':'Photos remain private unless you enable showcase sharing in your profile.');
@@ -242,19 +238,20 @@ function collectorCommunity(client, account) {
     const panel=node('section');parent.append(panel);note(panel,'Find public collector profiles, share collections, and discover books. Private profiles do not appear here.');
     const tools=node('div','','community-actions');const search=input('search',24,'Search Usernames');search.value=filter;search.setAttribute('aria-label','Search Collector Usernames');
     const form=node('form','','community-search');form.append(search);const find=node('button','Search');find.type='submit';form.append(find);form.onsubmit=e=>{e.preventDefault();filter=search.value.trim().toLowerCase();offset=0;void refresh()};tools.append(form);
-    if(user){const toggle=btn(followingOnly?'Show All Collectors':'Show Following',()=>{followingOnly=!followingOnly;offset=0;void refresh()});tools.append(toggle)}panel.append(tools);
+    panel.append(tools);
+    if(user){const tabs=node('div','','community-directory-filters');tabs.setAttribute('role','group');tabs.setAttribute('aria-label','Filter Collectors');for(const [value,label] of [['all','All Collectors'],['following','Following'],['followers','Followers']]){const tab=btn(label,()=>{if(directoryFilter===value)return;directoryFilter=value;offset=0;void refresh()});tab.setAttribute('aria-pressed',String(directoryFilter===value));tabs.append(tab)}panel.append(tabs)}
     const list=node('div','','community-directory');panel.append(list);note(list,'Loading collectors…');
-    let followed=[];
+    let related=[];
     try{
-      if(user&&followingOnly)followed=(await pages(()=>client.from('collector_follows').select('followed_id').eq('follower_id',user.id).order('followed_id'))).map(r=>r.followed_id);
+      if(user&&directoryFilter!=='all'){const incoming=directoryFilter==='followers',own=incoming?'followed_id':'follower_id',other=incoming?'follower_id':'followed_id';related=(await pages(()=>client.from('collector_follows').select(other).eq(own,user.id).order(other))).map(r=>r[other]);}
       if(revision!==rev)return;
-      if(followingOnly&&user&&!followed.length){list.replaceChildren();note(list,'You are not following any collectors yet.');return}
-      let query=client.from('collector_profiles').select('user_id,username,bio,avatar,shelf_public,wants_public,showcase_public').eq('profile_public',true);
+      if(user&&directoryFilter!=='all'&&!related.length){list.replaceChildren();note(list,directoryFilter==='followers'?'No public collectors are following you yet.':'You are not following any collectors yet.');return}
+      let query=client.from('collector_profiles').select('user_id,username,bio,avatar,live_shelf_public,wants_public,showcase_public').eq('profile_public',true);
       if(filter)query=query.ilike('username','%'+filter.replace(/[^a-z0-9_]/g,'')+'%');
-      if(user&&followingOnly)query=query.in('user_id',followed);
+      if(user&&directoryFilter!=='all')query=query.in('user_id',related);
       const rows=await get(query.order('username').range(offset,offset+35));if(revision!==rev)return;
       list.replaceChildren();if(!rows.length)note(list,'No matching public collectors.');
-      for(const p of rows){const card=node('div','','community-collector');const avatar=img(p.avatar,'','community-avatar');if(avatar)card.append(avatar);const info=node('div');info.append(routeLink('@'+p.username,profileHref(p.username)));if(p.bio)info.append(node('p',p.bio));const visibility=[p.shelf_public?'Public Bookshelf':'Private Bookshelf',p.wants_public?'Want List':null,p.showcase_public?'Showcase':null].filter(Boolean);if(visibility.length)info.append(node('span',visibility.join(' · '),'muted'));card.append(info);list.append(card)}
+      for(const p of rows){const card=node('div','','community-collector');const avatar=img(p.avatar,'','community-avatar');if(avatar)card.append(avatar);const info=node('div');info.append(routeLink('@'+p.username,profileHref(p.username)));if(p.bio)info.append(node('p',p.bio));const visibility=[p.live_shelf_public?'Public Bookshelf':'Private Bookshelf',p.wants_public?'Want List':null,p.showcase_public?'Showcase':null].filter(Boolean);if(visibility.length)info.append(node('span',visibility.join(' · '),'muted'));card.append(info);list.append(card)}
       const paging=node('div','','community-actions');if(offset>0)paging.append(btn('Previous',()=>{offset=Math.max(0,offset-36);void refresh()}));if(rows.length===36)paging.append(btn('Next',()=>{offset+=36;void refresh()}));panel.append(paging);
     }catch(error){if(revision===rev){list.replaceChildren();note(list,'Collector directory unavailable. Refresh to retry.')}}
   }
@@ -269,8 +266,8 @@ function collectorCommunity(client, account) {
       const intro=node('div','','community-collector');const avatar=img(p.avatar,'Profile photo','community-avatar');if(avatar)intro.append(avatar);const heading=node('div');heading.append(node('h2','@'+p.username));if(p.bio)heading.append(node('p',p.bio));if(p.favorite_authors)heading.append(node('p','Favorite Authors: '+p.favorite_authors,'muted'));intro.append(heading);shell.append(intro);
       if(user&&user.id!==p.user_id){const follow=await get(client.from('collector_follows').select('followed_id').eq('follower_id',user.id).eq('followed_id',p.user_id).maybeSingle());if(revision!==rev)return;
         const action=btn(follow?'Unfollow':'Follow Collector',()=>{action.disabled=true;void mutate(rev,user.id,()=>follow?get(client.from('collector_follows').delete().eq('follower_id',user.id).eq('followed_id',p.user_id)):get(client.from('collector_follows').insert({follower_id:user.id,followed_id:p.user_id})),follow?'Collector unfollowed.':'Collector followed.').finally(()=>{action.disabled=false})});shell.append(action)}
-      if(p.shelf_public){const shelf=section('Shared Bookshelf',shell);const data=await get(client.from('shared_shelves').select('book_ids,format_counts,published_at').eq('user_id',p.user_id).maybeSingle());if(revision!==rev)return;
-        if(data){if(data.published_at)note(shelf,'Snapshot published '+new Date(data.published_at).toLocaleDateString());showStats(shelf,data.book_ids,data.format_counts);showBooks(shelf,data.book_ids)}else note(shelf,'No snapshot published yet.')}
+      if(p.live_shelf_public){const shelf=section('Shared Bookshelf',shell);const rows=knownRows(await pages(()=>client.rpc('get_live_collector_shelf',{target_id:p.user_id}).order('book_id')));if(revision!==rev)return;
+        showStats(shelf,rows.map(r=>r.book_id),ownedFormatCounts(rows));showBooks(shelf,rows.map(r=>r.book_id));}
       if(p.wants_public){const wants=section('Want List',shell);const rows=await pages(()=>client.from('collector_wants').select('book_id,edition').eq('user_id',p.user_id).order('book_id'));if(revision!==rev)return;wantsList(wants,rows)}
       if(p.showcase_public){const show=section('Collection Showcase',shell);const photos=await get(client.from('collector_showcases').select('title,caption,photo').eq('user_id',p.user_id).order('created_at',{ascending:false}).limit(30));if(revision!==rev)return;gallery(show,photos)}
     }catch(error){if(revision===rev){shell.replaceChildren();note(shell,'This profile could not be loaded. Return to the directory or refresh.')}}
@@ -323,7 +320,7 @@ function collectorCommunity(client, account) {
   async function refresh(keepMessage=false) {
     const rev=++revision;if(page!=='collectors'&&page!=='wantlist'&&page!=='statistics'&&page!=='showcase'&&page!=='directory'){root.replaceChildren();message.textContent='';return}
     const user=account(),uid=user?.id||null;
-    if(uid!==lastUser){followingOnly=false;offset=0;expanded.clear();lastUser=uid}
+    if(uid!==lastUser){directoryFilter='all';offset=0;expanded.clear();lastUser=uid}
     root.replaceChildren();if(!keepMessage)message.textContent='';
     if(page==='wantlist'){await privateWantPage(root,user,rev);return}
     if(page==='statistics'){await privateStatisticsPage(root,user,rev);return}

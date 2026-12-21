@@ -6,14 +6,14 @@ function collectorProfile(client, account) {
   const photo = $('portrait');
   const visibility = $('profileVisibility');
   let revision = 0;
-  const shareFields = ['shelf_public','wants_public','showcase_public'];
+  const shareFields = ['live_shelf_public','wants_public','showcase_public'];
   function applyPrivacy() {
     for(const name of shareFields){fields[name].disabled=!fields.profile_public.checked;if(!fields.profile_public.checked)fields[name].checked=false;}
   }
   fields.profile_public.onchange=applyPrivacy;
   function showVisibility() {
     visibility.textContent = fields.profile_public.checked
-      ? (fields.shelf_public.checked ? 'Public Profile · Shared Bookshelf' : 'Public Profile · Private Bookshelf')
+      ? (fields.live_shelf_public.checked ? 'Public Profile · Public Bookshelf' : 'Public Profile · Private Bookshelf')
       : 'Private · Only You';
   }
 
@@ -55,7 +55,7 @@ function collectorProfile(client, account) {
     message.textContent = 'Loading profile…';
     try {
       const {data: row, error} = await client.from('collector_profiles')
-        .select('username,bio,favorite_authors,avatar,profile_public,shelf_public,wants_public,showcase_public').eq('user_id', user.id).maybeSingle();
+        .select('username,bio,favorite_authors,avatar,profile_public,live_shelf_public,wants_public,showcase_public').eq('user_id', user.id).maybeSingle();
       if (request !== revision) return;
       if (error) throw error;
       for (const field of ['username','bio','favorite_authors'])
@@ -115,6 +115,7 @@ function collectorProfile(client, account) {
     // The legacy required column mirrors the username; it is never a separate identity.
     row.display_name = row.username;
     row.profile_public=fields.profile_public.checked;
+    row.shelf_public=false; // retire legacy snapshot permission
     for(const name of shareFields)row[name]=row.profile_public&&fields[name].checked;
     fields.editor.disabled = true;
     message.textContent = 'Saving…';
