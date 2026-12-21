@@ -72,7 +72,8 @@ function collectorCommunity(client, account) {
   function showStats(parent, ids, formatCounts, full=false) {
     const stats=collectionStatsData(ids,formatCounts),{unique,authors,decades,genres,counts}=stats;
     const block=node('div','','community-stats');
-    if(full)showStatsSummary(block,stats);else block.append(node('p',unique.length+(unique.length===1?' work · ':' works · ')+authors.length+(authors.length===1?' author':' authors'),'community-total'));
+    if(!full){block.append(node('p',unique.length+(unique.length===1?' work · ':' works · ')+authors.length+(authors.length===1?' author':' authors'),'community-total'));parent.append(block);return;}
+    showStatsSummary(block,stats);
     const grid=node('div','','community-stat-grid');
     function group(title, values) {
       const box=node('div');box.append(node('h4',title));if(!values.length)note(box,'None recorded.');else{const list=node('ul');for(const [name,n] of values){list.append(node('li',displayLabel(name)+': '+n))}box.append(list)}grid.append(box);
