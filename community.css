@@ -102,3 +102,7 @@
 
 /* Keep collector usernames subordinate to page titles. */
 .community-collector h2{font-size:calc(1.5rem / var(--type-scale, 1));overflow-wrap:anywhere}
+
+/* Match catalog grid caption hierarchy. */
+.community-grid .community-book-title{font-weight:700;color:var(--bookshop-strong,var(--bookshop-text));text-decoration:none}
+.community-grid .community-book-title:hover,.community-grid .community-book-title:focus-visible{text-decoration:underline}
