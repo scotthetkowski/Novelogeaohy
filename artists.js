@@ -2,6 +2,90 @@
 // Only credited artists are listed; uncredited or untraced covers are omitted, never guessed.
 // Each entry: file -> [[artist, credit source, role], ...]. Joint credits list each artist.
 const coverArtists={
+ "arthur-c-clarke-reach-for-tomorrow-hardcover.jpg": [["Richard Powers", "https://www.abebooks.com/servlet/SearchResults?an=Arthur+C.+Clarke&tn=Reach+for+Tomorrow&kn=Ballantine+hardcover+1956", "illustration"]],
+
+ "dean-koontz-the-face-of-fear-hardcover.jpg": [["Maury Englander", "https://www.ebay.ie/itm/227555659626", "illustration"]],
+
+ "dean-koontz-the-wall-of-masks-hardcover.jpg": [["Frederick Samperi", "https://www.ebay.ie/itm/166104040116", "illustration"]],
+
+ "frank-herbert-sisterhood-of-dune-hardcover.jpg": [["Steve Stone", "https://www.ebay.com/itm/157658467177", "illustration"]],
+
+ "frank-herbert-the-winds-of-dune-hardcover.jpg": [["Steve Stone", "https://www.ebay.com/itm/167997656680", "illustration"]],
+
+ "frank-herbert-sandworms-of-dune-hardcover.jpg": [["Stephen Youll", "https://www.ebay.com/itm/157612505514", "illustration"]],
+
+ "frank-herbert-hunters-of-dune-hardcover.jpg": [["Stephen Youll", "https://www.ebay.com/itm/405651946111", "illustration"]],
+
+ "frank-herbert-the-road-to-dune-hardcover.jpg": [["Stephen Youll", "https://www.ebay.com/itm/176878065362", "illustration"]],
+
+ "frank-herbert-the-machine-crusade-hardcover.jpg": [["Stephen Youll", "https://www.ebay.com/itm/134751216468", "illustration"]],
+
+ "frank-herbert-the-butlerian-jihad-hardcover.jpg": [["Stephen Youll", "https://www.ebay.com/itm/136898524992", "illustration"]],
+
+ "frank-herbert-house-harkonnen-hardcover.jpg": [["Stephen Youll", "https://www.ebay.com/itm/387075240383", "illustration"]],
+
+ "frank-herbert-house-atreides-hardcover.jpg": [["Stephen Youll", "https://www.ebay.com/itm/327060906926", "illustration"]],
+
+ "frank-herbert-dune-paperback.jpg": [["John Schoenherr", "https://www.ebay.com/itm/358270091694", "illustration"]],
+
+ "ed-mcbain-tomorrows-world-hardcover.jpg": [["Ed Emshwiller", "https://www.abebooks.com/servlet/BookDetailsPL?bi=32331256001", "illustration"]],
+
+ "ed-mcbain-the-pusher-paperback.jpg": [["Charles Binger", "https://www.abebooks.com/servlet/BookDetailsPL?bi=31419455065", "illustration"]],
+
+ "ed-mcbain-rocket-to-luna-hardcover.jpg": [["Alex Schomburg", "https://www.abebooks.com/servlet/BookDetailsPL?bi=30860080875", "illustration"]],
+
+ "ed-mcbain-i-like-em-tough-paperback.jpg": [["Gerry Powell", "https://www.abebooks.com/servlet/BookDetailsPL?bi=30706994539", "illustration"]],
+
+ "ed-mcbain-danger-dinosaurs-hardcover.jpg": [["Alex Schomburg", "https://www.abebooks.com/servlet/BookDetailsPL?bi=32329021473", "illustration"]],
+
+ "john-d-macdonald-the-girl-in-the-plain-brown-wrapper-paperback.jpg": [["Ron Lesser", "https://www.abebooks.fr/edition-originale/Girl-Plain-Brown-Wrapper-Travis-McGee/31704943626/bd", "illustration"]],
+
+ "john-d-macdonald-dress-her-in-indigo-paperback.jpg": [["Robert McGinnis", "https://www.abebooks.com/first-edition/Dress-Indigo-MacDONALD-John-D-Fawcett/31968375930/bd", "illustration"]],
+
+ "john-d-macdonald-the-price-of-murder-paperback.jpg": [["Victor Kalin", "https://www.abebooks.com/first-edition/PRICE-MURDER-John-D-MacDonald-New/3913914226/bd", "illustration"]],
+
+ "john-d-macdonald-the-girl-the-gold-watch-and-everything-paperback.jpg": [["Barye Phillips", "https://www.dpspbs.com/searchResults.php?category_id=289&action=browse&recordsLength=25&view=list&orderBy=", "illustration"]],
+
+ "john-d-macdonald-the-drowner-paperback.jpg": [["Zuckerberg", "https://www.abebooks.com/servlet/BookDetailsPL?bi=32499480127", "illustration"]],
+
+ "john-d-macdonald-one-monday-we-killed-them-all-paperback.jpg": [["Bill Johnson", "https://www.abebooks.com/first-edition/Monday-Killed-MacDonald-John-D-Fawcett/32171320120/bd", "illustration"]],
+
+ "john-d-macdonald-death-trap-paperback.jpg": [["Victor Kalin", "https://www.showlettwestbooks.com/products/author/MacDonald, John D.", "illustration"]],
+
+ "john-d-macdonald-deadly-welcome-paperback.jpg": [["Robert McGinnis", "https://www.abebooks.com/first-edition/DEADLY-WELCOME-MacDonald-John-D-Publishing/31329173269/bd", "illustration"]],
+
+ "john-d-macdonald-soft-touch-paperback.jpg": [["Victor Kalin", "https://www.abebooks.com/first-edition/Soft-Touch-MacDonald-John-D-NY/30957390061/bd", "illustration"]],
+
+ "john-d-macdonald-the-executioners-hardcover.jpg": [["H. Lawrence Hoffman", "https://www.abebooks.com/first-edition/Executioners-Filmed-Cape-Fear-Macdonald-John/30548862909/bd", "illustration"]],
+
+ "john-d-macdonald-clemmie-paperback.jpg": [["Barye Phillips", "https://www.abebooks.com/first-edition/Clemmie-MacDonald-John-D-Gold-Medal/30994015058/bd", "illustration"]],
+
+ "john-d-macdonald-the-deceivers-paperback.jpg": [["Mitchell Hooks", "https://www.abebooks.com/first-edition/Deceivers-John-D-MacDonald-Publishing-Company/32274637767/bd", "illustration"]],
+
+ "john-d-macdonald-a-man-of-affairs-paperback.jpg": [["Victor Kalin", "https://www.ebay.com/itm/177533303179", "illustration"]],
+
+ "john-d-macdonald-the-empty-trap-paperback.jpg": [["Raymond Johnson", "https://www.abebooks.co.uk/first-edition/Empty-Trap-Popular-Library.%23830-MacDonald-John/31698427423/bd", "illustration"]],
+
+ "john-d-macdonald-murder-in-the-wind-paperback.jpg": [["George Gross", "https://www.abebooks.com/servlet/BookDetailsPL?bi=31552749937&cm_sp=collections-_-5zBGIuUNONPEVhQlBUyrev_item_1_31-_-bdp", "illustration"]],
+
+ "john-d-macdonald-april-evil-paperback.jpg": [["Robert Maguire", "https://www.abebooks.com/signed-first-edition/April-Evil-MacDonald-John-D-New/32212174512/bd", "illustration"]],
+
+ "john-d-macdonald-cry-hard-cry-fast-paperback.jpg": [["Raymond Johnson", "https://www.abebooks.com/Cry-Hard-Fast-John-D-MacDonald/32272231560/bd", "illustration"]],
+
+ "john-d-macdonald-a-bullet-for-cinderella-paperback.jpg": [["George Gross", "https://www.abebooks.com/BULLET-CINDERELLA-John-D-Macdonald-Publishing/31064926010/bd", "illustration"]],
+
+ "john-d-macdonald-area-of-suspicion-paperback.jpg": [["Stanley Borack", "https://www.abebooks.com/Area-Suspicion-MacDonald-John-D-Pub/31792185966/bd", "illustration"]],
+
+ "john-d-macdonald-all-these-condemned-paperback.jpg": [["James Meese", "https://www.abebooks.com/servlet/BookDetailsPL?bi=31259974542&cm_sp=collections-_-3sI3ao7a6zsgTiPSObApbD_item_1_16-_-bdp", "illustration"]],
+
+ "john-d-macdonald-dead-low-tide-paperback.jpg": [["Barye Phillips", "https://www.abebooks.com/first-edition/Dead-Low-Tide-MacDonald-John-D/30950564984/bd", "illustration"]],
+
+ "john-d-macdonald-ballroom-of-the-skies-hardcover.jpg": [["Ric Binkley", "https://www.abebooks.com/first-edition/BALLROOM-SKIES-MacDonald-John-D-Greenberg/31329175616/bd", "illustration"]],
+
+ "john-d-macdonald-wine-of-the-dreamers-paperback.jpg": [["Rod Dunham", "https://www.abebooks.com/first-edition/PLANET-DREAMERS-MacDonald-John-D-Pocket/31329171698/bd", "illustration"]],
+
+ "john-d-macdonald-murder-for-the-bride-paperback.jpg": [["Barye Phillips", "https://www.abebooks.com/servlet/BookDetailsPL?bi=31700268602&cm_sp=collections-_-6JIfpZg6IK9VEVa8GwY4lD_item_1_28-_-bdp", "illustration"]],
+
  "alfred-bester-golem100-hardcover.jpg": [
   [
    "Rowena Morrill",

@@ -631,14 +631,21 @@ const bookCovers = {
     }
   ],
   "Frank Herbert::Dune": [
-    {
-      "file": "frank-herbert-dune-hardcover.jpg",
-      "format": "hardcover",
-      "year": 1965,
-      "source": "https://en.wikipedia.org/wiki/Dune_(novel)",
-      "label": "Hardcover"
-    }
-  ],
+ {
+  "file": "frank-herbert-dune-hardcover.jpg",
+  "format": "hardcover",
+  "year": 1965,
+  "source": "https://en.wikipedia.org/wiki/Dune_(novel)",
+  "label": "Hardcover"
+ },
+ {
+  "file": "frank-herbert-dune-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1967,
+  "source": "https://www.ebay.com/itm/358270091694"
+ }
+],
   "Frank Herbert::Dune Messiah": [
     {
       "file": "frank-herbert-dune-messiah-hardcover.jpg",
@@ -2208,14 +2215,21 @@ const bookCovers = {
       }
   ],
   "Thomas Page::Sigmet Active": [
-      {
-          "file": "thomas-page-sigmet-active-paperback.jpg",
-          "format": "paperback",
-          "label": "Mass Market",
-          "year": 1980,
-          "source": "https://www.abebooks.com/9780441763306/Sigmet-Active-Thomas-Page-0441763308/plp"
-      }
-  ],
+ {
+  "file": "thomas-page-sigmet-active-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1980,
+  "source": "https://www.abebooks.com/9780441763306/Sigmet-Active-Thomas-Page-0441763308/plp"
+ },
+ {
+  "file": "thomas-page-sigmet-active-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 1978,
+  "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780812907742"
+ }
+],
   "Thomas Page::Recall": [
       {
           "file": "thomas-page-recall-hardcover.jpg",
@@ -2708,14 +2722,21 @@ const bookCovers = {
     }
   ],
   "John Saul::House of Reckoning": [
-    {
-      "file": "john-saul-house-of-reckoning-hardcover.jpg",
-      "format": "hardcover",
-      "label": "Hardcover",
-      "year": 2009,
-      "source": "https://www.publishersweekly.com/9780345514240"
-    }
-  ],
+ {
+  "file": "john-saul-house-of-reckoning-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 2009,
+  "source": "https://www.publishersweekly.com/9780345514240"
+ },
+ {
+  "file": "john-saul-house-of-reckoning-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 2010,
+  "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780345514257"
+ }
+],
   "Arthur Hailey::Flight into Danger": [
     {
       "file": "arthur-hailey-flight-into-danger-hardcover.jpg",
@@ -6999,14 +7020,21 @@ Object.assign(bookCovers, {
   }
  ],
  "Greg Bear::Queen of Angels": [
-  {
-   "file": "greg-bear-queen-of-angels-hardcover.jpg",
-   "format": "hardcover",
-   "label": "Hardcover",
-   "year": 1990,
-   "source": "https://pictures.abebooks.com/isbn/9780446514002-us.jpg"
-  }
- ],
+ {
+  "file": "greg-bear-queen-of-angels-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 1990,
+  "source": "https://pictures.abebooks.com/isbn/9780446514002-us.jpg"
+ },
+ {
+  "file": "greg-bear-queen-of-angels-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1991,
+  "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780446361309"
+ }
+],
  "Greg Bear::Heads": [
   {
    "file": "greg-bear-heads-hardcover.jpg",
@@ -7296,14 +7324,21 @@ Object.assign(bookCovers, {
   }
  ],
  "Greg Bear::Halo: Primordium": [
-  {
-   "file": "greg-bear-halo-primordium-hardcover.jpg",
-   "format": "hardcover",
-   "label": "Hardcover",
-   "year": 2012,
-   "source": "https://pictures.abebooks.com/isbn/9780765323972-us.jpg"
-  }
- ],
+ {
+  "file": "greg-bear-halo-primordium-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 2012,
+  "source": "https://pictures.abebooks.com/isbn/9780765323972-us.jpg"
+ },
+ {
+  "file": "greg-bear-halo-primordium-paperback.jpg",
+  "format": "paperback",
+  "label": "Trade",
+  "year": 2012,
+  "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780765333070"
+ }
+],
  "Greg Bear::The Mongoliad: Book One": [
   {
    "file": "greg-bear-the-mongoliad-book-one-hardcover.jpg",
@@ -7517,14 +7552,21 @@ Object.assign(bookCovers, {
   }
  ],
  "Arthur C. Clarke::Reach for Tomorrow": [
-  {
-   "file": "arthur-c-clarke-reach-for-tomorrow-paperback.jpg",
-   "format": "paperback",
-   "label": "Mass Market",
-   "year": 1956,
-   "source": "https://pictures.abebooks.com/inventory/32571997014._SL300_.jpg"
-  }
- ],
+ {
+  "file": "arthur-c-clarke-reach-for-tomorrow-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1956,
+  "source": "https://pictures.abebooks.com/inventory/32571997014._SL300_.jpg"
+ },
+ {
+  "file": "arthur-c-clarke-reach-for-tomorrow-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 1956,
+  "source": "https://www.abebooks.com/servlet/SearchResults?an=Arthur+C.+Clarke&tn=Reach+for+Tomorrow&kn=Ballantine+hardcover+1956"
+ }
+],
  "Arthur C. Clarke::The City and the Stars": [
   {
    "file": "arthur-c-clarke-the-city-and-the-stars-hardcover.jpg",
@@ -7704,14 +7746,21 @@ Object.assign(bookCovers, {
   }
  ],
  "Arthur C. Clarke::The Best of Arthur C. Clarke": [
-  {
-   "file": "arthur-c-clarke-the-best-of-arthur-c-clarke-paperback.jpg",
-   "format": "paperback",
-   "label": "Mass Market",
-   "year": 1973,
-   "source": "https://i.ebayimg.com/thumbs/images/g/Gp4AAOSw5CllVMpa/s-l400.jpg"
-  }
- ],
+ {
+  "file": "arthur-c-clarke-the-best-of-arthur-c-clarke-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1973,
+  "source": "https://i.ebayimg.com/thumbs/images/g/Gp4AAOSw5CllVMpa/s-l400.jpg"
+ },
+ {
+  "file": "arthur-c-clarke-the-best-of-arthur-c-clarke-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 1973,
+  "source": "https://www.abebooks.com/servlet/SearchResults?an=Arthur+C.+Clarke&tn=The+Best+of+Arthur+C+Clarke&kn=Sidgwick"
+ }
+],
  "Arthur C. Clarke::Imperial Earth": [
   {
    "file": "arthur-c-clarke-imperial-earth-hardcover.jpg",
@@ -7729,14 +7778,21 @@ Object.assign(bookCovers, {
   }
  ],
  "Arthur C. Clarke::The Fountains of Paradise": [
-  {
-   "file": "arthur-c-clarke-the-fountains-of-paradise-hardcover.jpg",
-   "format": "hardcover",
-   "label": "Hardcover",
-   "year": 1979,
-   "source": "https://pictures.abebooks.com/inventory/31384913036._SL300_.jpg"
-  }
- ],
+ {
+  "file": "arthur-c-clarke-the-fountains-of-paradise-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 1979,
+  "source": "https://pictures.abebooks.com/inventory/31384913036._SL300_.jpg"
+ },
+ {
+  "file": "arthur-c-clarke-the-fountains-of-paradise-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1980,
+  "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780345253569"
+ }
+],
  "Arthur C. Clarke::2010: Odyssey Two": [
   {
    "file": "arthur-c-clarke-2010-odyssey-two-hardcover.jpg",
@@ -8054,14 +8110,21 @@ Object.assign(bookCovers, {
   }
  ],
  "Arthur C. Clarke::The Last Theorem": [
-  {
-   "file": "arthur-c-clarke-the-last-theorem-hardcover.jpg",
-   "format": "hardcover",
-   "label": "Hardcover",
-   "year": 2008,
-   "source": "https://pictures.abebooks.com/isbn/9780345470218-us-300.jpg"
-  }
- ],
+ {
+  "file": "arthur-c-clarke-the-last-theorem-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 2008,
+  "source": "https://pictures.abebooks.com/isbn/9780345470218-us-300.jpg"
+ },
+ {
+  "file": "arthur-c-clarke-the-last-theorem-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 2009,
+  "source": "https://www.abebooks.com/servlet/SearchResults?an=Arthur+C.+Clarke&tn=The+Last+Theorem&kn=Del+Rey+paperback"
+ }
+],
  "Lincoln Child::Utopia": [
  {
   "file": "lincoln-child-utopia-hardcover.jpg",
@@ -8200,24 +8263,191 @@ Object.assign(bookCovers, {"Clive Cussler::The Mediterranean Caper": [{"file": "
 Object.assign(bookCovers, {"Robert A. Heinlein::Rocket Ship Galileo": [{"file": "robert-a-heinlein-rocket-ship-galileo-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1947, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?28404"}, {"file": "robert-a-heinlein-rocket-ship-galileo-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1970, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?163811"}], "Robert A. Heinlein::Beyond This Horizon": [{"file": "robert-a-heinlein-beyond-this-horizon-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1948, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?4420"}, {"file": "robert-a-heinlein-beyond-this-horizon-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1960, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?263255"}], "Robert A. Heinlein::Space Cadet": [{"file": "robert-a-heinlein-space-cadet-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1948, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?31381"}, {"file": "robert-a-heinlein-space-cadet-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1971, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?87745"}], "Robert A. Heinlein::Red Planet": [{"file": "robert-a-heinlein-red-planet-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1949, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?87512"}, {"file": "robert-a-heinlein-red-planet-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1971, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?255023"}], "Robert A. Heinlein::Sixth Column": [{"file": "robert-a-heinlein-sixth-column-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1949, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?30657"}, {"file": "robert-a-heinlein-sixth-column-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1951, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?38053"}], "Robert A. Heinlein::Farmer in the Sky": [{"file": "robert-a-heinlein-farmer-in-the-sky-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1950, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?13260"}, {"file": "robert-a-heinlein-farmer-in-the-sky-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1968, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?87417"}], "Robert A. Heinlein::The Puppet Masters": [{"file": "robert-a-heinlein-the-puppet-masters-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1951, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?45725"}, {"file": "robert-a-heinlein-the-puppet-masters-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1952, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?172371"}], "Robert A. Heinlein::Between Planets": [{"file": "robert-a-heinlein-between-planets-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1951, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?4253"}, {"file": "robert-a-heinlein-between-planets-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1971, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?114491"}], "Robert A. Heinlein::The Rolling Stones": [{"file": "robert-a-heinlein-the-rolling-stones-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1952, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?46332"}, {"file": "robert-a-heinlein-the-rolling-stones-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1970, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?263790"}], "Robert A. Heinlein::Starman Jones": [{"file": "robert-a-heinlein-starman-jones-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1953, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?286516"}, {"file": "robert-a-heinlein-starman-jones-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1967, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?163781"}], "Robert A. Heinlein::The Star Beast": [{"file": "robert-a-heinlein-the-star-beast-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1954, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?76001"}, {"file": "robert-a-heinlein-the-star-beast-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1970, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?89739"}], "Robert A. Heinlein::Tunnel in the Sky": [{"file": "robert-a-heinlein-tunnel-in-the-sky-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1955, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?218313"}, {"file": "robert-a-heinlein-tunnel-in-the-sky-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1970, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?244949"}], "Robert A. Heinlein::Double Star": [{"file": "robert-a-heinlein-double-star-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1956, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?212841"}, {"file": "robert-a-heinlein-double-star-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1957, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?172291"}], "Robert A. Heinlein::Time for the Stars": [{"file": "robert-a-heinlein-time-for-the-stars-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1956, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?258591"}, {"file": "robert-a-heinlein-time-for-the-stars-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1971, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?264520"}], "Robert A. Heinlein::The Door into Summer": [{"file": "robert-a-heinlein-the-door-into-summer-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1957, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?38605"}, {"file": "robert-a-heinlein-the-door-into-summer-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1959, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?172281"}], "Robert A. Heinlein::Citizen of the Galaxy": [{"file": "robert-a-heinlein-citizen-of-the-galaxy-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1957, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?87471"}, {"file": "robert-a-heinlein-citizen-of-the-galaxy-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1971, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?264522"}], "Robert A. Heinlein::Methuselah's Children": [{"file": "robert-a-heinlein-methuselah-s-children-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1958, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?22050"}, {"file": "robert-a-heinlein-methuselah-s-children-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1960, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?79516"}], "Robert A. Heinlein::Have Space Suit - Will Travel": [{"file": "robert-a-heinlein-have-space-suit-will-travel-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1958, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?255751"}, {"file": "robert-a-heinlein-have-space-suit-will-travel-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1971, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?16522"}], "Robert A. Heinlein::Starship Troopers": [{"file": "robert-a-heinlein-starship-troopers-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1959, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?286493"}, {"file": "robert-a-heinlein-starship-troopers-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1961, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?263825"}], "Robert A. Heinlein::Stranger in a Strange Land": [{"file": "robert-a-heinlein-stranger-in-a-strange-land-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1961, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?260400"}, {"file": "robert-a-heinlein-stranger-in-a-strange-land-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1962, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?172401"}], "Robert A. Heinlein::Podkayne of Mars": [{"file": "robert-a-heinlein-podkayne-of-mars-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1963, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?286425"}, {"file": "robert-a-heinlein-podkayne-of-mars-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1964, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?26356"}], "Robert A. Heinlein::Glory Road": [{"file": "robert-a-heinlein-glory-road-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1963, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?15551"}, {"file": "robert-a-heinlein-glory-road-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1964, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?15552"}], "Robert A. Heinlein::Orphans of the Sky": [{"file": "robert-a-heinlein-orphans-of-the-sky-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1964, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?256418"}, {"file": "robert-a-heinlein-orphans-of-the-sky-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1965, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?230041"}], "Robert A. Heinlein::Farnham's Freehold": [{"file": "robert-a-heinlein-farnham-s-freehold-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1964, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?13265"}, {"file": "robert-a-heinlein-farnham-s-freehold-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1965, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?13266"}], "Robert A. Heinlein::The Moon Is a Harsh Mistress": [{"file": "robert-a-heinlein-the-moon-is-a-harsh-mistress-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1966, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?84934"}, {"file": "robert-a-heinlein-the-moon-is-a-harsh-mistress-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1968, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?268531"}], "Robert A. Heinlein::I Will Fear No Evil": [{"file": "robert-a-heinlein-i-will-fear-no-evil-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1970, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?212873"}, {"file": "robert-a-heinlein-i-will-fear-no-evil-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1971, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?172301"}], "Robert A. Heinlein::Time Enough for Love": [{"file": "robert-a-heinlein-time-enough-for-love-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1973, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?51452"}, {"file": "robert-a-heinlein-time-enough-for-love-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1974, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?295098"}], "Robert A. Heinlein::The Number of the Beast": [{"file": "robert-a-heinlein-the-number-of-the-beast-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1980, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?44768"}, {"file": "robert-a-heinlein-the-number-of-the-beast-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1982, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?290881"}], "Robert A. Heinlein::Friday": [{"file": "robert-a-heinlein-friday-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1982, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?14679"}, {"file": "robert-a-heinlein-friday-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1983, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?263375"}], "Robert A. Heinlein::Job: A Comedy of Justice": [{"file": "robert-a-heinlein-job-a-comedy-of-justice-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1984, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?19016"}, {"file": "robert-a-heinlein-job-a-comedy-of-justice-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1985, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?19014"}], "Robert A. Heinlein::The Cat Who Walks Through Walls": [{"file": "robert-a-heinlein-the-cat-who-walks-through-walls-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1985, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?36840"}, {"file": "robert-a-heinlein-the-cat-who-walks-through-walls-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1986, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?36834"}], "Robert A. Heinlein::To Sail Beyond the Sunset": [{"file": "robert-a-heinlein-to-sail-beyond-the-sunset-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1987, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?51804"}, {"file": "robert-a-heinlein-to-sail-beyond-the-sunset-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1988, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?51801"}], "Robert A. Heinlein::For Us, the Living": [{"file": "robert-a-heinlein-for-us-the-living-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2003, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?14174"}, {"file": "robert-a-heinlein-for-us-the-living-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 2004, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?307951"}], "Robert A. Heinlein::Variable Star": [{"file": "robert-a-heinlein-variable-star-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2006, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?85719"}, {"file": "robert-a-heinlein-variable-star-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 2007, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?220033"}], "Robert A. Heinlein::The Pursuit of the Pankera": [{"file": "robert-a-heinlein-the-pursuit-of-the-pankera-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2020, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?759065"}, {"file": "robert-a-heinlein-the-pursuit-of-the-pankera-paperback.jpg", "format": "paperback", "label": "Trade", "year": 2021, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?825051"}], "Robert A. Heinlein::Waldo & Magic, Inc.": [{"file": "robert-a-heinlein-waldo-magic-inc-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1950, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?53635"}, {"file": "robert-a-heinlein-waldo-magic-inc-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1963, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?263839"}], "Robert A. Heinlein::The Man Who Sold the Moon": [{"file": "robert-a-heinlein-the-man-who-sold-the-moon-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1950, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?43803"}, {"file": "robert-a-heinlein-the-man-who-sold-the-moon-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1951, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?43804"}], "Robert A. Heinlein::The Green Hills of Earth": [{"file": "robert-a-heinlein-the-green-hills-of-earth-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1951, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?41070"}, {"file": "robert-a-heinlein-the-green-hills-of-earth-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1952, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?75975"}], "Robert A. Heinlein::Assignment in Eternity": [{"file": "robert-a-heinlein-assignment-in-eternity-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1953, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?3239"}, {"file": "robert-a-heinlein-assignment-in-eternity-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1954, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?172271"}], "Robert A. Heinlein::Revolt in 2100": [{"file": "robert-a-heinlein-revolt-in-2100-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1953, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?28087"}, {"file": "robert-a-heinlein-revolt-in-2100-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1955, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?172381"}], "Robert A. Heinlein::The Menace from Earth": [{"file": "robert-a-heinlein-the-menace-from-earth-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1959, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?44045"}, {"file": "robert-a-heinlein-the-menace-from-earth-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1962, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?229073"}], "Robert A. Heinlein::The Unpleasant Profession of Jonathan Hoag": [{"file": "robert-a-heinlein-the-unpleasant-profession-of-jonathan-hoag-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1959, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?49163"}, {"file": "robert-a-heinlein-the-unpleasant-profession-of-jonathan-hoag-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1976, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?288363"}], "Robert A. Heinlein::The Worlds of Robert A. Heinlein": [{"file": "robert-a-heinlein-the-worlds-of-robert-a-heinlein-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1966, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?50558"}], "Robert A. Heinlein::The Past Through Tomorrow": [{"file": "robert-a-heinlein-the-past-through-tomorrow-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1967, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?45125"}, {"file": "robert-a-heinlein-the-past-through-tomorrow-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1975, "source": "https://www.isfdb.org/cgi-bin/pl.cgi?263663"}]});
 Object.assign(bookCovers,{"Ray Bradbury::Dark Carnival":[{"file":"ray-bradbury-dark-carnival-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1947,"source":"https://www.vintagebooksmd.com/pages/books/15170/ray-bradbury/dark-carnival?soldItem=true"}],"Ray Bradbury::The Martian Chronicles":[{"file":"ray-bradbury-the-martian-chronicles-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1950,"source":"https://www.abebooks.com/first-edition/Martian-Chronicles-Bradbury-Ray-Doubleday-Company/31658762351/bd"},{"file":"ray-bradbury-the-martian-chronicles-paperback.jpg","format":"paperback","label":"Mass Market","year":1951,"source":"https://www.invaluable.com/auction-lot/the-martian-chronicles-ray-bradbury-paperback-1950-345-c-3124e91a5f"}],"Ray Bradbury::The Illustrated Man":[{"file":"ray-bradbury-the-illustrated-man-paperback.jpg","format":"paperback","label":"Mass Market","year":1952,"source":"https://www.jwkbooks.com/pages/books/26822/ray-bradbury/the-illustrated-man"},{"file":"ray-bradbury-the-illustrated-man-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1951,"source":"https://www.swanngalleries.com/auction-lot/bradbury-ray.-the-illustrated-man._35D4CEFBEC"}],"Ray Bradbury::Fahrenheit 451":[{"file": "ray-bradbury-fahrenheit-451-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1953, "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31685677211"}, {"file": "ray-bradbury-fahrenheit-451-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1953, "source": "https://pictures.abebooks.com/inventory/32362641097.jpg"}],"Ray Bradbury::The Golden Apples of the Sun":[{"file":"ray-bradbury-the-golden-apples-of-the-sun-paperback.jpg","format":"paperback","label":"Mass Market","year":1954,"source":"https://www.jwkbooks.com/pages/books/26823/ray-bradbury/the-golden-apples-of-the-sun"},{"file":"ray-bradbury-the-golden-apples-of-the-sun-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1953,"source":"https://www.jwkbooks.com/pages/books/29052/ray-bradbury/the-golden-apples-of-the-sun"}],"Ray Bradbury::The October Country":[{"file":"ray-bradbury-the-october-country-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1955,"source":"https://books.hyraxia.com/5562-ray-bradbury-the-october-country-ballantine-1955-first-edition-signed"},{"file":"ray-bradbury-the-october-country-paperback.jpg","format":"paperback","label":"Mass Market","year":1956,"source":"https://www.sffchronicles.com/threads/552147/"}],"Ray Bradbury::Dandelion Wine":[{"file":"ray-bradbury-dandelion-wine-paperback.jpg","format":"paperback","label":"Mass Market","year":1959,"source":"https://www.abebooks.com/servlet/BookDetailsPL?bi=31985049085"},{"file":"ray-bradbury-dandelion-wine-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1957,"source":"https://www.abebooks.com/signed-first-edition/Dandelion-Wine-BRADBURY-Ray/31724991859/bd"}],"Ray Bradbury::A Medicine for Melancholy":[{"file":"ray-bradbury-a-medicine-for-melancholy-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1959,"source":"https://www.ebay.com/itm/155477937751"},{"file":"ray-bradbury-a-medicine-for-melancholy-paperback.jpg","format":"paperback","label":"Mass Market","year":1960,"source":"https://www.downtownbrown.com/pages/books/304431/ray-bradbury/a-medicine-for-melancholy?soldItem=true"}],"Ray Bradbury::Something Wicked This Way Comes":[{"file":"ray-bradbury-something-wicked-this-way-comes-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1962,"source":"https://www.zvab.com/Wicked-Way-Comes-BRADBURY-Ray/31695495593/bd"},{"file":"ray-bradbury-something-wicked-this-way-comes-paperback.jpg","format":"paperback","label":"Mass Market","year":1963,"source":"https://www.abebooks.com/servlet/BookDetailsPL?bi=32213882399"}],"Ray Bradbury::The Machineries of Joy":[{"file": "ray-bradbury-the-machineries-of-joy-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1965, "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31924238018"}, {"file": "ray-bradbury-the-machineries-of-joy-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1964, "source": "https://www.lwcurrey.com/pages/books/162372/ray-bradbury/the-machineries-of-joy-short-stories"}]});
 
-for (const [k,v] of Object.entries({"Ray Bradbury::Tomorrow Midnight":[{"file":"ray-bradbury-tomorrow-midnight-paperback.jpg","format":"paperback","label":"Mass Market","year":1966,"source":"https://knihobot.cz/g/8493450"}],"Ray Bradbury::Dinosaur Tales":[{"file": "ray-bradbury-dinosaur-tales-mass-market-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1984, "source": "https://raybradburyboard.com/eve/forums/a/tpc/f/3791083901/m/5491035372/xsl/print_topic"}],"Ray Bradbury::The Halloween Tree":[{"file":"ray-bradbury-the-halloween-tree-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1972,"source":"https://www.downtownbrown.com/pages/books/307693/ray-bradbury/the-halloween-tree?soldItem=true"}],"Ray Bradbury::R Is for Rocket":[{"file": "ray-bradbury-r-is-for-rocket-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1962, "source": "https://www.liveauctioneers.com/item/209904456_bradbury-ray-1920-2012-r-is-for-rocket-garden-city-do-chicago-il"}, {"file": "ray-bradbury-r-is-for-rocket-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1965, "source": "https://www.betweenthecovers.com/pages/books/604556/ray-bradbury/r-is-for-rocket"}],"Ray Bradbury::Bloch and Bradbury":[{"file": "ray-bradbury-bloch-and-bradbury-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1969, "source": "https://auctions.ejsauction.com/auction-lot/1969-1st-edition-signed-robert-block-ray-bradb_9CF41ACBDA"}],"Ray Bradbury::S Is for Space":[{"file":"ray-bradbury-s-is-for-space-paperback.jpg","format":"paperback","label":"Mass Market","year":1970,"source":"https://pictures.abebooks.com/inventory/31693010081.jpg"},{"file":"ray-bradbury-s-is-for-space-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1966,"source":"https://www.perusethestacks.com/pictures/9353.jpg"}],"Ray Bradbury::Quicker Than the Eye":[{"file":"ray-bradbury-quicker-than-the-eye-paperback.jpg","format":"paperback","label":"Mass Market","year":1997,"source":"https://pictures.abebooks.com/isbn/9780380789597-us.jpg"},{"file":"ray-bradbury-quicker-than-the-eye-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1996,"source":"https://restaurantdelamente.com/5866-ray-bradbury-quicker-than-the-eye-firmado.html"}],"Ray Bradbury::Driving Blind":[{"file": "ray-bradbury-driving-blind-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1997, "source": "https://pictures.abebooks.com/isbn/9780380973811-us.jpg"}, {"file": "ray-bradbury-driving-blind-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1998, "source": "https://www.abebooks.com/9780380789603/Driving-Blind-Stories-Bradbury-Ray-0380789604/plp"}],"Ray Bradbury::Green Shadows, White Whale":[{"file":"ray-bradbury-green-shadows-white-whale-paperback.jpg","format":"paperback","label":"Mass Market","year":1993,"source":"https://pictures.abebooks.com/isbn/9780553561050-us.jpg"},{"file":"ray-bradbury-green-shadows-white-whale-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1992,"source":"https://pictures.abebooks.com/isbn/9780394578781-us.jpg"}],"Ray Bradbury::Graveyard for Lunatics":[{"file":"ray-bradbury-graveyard-for-lunatics-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1990,"source":"https://www.jwkbooks.com/pages/books/28618/ray-bradbury/a-graveyard-for-lunatics-another-tale-of-two-cities"},{"file":"ray-bradbury-graveyard-for-lunatics-paperback.jpg","format":"paperback","label":"Trade","year":1992,"source":"https://pictures.abebooks.com/isbn/9780553354775-us.jpg"}],"Ray Bradbury::Switch on the Night":[{"file":"ray-bradbury-switch-on-the-night-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1955,"source":"https://www.rareantiquarianbooks.com/pages/books/0104878/ray-bradbury/switch-on-the-night"}],"Ray Bradbury::The Toynbee Convector":[{"file": "ray-bradbury-the-toynbee-convector-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1988, "source": "https://bookshopapocalypse.com/products/the-toynbee-convector-by-ray-bradbury-first-edition-first-printing-1988"}, {"file": "ray-bradbury-the-toynbee-convector-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1989, "source": "https://www.allbookstores.com/The-Toynbee-Convector-Ray-Bradbury/9780553279573"}],"Ray Bradbury::Long After Midnight":[{"file": "ray-bradbury-long-after-midnight-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1976, "source": "https://www.jwkbooks.com/pages/books/25606/ray-bradbury/long-after-midnight"}, {"file": "ray-bradbury-long-after-midnight-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1978, "source": "https://digital.lib.buffalo.edu/items/show/29113"}],"Ray Bradbury::I Sing the Body Electric!":[{"file": "ray-bradbury-i-sing-the-body-electric-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1969, "source": "https://www.abebooks.com/signed-first-edition/Sing-Body-Electric-Stories-Bradbury-Ray/32340028585/bd"}, {"file": "ray-bradbury-i-sing-the-body-electric-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1971, "source": "https://postmarkedfromthestars.com/products/i-sing-the-body-electric-ray-bradbury-1971-bantam-books-paperback-gene-szafran-cover"}],"Ray Bradbury::Death Is a Lonely Business":[{"file": "ray-bradbury-death-is-a-lonely-business-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1985, "source": "https://www.lot-art.com/auction-lots/Signed-Ray-Bradbury-Death-is-a-lonely-business-inscribed-by-Bradbury-1985/89951943-signed_ray-03.11.24-catawiki"}, {"file": "ray-bradbury-death-is-a-lonely-business-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1987, "source": "https://raybradburyboard.com/eve/forums/a/tpc/f/3791083901/m/5491035372/xsl/print_topic"}],"Ray Bradbury::A Memory of Murder":[{"file": "ray-bradbury-a-memory-of-murder-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1984, "source": "https://www.etsy.com/listing/1796780150/a-memory-of-murder-collection-by-ray"}],"Ray Bradbury::The Autumn People":[{"file":"ray-bradbury-the-autumn-people-paperback.jpg","format":"paperback","label":"Mass Market","year":1965,"source":"https://www.abebooks.com/first-edition/Autumn-People-Ballantine-Books-Original-Ray/31336379482/bd"}]})) { bookCovers[k]=[...(bookCovers[k]||[]),...v]; }
+for (const [k,v] of Object.entries({"Ray Bradbury::Tomorrow Midnight":[{"file":"ray-bradbury-tomorrow-midnight-paperback.jpg","format":"paperback","label":"Mass Market","year":1966,"source":"https://knihobot.cz/g/8493450"}],"Ray Bradbury::Dinosaur Tales":[{"file": "ray-bradbury-dinosaur-tales-mass-market-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1984, "source": "https://raybradburyboard.com/eve/forums/a/tpc/f/3791083901/m/5491035372/xsl/print_topic"}],"Ray Bradbury::The Halloween Tree": [
+ {
+  "file": "ray-bradbury-the-halloween-tree-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 1972,
+  "source": "https://www.downtownbrown.com/pages/books/307693/ray-bradbury/the-halloween-tree?soldItem=true"
+ },
+ {
+  "file": "ray-bradbury-the-halloween-tree-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1974,
+  "source": "https://www.abebooks.com/servlet/SearchResults?an=Ray+Bradbury&tn=The+Halloween+Tree"
+ }
+],"Ray Bradbury::R Is for Rocket":[{"file": "ray-bradbury-r-is-for-rocket-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1962, "source": "https://www.liveauctioneers.com/item/209904456_bradbury-ray-1920-2012-r-is-for-rocket-garden-city-do-chicago-il"}, {"file": "ray-bradbury-r-is-for-rocket-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1965, "source": "https://www.betweenthecovers.com/pages/books/604556/ray-bradbury/r-is-for-rocket"}],"Ray Bradbury::Bloch and Bradbury":[{"file": "ray-bradbury-bloch-and-bradbury-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1969, "source": "https://auctions.ejsauction.com/auction-lot/1969-1st-edition-signed-robert-block-ray-bradb_9CF41ACBDA"}],"Ray Bradbury::S Is for Space":[{"file":"ray-bradbury-s-is-for-space-paperback.jpg","format":"paperback","label":"Mass Market","year":1970,"source":"https://pictures.abebooks.com/inventory/31693010081.jpg"},{"file":"ray-bradbury-s-is-for-space-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1966,"source":"https://www.perusethestacks.com/pictures/9353.jpg"}],"Ray Bradbury::Quicker Than the Eye":[{"file":"ray-bradbury-quicker-than-the-eye-paperback.jpg","format":"paperback","label":"Mass Market","year":1997,"source":"https://pictures.abebooks.com/isbn/9780380789597-us.jpg"},{"file":"ray-bradbury-quicker-than-the-eye-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1996,"source":"https://restaurantdelamente.com/5866-ray-bradbury-quicker-than-the-eye-firmado.html"}],"Ray Bradbury::Driving Blind":[{"file": "ray-bradbury-driving-blind-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1997, "source": "https://pictures.abebooks.com/isbn/9780380973811-us.jpg"}, {"file": "ray-bradbury-driving-blind-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1998, "source": "https://www.abebooks.com/9780380789603/Driving-Blind-Stories-Bradbury-Ray-0380789604/plp"}],"Ray Bradbury::Green Shadows, White Whale":[{"file":"ray-bradbury-green-shadows-white-whale-paperback.jpg","format":"paperback","label":"Mass Market","year":1993,"source":"https://pictures.abebooks.com/isbn/9780553561050-us.jpg"},{"file":"ray-bradbury-green-shadows-white-whale-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1992,"source":"https://pictures.abebooks.com/isbn/9780394578781-us.jpg"}],"Ray Bradbury::Graveyard for Lunatics":[{"file":"ray-bradbury-graveyard-for-lunatics-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1990,"source":"https://www.jwkbooks.com/pages/books/28618/ray-bradbury/a-graveyard-for-lunatics-another-tale-of-two-cities"},{"file":"ray-bradbury-graveyard-for-lunatics-paperback.jpg","format":"paperback","label":"Trade","year":1992,"source":"https://pictures.abebooks.com/isbn/9780553354775-us.jpg"}],"Ray Bradbury::Switch on the Night":[{"file":"ray-bradbury-switch-on-the-night-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1955,"source":"https://www.rareantiquarianbooks.com/pages/books/0104878/ray-bradbury/switch-on-the-night"}],"Ray Bradbury::The Toynbee Convector":[{"file": "ray-bradbury-the-toynbee-convector-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1988, "source": "https://bookshopapocalypse.com/products/the-toynbee-convector-by-ray-bradbury-first-edition-first-printing-1988"}, {"file": "ray-bradbury-the-toynbee-convector-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1989, "source": "https://www.allbookstores.com/The-Toynbee-Convector-Ray-Bradbury/9780553279573"}],"Ray Bradbury::Long After Midnight":[{"file": "ray-bradbury-long-after-midnight-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1976, "source": "https://www.jwkbooks.com/pages/books/25606/ray-bradbury/long-after-midnight"}, {"file": "ray-bradbury-long-after-midnight-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1978, "source": "https://digital.lib.buffalo.edu/items/show/29113"}],"Ray Bradbury::I Sing the Body Electric!":[{"file": "ray-bradbury-i-sing-the-body-electric-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1969, "source": "https://www.abebooks.com/signed-first-edition/Sing-Body-Electric-Stories-Bradbury-Ray/32340028585/bd"}, {"file": "ray-bradbury-i-sing-the-body-electric-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1971, "source": "https://postmarkedfromthestars.com/products/i-sing-the-body-electric-ray-bradbury-1971-bantam-books-paperback-gene-szafran-cover"}],"Ray Bradbury::Death Is a Lonely Business":[{"file": "ray-bradbury-death-is-a-lonely-business-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1985, "source": "https://www.lot-art.com/auction-lots/Signed-Ray-Bradbury-Death-is-a-lonely-business-inscribed-by-Bradbury-1985/89951943-signed_ray-03.11.24-catawiki"}, {"file": "ray-bradbury-death-is-a-lonely-business-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1987, "source": "https://raybradburyboard.com/eve/forums/a/tpc/f/3791083901/m/5491035372/xsl/print_topic"}],"Ray Bradbury::A Memory of Murder":[{"file": "ray-bradbury-a-memory-of-murder-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1984, "source": "https://www.etsy.com/listing/1796780150/a-memory-of-murder-collection-by-ray"}],"Ray Bradbury::The Autumn People":[{"file":"ray-bradbury-the-autumn-people-paperback.jpg","format":"paperback","label":"Mass Market","year":1965,"source":"https://www.abebooks.com/first-edition/Autumn-People-Ballantine-Books-Original-Ray/31336379482/bd"}]})) { bookCovers[k]=[...(bookCovers[k]||[]),...v]; }
 
-for(const [k,v] of Object.entries({"Ray Bradbury::The Stories of Ray Bradbury":[{"file":"ray-bradbury-the-stories-of-ray-bradbury-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1980,"source":"https://www.downtownbrown.com/pages/books/364479/ray-bradbury/the-stories-of-ray-bradbury-one-of-60-presentation-copies"}],"Ray Bradbury::Classic Stories 1":[{"file":"ray-bradbury-classic-stories-1-paperback.jpg","format":"paperback","label":"Mass Market","year":1990,"source":"https://www.penguinrandomhouse.com/books/17047/bradbury-classic-stories-1-by-ray-bradbury/"}],"Ray Bradbury::Classic Stories 2":[{"file":"ray-bradbury-classic-stories-2-paperback.jpg","format":"paperback","label":"Mass Market","year":1990,"source":"https://en.wikipedia.org/wiki/Classic_Stories_2"}],"Ray Bradbury::From the Dust Returned":[{"file":"ray-bradbury-from-the-dust-returned-hardcover.jpg","format":"hardcover","label":"Hardcover","year":2001,"source":"https://www.atlantavintagebooks.com/pages/books/66205/ray-bradbury/from-the-dust-returned"},{"file":"ray-bradbury-from-the-dust-returned-paperback.jpg","format":"paperback","label":"Mass Market","year":2002,"source":"https://www.labyrinthbooks.com/from-the-dust-returned/"}],"Ray Bradbury::Ahmed and the Oblivion Machines":[{"file":"ray-bradbury-ahmed-and-the-oblivion-machines-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1998,"source":"https://www.johnsonrarebooks.com/pages/books/80714/ray-bradbury/ahmed-and-the-oblivion-machines"}],"Ray Bradbury::One More for the Road":[{"file":"ray-bradbury-one-more-for-the-road-paperback.jpg","format":"paperback","label":"Paperback","year":2002,"source":"https://bookwire.bowker.com/book/USA/One-More-for-the-Road-9780061032035-Bradbury-Ray-7839888"}],"Ray Bradbury::Let's All Kill Constance":[{"file":"ray-bradbury-lets-all-kill-constance-hardcover.jpg","format":"hardcover","label":"Hardcover","year":2003,"source":"https://www.publishersweekly.com/9780060515843"},{"file":"ray-bradbury-lets-all-kill-constance-paperback.jpg","format":"paperback","label":"Mass Market","year":2003,"source":"https://business.walmart.com/ip/Let-s-All-Kill-Constance-Paperback-9780060561789/2368284"}],"Ray Bradbury::The Cat's Pajamas":[{"file":"ray-bradbury-the-cats-pajamas-hardcover.jpg","format":"hardcover","label":"Hardcover","year":2004,"source":"https://www.publishersweekly.com/978-0-06-058565-5"},{"file":"ray-bradbury-the-cats-pajamas-paperback.jpg","format":"paperback","label":"Trade","year":2005,"source":"https://business.walmart.com/ip/The-Cat-s-Pajamas-Paperback-9780060777333/25955068"}],"Ray Bradbury::Farewell Summer":[{"file":"ray-bradbury-farewell-summer-hardcover.jpg","format":"hardcover","label":"Hardcover","year":2006,"source":"https://www.publishersweekly.com/9780061131547"},{"file":"ray-bradbury-farewell-summer-paperback.jpg","format":"paperback","label":"Mass Market","year":2007,"source":"https://www.publishersweekly.com/9780061131547"}],"Ray Bradbury::Now and Forever":[{"file":"ray-bradbury-now-and-forever-hardcover.jpg","format":"hardcover","label":"Hardcover","year":2007,"source":"https://www.publishersweekly.com/9780061131561"}],"Ray Bradbury::Summer Morning, Summer Night":[{"file":"ray-bradbury-summer-morning-summer-night-hardcover.jpg","format":"hardcover","label":"Hardcover","year":2008,"source":"https://ctlgs.org/c/books/edition/267834/summer-morning-summer-night/"}],"Ray Bradbury::We'll Always Have Paris":[{"file":"ray-bradbury-well-always-have-paris-hardcover.jpg","format":"hardcover","label":"Hardcover","year":2009,"source":"https://books.google.com/books?id=vsofAQAAIAAJ"}],"Ray Bradbury::A Pleasure to Burn":[{"file":"ray-bradbury-a-pleasure-to-burn-hardcover.jpg","format":"hardcover","label":"Hardcover","year":2010,"source":"https://openlibrary.org/works/OL17376456W/A_Pleasure_To_Burn?edition=ia%3Aisbn_9781596062900"},{"file":"ray-bradbury-a-pleasure-to-burn-paperback.jpg","format":"paperback","label":"Trade","year":2011,"source":"https://www.allbookstores.com/Pleasure-Burn-Fahrenheit-451-Stories/9780062071026"}],"Ray Bradbury::Killer, Come Back to Me":[{"file": "ray-bradbury-killer-come-back-to-me-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2020, "source": "https://www.penguinrandomhouseretail.com/book/?isbn=9781789095395"}],"Ray Bradbury::Ray Bradbury":[{"file":"ray-bradbury-ray-bradbury-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1975,"source":"https://en.wikipedia.org/wiki/Ray_Bradbury_(short_story_collection)"}],"Ray Bradbury::To Sing Strange Songs":[{"file":"ray-bradbury-to-sing-strange-songs-paperback.jpg","format":"paperback","label":"Paperback","year":1979,"source":"https://fantlab.ru/edition432276"}]})){bookCovers[k]=[...(bookCovers[k]||[]),...v];}
+for(const [k,v] of Object.entries({"Ray Bradbury::The Stories of Ray Bradbury":[{"file":"ray-bradbury-the-stories-of-ray-bradbury-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1980,"source":"https://www.downtownbrown.com/pages/books/364479/ray-bradbury/the-stories-of-ray-bradbury-one-of-60-presentation-copies"}],"Ray Bradbury::Classic Stories 1":[{"file":"ray-bradbury-classic-stories-1-paperback.jpg","format":"paperback","label":"Mass Market","year":1990,"source":"https://www.penguinrandomhouse.com/books/17047/bradbury-classic-stories-1-by-ray-bradbury/"}],"Ray Bradbury::Classic Stories 2":[{"file":"ray-bradbury-classic-stories-2-paperback.jpg","format":"paperback","label":"Mass Market","year":1990,"source":"https://en.wikipedia.org/wiki/Classic_Stories_2"}],"Ray Bradbury::From the Dust Returned":[{"file":"ray-bradbury-from-the-dust-returned-hardcover.jpg","format":"hardcover","label":"Hardcover","year":2001,"source":"https://www.atlantavintagebooks.com/pages/books/66205/ray-bradbury/from-the-dust-returned"},{"file":"ray-bradbury-from-the-dust-returned-paperback.jpg","format":"paperback","label":"Mass Market","year":2002,"source":"https://www.labyrinthbooks.com/from-the-dust-returned/"}],"Ray Bradbury::Ahmed and the Oblivion Machines":[{"file":"ray-bradbury-ahmed-and-the-oblivion-machines-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1998,"source":"https://www.johnsonrarebooks.com/pages/books/80714/ray-bradbury/ahmed-and-the-oblivion-machines"}],"Ray Bradbury::One More for the Road": [
+ {
+  "file": "ray-bradbury-one-more-for-the-road-paperback.jpg",
+  "format": "paperback",
+  "label": "Paperback",
+  "year": 2002,
+  "source": "https://bookwire.bowker.com/book/USA/One-More-for-the-Road-9780061032035-Bradbury-Ray-7839888"
+ },
+ {
+  "file": "ray-bradbury-one-more-for-the-road-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 2002,
+  "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780066211060"
+ }
+],"Ray Bradbury::Let's All Kill Constance":[{"file":"ray-bradbury-lets-all-kill-constance-hardcover.jpg","format":"hardcover","label":"Hardcover","year":2003,"source":"https://www.publishersweekly.com/9780060515843"},{"file":"ray-bradbury-lets-all-kill-constance-paperback.jpg","format":"paperback","label":"Mass Market","year":2003,"source":"https://business.walmart.com/ip/Let-s-All-Kill-Constance-Paperback-9780060561789/2368284"}],"Ray Bradbury::The Cat's Pajamas":[{"file":"ray-bradbury-the-cats-pajamas-hardcover.jpg","format":"hardcover","label":"Hardcover","year":2004,"source":"https://www.publishersweekly.com/978-0-06-058565-5"},{"file":"ray-bradbury-the-cats-pajamas-paperback.jpg","format":"paperback","label":"Trade","year":2005,"source":"https://business.walmart.com/ip/The-Cat-s-Pajamas-Paperback-9780060777333/25955068"}],"Ray Bradbury::Farewell Summer":[{"file":"ray-bradbury-farewell-summer-hardcover.jpg","format":"hardcover","label":"Hardcover","year":2006,"source":"https://www.publishersweekly.com/9780061131547"},{"file":"ray-bradbury-farewell-summer-paperback.jpg","format":"paperback","label":"Mass Market","year":2007,"source":"https://www.publishersweekly.com/9780061131547"}],"Ray Bradbury::Now and Forever":[{"file":"ray-bradbury-now-and-forever-hardcover.jpg","format":"hardcover","label":"Hardcover","year":2007,"source":"https://www.publishersweekly.com/9780061131561"}],"Ray Bradbury::Summer Morning, Summer Night":[{"file":"ray-bradbury-summer-morning-summer-night-hardcover.jpg","format":"hardcover","label":"Hardcover","year":2008,"source":"https://ctlgs.org/c/books/edition/267834/summer-morning-summer-night/"}],"Ray Bradbury::We'll Always Have Paris": [
+ {
+  "file": "ray-bradbury-well-always-have-paris-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 2009,
+  "source": "https://books.google.com/books?id=vsofAQAAIAAJ"
+ },
+ {
+  "file": "ray-bradbury-we-ll-always-have-paris-paperback.jpg",
+  "format": "paperback",
+  "label": "Trade",
+  "year": 2010,
+  "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780061670145"
+ }
+],"Ray Bradbury::A Pleasure to Burn":[{"file":"ray-bradbury-a-pleasure-to-burn-hardcover.jpg","format":"hardcover","label":"Hardcover","year":2010,"source":"https://openlibrary.org/works/OL17376456W/A_Pleasure_To_Burn?edition=ia%3Aisbn_9781596062900"},{"file":"ray-bradbury-a-pleasure-to-burn-paperback.jpg","format":"paperback","label":"Trade","year":2011,"source":"https://www.allbookstores.com/Pleasure-Burn-Fahrenheit-451-Stories/9780062071026"}],"Ray Bradbury::Killer, Come Back to Me": [
+ {
+  "file": "ray-bradbury-killer-come-back-to-me-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 2020,
+  "source": "https://www.penguinrandomhouseretail.com/book/?isbn=9781789095395"
+ },
+ {
+  "file": "ray-bradbury-killer-come-back-to-me-paperback.jpg",
+  "format": "paperback",
+  "label": "Trade",
+  "year": 2021,
+  "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9781789096651"
+ }
+],"Ray Bradbury::Ray Bradbury":[{"file":"ray-bradbury-ray-bradbury-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1975,"source":"https://en.wikipedia.org/wiki/Ray_Bradbury_(short_story_collection)"}],"Ray Bradbury::To Sing Strange Songs":[{"file":"ray-bradbury-to-sing-strange-songs-paperback.jpg","format":"paperback","label":"Paperback","year":1979,"source":"https://fantlab.ru/edition432276"}]})){bookCovers[k]=[...(bookCovers[k]||[]),...v];}
 
 Object.assign(bookCovers,{"Ray Bradbury::The Small Assassin":[{"file":"ray-bradbury-the-small-assassin-paperback.jpg","format":"paperback","label":"Mass Market","year":1962,"source":"https://bradburymedia.blogspot.com/2020/05/lockdown-choices-small-assassin.html"}]});
 
 
 // Ed McBain first-edition covers (AbeBooks seller and ISBN records, L.W. Currey, Wikipedia first-edition jacket).
-Object.assign(bookCovers, {"Ed McBain::Cop Hater": [{"file": "ed-mcbain-cop-hater-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1956, "source": "https://www.abebooks.com/first-edition/Cop-Hater-McBain-Evan-Hunter-Perma/31895583416/bd"}], "Ed McBain::Killer's Wedge": [{"file": "ed-mcbain-killers-wedge-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1959, "source": "https://lwcurrey.cdn.bibliopolis.com/pictures/140514.jpg?width=768&height=1000&fit=bounds&auto=webp&v=1682006204"}], "Ed McBain::King's Ransom": [{"file": "ed-mcbain-kings-ransom-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1959, "source": "https://en.wikipedia.org/wiki/King%27s_Ransom_(novel)"}], "Ed McBain::Let's Hear It for the Deaf Man": [{"file": "ed-mcbain-lets-hear-it-for-the-deaf-man-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1973, "source": "https://pictures.abebooks.com/isbn/9780385016001-us.jpg"}], "Ed McBain::Blood Relatives": [{"file": "ed-mcbain-blood-relatives-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1975, "source": "https://pictures.abebooks.com/isbn/9780394485829-us.jpg"}], "Ed McBain::Long Time No See": [{"file": "ed-mcbain-long-time-no-see-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1977, "source": "https://pictures.abebooks.com/isbn/9780394402932-us.jpg"}], "Ed McBain::Goldilocks": [{"file": "ed-mcbain-goldilocks-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1977, "source": "https://www.abebooks.com/first-edition/Goldilocks-McBain-Arbor-House-New-York/32166395875/bd"}], "Ed McBain::Rumpelstiltskin": [{"file": "ed-mcbain-rumpelstiltskin-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1981, "source": "https://www.abebooks.com/9780670610594/Rumpelstiltskin-McBain-9780670610/plp"}], "Ed McBain::Beauty and the Beast": [{"file": "ed-mcbain-beauty-and-the-beast-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1983, "source": "https://www.abebooks.com/9780030621987/Beauty-Beast-Matthew-Hope-Book-0030621984/plp"}], "Ed McBain::The McBain Brief": [{"file": "ed-mcbain-the-mcbain-brief-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1982, "source": "https://www.abebooks.com/9780877955306/McBain-Brief-SIGNED-0877955301/plp"}, {"file": "ed-mcbain-the-mcbain-brief-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1984, "source": "https://pictures.abebooks.com/isbn/9780440053880-us.jpg"}], "Ed McBain::Ice": [{"file": "ed-mcbain-ice-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1983, "source": "https://www.abebooks.com/9780877954682/Ice-McBain-0877954682/plp?cm_sp=plped-_-2-_-image"}, {"file": "ed-mcbain-ice-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1984, "source": "https://pictures.abebooks.com/isbn/9780380671083-us.jpg"}], "Ed McBain::Far from the Sea": [{"file": "ed-mcbain-far-from-the-sea-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1983, "source": "https://www.abebooks.com/9780689113383/Far-Sea-Hunter-Evan-0689113382/plp"}], "Ed McBain::Lightning": [{"file": "ed-mcbain-lightning-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1984, "source": "https://www.abebooks.com/9780877955818/Lightning-87th-Precinct-Novel-McBain-0877955816/plp"}], "Ed McBain::Jack and the Beanstalk": [{"file": "ed-mcbain-jack-and-the-beanstalk-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1984, "source": "https://pictures.abebooks.com/isbn/9780030621970-us.jpg"}], "Ed McBain::Lizzie": [{"file": "ed-mcbain-lizzie-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1984, "source": "https://www.abebooks.com/9780877955702/Lizzie-Evan-Hunter-0877955700/plp"}, {"file": "ed-mcbain-lizzie-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1985, "source": "https://pictures.abebooks.com/isbn/9780440148166-us.jpg"}], "Ed McBain::Eight Black Horses": [{"file": "ed-mcbain-eight-black-horses-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1985, "source": "https://www.abebooks.com/9780877956815/Eight-Black-Horses-McBain-0877956812/plp"}], "Ed McBain::Snow White and Rose Red": [{"file": "ed-mcbain-snow-white-and-rose-red-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1985, "source": "https://www.abebooks.com/9780030026034/Snow-White-Rose-Red-Matthew-0030026032/plp"}, {"file": "ed-mcbain-snow-white-and-rose-red-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1986, "source": "https://pictures.abebooks.com/isbn/9780445405134-us.jpg"}], "Ed McBain::Cinderella": [{"file": "ed-mcbain-cinderella-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1986, "source": "https://www.abebooks.com/9780030049590/Cinderella-Matthew-Hope-McBain-0030049598/plp"}, {"file": "ed-mcbain-cinderella-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1987, "source": "https://pictures.abebooks.com/isbn/9780445406186-us.jpg"}], "Ed McBain::Another Part of the City": [{"file": "ed-mcbain-another-part-of-the-city-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1986, "source": "https://pictures.abebooks.com/isbn/9780892961535-us.jpg"}, {"file": "ed-mcbain-another-part-of-the-city-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1987, "source": "https://pictures.abebooks.com/isbn/9780445405844-us.jpg"}], "Ed McBain::Poison": [{"file": "ed-mcbain-poison-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1987, "source": "https://pictures.abebooks.com/isbn/9780877957874-us.jpg"}], "Ed McBain::Tricks": [{"file": "ed-mcbain-tricks-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1987, "source": "https://www.abebooks.com/9780877959274/Tricks-McBain-0877959277/plp"}], "Ed McBain::Puss in Boots": [{"file": "ed-mcbain-puss-in-boots-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1987, "source": "https://pictures.abebooks.com/isbn/9780805003710-us.jpg"}, {"file": "ed-mcbain-puss-in-boots-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1988, "source": "https://pictures.abebooks.com/isbn/9780445406216-us.jpg"}], "Ed McBain::The House That Jack Built": [{"file": "ed-mcbain-the-house-that-jack-built-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1988, "source": "https://pictures.abebooks.com/isbn/9780805007879-us.jpg"}], "Ed McBain::McBain's Ladies": [{"file": "ed-mcbain-mcbains-ladies-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1988, "source": "https://www.abebooks.com/9780892962846/McBains-Ladies-Hunter-Evan-0892962844/plp?cm_sp=plped-_-1-_-isbn"}], "Ed McBain::Lullaby": [{"file": "ed-mcbain-lullaby-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1989, "source": "https://pictures.abebooks.com/isbn/9780877959946-us.jpg"}], "Ed McBain::McBain's Ladies Too": [{"file": "ed-mcbain-mcbains-ladies-too-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1989, "source": "https://pictures.abebooks.com/isbn/9780892962853-us.jpg"}], "Ed McBain::Vespers": [{"file": "ed-mcbain-vespers-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1990, "source": "https://pictures.abebooks.com/isbn/9780877959878-us.jpg"}], "Ed McBain::Three Blind Mice": [{"file": "ed-mcbain-three-blind-mice-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1990, "source": "https://www.abebooks.com/9781559700801/THREE-BLIND-MICE-Novel-McBain-1559700807/plp"}, {"file": "ed-mcbain-three-blind-mice-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1991, "source": "https://pictures.abebooks.com/isbn/9780446400350-us.jpg"}], "Ed McBain::Widows": [{"file": "ed-mcbain-widows-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1991, "source": "https://www.abebooks.com/9780688102197/Widows-Novel-McBain-0688102190/plp"}, {"file": "ed-mcbain-widows-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1992, "source": "https://pictures.abebooks.com/isbn/9780380713837-us.jpg"}], "Ed McBain::Downtown": [{"file": "ed-mcbain-downtown-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1991, "source": "https://www.abebooks.com/9780688087364/Downtown-McBain-0688087361/plp"}, {"file": "ed-mcbain-downtown-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1993, "source": "https://pictures.abebooks.com/isbn/9780380707614-us.jpg"}], "Ed McBain::Kiss": [{"file": "ed-mcbain-kiss-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1992, "source": "https://www.abebooks.com/9780688102203/Kiss-Novel-87th-Precinct-McBain-0688102204/plp?cm_sp=plped-_-1-_-isbn"}, {"file": "ed-mcbain-kiss-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1992, "source": "https://pictures.abebooks.com/isbn/9780380713820-us.jpg"}], "Ed McBain::Mary, Mary": [{"file": "ed-mcbain-mary-mary-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1992, "source": "https://www.abebooks.com/signed-first-edition/Mary-McBain-Warner-Books-New-York/30899374019/bd"}, {"file": "ed-mcbain-mary-mary-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1994, "source": "https://pictures.abebooks.com/isbn/9780446600545-us.jpg"}], "Ed McBain::Mischief": [{"file": "ed-mcbain-mischief-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1993, "source": "https://www.abebooks.com/9780688102210/Mischief-Novel-87th-Precinct-McBain-0688102212/plp"}], "Ed McBain::And All Through the House": [{"file": "ed-mcbain-and-all-through-the-house-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1994, "source": "https://www.abebooks.com/9780446518451/House-McBain-044651845X/plp"}], "Ed McBain::There Was a Little Girl": [{"file": "ed-mcbain-there-was-a-little-girl-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1994, "source": "https://www.abebooks.com/9780446517393/Little-Girl-McBain-0446517399/plp"}], "Ed McBain::Romance": [{"file": "ed-mcbain-romance-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1995, "source": "https://www.abebooks.com/9780446518048/Romance-McBain-0446518042/plp"}, {"file": "ed-mcbain-romance-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1996, "source": "https://www.abebooks.co.uk/9780446602808/Romance-Novel-87th-Precinct-McBain-0446602809/plp?cm_sp=plped-_-2-_-image"}], "Ed McBain::Gladly the Cross-Eyed Bear": [{"file": "ed-mcbain-gladly-the-cross-eyed-bear-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1996, "source": "https://pictures.abebooks.com/isbn/9780446519892-us.jpg"}, {"file": "ed-mcbain-gladly-the-cross-eyed-bear-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1998, "source": "https://pictures.abebooks.com/isbn/9780446604949-us.jpg"}], "Ed McBain::Privileged Conversation": [{"file": "ed-mcbain-privileged-conversation-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1996, "source": "https://www.abebooks.com/9780446520287/Privileged-Conversation-Hunter-Evan-0446520284/plp"}, {"file": "ed-mcbain-privileged-conversation-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1997, "source": "https://www.abebooks.com/9780446603829/Privileged-Conversation-Evan-Hunter-0446603821/plp"}], "Ed McBain::Nocturne": [{"file": "ed-mcbain-nocturne-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1997, "source": "https://www.abebooks.com/signed-first-edition/Nocturne-SIGNED-McBain-Warner-Books-New/31457836046/bd"}, {"file": "ed-mcbain-nocturne-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1998, "source": "https://pictures.abebooks.com/isbn/9780446605380-us.jpg"}], "Ed McBain::The Last Best Hope": [{"file": "ed-mcbain-the-last-best-hope-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1999, "source": "https://pictures.abebooks.com/isbn/9780446606738-us.jpg"}], "Ed McBain::The Big Bad City": [{"file": "ed-mcbain-the-big-bad-city-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1999, "source": "https://pictures.abebooks.com/isbn/9780684855127-us.jpg"}, {"file": "ed-mcbain-the-big-bad-city-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1999, "source": "https://pictures.abebooks.com/isbn/9780671025694-us.jpg"}], "Ed McBain::The Last Dance": [{"file": "ed-mcbain-the-last-dance-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 2000, "source": "https://pictures.abebooks.com/isbn/9780671025700-us.jpg"}], "Ed McBain::Driving Lessons": [{"file": "ed-mcbain-driving-lessons-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2000, "source": "https://pictures.abebooks.com/isbn/9780786708055-us.jpg"}], "Ed McBain::Money, Money, Money": [{"file": "ed-mcbain-money-money-money-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2001, "source": "https://www.abebooks.com/9780743202695/Money-McBain-0743202694/plp"}, {"file": "ed-mcbain-money-money-money-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 2002, "source": "https://pictures.abebooks.com/isbn/9780743410328-us.jpg"}], "Ed McBain::Candyland": [{"file": "ed-mcbain-candyland-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2001, "source": "https://pictures.abebooks.com/isbn/9780743213165-us.jpg"}, {"file": "ed-mcbain-candyland-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 2002, "source": "https://pictures.abebooks.com/isbn/9780743419048-us.jpg"}], "Ed McBain::Fat Ollie's Book": [{"file": "ed-mcbain-fat-ollies-book-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2002, "source": "https://pictures.abebooks.com/isbn/9780743202701-us.jpg"}, {"file": "ed-mcbain-fat-ollies-book-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 2003, "source": "https://pictures.abebooks.com/isbn/9780743410335-us.jpg"}], "Ed McBain::The Moment She Was Gone": [{"file": "ed-mcbain-the-moment-she-was-gone-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2002, "source": "https://pictures.abebooks.com/isbn/9780743237482-us.jpg"}, {"file": "ed-mcbain-the-moment-she-was-gone-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 2003, "source": "https://pictures.abebooks.com/isbn/9780743459488-us.jpg"}], "Ed McBain::The Frumious Bandersnatch": [{"file": "ed-mcbain-the-frumious-bandersnatch-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2004, "source": "https://pictures.abebooks.com/isbn/9780743250344-us.jpg"}, {"file": "ed-mcbain-the-frumious-bandersnatch-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 2004, "source": "https://pictures.abebooks.com/isbn/9780743476515-us.jpg"}], "Ed McBain::Hark!": [{"file": "ed-mcbain-hark-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2004, "source": "https://pictures.abebooks.com/isbn/9780743250351-us.jpg"}, {"file": "ed-mcbain-hark-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 2005, "source": "https://pictures.abebooks.com/isbn/9780743476522-us.jpg"}], "Ed McBain::Fiddlers": [{"file": "ed-mcbain-fiddlers-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2005, "source": "https://pictures.abebooks.com/isbn/9780151012169-us.jpg"}, {"file": "ed-mcbain-fiddlers-paperback.jpg", "format": "paperback", "label": "Trade", "year": 2006, "source": "https://pictures.abebooks.com/isbn/9780156032780-us.jpg"}], "Ed McBain::Alice in Jeopardy": [{"file": "ed-mcbain-alice-in-jeopardy-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2005, "source": "https://pictures.abebooks.com/isbn/9780743262507-us.jpg"}, {"file": "ed-mcbain-alice-in-jeopardy-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 2006, "source": "https://pictures.abebooks.com/isbn/9780743493581-us.jpg"}], "Ed McBain::Learning to Kill": [{"file": "ed-mcbain-learning-to-kill-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2006, "source": "https://pictures.abebooks.com/isbn/9780151012220-us.jpg"}, {"file": "ed-mcbain-learning-to-kill-paperback.jpg", "format": "paperback", "label": "Trade", "year": 2007, "source": "https://pictures.abebooks.com/isbn/9780156031479-us.jpg"}]});
+Object.assign(bookCovers, {"Ed McBain::Cop Hater": [{"file": "ed-mcbain-cop-hater-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1956, "source": "https://www.abebooks.com/first-edition/Cop-Hater-McBain-Evan-Hunter-Perma/31895583416/bd"}], "Ed McBain::Killer's Wedge": [
+ {
+  "file": "ed-mcbain-killers-wedge-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 1959,
+  "source": "https://lwcurrey.cdn.bibliopolis.com/pictures/140514.jpg?width=768&height=1000&fit=bounds&auto=webp&v=1682006204"
+ },
+ {
+  "file": "ed-mcbain-killers-wedge-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1959,
+  "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=30183764088"
+ }
+], "Ed McBain::King's Ransom": [{"file": "ed-mcbain-kings-ransom-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1959, "source": "https://en.wikipedia.org/wiki/King%27s_Ransom_(novel)"}], "Ed McBain::Let's Hear It for the Deaf Man": [{"file": "ed-mcbain-lets-hear-it-for-the-deaf-man-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1973, "source": "https://pictures.abebooks.com/isbn/9780385016001-us.jpg"}], "Ed McBain::Blood Relatives": [{"file": "ed-mcbain-blood-relatives-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1975, "source": "https://pictures.abebooks.com/isbn/9780394485829-us.jpg"}], "Ed McBain::Long Time No See": [{"file": "ed-mcbain-long-time-no-see-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1977, "source": "https://pictures.abebooks.com/isbn/9780394402932-us.jpg"}], "Ed McBain::Goldilocks": [{"file": "ed-mcbain-goldilocks-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1977, "source": "https://www.abebooks.com/first-edition/Goldilocks-McBain-Arbor-House-New-York/32166395875/bd"}], "Ed McBain::Rumpelstiltskin": [{"file": "ed-mcbain-rumpelstiltskin-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1981, "source": "https://www.abebooks.com/9780670610594/Rumpelstiltskin-McBain-9780670610/plp"}], "Ed McBain::Beauty and the Beast": [{"file": "ed-mcbain-beauty-and-the-beast-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1983, "source": "https://www.abebooks.com/9780030621987/Beauty-Beast-Matthew-Hope-Book-0030621984/plp"}], "Ed McBain::The McBain Brief": [{"file": "ed-mcbain-the-mcbain-brief-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1982, "source": "https://www.abebooks.com/9780877955306/McBain-Brief-SIGNED-0877955301/plp"}, {"file": "ed-mcbain-the-mcbain-brief-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1984, "source": "https://pictures.abebooks.com/isbn/9780440053880-us.jpg"}], "Ed McBain::Ice": [{"file": "ed-mcbain-ice-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1983, "source": "https://www.abebooks.com/9780877954682/Ice-McBain-0877954682/plp?cm_sp=plped-_-2-_-image"}, {"file": "ed-mcbain-ice-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1984, "source": "https://pictures.abebooks.com/isbn/9780380671083-us.jpg"}], "Ed McBain::Far from the Sea": [{"file": "ed-mcbain-far-from-the-sea-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1983, "source": "https://www.abebooks.com/9780689113383/Far-Sea-Hunter-Evan-0689113382/plp"}], "Ed McBain::Lightning": [{"file": "ed-mcbain-lightning-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1984, "source": "https://www.abebooks.com/9780877955818/Lightning-87th-Precinct-Novel-McBain-0877955816/plp"}], "Ed McBain::Jack and the Beanstalk": [{"file": "ed-mcbain-jack-and-the-beanstalk-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1984, "source": "https://pictures.abebooks.com/isbn/9780030621970-us.jpg"}], "Ed McBain::Lizzie": [{"file": "ed-mcbain-lizzie-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1984, "source": "https://www.abebooks.com/9780877955702/Lizzie-Evan-Hunter-0877955700/plp"}, {"file": "ed-mcbain-lizzie-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1985, "source": "https://pictures.abebooks.com/isbn/9780440148166-us.jpg"}], "Ed McBain::Eight Black Horses": [{"file": "ed-mcbain-eight-black-horses-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1985, "source": "https://www.abebooks.com/9780877956815/Eight-Black-Horses-McBain-0877956812/plp"}], "Ed McBain::Snow White and Rose Red": [{"file": "ed-mcbain-snow-white-and-rose-red-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1985, "source": "https://www.abebooks.com/9780030026034/Snow-White-Rose-Red-Matthew-0030026032/plp"}, {"file": "ed-mcbain-snow-white-and-rose-red-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1986, "source": "https://pictures.abebooks.com/isbn/9780445405134-us.jpg"}], "Ed McBain::Cinderella": [{"file": "ed-mcbain-cinderella-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1986, "source": "https://www.abebooks.com/9780030049590/Cinderella-Matthew-Hope-McBain-0030049598/plp"}, {"file": "ed-mcbain-cinderella-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1987, "source": "https://pictures.abebooks.com/isbn/9780445406186-us.jpg"}], "Ed McBain::Another Part of the City": [{"file": "ed-mcbain-another-part-of-the-city-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1986, "source": "https://pictures.abebooks.com/isbn/9780892961535-us.jpg"}, {"file": "ed-mcbain-another-part-of-the-city-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1987, "source": "https://pictures.abebooks.com/isbn/9780445405844-us.jpg"}], "Ed McBain::Poison": [{"file": "ed-mcbain-poison-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1987, "source": "https://pictures.abebooks.com/isbn/9780877957874-us.jpg"}], "Ed McBain::Tricks": [{"file": "ed-mcbain-tricks-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1987, "source": "https://www.abebooks.com/9780877959274/Tricks-McBain-0877959277/plp"}], "Ed McBain::Puss in Boots": [{"file": "ed-mcbain-puss-in-boots-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1987, "source": "https://pictures.abebooks.com/isbn/9780805003710-us.jpg"}, {"file": "ed-mcbain-puss-in-boots-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1988, "source": "https://pictures.abebooks.com/isbn/9780445406216-us.jpg"}], "Ed McBain::The House That Jack Built": [{"file": "ed-mcbain-the-house-that-jack-built-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1988, "source": "https://pictures.abebooks.com/isbn/9780805007879-us.jpg"}], "Ed McBain::McBain's Ladies": [{"file": "ed-mcbain-mcbains-ladies-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1988, "source": "https://www.abebooks.com/9780892962846/McBains-Ladies-Hunter-Evan-0892962844/plp?cm_sp=plped-_-1-_-isbn"}], "Ed McBain::Lullaby": [{"file": "ed-mcbain-lullaby-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1989, "source": "https://pictures.abebooks.com/isbn/9780877959946-us.jpg"}], "Ed McBain::McBain's Ladies Too": [{"file": "ed-mcbain-mcbains-ladies-too-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1989, "source": "https://pictures.abebooks.com/isbn/9780892962853-us.jpg"}], "Ed McBain::Vespers": [{"file": "ed-mcbain-vespers-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1990, "source": "https://pictures.abebooks.com/isbn/9780877959878-us.jpg"}], "Ed McBain::Three Blind Mice": [{"file": "ed-mcbain-three-blind-mice-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1990, "source": "https://www.abebooks.com/9781559700801/THREE-BLIND-MICE-Novel-McBain-1559700807/plp"}, {"file": "ed-mcbain-three-blind-mice-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1991, "source": "https://pictures.abebooks.com/isbn/9780446400350-us.jpg"}], "Ed McBain::Widows": [{"file": "ed-mcbain-widows-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1991, "source": "https://www.abebooks.com/9780688102197/Widows-Novel-McBain-0688102190/plp"}, {"file": "ed-mcbain-widows-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1992, "source": "https://pictures.abebooks.com/isbn/9780380713837-us.jpg"}], "Ed McBain::Downtown": [{"file": "ed-mcbain-downtown-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1991, "source": "https://www.abebooks.com/9780688087364/Downtown-McBain-0688087361/plp"}, {"file": "ed-mcbain-downtown-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1993, "source": "https://pictures.abebooks.com/isbn/9780380707614-us.jpg"}], "Ed McBain::Kiss": [{"file": "ed-mcbain-kiss-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1992, "source": "https://www.abebooks.com/9780688102203/Kiss-Novel-87th-Precinct-McBain-0688102204/plp?cm_sp=plped-_-1-_-isbn"}, {"file": "ed-mcbain-kiss-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1992, "source": "https://pictures.abebooks.com/isbn/9780380713820-us.jpg"}], "Ed McBain::Mary, Mary": [{"file": "ed-mcbain-mary-mary-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1992, "source": "https://www.abebooks.com/signed-first-edition/Mary-McBain-Warner-Books-New-York/30899374019/bd"}, {"file": "ed-mcbain-mary-mary-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1994, "source": "https://pictures.abebooks.com/isbn/9780446600545-us.jpg"}], "Ed McBain::Mischief": [{"file": "ed-mcbain-mischief-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1993, "source": "https://www.abebooks.com/9780688102210/Mischief-Novel-87th-Precinct-McBain-0688102212/plp"}], "Ed McBain::And All Through the House": [{"file": "ed-mcbain-and-all-through-the-house-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1994, "source": "https://www.abebooks.com/9780446518451/House-McBain-044651845X/plp"}], "Ed McBain::There Was a Little Girl": [{"file": "ed-mcbain-there-was-a-little-girl-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1994, "source": "https://www.abebooks.com/9780446517393/Little-Girl-McBain-0446517399/plp"}], "Ed McBain::Romance": [{"file": "ed-mcbain-romance-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1995, "source": "https://www.abebooks.com/9780446518048/Romance-McBain-0446518042/plp"}, {"file": "ed-mcbain-romance-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1996, "source": "https://www.abebooks.co.uk/9780446602808/Romance-Novel-87th-Precinct-McBain-0446602809/plp?cm_sp=plped-_-2-_-image"}], "Ed McBain::Gladly the Cross-Eyed Bear": [{"file": "ed-mcbain-gladly-the-cross-eyed-bear-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1996, "source": "https://pictures.abebooks.com/isbn/9780446519892-us.jpg"}, {"file": "ed-mcbain-gladly-the-cross-eyed-bear-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1998, "source": "https://pictures.abebooks.com/isbn/9780446604949-us.jpg"}], "Ed McBain::Privileged Conversation": [{"file": "ed-mcbain-privileged-conversation-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1996, "source": "https://www.abebooks.com/9780446520287/Privileged-Conversation-Hunter-Evan-0446520284/plp"}, {"file": "ed-mcbain-privileged-conversation-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1997, "source": "https://www.abebooks.com/9780446603829/Privileged-Conversation-Evan-Hunter-0446603821/plp"}], "Ed McBain::Nocturne": [{"file": "ed-mcbain-nocturne-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1997, "source": "https://www.abebooks.com/signed-first-edition/Nocturne-SIGNED-McBain-Warner-Books-New/31457836046/bd"}, {"file": "ed-mcbain-nocturne-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1998, "source": "https://pictures.abebooks.com/isbn/9780446605380-us.jpg"}], "Ed McBain::The Last Best Hope": [
+ {
+  "file": "ed-mcbain-the-last-best-hope-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1999,
+  "source": "https://pictures.abebooks.com/isbn/9780446606738-us.jpg"
+ },
+ {
+  "file": "ed-mcbain-the-last-best-hope-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 1998,
+  "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32150827873"
+ }
+], "Ed McBain::The Big Bad City": [{"file": "ed-mcbain-the-big-bad-city-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 1999, "source": "https://pictures.abebooks.com/isbn/9780684855127-us.jpg"}, {"file": "ed-mcbain-the-big-bad-city-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 1999, "source": "https://pictures.abebooks.com/isbn/9780671025694-us.jpg"}], "Ed McBain::The Last Dance": [
+ {
+  "file": "ed-mcbain-the-last-dance-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 2000,
+  "source": "https://pictures.abebooks.com/isbn/9780671025700-us.jpg"
+ },
+ {
+  "file": "ed-mcbain-the-last-dance-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 2000,
+  "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=11492650860"
+ }
+], "Ed McBain::Driving Lessons": [{"file": "ed-mcbain-driving-lessons-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2000, "source": "https://pictures.abebooks.com/isbn/9780786708055-us.jpg"}], "Ed McBain::Money, Money, Money": [{"file": "ed-mcbain-money-money-money-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2001, "source": "https://www.abebooks.com/9780743202695/Money-McBain-0743202694/plp"}, {"file": "ed-mcbain-money-money-money-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 2002, "source": "https://pictures.abebooks.com/isbn/9780743410328-us.jpg"}], "Ed McBain::Candyland": [{"file": "ed-mcbain-candyland-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2001, "source": "https://pictures.abebooks.com/isbn/9780743213165-us.jpg"}, {"file": "ed-mcbain-candyland-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 2002, "source": "https://pictures.abebooks.com/isbn/9780743419048-us.jpg"}], "Ed McBain::Fat Ollie's Book": [{"file": "ed-mcbain-fat-ollies-book-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2002, "source": "https://pictures.abebooks.com/isbn/9780743202701-us.jpg"}, {"file": "ed-mcbain-fat-ollies-book-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 2003, "source": "https://pictures.abebooks.com/isbn/9780743410335-us.jpg"}], "Ed McBain::The Moment She Was Gone": [{"file": "ed-mcbain-the-moment-she-was-gone-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2002, "source": "https://pictures.abebooks.com/isbn/9780743237482-us.jpg"}, {"file": "ed-mcbain-the-moment-she-was-gone-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 2003, "source": "https://pictures.abebooks.com/isbn/9780743459488-us.jpg"}], "Ed McBain::The Frumious Bandersnatch": [{"file": "ed-mcbain-the-frumious-bandersnatch-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2004, "source": "https://pictures.abebooks.com/isbn/9780743250344-us.jpg"}, {"file": "ed-mcbain-the-frumious-bandersnatch-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 2004, "source": "https://pictures.abebooks.com/isbn/9780743476515-us.jpg"}], "Ed McBain::Hark!": [{"file": "ed-mcbain-hark-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2004, "source": "https://pictures.abebooks.com/isbn/9780743250351-us.jpg"}, {"file": "ed-mcbain-hark-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 2005, "source": "https://pictures.abebooks.com/isbn/9780743476522-us.jpg"}], "Ed McBain::Fiddlers": [{"file": "ed-mcbain-fiddlers-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2005, "source": "https://pictures.abebooks.com/isbn/9780151012169-us.jpg"}, {"file": "ed-mcbain-fiddlers-paperback.jpg", "format": "paperback", "label": "Trade", "year": 2006, "source": "https://pictures.abebooks.com/isbn/9780156032780-us.jpg"}], "Ed McBain::Alice in Jeopardy": [{"file": "ed-mcbain-alice-in-jeopardy-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2005, "source": "https://pictures.abebooks.com/isbn/9780743262507-us.jpg"}, {"file": "ed-mcbain-alice-in-jeopardy-paperback.jpg", "format": "paperback", "label": "Mass Market", "year": 2006, "source": "https://pictures.abebooks.com/isbn/9780743493581-us.jpg"}], "Ed McBain::Learning to Kill": [{"file": "ed-mcbain-learning-to-kill-hardcover.jpg", "format": "hardcover", "label": "Hardcover", "year": 2006, "source": "https://pictures.abebooks.com/isbn/9780151012220-us.jpg"}, {"file": "ed-mcbain-learning-to-kill-paperback.jpg", "format": "paperback", "label": "Trade", "year": 2007, "source": "https://pictures.abebooks.com/isbn/9780156031479-us.jpg"}]});
 
 // Dean Koontz first-edition covers (traced to edition records).
-Object.assign(bookCovers, {"Dean Koontz::Star Quest": [{"format": "paperback", "file": "dean-koontz-star-quest-paperback.jpg", "source": "https://cdn.thestorygraph.com/6p3hcb8zpnva4lwmc5t48tyq1thi", "year": 1968, "label": "Mass Market"}], "Dean Koontz::Fear That Man": [{"format": "paperback", "file": "dean-koontz-fear-that-man-paperback.jpg", "source": "https://collectingkoontz.com/wp-content/uploads/2018/03/Fear-That-Man-PBK.jpg", "year": 1969, "label": "Mass Market"}], "Dean Koontz::The Fall of the Dream Machine": [{"format": "paperback", "file": "dean-koontz-the-fall-of-the-dream-machine-paperback.jpg", "source": "https://www.picclickimg.com/osAAAOSwhkpmk4~E/Kenneth-Bulmer-Dean-R-Koontz-FALL-OF-THE.webp", "year": 1969, "label": "Mass Market"}], "Dean Koontz::Anti-Man": [{"format": "paperback", "file": "dean-koontz-anti-man-paperback.jpg", "source": "https://pictures.abebooks.com/inventory/md/md31967017757.jpg", "year": 1970, "label": "Mass Market"}], "Dean Koontz::Beastchild": [{"format": "paperback", "file": "dean-koontz-beastchild-paperback.jpg", "source": "https://sun9-5.userapi.com/impg/BfTwY2lpyPDxqekD3U6Z-s-WPBuwnXA_KN84FA/DzymeIhBYUQ.jpg?size=313x509&quality=96&sign=7e46fb65bbf3c33f8c1e6acae0fb367e&c_uniq_tag=seAmaMJmX080X55zmB73lQxDk9rGCUfOuHedEslHjwA&type=album", "year": 1970, "label": "Mass Market"}, {"format": "hardcover", "file": "dean-koontz-beastchild-hardcover.jpg", "source": "https://www.lawrenceperson.com/wp-content/uploads/2019/09/Beastchild-701x1024.jpeg", "year": 1993, "label": "Hardcover"}], "Dean Koontz::Dark of the Woods": [{"format": "paperback", "file": "dean-koontz-dark-of-the-woods-paperback.jpg", "source": "https://collectingkoontz.com/wp-content/uploads/2018/04/Dark-of-the-Woods-PBK.jpg", "year": 1970, "label": "Mass Market"}], "Dean Koontz::Hell's Gate": [{"format": "paperback", "file": "dean-koontz-hells-gate-paperback.jpg", "source": "https://www.picclickimg.com/mkMAAOSwwwNm3kH~/Hells-Gate-by-Dean-Koontz-1970-Vintage.webp", "year": 1970, "label": "Mass Market"}], "Dean Koontz::Soft Come the Dragons": [{"format": "paperback", "file": "dean-koontz-soft-come-the-dragons-paperback.jpg", "source": "https://postmarkedfromthestars.com/cdn/shop/files/F6ACA785-8B84-4521-B799-28CAEC33F372_600x.jpg?v=1727590367", "year": 1970, "label": "Mass Market"}], "Dean Koontz::The Dark Symphony": [{"format": "paperback", "file": "dean-koontz-the-dark-symphony-paperback.jpg", "source": "https://pictures.abebooks.com/inventory/md/md31415425796._FMavif_.jpg", "year": 1970, "label": "Mass Market"}], "Dean Koontz::Demon Child": [{"format": "paperback", "file": "dean-koontz-demon-child-paperback.jpg", "source": "https://collectingkoontz.com/wp-content/uploads/2018/07/Demon-Child-Dwyer-Lancer-1-PBK.jpg", "year": 1971, "label": "Mass Market"}], "Dean Koontz::Legacy of Terror": [{"file": "dean-koontz-legacy-of-terror-paperback.jpg", "format": "paperback", "source": "https://collectingkoontz.com/wp-content/uploads/2023/12/Legacy-of-Terror-by-Deanna-Dwyer.jpg", "year": 1971, "label": "Mass Market"}], "Dean Koontz::A Darkness in My Soul": [{"format": "paperback", "file": "dean-koontz-a-darkness-in-my-soul-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?249214", "year": 1972, "label": "Mass Market"}], "Dean Koontz::Chase": [{"format": "hardcover", "file": "dean-koontz-chase-hardcover.jpg", "source": "https://d3525k1ryd2155.cloudfront.net/h/372/365/1358365372.0.l.jpg", "year": 1972, "label": "Hardcover"}], "Dean Koontz::Starblood": [{"format": "paperback", "file": "dean-koontz-starblood-paperback.jpg", "source": "https://i.ebayimg.com/images/g/vZAAAOSwsJJiP2do/s-l1600.jpg", "year": 1972, "label": "Mass Market"}], "Dean Koontz::The Dark of Summer": [{"format": "paperback", "file": "dean-koontz-the-dark-of-summer-paperback.jpg", "source": "https://collectingkoontz.com/wp-content/uploads/2018/07/Dark-of-Summer-Dwyer-Lancer-PBK.jpg", "year": 1972, "label": "Mass Market"}], "Dean Koontz::The Flesh in the Furnace": [{"format": "paperback", "file": "dean-koontz-the-flesh-in-the-furnace-paperback.jpg", "source": "https://brooklynatticbooks.com/wp-content/uploads/2022/02/20220213_105624.jpg", "year": 1972, "label": "Mass Market"}], "Dean Koontz::Time Thieves": [{"format": "paperback", "file": "dean-koontz-time-thieves-paperback.jpg", "source": "https://pictures.abebooks.com/inventory/md/md30914134939.jpg", "year": 1972, "label": "Mass Market"}], "Dean Koontz::Warlock": [{"format": "paperback", "file": "dean-koontz-warlock-paperback.jpg", "source": "https://neutralgoodbooks.com/cdn/shop/products/Warlock-Koontz_1_2000x.jpg?v=1674608429", "year": 1972, "label": "Mass Market"}], "Dean Koontz::A Werewolf Among Us": [{"format": "paperback", "file": "dean-koontz-a-werewolf-among-us-paperback.jpg", "source": "https://i.ebayimg.com/images/g/GW4AAOSwH~1l~LWZ/s-l500.jpg", "year": 1973, "label": "Mass Market"}], "Dean Koontz::Dance with the Devil": [{"format": "paperback", "file": "dean-koontz-dance-with-the-devil-paperback.jpg", "source": "https://collectingkoontz.com/wp-content/uploads/2018/07/Dance-With-the-Devil-Dwyer-Lancer-PBK.jpg", "year": 1973, "label": "Mass Market"}], "Dean Koontz::Demon Seed": [{"format": "paperback", "file": "dean-koontz-demon-seed-paperback.jpg", "source": "https://m.media-amazon.com/images/I/91QT2o-vJ0L.jpg_BO30,255,255,255_UF750,750_SR1910,1000,0,C_QL100_.jpg", "year": 1973, "label": "Mass Market"}], "Dean Koontz::Hanging On": [{"format": "paperback", "file": "dean-koontz-hanging-on-paperback.jpg", "source": "https://www.biblio.com/booksearch/author/dean-r-koontz/title/hanging-on", "year": 1976, "label": "Mass Market"}], "Dean Koontz::Shattered": [{"format": "hardcover", "file": "dean-koontz-shattered-hardcover.jpg", "source": "https://upload.wikimedia.org/wikipedia/en/c/cf/Shattered_cover_Dean_Koontz.jpg", "year": 1973, "label": "Hardcover"}], "Dean Koontz::The Haunted Earth": [{"format": "paperback", "file": "dean-koontz-the-haunted-earth-paperback.jpg", "source": "https://www.picclickimg.com/Od0AAOSwxplmrVmg/THE-HAUNTED-EARTH-Koontz-Dean-R-Lancer.webp", "year": 1973, "label": "Mass Market"}], "Dean Koontz::After the Last Race": [{"format": "hardcover", "file": "dean-koontz-after-the-last-race-hardcover.jpg", "source": "https://collectingkoontz.com/wp-content/uploads/2018/02/After-the-Last-Race-HC-Noah.jpg", "year": 1974, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-after-the-last-race-paperback.jpg", "source": "https://collectingkoontz.com/wp-content/uploads/2018/02/After-the-Last-Race-PBK.jpg", "year": 1975, "label": "Mass Market"}], "Dean Koontz::Strike Deep": [{"format": "hardcover", "file": "dean-koontz-strike-deep-hardcover.jpg", "source": "https://collectingkoontz.com/wp-content/uploads/2018/03/Strike-Deep-HC.jpg", "year": 1974, "label": "Hardcover"}], "Dean Koontz::Dragonfly": [{"format": "hardcover", "file": "dean-koontz-dragonfly-hardcover.jpg", "source": "https://lwcurrey.cdn.bibliopolis.com/pictures/163426.jpg?width=320&height=427&fit=bounds&auto=webp&v=1682013802", "year": 1975, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-dragonfly-paperback.jpg", "source": "https://murdermayhemandlongdogs.com/wp-content/uploads/2020/05/dragonfly-2i.jpg", "year": 1976, "label": "Mass Market"}], "Dean Koontz::Invasion": [{"format": "paperback", "file": "dean-koontz-invasion-paperback.jpg", "source": "https://i.ebayimg.com/images/g/1r4AAOSwf3dnOjs3/s-l1600.jpg", "year": 1975, "label": "Mass Market"}], "Dean Koontz::Nightmare Journey": [{"format": "hardcover", "file": "dean-koontz-nightmare-journey-hardcover.jpg", "source": "https://capitolhillbooks-dc.cdn.bibliopolis.com/pictures/12640.jpg?width=320&height=427&fit=bounds&auto=webp&v=1646752743", "year": 1975, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-nightmare-journey-paperback.jpg", "source": "https://m.media-amazon.com/images/I/512x8uZZYbL._SL500_.jpg", "year": 1975, "label": "Mass Market"}], "Dean Koontz::The Long Sleep": [{"format": "paperback", "file": "dean-koontz-the-long-sleep-paperback.jpg", "source": "https://bookscans.com/Publishers/pop/images-later/pop00325.jpg", "year": 1975, "label": "Mass Market"}], "Dean Koontz::Night Chills": [{"format": "hardcover", "file": "dean-koontz-night-chills-hardcover.jpg", "source": "https://lwcurrey.cdn.bibliopolis.com/pictures/141221.jpg?width=320&height=427&fit=bounds&auto=webp&v=1682006862", "year": 1976, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-night-chills-paperback.jpg", "source": "https://i.ebayimg.com/images/g/C-YAAOSwlFtmOH22/s-l1600.jpg", "year": 1977, "label": "Mass Market"}], "Dean Koontz::Prison of Ice": [{"format": "hardcover", "file": "dean-koontz-prison-of-ice-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/title.cgi?4011+1", "year": 1976, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-prison-of-ice-paperback.jpg", "source": "https://www.picclickimg.com/xe0AAOSwwN5mDCuO/Prison-of-Ice-by-David-Axton-aka.webp", "year": 1977, "label": "Mass Market"}], "Dean Koontz::The Vision": [{"format": "hardcover", "file": "dean-koontz-the-vision-hardcover.jpg", "source": "https://www.picclickimg.com/iGkAAOxy3HJTJqgZ/THE-VISION-1977-Dean-Koontz-Signed-First-Edition.webp", "year": 1977, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-vision-paperback.jpg", "source": "https://www.picclickimg.com/ip8AAOSwk6di~67L/Dean-Koontz-The-Vision-Bantam-Books.webp", "year": 1978, "label": "Mass Market"}], "Dean Koontz::The Key to Midnight": [{"format": "paperback", "file": "dean-koontz-the-key-to-midnight-paperback.jpg", "source": "https://www.isfdb.org/wiki/images/c/c6/THKTMDNGHT1979.jpg", "year": 1979, "label": "Mass Market"}, {"format": "hardcover", "file": "dean-koontz-the-key-to-midnight-hardcover.jpg", "source": "https://i.ebayimg.com/images/g/ce0AAOSw7E5g-b9b/s-l400.webp", "year": 1990, "label": "Hardcover"}], "Dean Koontz::The Funhouse": [{"format": "paperback", "file": "dean-koontz-the-funhouse-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1980, "label": "Mass Market"}], "Dean Koontz::Whispers": [{"format": "hardcover", "file": "dean-koontz-whispers-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1980, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-whispers-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1981, "label": "Mass Market"}], "Dean Koontz::The Eyes of Darkness": [{"format": "hardcover", "file": "dean-koontz-the-eyes-of-darkness-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1989, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-eyes-of-darkness-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1981, "label": "Mass Market"}], "Dean Koontz::The Mask": [{"format": "paperback", "file": "dean-koontz-the-mask-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1981, "label": "Mass Market"}], "Dean Koontz::The House of Thunder": [{"format": "hardcover", "file": "dean-koontz-the-house-of-thunder-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1988, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-house-of-thunder-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1982, "label": "Mass Market"}], "Dean Koontz::Phantoms": [{"format": "hardcover", "file": "dean-koontz-phantoms-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1983, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-phantoms-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1983, "label": "Mass Market"}], "Dean Koontz::Darkfall": [{"format": "hardcover", "file": "dean-koontz-darkfall-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1984, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-darkfall-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1984, "label": "Mass Market"}], "Dean Koontz::Twilight": [{"format": "hardcover", "file": "dean-koontz-twilight-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1987, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-twilight-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1984, "label": "Mass Market"}], "Dean Koontz::Twilight Eyes": [{"format": "hardcover", "file": "dean-koontz-twilight-eyes-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1985, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-twilight-eyes-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1987, "label": "Mass Market"}], "Dean Koontz::Strangers": [{"format": "hardcover", "file": "dean-koontz-strangers-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1986, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-strangers-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1986, "label": "Mass Market"}], "Dean Koontz::Shadowfires": [{"format": "hardcover", "file": "dean-koontz-shadowfires-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1987, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-shadowfires-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1987, "label": "Mass Market"}], "Dean Koontz::Watchers": [{"format": "hardcover", "file": "dean-koontz-watchers-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1987, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-watchers-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1988, "label": "Mass Market"}], "Dean Koontz::Lightning": [{"format": "hardcover", "file": "dean-koontz-lightning-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1988, "label": "Hardcover"}], "Dean Koontz::Oddkins": [{"format": "hardcover", "file": "dean-koontz-oddkins-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1988, "label": "Hardcover"}], "Dean Koontz::Midnight": [{"format": "hardcover", "file": "dean-koontz-midnight-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1989, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-midnight-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1989, "label": "Mass Market"}], "Dean Koontz::The Bad Place": [{"format": "hardcover", "file": "dean-koontz-the-bad-place-hardcover.jpg", "source": "https://www.publishersweekly.com/9780399134982", "year": 1990, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-bad-place-paperback.jpg", "source": "https://www.publishersweekly.com/9780425124345", "year": 1990, "label": "Mass Market"}], "Dean Koontz::Cold Fire": [{"format": "hardcover", "file": "dean-koontz-cold-fire-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/title.cgi?4010", "year": 1991, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-cold-fire-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/title.cgi?4010", "year": 1991, "label": "Mass Market"}], "Dean Koontz::Hideaway": [{"format": "hardcover", "file": "dean-koontz-hideaway-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/title.cgi?1782", "year": 1992, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-hideaway-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/title.cgi?1782", "year": 1992, "label": "Mass Market"}], "Dean Koontz::Dragon Tears": [{"format": "hardcover", "file": "dean-koontz-dragon-tears-hardcover.jpg", "source": "https://locusmag.com/index/t443.htm", "year": 1993, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-dragon-tears-paperback.jpg", "source": "https://locusmag.com/index/b273.htm", "year": 1993, "label": "Mass Market"}], "Dean Koontz::Mr. Murder": [{"format": "hardcover", "file": "dean-koontz-mr-murder-hardcover.jpg", "source": "https://WWW.PUBLISHERSWEEKLY.COM/9780399138744", "year": 1993, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-mr-murder-paperback.jpg", "source": "https://silo.pub/mr-murder.html", "year": 1994, "label": "Mass Market"}], "Dean Koontz::Dark Rivers of the Heart": [{"format": "hardcover", "file": "dean-koontz-dark-rivers-of-the-heart-hardcover.jpg", "source": "https://www.publishersweekly.com/pw/authorpage/dean-r.-koontz.html", "year": 1994, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-dark-rivers-of-the-heart-paperback.jpg", "source": "https://www.google.ca/books/edition/_/77O_7NXz2ScC?hl=en&sa=X&ved=2ahUKEwjAtYWnttGYAxXSD1kFHRB0H7UQre8FegQIEhAQ", "year": 1995, "label": "Mass Market"}], "Dean Koontz::Winter Moon": [{"format": "paperback", "file": "dean-koontz-winter-moon-paperback.jpg", "source": "https://www.publishersweekly.com/9780345386106", "year": 1994, "label": "Mass Market"}], "Dean Koontz::Icebound": [{"format": "paperback", "file": "dean-koontz-icebound-paperback.jpg", "source": "https://www.publishersweekly.com/9780345384355", "year": 1995, "label": "Mass Market"}], "Dean Koontz::Intensity": [{"format": "hardcover", "file": "dean-koontz-intensity-hardcover.jpg", "source": "https://www.Publishersweekly.Com/9780679425250", "year": 1996, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-intensity-paperback.jpg", "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32305418511", "year": 1996, "label": "Mass Market"}], "Dean Koontz::Strange Highways": [{"format": "hardcover", "file": "dean-koontz-strange-highways-hardcover.jpg", "source": "https://www.publishersweekly.com/9780446519748", "year": 1995, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-strange-highways-paperback.jpg", "source": "https://www.publishersweekly.com/9780446519748", "year": 1996, "label": "Mass Market"}], "Dean Koontz::Ticktock": [{"format": "paperback", "file": "dean-koontz-ticktock-paperback.jpg", "source": "https://en.wikipedia.org/wiki/Ticktock_(novel)", "year": 1997, "label": "Mass Market"}], "Dean Koontz::Sole Survivor": [{"format": "hardcover", "file": "dean-koontz-sole-survivor-hardcover.jpg", "source": "https://www.publishersweekly.com/9780679425267", "year": 1997, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-sole-survivor-paperback.jpg", "source": "https://www.biblio.com/9780345384379", "year": 1997, "label": "Mass Market"}], "Dean Koontz::Fear Nothing": [{"format": "hardcover", "file": "dean-koontz-fear-nothing-hardcover.jpg", "source": "https://www.publishersweekly.com/9780553106640", "year": 1998, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-fear-nothing-paperback.jpg", "source": "https://locusmag.com/index/b273.htm", "year": 1998, "label": "Mass Market"}], "Dean Koontz::Seize the Night": [{"format": "hardcover", "file": "dean-koontz-seize-the-night-hardcover.jpg", "source": "https://www.kirkusreviews.com/book-reviews/dean-koontz/seize-the-night/", "year": 1998, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-seize-the-night-paperback.jpg", "source": "https://www.Publishersweekly.com/9780553106657", "year": 1999, "label": "Mass Market"}], "Dean Koontz::False Memory": [{"format": "hardcover", "file": "dean-koontz-false-memory-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 1999, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-false-memory-paperback.jpg", "source": "https://www.biblio.com/9780553580228", "year": 2000, "label": "Mass Market"}], "Dean Koontz::From the Corner of His Eye": [{"format": "hardcover", "file": "dean-koontz-from-the-corner-of-his-eye-hardcover.jpg", "source": "https://newmexicoliteracyproject.org/first-edition/from-the-corner-of-his-eye", "year": 2000, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-from-the-corner-of-his-eye-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2001, "label": "Mass Market"}], "Dean Koontz::One Door Away from Heaven": [{"format": "hardcover", "file": "dean-koontz-one-door-away-from-heaven-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2001, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-one-door-away-from-heaven-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2002, "label": "Mass Market"}], "Dean Koontz::By the Light of the Moon": [{"format": "hardcover", "file": "dean-koontz-by-the-light-of-the-moon-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2002, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-by-the-light-of-the-moon-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2003, "label": "Mass Market"}], "Dean Koontz::Odd Thomas": [{"format": "hardcover", "file": "dean-koontz-odd-thomas-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2003, "label": "Hardcover"}], "Dean Koontz::The Face": [{"format": "hardcover", "file": "dean-koontz-the-face-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2003, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-face-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2004, "label": "Mass Market"}], "Dean Koontz::Life Expectancy": [{"format": "hardcover", "file": "dean-koontz-life-expectancy-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2004, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-life-expectancy-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2005, "label": "Mass Market"}], "Dean Koontz::The Taking": [{"format": "hardcover", "file": "dean-koontz-the-taking-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2004, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-taking-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2005, "label": "Mass Market"}], "Dean Koontz::City of Night": [{"format": "paperback", "file": "dean-koontz-city-of-night-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2005, "label": "Mass Market"}], "Dean Koontz::Forever Odd": [{"format": "hardcover", "file": "dean-koontz-forever-odd-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2005, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-forever-odd-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2006, "label": "Mass Market"}], "Dean Koontz::Prodigal Son": [{"format": "paperback", "file": "dean-koontz-prodigal-son-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2005, "label": "Mass Market"}], "Dean Koontz::Velocity": [{"format": "hardcover", "file": "dean-koontz-velocity-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2005, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-velocity-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2006, "label": "Mass Market"}], "Dean Koontz::Brother Odd": [{"format": "hardcover", "file": "dean-koontz-brother-odd-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2006, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-brother-odd-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2007, "label": "Mass Market"}], "Dean Koontz::The Husband": [{"format": "hardcover", "file": "dean-koontz-the-husband-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2006, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-husband-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2007, "label": "Mass Market"}], "Dean Koontz::The Darkest Evening of the Year": [{"format": "hardcover", "file": "dean-koontz-the-darkest-evening-of-the-year-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2007, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-darkest-evening-of-the-year-paperback.jpg", "source": "https://www.publishersweekly.com/9780553804829", "year": 2008, "label": "Mass Market"}], "Dean Koontz::The Good Guy": [{"format": "hardcover", "file": "dean-koontz-the-good-guy-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2007, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-good-guy-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2008, "label": "Mass Market"}], "Dean Koontz::Odd Hours": [{"format": "hardcover", "file": "dean-koontz-odd-hours-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2008, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-odd-hours-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2009, "label": "Mass Market"}], "Dean Koontz::Your Heart Belongs to Me": [{"format": "hardcover", "file": "dean-koontz-your-heart-belongs-to-me-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2008, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-your-heart-belongs-to-me-paperback.jpg", "source": "https://www.biblio.com/9780553591712", "year": 2009, "label": "Mass Market"}], "Dean Koontz::Breathless": [{"format": "hardcover", "file": "dean-koontz-breathless-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2009, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-breathless-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2010, "label": "Mass Market"}], "Dean Koontz::Dead and Alive": [{"format": "paperback", "file": "dean-koontz-dead-and-alive-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2009, "label": "Mass Market"}], "Dean Koontz::Relentless": [{"format": "hardcover", "file": "dean-koontz-relentless-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2009, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-relentless-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2010, "label": "Mass Market"}], "Dean Koontz::Lost Souls": [{"format": "hardcover", "file": "dean-koontz-lost-souls-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2010, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-lost-souls-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2011, "label": "Mass Market"}], "Dean Koontz::What the Night Knows": [{"format": "hardcover", "file": "dean-koontz-what-the-night-knows-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2010, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-what-the-night-knows-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2011, "label": "Mass Market"}], "Dean Koontz::77 Shadow Street": [{"format": "hardcover", "file": "dean-koontz-77-shadow-street-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2011, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-77-shadow-street-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2012, "label": "Mass Market"}], "Dean Koontz::The Dead Town": [{"format": "paperback", "file": "dean-koontz-the-dead-town-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2011, "label": "Mass Market"}], "Dean Koontz::Odd Apocalypse": [{"format": "hardcover", "file": "dean-koontz-odd-apocalypse-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2012, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-odd-apocalypse-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2013, "label": "Mass Market"}], "Dean Koontz::Deeply Odd": [{"format": "hardcover", "file": "dean-koontz-deeply-odd-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2013, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-deeply-odd-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2014, "label": "Mass Market"}], "Dean Koontz::Innocence": [{"format": "hardcover", "file": "dean-koontz-innocence-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2013, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-innocence-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2014, "label": "Mass Market"}], "Dean Koontz::The City": [{"format": "hardcover", "file": "dean-koontz-the-city-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2014, "label": "Hardcover"}], "Dean Koontz::Ashley Bell": [{"format": "hardcover", "file": "dean-koontz-ashley-bell-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2015, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-ashley-bell-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2016, "label": "Mass Market"}], "Dean Koontz::Saint Odd": [{"format": "hardcover", "file": "dean-koontz-saint-odd-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2015, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-saint-odd-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2015, "label": "Mass Market"}], "Dean Koontz::The Silent Corner": [{"format": "hardcover", "file": "dean-koontz-the-silent-corner-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2017, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-silent-corner-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2017, "label": "Mass Market"}], "Dean Koontz::The Whispering Room": [{"format": "hardcover", "file": "dean-koontz-the-whispering-room-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2017, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-whispering-room-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2018, "label": "Mass Market"}], "Dean Koontz::The Crooked Staircase": [{"format": "hardcover", "file": "dean-koontz-the-crooked-staircase-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2018, "label": "Hardcover"}], "Dean Koontz::The Forbidden Door": [{"format": "hardcover", "file": "dean-koontz-the-forbidden-door-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2018, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-forbidden-door-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2019, "label": "Mass Market"}], "Dean Koontz::The Night Window": [{"format": "hardcover", "file": "dean-koontz-the-night-window-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2019, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-night-window-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2020, "label": "Mass Market"}], "Dean Koontz::Devoted": [{"format": "hardcover", "file": "dean-koontz-devoted-hardcover.jpg", "source": "https://newmexicoliteracyproject.org/first-edition/devoted", "year": 2020, "label": "Hardcover"}], "Dean Koontz::Elsewhere": [{"format": "hardcover", "file": "dean-koontz-elsewhere-hardcover.jpg", "source": "https://locusmag.com/2020/10/new-books-6-october-2020/", "year": 2020, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-elsewhere-paperback.jpg", "source": "https://openlibrary.org/search.json?title=Elsewhere&author=Dean+Koontz", "year": 2021, "label": "Trade"}], "Dean Koontz::The Other Emily": [{"format": "hardcover", "file": "dean-koontz-the-other-emily-hardcover.jpg", "source": "https://catalogue.sefton.gov.uk/Record/234988", "year": 2021, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-other-emily-paperback.jpg", "source": "https://openlibrary.org/search.json?title=The+Other+Emily&author=Dean+Koontz", "year": 2021, "label": "Trade"}], "Dean Koontz::Quicksilver": [{"format": "hardcover", "file": "dean-koontz-quicksilver-hardcover.jpg", "source": "https://catalogue.sefton.gov.uk/Record/239908", "year": 2022, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-quicksilver-paperback.jpg", "source": "https://openlibrary.org/search.json?title=Quicksilver&author=Dean+Koontz", "year": 2022, "label": "Trade"}], "Dean Koontz::The Big Dark Sky": [{"format": "hardcover", "file": "dean-koontz-the-big-dark-sky-hardcover.jpg", "source": "https://catalogue.sefton.gov.uk/Record/244014", "year": 2022, "label": "Hardcover"}], "Dean Koontz::After Death": [{"format": "hardcover", "file": "dean-koontz-after-death-hardcover.jpg", "source": "https://catalogue.sefton.gov.uk/Record/250377", "year": 2023, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-after-death-paperback.jpg", "source": "https://catalogue.sefton.gov.uk/Record/250377", "year": 2023, "label": "Trade"}], "Dean Koontz::The House at the End of the World": [{"format": "hardcover", "file": "dean-koontz-the-house-at-the-end-of-the-world-hardcover.jpg", "source": "https://catalogue.sefton.gov.uk/Record/247126", "year": 2023, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-house-at-the-end-of-the-world-paperback.jpg", "source": "https://libraries.westsussex.gov.uk//GroupedWork/ad4bab71-2837-609f-ec7b-5ffab58028a8-eng/Home?searchId=5494015", "year": 2023, "label": "Trade"}], "Dean Koontz::The Bad Weather Friend": [{"format": "hardcover", "file": "dean-koontz-the-bad-weather-friend-hardcover.jpg", "source": "https://catalogue.sefton.gov.uk/Record/254384", "year": 2024, "label": "Hardcover"}], "Dean Koontz::The Forest of Lost Souls": [{"format": "hardcover", "file": "dean-koontz-the-forest-of-lost-souls-hardcover.jpg", "source": "https://www.deankoontz.com/books/all-books/", "year": 2024, "label": "Hardcover"}], "Dean Koontz::Going Home in the Dark": [{"format": "hardcover", "file": "dean-koontz-going-home-in-the-dark-hardcover.jpg", "source": "https://locusmag.com/2025/05/new-books-may-20-2025/", "year": 2025, "label": "Hardcover"}]});
+Object.assign(bookCovers, {"Dean Koontz::Star Quest": [{"format": "paperback", "file": "dean-koontz-star-quest-paperback.jpg", "source": "https://cdn.thestorygraph.com/6p3hcb8zpnva4lwmc5t48tyq1thi", "year": 1968, "label": "Mass Market"}], "Dean Koontz::Fear That Man": [{"format": "paperback", "file": "dean-koontz-fear-that-man-paperback.jpg", "source": "https://collectingkoontz.com/wp-content/uploads/2018/03/Fear-That-Man-PBK.jpg", "year": 1969, "label": "Mass Market"}], "Dean Koontz::The Fall of the Dream Machine": [{"format": "paperback", "file": "dean-koontz-the-fall-of-the-dream-machine-paperback.jpg", "source": "https://www.picclickimg.com/osAAAOSwhkpmk4~E/Kenneth-Bulmer-Dean-R-Koontz-FALL-OF-THE.webp", "year": 1969, "label": "Mass Market"}], "Dean Koontz::Anti-Man": [{"format": "paperback", "file": "dean-koontz-anti-man-paperback.jpg", "source": "https://pictures.abebooks.com/inventory/md/md31967017757.jpg", "year": 1970, "label": "Mass Market"}], "Dean Koontz::Beastchild": [{"format": "paperback", "file": "dean-koontz-beastchild-paperback.jpg", "source": "https://sun9-5.userapi.com/impg/BfTwY2lpyPDxqekD3U6Z-s-WPBuwnXA_KN84FA/DzymeIhBYUQ.jpg?size=313x509&quality=96&sign=7e46fb65bbf3c33f8c1e6acae0fb367e&c_uniq_tag=seAmaMJmX080X55zmB73lQxDk9rGCUfOuHedEslHjwA&type=album", "year": 1970, "label": "Mass Market"}, {"format": "hardcover", "file": "dean-koontz-beastchild-hardcover.jpg", "source": "https://www.lawrenceperson.com/wp-content/uploads/2019/09/Beastchild-701x1024.jpeg", "year": 1993, "label": "Hardcover"}], "Dean Koontz::Dark of the Woods": [{"format": "paperback", "file": "dean-koontz-dark-of-the-woods-paperback.jpg", "source": "https://collectingkoontz.com/wp-content/uploads/2018/04/Dark-of-the-Woods-PBK.jpg", "year": 1970, "label": "Mass Market"}], "Dean Koontz::Hell's Gate": [{"format": "paperback", "file": "dean-koontz-hells-gate-paperback.jpg", "source": "https://www.picclickimg.com/mkMAAOSwwwNm3kH~/Hells-Gate-by-Dean-Koontz-1970-Vintage.webp", "year": 1970, "label": "Mass Market"}], "Dean Koontz::Soft Come the Dragons": [{"format": "paperback", "file": "dean-koontz-soft-come-the-dragons-paperback.jpg", "source": "https://postmarkedfromthestars.com/cdn/shop/files/F6ACA785-8B84-4521-B799-28CAEC33F372_600x.jpg?v=1727590367", "year": 1970, "label": "Mass Market"}], "Dean Koontz::The Dark Symphony": [{"format": "paperback", "file": "dean-koontz-the-dark-symphony-paperback.jpg", "source": "https://pictures.abebooks.com/inventory/md/md31415425796._FMavif_.jpg", "year": 1970, "label": "Mass Market"}], "Dean Koontz::Demon Child": [{"format": "paperback", "file": "dean-koontz-demon-child-paperback.jpg", "source": "https://collectingkoontz.com/wp-content/uploads/2018/07/Demon-Child-Dwyer-Lancer-1-PBK.jpg", "year": 1971, "label": "Mass Market"}], "Dean Koontz::Legacy of Terror": [{"file": "dean-koontz-legacy-of-terror-paperback.jpg", "format": "paperback", "source": "https://collectingkoontz.com/wp-content/uploads/2023/12/Legacy-of-Terror-by-Deanna-Dwyer.jpg", "year": 1971, "label": "Mass Market"}], "Dean Koontz::A Darkness in My Soul": [{"format": "paperback", "file": "dean-koontz-a-darkness-in-my-soul-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?249214", "year": 1972, "label": "Mass Market"}], "Dean Koontz::Chase": [{"format": "hardcover", "file": "dean-koontz-chase-hardcover.jpg", "source": "https://d3525k1ryd2155.cloudfront.net/h/372/365/1358365372.0.l.jpg", "year": 1972, "label": "Hardcover"}], "Dean Koontz::Starblood": [{"format": "paperback", "file": "dean-koontz-starblood-paperback.jpg", "source": "https://i.ebayimg.com/images/g/vZAAAOSwsJJiP2do/s-l1600.jpg", "year": 1972, "label": "Mass Market"}], "Dean Koontz::The Dark of Summer": [{"format": "paperback", "file": "dean-koontz-the-dark-of-summer-paperback.jpg", "source": "https://collectingkoontz.com/wp-content/uploads/2018/07/Dark-of-Summer-Dwyer-Lancer-PBK.jpg", "year": 1972, "label": "Mass Market"}], "Dean Koontz::The Flesh in the Furnace": [{"format": "paperback", "file": "dean-koontz-the-flesh-in-the-furnace-paperback.jpg", "source": "https://brooklynatticbooks.com/wp-content/uploads/2022/02/20220213_105624.jpg", "year": 1972, "label": "Mass Market"}], "Dean Koontz::Time Thieves": [{"format": "paperback", "file": "dean-koontz-time-thieves-paperback.jpg", "source": "https://pictures.abebooks.com/inventory/md/md30914134939.jpg", "year": 1972, "label": "Mass Market"}], "Dean Koontz::Warlock": [{"format": "paperback", "file": "dean-koontz-warlock-paperback.jpg", "source": "https://neutralgoodbooks.com/cdn/shop/products/Warlock-Koontz_1_2000x.jpg?v=1674608429", "year": 1972, "label": "Mass Market"}], "Dean Koontz::A Werewolf Among Us": [{"format": "paperback", "file": "dean-koontz-a-werewolf-among-us-paperback.jpg", "source": "https://i.ebayimg.com/images/g/GW4AAOSwH~1l~LWZ/s-l500.jpg", "year": 1973, "label": "Mass Market"}], "Dean Koontz::Dance with the Devil": [{"format": "paperback", "file": "dean-koontz-dance-with-the-devil-paperback.jpg", "source": "https://collectingkoontz.com/wp-content/uploads/2018/07/Dance-With-the-Devil-Dwyer-Lancer-PBK.jpg", "year": 1973, "label": "Mass Market"}], "Dean Koontz::Demon Seed": [{"format": "paperback", "file": "dean-koontz-demon-seed-paperback.jpg", "source": "https://m.media-amazon.com/images/I/91QT2o-vJ0L.jpg_BO30,255,255,255_UF750,750_SR1910,1000,0,C_QL100_.jpg", "year": 1973, "label": "Mass Market"}], "Dean Koontz::Hanging On": [
+ {
+  "format": "paperback",
+  "file": "dean-koontz-hanging-on-paperback.jpg",
+  "source": "https://www.biblio.com/booksearch/author/dean-r-koontz/title/hanging-on",
+  "year": 1976,
+  "label": "Mass Market"
+ },
+ {
+  "file": "dean-koontz-hanging-on-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 1973,
+  "source": "https://www.ebay.com/itm/235945207071"
+ }
+], "Dean Koontz::Shattered": [{"format": "hardcover", "file": "dean-koontz-shattered-hardcover.jpg", "source": "https://upload.wikimedia.org/wikipedia/en/c/cf/Shattered_cover_Dean_Koontz.jpg", "year": 1973, "label": "Hardcover"}], "Dean Koontz::The Haunted Earth": [{"format": "paperback", "file": "dean-koontz-the-haunted-earth-paperback.jpg", "source": "https://www.picclickimg.com/Od0AAOSwxplmrVmg/THE-HAUNTED-EARTH-Koontz-Dean-R-Lancer.webp", "year": 1973, "label": "Mass Market"}], "Dean Koontz::After the Last Race": [{"format": "hardcover", "file": "dean-koontz-after-the-last-race-hardcover.jpg", "source": "https://collectingkoontz.com/wp-content/uploads/2018/02/After-the-Last-Race-HC-Noah.jpg", "year": 1974, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-after-the-last-race-paperback.jpg", "source": "https://collectingkoontz.com/wp-content/uploads/2018/02/After-the-Last-Race-PBK.jpg", "year": 1975, "label": "Mass Market"}], "Dean Koontz::Strike Deep": [{"format": "hardcover", "file": "dean-koontz-strike-deep-hardcover.jpg", "source": "https://collectingkoontz.com/wp-content/uploads/2018/03/Strike-Deep-HC.jpg", "year": 1974, "label": "Hardcover"}], "Dean Koontz::Dragonfly": [{"format": "hardcover", "file": "dean-koontz-dragonfly-hardcover.jpg", "source": "https://lwcurrey.cdn.bibliopolis.com/pictures/163426.jpg?width=320&height=427&fit=bounds&auto=webp&v=1682013802", "year": 1975, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-dragonfly-paperback.jpg", "source": "https://murdermayhemandlongdogs.com/wp-content/uploads/2020/05/dragonfly-2i.jpg", "year": 1976, "label": "Mass Market"}], "Dean Koontz::Invasion": [{"format": "paperback", "file": "dean-koontz-invasion-paperback.jpg", "source": "https://i.ebayimg.com/images/g/1r4AAOSwf3dnOjs3/s-l1600.jpg", "year": 1975, "label": "Mass Market"}], "Dean Koontz::Nightmare Journey": [{"format": "hardcover", "file": "dean-koontz-nightmare-journey-hardcover.jpg", "source": "https://capitolhillbooks-dc.cdn.bibliopolis.com/pictures/12640.jpg?width=320&height=427&fit=bounds&auto=webp&v=1646752743", "year": 1975, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-nightmare-journey-paperback.jpg", "source": "https://m.media-amazon.com/images/I/512x8uZZYbL._SL500_.jpg", "year": 1975, "label": "Mass Market"}], "Dean Koontz::The Long Sleep": [{"format": "paperback", "file": "dean-koontz-the-long-sleep-paperback.jpg", "source": "https://bookscans.com/Publishers/pop/images-later/pop00325.jpg", "year": 1975, "label": "Mass Market"}], "Dean Koontz::Night Chills": [{"format": "hardcover", "file": "dean-koontz-night-chills-hardcover.jpg", "source": "https://lwcurrey.cdn.bibliopolis.com/pictures/141221.jpg?width=320&height=427&fit=bounds&auto=webp&v=1682006862", "year": 1976, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-night-chills-paperback.jpg", "source": "https://i.ebayimg.com/images/g/C-YAAOSwlFtmOH22/s-l1600.jpg", "year": 1977, "label": "Mass Market"}], "Dean Koontz::Prison of Ice": [{"format": "hardcover", "file": "dean-koontz-prison-of-ice-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/title.cgi?4011+1", "year": 1976, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-prison-of-ice-paperback.jpg", "source": "https://www.picclickimg.com/xe0AAOSwwN5mDCuO/Prison-of-Ice-by-David-Axton-aka.webp", "year": 1977, "label": "Mass Market"}], "Dean Koontz::The Vision": [{"format": "hardcover", "file": "dean-koontz-the-vision-hardcover.jpg", "source": "https://www.picclickimg.com/iGkAAOxy3HJTJqgZ/THE-VISION-1977-Dean-Koontz-Signed-First-Edition.webp", "year": 1977, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-vision-paperback.jpg", "source": "https://www.picclickimg.com/ip8AAOSwk6di~67L/Dean-Koontz-The-Vision-Bantam-Books.webp", "year": 1978, "label": "Mass Market"}], "Dean Koontz::The Key to Midnight": [{"format": "paperback", "file": "dean-koontz-the-key-to-midnight-paperback.jpg", "source": "https://www.isfdb.org/wiki/images/c/c6/THKTMDNGHT1979.jpg", "year": 1979, "label": "Mass Market"}, {"format": "hardcover", "file": "dean-koontz-the-key-to-midnight-hardcover.jpg", "source": "https://i.ebayimg.com/images/g/ce0AAOSw7E5g-b9b/s-l400.webp", "year": 1990, "label": "Hardcover"}], "Dean Koontz::The Funhouse": [{"format": "paperback", "file": "dean-koontz-the-funhouse-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1980, "label": "Mass Market"}], "Dean Koontz::Whispers": [{"format": "hardcover", "file": "dean-koontz-whispers-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1980, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-whispers-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1981, "label": "Mass Market"}], "Dean Koontz::The Eyes of Darkness": [{"format": "hardcover", "file": "dean-koontz-the-eyes-of-darkness-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1989, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-eyes-of-darkness-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1981, "label": "Mass Market"}], "Dean Koontz::The Mask": [{"format": "paperback", "file": "dean-koontz-the-mask-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1981, "label": "Mass Market"}], "Dean Koontz::The House of Thunder": [{"format": "hardcover", "file": "dean-koontz-the-house-of-thunder-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1988, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-house-of-thunder-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1982, "label": "Mass Market"}], "Dean Koontz::Phantoms": [{"format": "hardcover", "file": "dean-koontz-phantoms-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1983, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-phantoms-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1983, "label": "Mass Market"}], "Dean Koontz::Darkfall": [{"format": "hardcover", "file": "dean-koontz-darkfall-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1984, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-darkfall-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1984, "label": "Mass Market"}], "Dean Koontz::Twilight": [{"format": "hardcover", "file": "dean-koontz-twilight-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1987, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-twilight-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1984, "label": "Mass Market"}], "Dean Koontz::Twilight Eyes": [{"format": "hardcover", "file": "dean-koontz-twilight-eyes-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1985, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-twilight-eyes-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1987, "label": "Mass Market"}], "Dean Koontz::Strangers": [{"format": "hardcover", "file": "dean-koontz-strangers-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1986, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-strangers-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1986, "label": "Mass Market"}], "Dean Koontz::Shadowfires": [{"format": "hardcover", "file": "dean-koontz-shadowfires-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1987, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-shadowfires-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1987, "label": "Mass Market"}], "Dean Koontz::Watchers": [{"format": "hardcover", "file": "dean-koontz-watchers-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1987, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-watchers-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1988, "label": "Mass Market"}], "Dean Koontz::Lightning": [{"format": "hardcover", "file": "dean-koontz-lightning-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1988, "label": "Hardcover"}], "Dean Koontz::Oddkins": [{"format": "hardcover", "file": "dean-koontz-oddkins-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1988, "label": "Hardcover"}], "Dean Koontz::Midnight": [{"format": "hardcover", "file": "dean-koontz-midnight-hardcover.jpg", "source": "https://collectingkoontz.com", "year": 1989, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-midnight-paperback.jpg", "source": "https://collectingkoontz.com", "year": 1989, "label": "Mass Market"}], "Dean Koontz::The Bad Place": [{"format": "hardcover", "file": "dean-koontz-the-bad-place-hardcover.jpg", "source": "https://www.publishersweekly.com/9780399134982", "year": 1990, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-bad-place-paperback.jpg", "source": "https://www.publishersweekly.com/9780425124345", "year": 1990, "label": "Mass Market"}], "Dean Koontz::Cold Fire": [{"format": "hardcover", "file": "dean-koontz-cold-fire-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/title.cgi?4010", "year": 1991, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-cold-fire-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/title.cgi?4010", "year": 1991, "label": "Mass Market"}], "Dean Koontz::Hideaway": [{"format": "hardcover", "file": "dean-koontz-hideaway-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/title.cgi?1782", "year": 1992, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-hideaway-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/title.cgi?1782", "year": 1992, "label": "Mass Market"}], "Dean Koontz::Dragon Tears": [{"format": "hardcover", "file": "dean-koontz-dragon-tears-hardcover.jpg", "source": "https://locusmag.com/index/t443.htm", "year": 1993, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-dragon-tears-paperback.jpg", "source": "https://locusmag.com/index/b273.htm", "year": 1993, "label": "Mass Market"}], "Dean Koontz::Mr. Murder": [{"format": "hardcover", "file": "dean-koontz-mr-murder-hardcover.jpg", "source": "https://WWW.PUBLISHERSWEEKLY.COM/9780399138744", "year": 1993, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-mr-murder-paperback.jpg", "source": "https://silo.pub/mr-murder.html", "year": 1994, "label": "Mass Market"}], "Dean Koontz::Dark Rivers of the Heart": [{"format": "hardcover", "file": "dean-koontz-dark-rivers-of-the-heart-hardcover.jpg", "source": "https://www.publishersweekly.com/pw/authorpage/dean-r.-koontz.html", "year": 1994, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-dark-rivers-of-the-heart-paperback.jpg", "source": "https://www.google.ca/books/edition/_/77O_7NXz2ScC?hl=en&sa=X&ved=2ahUKEwjAtYWnttGYAxXSD1kFHRB0H7UQre8FegQIEhAQ", "year": 1995, "label": "Mass Market"}], "Dean Koontz::Winter Moon": [{"format": "paperback", "file": "dean-koontz-winter-moon-paperback.jpg", "source": "https://www.publishersweekly.com/9780345386106", "year": 1994, "label": "Mass Market"}], "Dean Koontz::Icebound": [{"format": "paperback", "file": "dean-koontz-icebound-paperback.jpg", "source": "https://www.publishersweekly.com/9780345384355", "year": 1995, "label": "Mass Market"}], "Dean Koontz::Intensity": [{"format": "hardcover", "file": "dean-koontz-intensity-hardcover.jpg", "source": "https://www.Publishersweekly.Com/9780679425250", "year": 1996, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-intensity-paperback.jpg", "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32305418511", "year": 1996, "label": "Mass Market"}], "Dean Koontz::Strange Highways": [{"format": "hardcover", "file": "dean-koontz-strange-highways-hardcover.jpg", "source": "https://www.publishersweekly.com/9780446519748", "year": 1995, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-strange-highways-paperback.jpg", "source": "https://www.publishersweekly.com/9780446519748", "year": 1996, "label": "Mass Market"}], "Dean Koontz::Ticktock": [{"format": "paperback", "file": "dean-koontz-ticktock-paperback.jpg", "source": "https://en.wikipedia.org/wiki/Ticktock_(novel)", "year": 1997, "label": "Mass Market"}], "Dean Koontz::Sole Survivor": [{"format": "hardcover", "file": "dean-koontz-sole-survivor-hardcover.jpg", "source": "https://www.publishersweekly.com/9780679425267", "year": 1997, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-sole-survivor-paperback.jpg", "source": "https://www.biblio.com/9780345384379", "year": 1997, "label": "Mass Market"}], "Dean Koontz::Fear Nothing": [{"format": "hardcover", "file": "dean-koontz-fear-nothing-hardcover.jpg", "source": "https://www.publishersweekly.com/9780553106640", "year": 1998, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-fear-nothing-paperback.jpg", "source": "https://locusmag.com/index/b273.htm", "year": 1998, "label": "Mass Market"}], "Dean Koontz::Seize the Night": [{"format": "hardcover", "file": "dean-koontz-seize-the-night-hardcover.jpg", "source": "https://www.kirkusreviews.com/book-reviews/dean-koontz/seize-the-night/", "year": 1998, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-seize-the-night-paperback.jpg", "source": "https://www.Publishersweekly.com/9780553106657", "year": 1999, "label": "Mass Market"}], "Dean Koontz::False Memory": [{"format": "hardcover", "file": "dean-koontz-false-memory-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 1999, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-false-memory-paperback.jpg", "source": "https://www.biblio.com/9780553580228", "year": 2000, "label": "Mass Market"}], "Dean Koontz::From the Corner of His Eye": [{"format": "hardcover", "file": "dean-koontz-from-the-corner-of-his-eye-hardcover.jpg", "source": "https://newmexicoliteracyproject.org/first-edition/from-the-corner-of-his-eye", "year": 2000, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-from-the-corner-of-his-eye-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2001, "label": "Mass Market"}], "Dean Koontz::One Door Away from Heaven": [{"format": "hardcover", "file": "dean-koontz-one-door-away-from-heaven-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2001, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-one-door-away-from-heaven-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2002, "label": "Mass Market"}], "Dean Koontz::By the Light of the Moon": [{"format": "hardcover", "file": "dean-koontz-by-the-light-of-the-moon-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2002, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-by-the-light-of-the-moon-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2003, "label": "Mass Market"}], "Dean Koontz::Odd Thomas": [{"format": "hardcover", "file": "dean-koontz-odd-thomas-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2003, "label": "Hardcover"}], "Dean Koontz::The Face": [{"format": "hardcover", "file": "dean-koontz-the-face-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2003, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-face-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2004, "label": "Mass Market"}], "Dean Koontz::Life Expectancy": [{"format": "hardcover", "file": "dean-koontz-life-expectancy-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2004, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-life-expectancy-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2005, "label": "Mass Market"}], "Dean Koontz::The Taking": [{"format": "hardcover", "file": "dean-koontz-the-taking-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2004, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-taking-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2005, "label": "Mass Market"}], "Dean Koontz::City of Night": [{"format": "paperback", "file": "dean-koontz-city-of-night-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2005, "label": "Mass Market"}], "Dean Koontz::Forever Odd": [{"format": "hardcover", "file": "dean-koontz-forever-odd-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2005, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-forever-odd-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2006, "label": "Mass Market"}], "Dean Koontz::Prodigal Son": [{"format": "paperback", "file": "dean-koontz-prodigal-son-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2005, "label": "Mass Market"}], "Dean Koontz::Velocity": [{"format": "hardcover", "file": "dean-koontz-velocity-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2005, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-velocity-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2006, "label": "Mass Market"}], "Dean Koontz::Brother Odd": [{"format": "hardcover", "file": "dean-koontz-brother-odd-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2006, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-brother-odd-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2007, "label": "Mass Market"}], "Dean Koontz::The Husband": [{"format": "hardcover", "file": "dean-koontz-the-husband-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2006, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-husband-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2007, "label": "Mass Market"}], "Dean Koontz::The Darkest Evening of the Year": [{"format": "hardcover", "file": "dean-koontz-the-darkest-evening-of-the-year-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2007, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-darkest-evening-of-the-year-paperback.jpg", "source": "https://www.publishersweekly.com/9780553804829", "year": 2008, "label": "Mass Market"}], "Dean Koontz::The Good Guy": [{"format": "hardcover", "file": "dean-koontz-the-good-guy-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2007, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-good-guy-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2008, "label": "Mass Market"}], "Dean Koontz::Odd Hours": [{"format": "hardcover", "file": "dean-koontz-odd-hours-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2008, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-odd-hours-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2009, "label": "Mass Market"}], "Dean Koontz::Your Heart Belongs to Me": [{"format": "hardcover", "file": "dean-koontz-your-heart-belongs-to-me-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2008, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-your-heart-belongs-to-me-paperback.jpg", "source": "https://www.biblio.com/9780553591712", "year": 2009, "label": "Mass Market"}], "Dean Koontz::Breathless": [{"format": "hardcover", "file": "dean-koontz-breathless-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2009, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-breathless-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2010, "label": "Mass Market"}], "Dean Koontz::Dead and Alive": [{"format": "paperback", "file": "dean-koontz-dead-and-alive-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2009, "label": "Mass Market"}], "Dean Koontz::Relentless": [{"format": "hardcover", "file": "dean-koontz-relentless-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2009, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-relentless-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2010, "label": "Mass Market"}], "Dean Koontz::Lost Souls": [{"format": "hardcover", "file": "dean-koontz-lost-souls-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2010, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-lost-souls-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2011, "label": "Mass Market"}], "Dean Koontz::What the Night Knows": [{"format": "hardcover", "file": "dean-koontz-what-the-night-knows-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2010, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-what-the-night-knows-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2011, "label": "Mass Market"}], "Dean Koontz::77 Shadow Street": [{"format": "hardcover", "file": "dean-koontz-77-shadow-street-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2011, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-77-shadow-street-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2012, "label": "Mass Market"}], "Dean Koontz::The Dead Town": [{"format": "paperback", "file": "dean-koontz-the-dead-town-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2011, "label": "Mass Market"}], "Dean Koontz::Odd Apocalypse": [{"format": "hardcover", "file": "dean-koontz-odd-apocalypse-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2012, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-odd-apocalypse-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2013, "label": "Mass Market"}], "Dean Koontz::Deeply Odd": [{"format": "hardcover", "file": "dean-koontz-deeply-odd-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2013, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-deeply-odd-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2014, "label": "Mass Market"}], "Dean Koontz::Innocence": [{"format": "hardcover", "file": "dean-koontz-innocence-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2013, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-innocence-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2014, "label": "Mass Market"}], "Dean Koontz::The City": [{"format": "hardcover", "file": "dean-koontz-the-city-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2014, "label": "Hardcover"}], "Dean Koontz::Ashley Bell": [{"format": "hardcover", "file": "dean-koontz-ashley-bell-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2015, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-ashley-bell-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2016, "label": "Mass Market"}], "Dean Koontz::Saint Odd": [{"format": "hardcover", "file": "dean-koontz-saint-odd-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2015, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-saint-odd-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2015, "label": "Mass Market"}], "Dean Koontz::The Silent Corner": [{"format": "hardcover", "file": "dean-koontz-the-silent-corner-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2017, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-silent-corner-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2017, "label": "Mass Market"}], "Dean Koontz::The Whispering Room": [{"format": "hardcover", "file": "dean-koontz-the-whispering-room-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2017, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-whispering-room-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2018, "label": "Mass Market"}], "Dean Koontz::The Crooked Staircase": [{"format": "hardcover", "file": "dean-koontz-the-crooked-staircase-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2018, "label": "Hardcover"}], "Dean Koontz::The Forbidden Door": [{"format": "hardcover", "file": "dean-koontz-the-forbidden-door-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2018, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-forbidden-door-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2019, "label": "Mass Market"}], "Dean Koontz::The Night Window": [{"format": "hardcover", "file": "dean-koontz-the-night-window-hardcover.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2019, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-night-window-paperback.jpg", "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?25+40551", "year": 2020, "label": "Mass Market"}], "Dean Koontz::Devoted": [{"format": "hardcover", "file": "dean-koontz-devoted-hardcover.jpg", "source": "https://newmexicoliteracyproject.org/first-edition/devoted", "year": 2020, "label": "Hardcover"}], "Dean Koontz::Elsewhere": [{"format": "hardcover", "file": "dean-koontz-elsewhere-hardcover.jpg", "source": "https://locusmag.com/2020/10/new-books-6-october-2020/", "year": 2020, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-elsewhere-paperback.jpg", "source": "https://openlibrary.org/search.json?title=Elsewhere&author=Dean+Koontz", "year": 2021, "label": "Trade"}], "Dean Koontz::The Other Emily": [{"format": "hardcover", "file": "dean-koontz-the-other-emily-hardcover.jpg", "source": "https://catalogue.sefton.gov.uk/Record/234988", "year": 2021, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-other-emily-paperback.jpg", "source": "https://openlibrary.org/search.json?title=The+Other+Emily&author=Dean+Koontz", "year": 2021, "label": "Trade"}], "Dean Koontz::Quicksilver": [{"format": "hardcover", "file": "dean-koontz-quicksilver-hardcover.jpg", "source": "https://catalogue.sefton.gov.uk/Record/239908", "year": 2022, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-quicksilver-paperback.jpg", "source": "https://openlibrary.org/search.json?title=Quicksilver&author=Dean+Koontz", "year": 2022, "label": "Trade"}], "Dean Koontz::The Big Dark Sky": [{"format": "hardcover", "file": "dean-koontz-the-big-dark-sky-hardcover.jpg", "source": "https://catalogue.sefton.gov.uk/Record/244014", "year": 2022, "label": "Hardcover"}], "Dean Koontz::After Death": [{"format": "hardcover", "file": "dean-koontz-after-death-hardcover.jpg", "source": "https://catalogue.sefton.gov.uk/Record/250377", "year": 2023, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-after-death-paperback.jpg", "source": "https://catalogue.sefton.gov.uk/Record/250377", "year": 2023, "label": "Trade"}], "Dean Koontz::The House at the End of the World": [{"format": "hardcover", "file": "dean-koontz-the-house-at-the-end-of-the-world-hardcover.jpg", "source": "https://catalogue.sefton.gov.uk/Record/247126", "year": 2023, "label": "Hardcover"}, {"format": "paperback", "file": "dean-koontz-the-house-at-the-end-of-the-world-paperback.jpg", "source": "https://libraries.westsussex.gov.uk//GroupedWork/ad4bab71-2837-609f-ec7b-5ffab58028a8-eng/Home?searchId=5494015", "year": 2023, "label": "Trade"}], "Dean Koontz::The Bad Weather Friend": [{"format": "hardcover", "file": "dean-koontz-the-bad-weather-friend-hardcover.jpg", "source": "https://catalogue.sefton.gov.uk/Record/254384", "year": 2024, "label": "Hardcover"}], "Dean Koontz::The Forest of Lost Souls": [{"format": "hardcover", "file": "dean-koontz-the-forest-of-lost-souls-hardcover.jpg", "source": "https://www.deankoontz.com/books/all-books/", "year": 2024, "label": "Hardcover"}], "Dean Koontz::Going Home in the Dark": [{"format": "hardcover", "file": "dean-koontz-going-home-in-the-dark-hardcover.jpg", "source": "https://locusmag.com/2025/05/new-books-may-20-2025/", "year": 2025, "label": "Hardcover"}]});
 
 // Robert Ludlum first-edition covers (traced to edition records).
-Object.assign(bookCovers, {"Robert Ludlum::The Scarlatti Inheritance": [{"format": "hardcover", "file": "robert-ludlum-the-scarlatti-inheritance-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Scarlatti_Inheritance", "year": 1971, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-scarlatti-inheritance-paperback.jpg", "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32113289531", "year": 1972, "label": "Mass Market"}], "Robert Ludlum::The Osterman Weekend": [{"format": "hardcover", "file": "robert-ludlum-the-osterman-weekend-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Osterman_Weekend", "year": 1972, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-osterman-weekend-paperback.jpg", "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31283070847", "year": 1973, "label": "Mass Market"}], "Robert Ludlum::The Matlock Paper": [{"format": "hardcover", "file": "robert-ludlum-the-matlock-paper-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Matlock_Paper", "year": 1973, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-matlock-paper-paperback.jpg", "source": "https://www.biblio.com/book/matlock-paper-ludlum-robert/d/1428978920", "year": 1974, "label": "Mass Market"}], "Robert Ludlum::Trevayne": [{"format": "hardcover", "file": "robert-ludlum-trevayne-hardcover.jpg", "source": "https://www.abebooks.com/signed-first-edition/Trevayne-Ryder-Jonathan-pseudonym-Ludlum-Robert/30069622638/bd", "year": 1973, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-trevayne-paperback.jpg", "source": "https://www.abebooks.com/Trevayne-Ludlum-Robert-Bantam/31729701679/bd", "year": 1989, "label": "Mass Market"}], "Robert Ludlum::The Cry of the Halidon": [{"format": "hardcover", "file": "robert-ludlum-the-cry-of-the-halidon-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Cry_of_the_Halidon", "year": 1974, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-cry-of-the-halidon-paperback.jpg", "source": "https://pakistancreates.com/store/page/5/", "year": 1975, "label": "Mass Market"}], "Robert Ludlum::The Rhinemann Exchange": [{"format": "hardcover", "file": "robert-ludlum-the-rhinemann-exchange-hardcover.jpg", "source": "https://www.eveningstarbooks.net/pages/books/000015252/robert-ludlum/the-rhinemann-exchange", "year": 1974, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-rhinemann-exchange-paperback.jpg", "source": "https://www.ecrater.com/p/37809604/the-rhinemann-exchange-by-robert", "year": 1975, "label": "Mass Market"}], "Robert Ludlum::The Road to Gandolfo": [{"format": "hardcover", "file": "robert-ludlum-the-road-to-gandolfo-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Road_to_Gandolfo", "year": 1975, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-road-to-gandolfo-paperback.jpg", "source": "https://bookbot.it/g/259457", "year": 1982, "label": "Mass Market"}], "Robert Ludlum::The Gemini Contenders": [{"format": "hardcover", "file": "robert-ludlum-the-gemini-contenders-hardcover.jpg", "source": "https://www.chamblinbookmine.com/pages/books/71570/robert-ludlum/the-gemini-contenders", "year": 1976, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-gemini-contenders-paperback.jpg", "source": "https://www.abebooks.com/first-edition/Gemini-Contenders-Ludlum-Robert-New-York/31408420630/bd", "year": 1977, "label": "Mass Market"}], "Robert Ludlum::The Chancellor Manuscript": [{"format": "hardcover", "file": "robert-ludlum-the-chancellor-manuscript-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Chancellor_Manuscript", "year": 1977, "label": "Hardcover"}], "Robert Ludlum::The Holcroft Covenant": [{"format": "hardcover", "file": "robert-ludlum-the-holcroft-covenant-hardcover.jpg", "source": "https://rarebooks.sector-intel.com/listing.html?id=4347359", "year": 1978, "label": "Hardcover"}], "Robert Ludlum::The Matarese Circle": [{"format": "hardcover", "file": "robert-ludlum-the-matarese-circle-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Matarese_Circle", "year": 1979, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-matarese-circle-paperback.jpg", "source": "https://openlibrary.org/books/OL24213583M/The_Matarese_circle", "year": 1980, "label": "Mass Market"}], "Robert Ludlum::The Bourne Identity": [{"format": "hardcover", "file": "robert-ludlum-the-bourne-identity-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Bourne_Identity_(novel)", "year": 1980, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-bourne-identity-paperback.jpg", "source": "https://openlibrary.org/books/OL25182792M/The_Bourne_Identity", "year": 1981, "label": "Mass Market"}], "Robert Ludlum::The Parsifal Mosaic": [{"format": "hardcover", "file": "robert-ludlum-the-parsifal-mosaic-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Parsifal_Mosaic", "year": 1982, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-parsifal-mosaic-paperback.jpg", "source": "https://openlibrary.org/isbn/0553230212", "year": 1983, "label": "Mass Market"}], "Robert Ludlum::The Aquitaine Progression": [{"format": "hardcover", "file": "robert-ludlum-the-aquitaine-progression-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Aquitaine_Progression", "year": 1984, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-aquitaine-progression-paperback.jpg", "source": "https://openlibrary.org/isbn/0553249002", "year": 1985, "label": "Mass Market"}], "Robert Ludlum::The Bourne Supremacy": [{"format": "hardcover", "file": "robert-ludlum-the-bourne-supremacy-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Bourne_Supremacy", "year": 1986, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-bourne-supremacy-paperback.jpg", "source": "https://www.biblio.com/9780553263220", "year": 1987, "label": "Mass Market"}], "Robert Ludlum::The Icarus Agenda": [{"format": "hardcover", "file": "robert-ludlum-the-icarus-agenda-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Icarus_Agenda", "year": 1988, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-icarus-agenda-paperback.jpg", "source": "https://openlibrary.org/isbn/0553278002", "year": 1989, "label": "Mass Market"}], "Robert Ludlum::The Bourne Ultimatum": [{"format": "hardcover", "file": "robert-ludlum-the-bourne-ultimatum-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Bourne_Ultimatum", "year": 1990, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-bourne-ultimatum-paperback.jpg", "source": "https://openlibrary.org/isbn/0553287737", "year": 1991, "label": "Mass Market"}], "Robert Ludlum::The Road to Omaha": [{"format": "hardcover", "file": "robert-ludlum-the-road-to-omaha-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Road_to_Omaha", "year": 1992, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-road-to-omaha-paperback.jpg", "source": "https://openlibrary.org/isbn/0553560441", "year": 1993, "label": "Mass Market"}], "Robert Ludlum::The Scorpio Illusion": [{"format": "hardcover", "file": "robert-ludlum-the-scorpio-illusion-hardcover.jpg", "source": "https://openlibrary.org/isbn/0553094416", "year": 1993, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-scorpio-illusion-paperback.jpg", "source": "https://openlibrary.org/isbn/0553566032", "year": 1994, "label": "Mass Market"}], "Robert Ludlum::The Apocalypse Watch": [{"format": "hardcover", "file": "robert-ludlum-the-apocalypse-watch-hardcover.jpg", "source": "https://openlibrary.org/isbn/0553099930", "year": 1995, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-apocalypse-watch-paperback.jpg", "source": "https://openlibrary.org/isbn/0553569570", "year": 1996, "label": "Mass Market"}], "Robert Ludlum::The Matarese Countdown": [{"format": "hardcover", "file": "robert-ludlum-the-matarese-countdown-hardcover.jpg", "source": "https://openlibrary.org/isbn/0553106678", "year": 1997, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-matarese-countdown-paperback.jpg", "source": "https://openlibrary.org/isbn/0553579835", "year": 1998, "label": "Mass Market"}], "Robert Ludlum::The Prometheus Deception": [{"format": "hardcover", "file": "robert-ludlum-the-prometheus-deception-hardcover.jpg", "source": "https://openlibrary.org/isbn/031225346X", "year": 2000, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-prometheus-deception-paperback.jpg", "source": "https://openlibrary.org/isbn/0312978367", "year": 2001, "label": "Mass Market"}], "Robert Ludlum::The Sigma Protocol": [{"format": "hardcover", "file": "robert-ludlum-the-sigma-protocol-hardcover.jpg", "source": "https://openlibrary.org/isbn/0312276885", "year": 2001, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-sigma-protocol-paperback.jpg", "source": "https://www.fehmerlingbooks.com/products/the-sigma-protocol-by-robert-ludlum", "year": 2002, "label": "Mass Market"}]});
+Object.assign(bookCovers, {"Robert Ludlum::The Scarlatti Inheritance": [{"format": "hardcover", "file": "robert-ludlum-the-scarlatti-inheritance-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Scarlatti_Inheritance", "year": 1971, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-scarlatti-inheritance-paperback.jpg", "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32113289531", "year": 1972, "label": "Mass Market"}], "Robert Ludlum::The Osterman Weekend": [{"format": "hardcover", "file": "robert-ludlum-the-osterman-weekend-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Osterman_Weekend", "year": 1972, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-osterman-weekend-paperback.jpg", "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31283070847", "year": 1973, "label": "Mass Market"}], "Robert Ludlum::The Matlock Paper": [{"format": "hardcover", "file": "robert-ludlum-the-matlock-paper-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Matlock_Paper", "year": 1973, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-matlock-paper-paperback.jpg", "source": "https://www.biblio.com/book/matlock-paper-ludlum-robert/d/1428978920", "year": 1974, "label": "Mass Market"}], "Robert Ludlum::Trevayne": [{"format": "hardcover", "file": "robert-ludlum-trevayne-hardcover.jpg", "source": "https://www.abebooks.com/signed-first-edition/Trevayne-Ryder-Jonathan-pseudonym-Ludlum-Robert/30069622638/bd", "year": 1973, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-trevayne-paperback.jpg", "source": "https://www.abebooks.com/Trevayne-Ludlum-Robert-Bantam/31729701679/bd", "year": 1989, "label": "Mass Market"}], "Robert Ludlum::The Cry of the Halidon": [{"format": "hardcover", "file": "robert-ludlum-the-cry-of-the-halidon-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Cry_of_the_Halidon", "year": 1974, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-cry-of-the-halidon-paperback.jpg", "source": "https://pakistancreates.com/store/page/5/", "year": 1975, "label": "Mass Market"}], "Robert Ludlum::The Rhinemann Exchange": [{"format": "hardcover", "file": "robert-ludlum-the-rhinemann-exchange-hardcover.jpg", "source": "https://www.eveningstarbooks.net/pages/books/000015252/robert-ludlum/the-rhinemann-exchange", "year": 1974, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-rhinemann-exchange-paperback.jpg", "source": "https://www.ecrater.com/p/37809604/the-rhinemann-exchange-by-robert", "year": 1975, "label": "Mass Market"}], "Robert Ludlum::The Road to Gandolfo": [{"format": "hardcover", "file": "robert-ludlum-the-road-to-gandolfo-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Road_to_Gandolfo", "year": 1975, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-road-to-gandolfo-paperback.jpg", "source": "https://bookbot.it/g/259457", "year": 1982, "label": "Mass Market"}], "Robert Ludlum::The Gemini Contenders": [{"format": "hardcover", "file": "robert-ludlum-the-gemini-contenders-hardcover.jpg", "source": "https://www.chamblinbookmine.com/pages/books/71570/robert-ludlum/the-gemini-contenders", "year": 1976, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-gemini-contenders-paperback.jpg", "source": "https://www.abebooks.com/first-edition/Gemini-Contenders-Ludlum-Robert-New-York/31408420630/bd", "year": 1977, "label": "Mass Market"}], "Robert Ludlum::The Chancellor Manuscript": [{"format": "hardcover", "file": "robert-ludlum-the-chancellor-manuscript-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Chancellor_Manuscript", "year": 1977, "label": "Hardcover"}], "Robert Ludlum::The Holcroft Covenant": [
+ {
+  "format": "hardcover",
+  "file": "robert-ludlum-the-holcroft-covenant-hardcover.jpg",
+  "source": "https://rarebooks.sector-intel.com/listing.html?id=4347359",
+  "year": 1978,
+  "label": "Hardcover"
+ },
+ {
+  "file": "robert-ludlum-the-holcroft-covenant-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1980,
+  "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780553144918"
+ }
+], "Robert Ludlum::The Matarese Circle": [{"format": "hardcover", "file": "robert-ludlum-the-matarese-circle-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Matarese_Circle", "year": 1979, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-matarese-circle-paperback.jpg", "source": "https://openlibrary.org/books/OL24213583M/The_Matarese_circle", "year": 1980, "label": "Mass Market"}], "Robert Ludlum::The Bourne Identity": [{"format": "hardcover", "file": "robert-ludlum-the-bourne-identity-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Bourne_Identity_(novel)", "year": 1980, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-bourne-identity-paperback.jpg", "source": "https://openlibrary.org/books/OL25182792M/The_Bourne_Identity", "year": 1981, "label": "Mass Market"}], "Robert Ludlum::The Parsifal Mosaic": [{"format": "hardcover", "file": "robert-ludlum-the-parsifal-mosaic-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Parsifal_Mosaic", "year": 1982, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-parsifal-mosaic-paperback.jpg", "source": "https://openlibrary.org/isbn/0553230212", "year": 1983, "label": "Mass Market"}], "Robert Ludlum::The Aquitaine Progression": [{"format": "hardcover", "file": "robert-ludlum-the-aquitaine-progression-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Aquitaine_Progression", "year": 1984, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-aquitaine-progression-paperback.jpg", "source": "https://openlibrary.org/isbn/0553249002", "year": 1985, "label": "Mass Market"}], "Robert Ludlum::The Bourne Supremacy": [{"format": "hardcover", "file": "robert-ludlum-the-bourne-supremacy-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Bourne_Supremacy", "year": 1986, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-bourne-supremacy-paperback.jpg", "source": "https://www.biblio.com/9780553263220", "year": 1987, "label": "Mass Market"}], "Robert Ludlum::The Icarus Agenda": [{"format": "hardcover", "file": "robert-ludlum-the-icarus-agenda-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Icarus_Agenda", "year": 1988, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-icarus-agenda-paperback.jpg", "source": "https://openlibrary.org/isbn/0553278002", "year": 1989, "label": "Mass Market"}], "Robert Ludlum::The Bourne Ultimatum": [{"format": "hardcover", "file": "robert-ludlum-the-bourne-ultimatum-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Bourne_Ultimatum", "year": 1990, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-bourne-ultimatum-paperback.jpg", "source": "https://openlibrary.org/isbn/0553287737", "year": 1991, "label": "Mass Market"}], "Robert Ludlum::The Road to Omaha": [{"format": "hardcover", "file": "robert-ludlum-the-road-to-omaha-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/The_Road_to_Omaha", "year": 1992, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-road-to-omaha-paperback.jpg", "source": "https://openlibrary.org/isbn/0553560441", "year": 1993, "label": "Mass Market"}], "Robert Ludlum::The Scorpio Illusion": [{"format": "hardcover", "file": "robert-ludlum-the-scorpio-illusion-hardcover.jpg", "source": "https://openlibrary.org/isbn/0553094416", "year": 1993, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-scorpio-illusion-paperback.jpg", "source": "https://openlibrary.org/isbn/0553566032", "year": 1994, "label": "Mass Market"}], "Robert Ludlum::The Apocalypse Watch": [{"format": "hardcover", "file": "robert-ludlum-the-apocalypse-watch-hardcover.jpg", "source": "https://openlibrary.org/isbn/0553099930", "year": 1995, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-apocalypse-watch-paperback.jpg", "source": "https://openlibrary.org/isbn/0553569570", "year": 1996, "label": "Mass Market"}], "Robert Ludlum::The Matarese Countdown": [{"format": "hardcover", "file": "robert-ludlum-the-matarese-countdown-hardcover.jpg", "source": "https://openlibrary.org/isbn/0553106678", "year": 1997, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-matarese-countdown-paperback.jpg", "source": "https://openlibrary.org/isbn/0553579835", "year": 1998, "label": "Mass Market"}], "Robert Ludlum::The Prometheus Deception": [{"format": "hardcover", "file": "robert-ludlum-the-prometheus-deception-hardcover.jpg", "source": "https://openlibrary.org/isbn/031225346X", "year": 2000, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-prometheus-deception-paperback.jpg", "source": "https://openlibrary.org/isbn/0312978367", "year": 2001, "label": "Mass Market"}], "Robert Ludlum::The Sigma Protocol": [{"format": "hardcover", "file": "robert-ludlum-the-sigma-protocol-hardcover.jpg", "source": "https://openlibrary.org/isbn/0312276885", "year": 2001, "label": "Hardcover"}, {"format": "paperback", "file": "robert-ludlum-the-sigma-protocol-paperback.jpg", "source": "https://www.fehmerlingbooks.com/products/the-sigma-protocol-by-robert-ludlum", "year": 2002, "label": "Mass Market"}]});
 
 // Charles Eric Maine — visually checked first-edition covers.
-Object.assign(bookCovers,{"Charles Eric Maine::Spaceways":[{"file":"charles-eric-maine-spaceways-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1953,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Spaceways.jpg","detail":"Spaceways · Hodder & Stoughton, 1953 · UK"},{"file":"charles-eric-maine-spaceways-paperback.jpg","format":"paperback","label":"Mass Market","year":1954,"source":"https://bearalley.blogspot.com/2016/08/charles-eric-maine-cover-gallery.html","detail":"Spaceways · Pan Books, 1954 · UK"}],"Charles Eric Maine::Crisis 2000":[{"file":"charles-eric-maine-crisis-2000-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1955,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Crisis.jpg","detail":"Crisis 2000 · Hodder & Stoughton, 1955 · UK"},{"file":"charles-eric-maine-crisis-2000-paperback.jpg","format":"paperback","label":"Mass Market","year":1958,"source":"https://bearalley.blogspot.com/2016/08/charles-eric-maine-cover-gallery.html","detail":"Crisis 2000 · Corgi, 1958 · UK"}],"Charles Eric Maine::Timeliner":[{"file":"charles-eric-maine-timeliner-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1955,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Timeliner.jpg","detail":"Timeliner · Hodder & Stoughton, 1955 · UK"},{"file":"charles-eric-maine-timeliner-paperback.jpg","format":"paperback","label":"Mass Market","year":1956,"source":"https://worldswithoutend.com/novel.asp?ID=31783","detail":"Timeliner · Bantam Books, 1956 · US"}],"Charles Eric Maine::Escapement":[{"file":"charles-eric-maine-escapement-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1956,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Escapement.jpg","detail":"Escapement · Hodder & Stoughton, 1956 · UK"}],"Charles Eric Maine::High Vacuum":[{"file":"charles-eric-maine-high-vacuum-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1957,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Vacuum.jpg","detail":"High Vacuum · Hodder & Stoughton, 1957 · UK"}],"Charles Eric Maine::The Isotope Man":[{"file":"charles-eric-maine-the-isotope-man-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1957,"source":"https://sf-encyclopedia.com/gallery.php?id=MaineCE-IsotopeMan.jpg","detail":"The Isotope Man · Hodder & Stoughton, 1957 · UK"},{"file":"charles-eric-maine-the-isotope-man-paperback.jpg","format":"paperback","label":"Mass Market","year":1959,"source":"https://bearalley.blogspot.com/2016/08/charles-eric-maine-cover-gallery.html","detail":"The Isotope Man · Corgi, 1959 · UK"}],"Charles Eric Maine::The Tide Went Out":[{"file":"charles-eric-maine-the-tide-went-out-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1958,"source":"https://sf-encyclopedia.com/gallery.php?id=139759_1.jpg","detail":"The Tide Went Out · Hodder & Stoughton, 1958 · UK"},{"file":"charles-eric-maine-the-tide-went-out-paperback.jpg","format":"paperback","label":"Mass Market","year":1959,"source":"https://www.parigibooks.com/pages/books/31526/charles-eric-maine-david-mcilwain/the-tide-went-out","detail":"The Tide Went Out · Ballantine Books, 1959 · US"}],"Charles Eric Maine::World Without Men":[{"file":"charles-eric-maine-world-without-men-paperback.jpg","format":"paperback","label":"Mass Market","year":1958,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-WorldWithoutMen.jpg","detail":"World Without Men · Ace Books, 1958 · US"}],"Charles Eric Maine::Count-Down":[{"file":"charles-eric-maine-count-down-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1960,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Countdown.jpg","detail":"Count-Down · Hodder & Stoughton, 1960 · UK"},{"file":"charles-eric-maine-count-down-paperback.jpg","format":"paperback","label":"Mass Market","year":1959,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-FirePast.jpg","detail":"Fire Past the Future · Ballantine Books, 1959 · US"}],"Charles Eric Maine::Subterfuge":[{"file":"charles-eric-maine-subterfuge-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1959,"source":"https://sf-encyclopedia.com/gallery.php?id=146273.jpg","detail":"Subterfuge · Hodder & Stoughton, 1959 · UK"},{"file":"charles-eric-maine-subterfuge-paperback.jpg","format":"paperback","label":"Mass Market","year":1962,"source":"https://bearalley.blogspot.com/2016/08/charles-eric-maine-cover-gallery.html","detail":"Subterfuge · Hodder & Stoughton, 1962 · UK"}],"Charles Eric Maine::Calculated Risk":[{"file":"charles-eric-maine-calculated-risk-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1960,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Calculated.jpg","detail":"Calculated Risk · Hodder & Stoughton, 1960 · UK"},{"file":"charles-eric-maine-calculated-risk-paperback.jpg","format":"paperback","label":"Mass Market","year":1962,"source":"https://bearalley.blogspot.com/2016/08/charles-eric-maine-cover-gallery.html","detail":"Calculated Risk · Corgi, 1962 · UK"}],"Charles Eric Maine::He Owned the World":[{"file":"charles-eric-maine-he-owned-the-world-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1960,"source":"https://sf-encyclopedia.com/gallery.php?id=141306.jpg","detail":"He Owned the World · Avalon Books, 1960 · US"}],"Charles Eric Maine::The Mind of Mr Soames":[{"file":"charles-eric-maine-the-mind-of-mr-soames-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1961,"source":"https://sf-encyclopedia.com/gallery.php?id=MaineCE-MindSoames.jpg","detail":"The Mind of Mr Soames · Hodder & Stoughton, 1961 · UK"},{"file":"charles-eric-maine-the-mind-of-mr-soames-paperback.jpg","format":"paperback","label":"Mass Market","year":1964,"source":"https://bearalley.blogspot.com/2016/08/charles-eric-maine-cover-gallery.html","detail":"The Mind of Mr Soames · Panther Books, 1964 · UK"}],"Charles Eric Maine::The Darkest of Nights":[{"file":"charles-eric-maine-the-darkest-of-nights-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1962,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Darkest.jpg","detail":"The Darkest of Nights · Hodder & Stoughton, 1962 · UK"},{"file":"charles-eric-maine-the-darkest-of-nights-us-paperback.jpg","format":"paperback","label":"Mass Market","year":1968,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-SurvivalMargin.jpg","detail":"Survival Margin · Fawcett Gold Medal, 1968 · US"}],"Charles Eric Maine::Never Let Up":[{"file":"charles-eric-maine-never-let-up-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1964,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Never.jpg","detail":"Never Let Up · Hodder & Stoughton, 1964 · UK"}],"Charles Eric Maine::B.E.A.S.T.: Biological Evolutionary Animal Simulation Test":[{"file":"charles-eric-maine-beast-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1966,"source":"https://sf-encyclopedia.com/gallery.php?id=MaineCE-BEAST.jpg","detail":"B.E.A.S.T.: Biological Evolutionary Animal Simulation Test · Hodder & Stoughton, 1966 · UK"},{"file":"charles-eric-maine-beast-paperback.jpg","format":"paperback","label":"Mass Market","year":1967,"source":"https://www.abebooks.com/first-edition/B.E.A.S.T-Charles-Eric-Maine-Ballantine-Books/30906309720/bd","detail":"B.E.A.S.T. · Ballantine Books, 1967 · US"}],"Charles Eric Maine::The Random Factor":[{"file":"charles-eric-maine-the-random-factor-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1971,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Random.jpg","detail":"The Random Factor · Hodder & Stoughton, 1971 · UK"}]});
+Object.assign(bookCovers,{"Charles Eric Maine::Spaceways":[{"file":"charles-eric-maine-spaceways-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1953,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Spaceways.jpg","detail":"Spaceways · Hodder & Stoughton, 1953 · UK"},{"file":"charles-eric-maine-spaceways-paperback.jpg","format":"paperback","label":"Mass Market","year":1954,"source":"https://bearalley.blogspot.com/2016/08/charles-eric-maine-cover-gallery.html","detail":"Spaceways · Pan Books, 1954 · UK"}],"Charles Eric Maine::Crisis 2000":[{"file":"charles-eric-maine-crisis-2000-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1955,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Crisis.jpg","detail":"Crisis 2000 · Hodder & Stoughton, 1955 · UK"},{"file":"charles-eric-maine-crisis-2000-paperback.jpg","format":"paperback","label":"Mass Market","year":1958,"source":"https://bearalley.blogspot.com/2016/08/charles-eric-maine-cover-gallery.html","detail":"Crisis 2000 · Corgi, 1958 · UK"}],"Charles Eric Maine::Timeliner":[{"file":"charles-eric-maine-timeliner-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1955,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Timeliner.jpg","detail":"Timeliner · Hodder & Stoughton, 1955 · UK"},{"file":"charles-eric-maine-timeliner-paperback.jpg","format":"paperback","label":"Mass Market","year":1956,"source":"https://worldswithoutend.com/novel.asp?ID=31783","detail":"Timeliner · Bantam Books, 1956 · US"}],"Charles Eric Maine::Escapement":[{"file":"charles-eric-maine-escapement-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1956,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Escapement.jpg","detail":"Escapement · Hodder & Stoughton, 1956 · UK"}],"Charles Eric Maine::High Vacuum": [
+ {
+  "file": "charles-eric-maine-high-vacuum-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 1957,
+  "source": "https://sf-encyclopedia.com/gallery.php?id=Maine-Vacuum.jpg",
+  "detail": "High Vacuum · Hodder & Stoughton, 1957 · UK"
+ },
+ {
+  "file": "charles-eric-maine-high-vacuum-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1957,
+  "source": "https://www.abebooks.com/servlet/SearchResults?an=Charles+Eric+Maine&tn=High+Vacuum"
+ }
+],"Charles Eric Maine::The Isotope Man":[{"file":"charles-eric-maine-the-isotope-man-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1957,"source":"https://sf-encyclopedia.com/gallery.php?id=MaineCE-IsotopeMan.jpg","detail":"The Isotope Man · Hodder & Stoughton, 1957 · UK"},{"file":"charles-eric-maine-the-isotope-man-paperback.jpg","format":"paperback","label":"Mass Market","year":1959,"source":"https://bearalley.blogspot.com/2016/08/charles-eric-maine-cover-gallery.html","detail":"The Isotope Man · Corgi, 1959 · UK"}],"Charles Eric Maine::The Tide Went Out":[{"file":"charles-eric-maine-the-tide-went-out-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1958,"source":"https://sf-encyclopedia.com/gallery.php?id=139759_1.jpg","detail":"The Tide Went Out · Hodder & Stoughton, 1958 · UK"},{"file":"charles-eric-maine-the-tide-went-out-paperback.jpg","format":"paperback","label":"Mass Market","year":1959,"source":"https://www.parigibooks.com/pages/books/31526/charles-eric-maine-david-mcilwain/the-tide-went-out","detail":"The Tide Went Out · Ballantine Books, 1959 · US"}],"Charles Eric Maine::World Without Men":[{"file":"charles-eric-maine-world-without-men-paperback.jpg","format":"paperback","label":"Mass Market","year":1958,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-WorldWithoutMen.jpg","detail":"World Without Men · Ace Books, 1958 · US"}],"Charles Eric Maine::Count-Down":[{"file":"charles-eric-maine-count-down-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1960,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Countdown.jpg","detail":"Count-Down · Hodder & Stoughton, 1960 · UK"},{"file":"charles-eric-maine-count-down-paperback.jpg","format":"paperback","label":"Mass Market","year":1959,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-FirePast.jpg","detail":"Fire Past the Future · Ballantine Books, 1959 · US"}],"Charles Eric Maine::Subterfuge":[{"file":"charles-eric-maine-subterfuge-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1959,"source":"https://sf-encyclopedia.com/gallery.php?id=146273.jpg","detail":"Subterfuge · Hodder & Stoughton, 1959 · UK"},{"file":"charles-eric-maine-subterfuge-paperback.jpg","format":"paperback","label":"Mass Market","year":1962,"source":"https://bearalley.blogspot.com/2016/08/charles-eric-maine-cover-gallery.html","detail":"Subterfuge · Hodder & Stoughton, 1962 · UK"}],"Charles Eric Maine::Calculated Risk":[{"file":"charles-eric-maine-calculated-risk-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1960,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Calculated.jpg","detail":"Calculated Risk · Hodder & Stoughton, 1960 · UK"},{"file":"charles-eric-maine-calculated-risk-paperback.jpg","format":"paperback","label":"Mass Market","year":1962,"source":"https://bearalley.blogspot.com/2016/08/charles-eric-maine-cover-gallery.html","detail":"Calculated Risk · Corgi, 1962 · UK"}],"Charles Eric Maine::He Owned the World": [
+ {
+  "file": "charles-eric-maine-he-owned-the-world-hardcover.jpg",
+  "format": "hardcover",
+  "label": "Hardcover",
+  "year": 1960,
+  "source": "https://sf-encyclopedia.com/gallery.php?id=141306.jpg",
+  "detail": "He Owned the World · Avalon Books, 1960 · US"
+ },
+ {
+  "file": "charles-eric-maine-he-owned-the-world-paperback.jpg",
+  "format": "paperback",
+  "label": "Mass Market",
+  "year": 1961,
+  "source": "https://www.abebooks.com/servlet/SearchResults?an=Charles+Eric+Maine&tn=He+Owned+the+World"
+ }
+],"Charles Eric Maine::The Mind of Mr Soames":[{"file":"charles-eric-maine-the-mind-of-mr-soames-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1961,"source":"https://sf-encyclopedia.com/gallery.php?id=MaineCE-MindSoames.jpg","detail":"The Mind of Mr Soames · Hodder & Stoughton, 1961 · UK"},{"file":"charles-eric-maine-the-mind-of-mr-soames-paperback.jpg","format":"paperback","label":"Mass Market","year":1964,"source":"https://bearalley.blogspot.com/2016/08/charles-eric-maine-cover-gallery.html","detail":"The Mind of Mr Soames · Panther Books, 1964 · UK"}],"Charles Eric Maine::The Darkest of Nights":[{"file":"charles-eric-maine-the-darkest-of-nights-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1962,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Darkest.jpg","detail":"The Darkest of Nights · Hodder & Stoughton, 1962 · UK"},{"file":"charles-eric-maine-the-darkest-of-nights-us-paperback.jpg","format":"paperback","label":"Mass Market","year":1968,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-SurvivalMargin.jpg","detail":"Survival Margin · Fawcett Gold Medal, 1968 · US"}],"Charles Eric Maine::Never Let Up":[{"file":"charles-eric-maine-never-let-up-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1964,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Never.jpg","detail":"Never Let Up · Hodder & Stoughton, 1964 · UK"}],"Charles Eric Maine::B.E.A.S.T.: Biological Evolutionary Animal Simulation Test":[{"file":"charles-eric-maine-beast-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1966,"source":"https://sf-encyclopedia.com/gallery.php?id=MaineCE-BEAST.jpg","detail":"B.E.A.S.T.: Biological Evolutionary Animal Simulation Test · Hodder & Stoughton, 1966 · UK"},{"file":"charles-eric-maine-beast-paperback.jpg","format":"paperback","label":"Mass Market","year":1967,"source":"https://www.abebooks.com/first-edition/B.E.A.S.T-Charles-Eric-Maine-Ballantine-Books/30906309720/bd","detail":"B.E.A.S.T. · Ballantine Books, 1967 · US"}],"Charles Eric Maine::The Random Factor":[{"file":"charles-eric-maine-the-random-factor-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1971,"source":"https://sf-encyclopedia.com/gallery.php?id=Maine-Random.jpg","detail":"The Random Factor · Hodder & Stoughton, 1971 · UK"}]});
 
 Object.assign(bookCovers,{
  "John D. MacDonald::The Brass Cupcake": [
@@ -8272,6 +8502,1577 @@ Object.assign(bookCovers,{
    "source": "https://en.wikipedia.org/wiki/Bright_Orange_for_the_Shroud",
    "year": 1965,
    "label": "Mass Market"
+  }
+ ]
+});
+
+Object.assign(bookCovers, {
+ "John D. MacDonald::Murder for the Bride": [
+  {
+   "file": "john-d-macdonald-murder-for-the-bride-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1951,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31700268602&cm_sp=collections-_-6JIfpZg6IK9VEVa8GwY4lD_item_1_28-_-bdp"
+  }
+ ],
+ "John D. MacDonald::Judge Me Not": [
+  {
+   "file": "john-d-macdonald-judge-me-not-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1951,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=30888140531&cm_sp=collections-_-3sI3ao7a6zsgTiPSObApbD_item_1_18-_-bdp"
+  }
+ ],
+ "John D. MacDonald::Wine of the Dreamers": [
+  {
+   "file": "john-d-macdonald-wine-of-the-dreamers-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1951,
+   "source": "https://www.abebooks.com/first-edition/WINE-DREAMERS-MacDonald-John-D-Greenberg/31329177630/bd"
+  },
+  {
+   "file": "john-d-macdonald-wine-of-the-dreamers-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1953,
+   "source": "https://www.abebooks.com/first-edition/PLANET-DREAMERS-MacDonald-John-D-Pocket/31329171698/bd"
+  }
+ ],
+ "John D. MacDonald::The Damned": [
+  {
+   "file": "john-d-macdonald-the-damned-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1952,
+   "source": "https://www.abebooks.com/first-edition/DAMNED-MacDonald-John-D-Fawcett-Publications/31329176974/bd"
+  }
+ ],
+ "John D. MacDonald::Ballroom of the Skies": [
+  {
+   "file": "john-d-macdonald-ballroom-of-the-skies-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1952,
+   "source": "https://www.abebooks.com/first-edition/BALLROOM-SKIES-MacDonald-John-D-Greenberg/31329175616/bd"
+  }
+ ],
+ "John D. MacDonald::Dead Low Tide": [
+  {
+   "file": "john-d-macdonald-dead-low-tide-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1953,
+   "source": "https://www.abebooks.com/first-edition/Dead-Low-Tide-MacDonald-John-D/30950564984/bd"
+  }
+ ],
+ "John D. MacDonald::The Neon Jungle": [
+  {
+   "file": "john-d-macdonald-the-neon-jungle-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1953,
+   "source": "https://www.abebooks.com/first-edition/NEON-JUNGLE-MacDonald-John-D-Fawcett/31329174175/bd"
+  }
+ ],
+ "John D. MacDonald::Cancel All Our Vows": [
+  {
+   "file": "john-d-macdonald-cancel-all-our-vows-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1953,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32021236873&cm_sp=collections-_-6OPkj02O6h6crz2n4cbM7d_item_1_7-_-bdp"
+  }
+ ],
+ "John D. MacDonald::All These Condemned": [
+  {
+   "file": "john-d-macdonald-all-these-condemned-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1954,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31259974542&cm_sp=collections-_-3sI3ao7a6zsgTiPSObApbD_item_1_16-_-bdp"
+  }
+ ],
+ "John D. MacDonald::Area of Suspicion": [
+  {
+   "file": "john-d-macdonald-area-of-suspicion-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1954,
+   "source": "https://www.abebooks.com/Area-Suspicion-MacDonald-John-D-Pub/31792185966/bd"
+  }
+ ],
+ "John D. MacDonald::Contrary Pleasure": [
+  {
+   "file": "john-d-macdonald-contrary-pleasure-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1954,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32507881043&ref_=o_4_pbo"
+  },
+  {
+   "file": "john-d-macdonald-contrary-pleasure-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1955,
+   "source": "https://www.abebooks.com/Contrary-Pleasure-John-D-MacDonald-Popular/32341073916/bd"
+  }
+ ],
+ "John D. MacDonald::A Bullet for Cinderella": [
+  {
+   "file": "john-d-macdonald-a-bullet-for-cinderella-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1955,
+   "source": "https://www.abebooks.com/BULLET-CINDERELLA-John-D-Macdonald-Publishing/31064926010/bd"
+  }
+ ],
+ "John D. MacDonald::Cry Hard, Cry Fast": [
+  {
+   "file": "john-d-macdonald-cry-hard-cry-fast-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1955,
+   "source": "https://www.abebooks.com/Cry-Hard-Fast-John-D-MacDonald/32272231560/bd"
+  }
+ ],
+ "John D. MacDonald::April Evil": [
+  {
+   "file": "john-d-macdonald-april-evil-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1956,
+   "source": "https://www.abebooks.com/signed-first-edition/April-Evil-MacDonald-John-D-New/32212174512/bd"
+  }
+ ],
+ "John D. MacDonald::Border Town Girl": [
+  {
+   "file": "john-d-macdonald-border-town-girl-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1956,
+   "source": "https://www.abebooks.com/first-edition/BORDER-TOWN-GIRL-MacDonald-John-D/31329175110/bd"
+  }
+ ],
+ "John D. MacDonald::Murder in the Wind": [
+  {
+   "file": "john-d-macdonald-murder-in-the-wind-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1956,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31552749937&cm_sp=collections-_-5zBGIuUNONPEVhQlBUyrev_item_1_31-_-bdp"
+  }
+ ],
+ "John D. MacDonald::You Live Once": [
+  {
+   "file": "john-d-macdonald-you-live-once-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1956,
+   "source": "https://www.abebooks.com/first-edition/Live-Once-MacDonald-John-D-Popular/31928999131/bd"
+  }
+ ],
+ "John D. MacDonald::The Empty Trap": [
+  {
+   "file": "john-d-macdonald-the-empty-trap-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1957,
+   "source": "https://www.abebooks.co.uk/first-edition/Empty-Trap-Popular-Library.%23830-MacDonald-John/31698427423/bd"
+  }
+ ],
+ "John D. MacDonald::A Man of Affairs": [
+  {
+   "file": "john-d-macdonald-a-man-of-affairs-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1957,
+   "source": "https://www.ebay.com/itm/177533303179"
+  }
+ ],
+ "John D. MacDonald::The Deceivers": [
+  {
+   "file": "john-d-macdonald-the-deceivers-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1958,
+   "source": "https://www.abebooks.com/first-edition/Deceivers-John-D-MacDonald-Publishing-Company/32274637767/bd"
+  }
+ ],
+ "John D. MacDonald::Clemmie": [
+  {
+   "file": "john-d-macdonald-clemmie-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1958,
+   "source": "https://www.abebooks.com/first-edition/Clemmie-MacDonald-John-D-Gold-Medal/30994015058/bd"
+  }
+ ],
+ "John D. MacDonald::The Executioners": [
+  {
+   "file": "john-d-macdonald-the-executioners-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1958,
+   "source": "https://www.abebooks.com/first-edition/Executioners-Filmed-Cape-Fear-Macdonald-John/30548862909/bd"
+  }
+ ],
+ "John D. MacDonald::Soft Touch": [
+  {
+   "file": "john-d-macdonald-soft-touch-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1958,
+   "source": "https://www.abebooks.com/first-edition/Soft-Touch-MacDonald-John-D-NY/30957390061/bd"
+  }
+ ],
+ "John D. MacDonald::Deadly Welcome": [
+  {
+   "file": "john-d-macdonald-deadly-welcome-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1959,
+   "source": "https://www.abebooks.com/first-edition/DEADLY-WELCOME-MacDonald-John-D-Publishing/31329173269/bd"
+  }
+ ],
+ "John D. MacDonald::Please Write for Details": [
+  {
+   "file": "john-d-macdonald-please-write-for-details-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1959,
+   "source": "https://www.abebooks.co.uk/first-edition/Please-Write-Details-MacDONALD-John-D/31368423279/bd"
+  }
+ ],
+ "John D. MacDonald::The Crossroads": [
+  {
+   "file": "john-d-macdonald-the-crossroads-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1959,
+   "source": "https://www.abebooks.com/first-edition/CROSSROADS-MacDonald-John-D-Simon-Schuster/31900078950/bd"
+  },
+  {
+   "file": "john-d-macdonald-the-crossroads-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1960,
+   "source": "https://www.dpspbs.com/advSearchResults.php?action=browse&category_id=317&orderBy=author&recordsLength=25&view=list&p=5"
+  }
+ ],
+ "John D. MacDonald::Death Trap": [
+  {
+   "file": "john-d-macdonald-death-trap-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1957,
+   "source": "https://www.showlettwestbooks.com/products/author/MacDonald, John D."
+  }
+ ],
+ "John D. MacDonald::The Beach Girls": [
+  {
+   "file": "john-d-macdonald-the-beach-girls-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1959,
+   "source": "https://www.showlettwestbooks.com/products/author/MacDonald, John D."
+  }
+ ],
+ "John D. MacDonald::A Key to the Suite": [
+  {
+   "file": "john-d-macdonald-a-key-to-the-suite-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1962,
+   "source": "https://www.showlettwestbooks.com/products/author/MacDonald, John D."
+  }
+ ],
+ "John D. MacDonald::Where Is Janice Gantry?": [
+  {
+   "file": "john-d-macdonald-where-is-janice-gantry-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1961,
+   "source": "https://www.dpspbs.com/searchResults.php?category_id=289&action=browse&recordsLength=25&view=list&orderBy="
+  }
+ ],
+ "John D. MacDonald::Barrier Island": [
+  {
+   "file": "john-d-macdonald-barrier-island-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1986,
+   "source": "https://www.showlettwestbooks.com/products/author/MacDonald, John D."
+  }
+ ],
+ "John D. MacDonald::The Good Old Stuff": [
+  {
+   "file": "john-d-macdonald-the-good-old-stuff-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1982,
+   "source": "https://www.showlettwestbooks.com/products/author/MacDonald, John D."
+  }
+ ],
+ "John D. MacDonald::The Green Ripper": [
+  {
+   "file": "john-d-macdonald-the-green-ripper-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1979,
+   "source": "https://www.showlettwestbooks.com/products/author/MacDonald, John D."
+  }
+ ],
+ "John D. MacDonald::The Lonely Silver Rain": [
+  {
+   "file": "john-d-macdonald-the-lonely-silver-rain-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1985,
+   "source": "https://www.showlettwestbooks.com/products/author/MacDonald, John D."
+  }
+ ],
+ "John D. MacDonald::Free Fall in Crimson": [
+  {
+   "file": "john-d-macdonald-free-fall-in-crimson-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1981,
+   "source": "https://www.showlettwestbooks.com/products/author/MacDonald, John D."
+  }
+ ],
+ "John D. MacDonald::The End of the Night": [
+  {
+   "file": "john-d-macdonald-the-end-of-the-night-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1960,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=30093572376&ref_=o_5_sc"
+  },
+  {
+   "file": "john-d-macdonald-the-end-of-the-night-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1961,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=30620129381&cm_sp=collections-_-bK1539mBtqR2iJnIcVSJF_item_1_47-_-bdp"
+  }
+ ],
+ "John D. MacDonald::One Monday We Killed Them All": [
+  {
+   "file": "john-d-macdonald-one-monday-we-killed-them-all-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1961,
+   "source": "https://www.abebooks.com/first-edition/Monday-Killed-MacDonald-John-D-Fawcett/32171320120/bd"
+  }
+ ],
+ "John D. MacDonald::Slam the Big Door": [
+  {
+   "file": "john-d-macdonald-slam-the-big-door-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1960,
+   "source": "https://www.midwaybook.com/searchResults.php?action=browse&category_id=241&orderBy=author&recordsLength=25&p=8"
+  }
+ ],
+ "John D. MacDonald::I Could Go on Singing": [
+  {
+   "file": "john-d-macdonald-i-could-go-on-singing-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1963,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=1264725808&cm_sp=collections-_-4dp9dmBBKWUCEWtAMieYMc_item_1_19-_-bdp"
+  }
+ ],
+ "John D. MacDonald::The Drowner": [
+  {
+   "file": "john-d-macdonald-the-drowner-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1963,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32499480127"
+  }
+ ],
+ "John D. MacDonald::The Girl, the Gold Watch & Everything": [
+  {
+   "file": "john-d-macdonald-the-girl-the-gold-watch-and-everything-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1962,
+   "source": "https://www.dpspbs.com/searchResults.php?category_id=289&action=browse&recordsLength=25&view=list&orderBy="
+  }
+ ],
+ "John D. MacDonald::The Last One Left": [
+  {
+   "file": "john-d-macdonald-the-last-one-left-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1966,
+   "source": "https://www.abebooks.com/first-edition/32509189049/bd"
+  }
+ ],
+ "John D. MacDonald::Condominium": [
+  {
+   "file": "john-d-macdonald-condominium-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1977,
+   "source": "https://www.abebooks.com/signed-first-edition/Condominium-MacDonald-John-D-Lippincott-Philadelphia/31801140282/bd"
+  }
+ ],
+ "John D. MacDonald::The Price of Murder": [
+  {
+   "file": "john-d-macdonald-the-price-of-murder-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1957,
+   "source": "https://www.abebooks.com/first-edition/PRICE-MURDER-John-D-MacDonald-New/3913914226/bd"
+  }
+ ],
+ "John D. MacDonald::Pale Gray for Guilt": [
+  {
+   "file": "john-d-macdonald-pale-gray-for-guilt-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1968,
+   "source": "https://www.jwkbooks.com/searchResults.php?action=browse&category_id=219&p=18"
+  }
+ ],
+ "John D. MacDonald::A Tan and Sandy Silence": [
+  {
+   "file": "john-d-macdonald-a-tan-and-sandy-silence-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1972,
+   "source": "https://www.jwkbooks.com/searchResults.php?action=browse&category_id=219&p=18"
+  }
+ ],
+ "John D. MacDonald::Dress Her in Indigo": [
+  {
+   "file": "john-d-macdonald-dress-her-in-indigo-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1969,
+   "source": "https://www.abebooks.com/first-edition/Dress-Indigo-MacDONALD-John-D-Fawcett/31968375930/bd"
+  }
+ ],
+ "John D. MacDonald::The Long Lavender Look": [
+  {
+   "file": "john-d-macdonald-the-long-lavender-look-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1970,
+   "source": "https://www.abebooks.com/first-edition/Long-Lavender-Look-John-D-MacDonald/32325146335/bd"
+  }
+ ],
+ "John D. MacDonald::One Fearful Yellow Eye": [
+  {
+   "file": "john-d-macdonald-one-fearful-yellow-eye-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1966,
+   "source": "https://www.jwkbooks.com/searchResults.php?action=browse&category_id=219&p=17"
+  }
+ ],
+ "John D. MacDonald::The Girl in the Plain Brown Wrapper": [
+  {
+   "file": "john-d-macdonald-the-girl-in-the-plain-brown-wrapper-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1968,
+   "source": "https://www.abebooks.fr/edition-originale/Girl-Plain-Brown-Wrapper-Travis-McGee/31704943626/bd"
+  }
+ ],
+ "John D. MacDonald::The Turquoise Lament": [
+  {
+   "file": "john-d-macdonald-the-turquoise-lament-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1973,
+   "source": "https://www.abebooks.com/first-edition/Turquoise-Lament-John-D-MacDonald-J.B/31711720612/bd"
+  }
+ ],
+ "John D. MacDonald::The Dreadful Lemon Sky": [
+  {
+   "file": "john-d-macdonald-the-dreadful-lemon-sky-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1975,
+   "source": "https://www.abebooks.com/first-edition/Dreadful-Lemon-Sky-MacDonald-John-D/31711049023/bd"
+  }
+ ],
+ "John D. MacDonald::The Empty Copper Sea": [
+  {
+   "file": "john-d-macdonald-the-empty-copper-sea-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1978,
+   "source": "https://www.abebooks.com/first-edition/Empty-Copper-Sea-First-Edition-MacDonald/32538270534/bd"
+  }
+ ],
+ "John D. MacDonald::Cinnamon Skin": [
+  {
+   "file": "john-d-macdonald-cinnamon-skin-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1982,
+   "source": "https://www.abebooks.com/signed-first-edition/Cinnamon-Skin-MacDonald-John-D-Harper/31096865311/bd"
+  }
+ ],
+ "John D. MacDonald::One More Sunday": [
+  {
+   "file": "john-d-macdonald-one-more-sunday-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1984,
+   "source": "https://www.abebooks.com/signed-first-edition/Sunday-John-MacDonald-Knopf/31552606790/bd"
+  }
+ ],
+ "John D. MacDonald::More Good Old Stuff": [
+  {
+   "file": "john-d-macdonald-more-good-old-stuff-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1984,
+   "source": "https://goldsborobooks.com/products/more-good-old-stuff-us-edition"
+  }
+ ],
+ "John D. MacDonald::S*E*V*E*N": [
+  {
+   "file": "john-d-macdonald-s-e-v-e-n-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1971,
+   "source": "https://www.betweenthecovers.com/searchResults.php?action=browse&category_id=1876&orderBy=author&recordsLength=25&p=3"
+  }
+ ],
+ "Ed McBain::'Til Death": [
+  {
+   "file": "ed-mcbain-til-death-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1959,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31900077002"
+  },
+  {
+   "file": "ed-mcbain-til-death-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1960,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=22776064297"
+  }
+ ],
+ "Ed McBain::A Horse's Head": [
+  {
+   "file": "ed-mcbain-a-horses-head-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1967,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32372407595"
+  }
+ ],
+ "Ed McBain::A Matter of Conviction": [
+  {
+   "file": "ed-mcbain-a-matter-of-conviction-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1959,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=724464902"
+  }
+ ],
+ "Ed McBain::Ax": [
+  {
+   "file": "ed-mcbain-ax-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1964,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32483119416"
+  },
+  {
+   "file": "ed-mcbain-ax-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1965,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31471740055"
+  }
+ ],
+ "Ed McBain::Bread": [
+  {
+   "file": "ed-mcbain-bread-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1974,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=1982623989"
+  }
+ ],
+ "Ed McBain::Buddwing": [
+  {
+   "file": "ed-mcbain-buddwing-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1964,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32519286833"
+  }
+ ],
+ "Ed McBain::Calypso": [
+  {
+   "file": "ed-mcbain-calypso-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1979,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31271046707"
+  }
+ ],
+ "Ed McBain::Come Winter": [
+  {
+   "file": "ed-mcbain-come-winter-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1973,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=3275156453"
+  }
+ ],
+ "Ed McBain::Criminal Conversation": [
+  {
+   "file": "ed-mcbain-criminal-conversation-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1994,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31145099498"
+  }
+ ],
+ "Ed McBain::Cut Me In": [
+  {
+   "file": "ed-mcbain-cut-me-in-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1954,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32580604550"
+  }
+ ],
+ "Ed McBain::Danger: Dinosaurs!": [
+  {
+   "file": "ed-mcbain-danger-dinosaurs-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1953,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32329021473"
+  }
+ ],
+ "Ed McBain::Doll": [
+  {
+   "file": "ed-mcbain-doll-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1965,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32483132844"
+  },
+  {
+   "file": "ed-mcbain-doll-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1966,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32309094234"
+  }
+ ],
+ "Ed McBain::Doors": [
+  {
+   "file": "ed-mcbain-doors-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1975,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31076126567"
+  }
+ ],
+ "Ed McBain::Eighty Million Eyes": [
+  {
+   "file": "ed-mcbain-eighty-million-eyes-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1966,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=22281658742"
+  },
+  {
+   "file": "ed-mcbain-eighty-million-eyes-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1967,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32295881065"
+  }
+ ],
+ "Ed McBain::Every Little Crook and Nanny": [
+  {
+   "file": "ed-mcbain-every-little-crook-and-nanny-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1972,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32372404619"
+  }
+ ],
+ "Ed McBain::Find the Feathered Serpent": [
+  {
+   "file": "ed-mcbain-find-the-feathered-serpent-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1952,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31912501562"
+  }
+ ],
+ "Ed McBain::Fuzz": [
+  {
+   "file": "ed-mcbain-fuzz-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1968,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31271046706"
+  },
+  {
+   "file": "ed-mcbain-fuzz-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1969,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32260665496"
+  }
+ ],
+ "Ed McBain::Ghosts": [
+  {
+   "file": "ed-mcbain-ghosts-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1980,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32476433855"
+  }
+ ],
+ "Ed McBain::Give the Boys a Great Big Hand": [
+  {
+   "file": "ed-mcbain-give-the-boys-a-great-big-hand-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1960,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32481166241"
+  },
+  {
+   "file": "ed-mcbain-give-the-boys-a-great-big-hand-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1960,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31626721293"
+  }
+ ],
+ "Ed McBain::Guns": [
+  {
+   "file": "ed-mcbain-guns-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1976,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=14533997801"
+  }
+ ],
+ "Ed McBain::Hail to the Chief": [
+  {
+   "file": "ed-mcbain-hail-to-the-chief-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1973,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=30966772223"
+  }
+ ],
+ "Ed McBain::Hail, Hail, the Gang's All Here!": [
+  {
+   "file": "ed-mcbain-hail-hail-the-gangs-all-here-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1971,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31650228125"
+  },
+  {
+   "file": "ed-mcbain-hail-hail-the-gangs-all-here-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1972,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32414391117"
+  }
+ ],
+ "Ed McBain::He Who Hesitates": [
+  {
+   "file": "ed-mcbain-he-who-hesitates-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1965,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32562958754"
+  },
+  {
+   "file": "ed-mcbain-he-who-hesitates-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1966,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32225023934"
+  }
+ ],
+ "Ed McBain::Heat": [
+  {
+   "file": "ed-mcbain-heat-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1981,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32528752914"
+  }
+ ],
+ "Ed McBain::I Like 'Em Tough": [
+  {
+   "file": "ed-mcbain-i-like-em-tough-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1958,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=30706994539"
+  }
+ ],
+ "Ed McBain::I'm Cannon—For Hire": [
+  {
+   "file": "ed-mcbain-im-cannon-for-hire-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1958,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32414371783"
+  }
+ ],
+ "Ed McBain::Jigsaw": [
+  {
+   "file": "ed-mcbain-jigsaw-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1970,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=30236351041"
+  }
+ ],
+ "Ed McBain::Killer's Payoff": [
+  {
+   "file": "ed-mcbain-killers-payoff-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1958,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=30844038740"
+  }
+ ],
+ "Ed McBain::Lady Killer": [
+  {
+   "file": "ed-mcbain-lady-killer-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1958,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31071485119"
+  }
+ ],
+ "Ed McBain::Lady, Lady, I Did It!": [
+  {
+   "file": "ed-mcbain-lady-lady-i-did-it-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1961,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32258992217"
+  },
+  {
+   "file": "ed-mcbain-lady-lady-i-did-it-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1962,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31797560035"
+  }
+ ],
+ "Ed McBain::Last Summer": [
+  {
+   "file": "ed-mcbain-last-summer-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1968,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32541302462"
+  }
+ ],
+ "Ed McBain::Like Love": [
+  {
+   "file": "ed-mcbain-like-love-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1962,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32487586154"
+  },
+  {
+   "file": "ed-mcbain-like-love-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1963,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31785794463"
+  }
+ ],
+ "Ed McBain::Nobody Knew They Were There": [
+  {
+   "file": "ed-mcbain-nobody-knew-they-were-there-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1971,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31437429117"
+  }
+ ],
+ "Ed McBain::Rocket to Luna": [
+  {
+   "file": "ed-mcbain-rocket-to-luna-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1953,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=30860080875"
+  }
+ ],
+ "Ed McBain::Runaway Black": [
+  {
+   "file": "ed-mcbain-runaway-black-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1954,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31821658491"
+  }
+ ],
+ "Ed McBain::Sadie When She Died": [
+  {
+   "file": "ed-mcbain-sadie-when-she-died-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1972,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=30885835799"
+  }
+ ],
+ "Ed McBain::Second Ending": [
+  {
+   "file": "ed-mcbain-second-ending-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1956,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31655047375"
+  }
+ ],
+ "Ed McBain::See Them Die": [
+  {
+   "file": "ed-mcbain-see-them-die-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1960,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31779086688"
+  },
+  {
+   "file": "ed-mcbain-see-them-die-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1961,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=30240204115"
+  }
+ ],
+ "Ed McBain::Shotgun": [
+  {
+   "file": "ed-mcbain-shotgun-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1969,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32083256319"
+  }
+ ],
+ "Ed McBain::So Long as You Both Shall Live": [
+  {
+   "file": "ed-mcbain-so-long-as-you-both-shall-live-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1976,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32408563802"
+  }
+ ],
+ "Ed McBain::Sons": [
+  {
+   "file": "ed-mcbain-sons-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1969,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=12668061547"
+  }
+ ],
+ "Ed McBain::Strangers When We Meet": [
+  {
+   "file": "ed-mcbain-strangers-when-we-meet-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1958,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32571664570"
+  }
+ ],
+ "Ed McBain::Streets of Gold": [
+  {
+   "file": "ed-mcbain-streets-of-gold-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1974,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=181440526"
+  }
+ ],
+ "Ed McBain::Ten Plus One": [
+  {
+   "file": "ed-mcbain-ten-plus-one-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1963,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32485656055"
+  },
+  {
+   "file": "ed-mcbain-ten-plus-one-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1964,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=30771372169"
+  }
+ ],
+ "Ed McBain::The April Robin Murders": [
+  {
+   "file": "ed-mcbain-the-april-robin-murders-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1958,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=14997487723"
+  }
+ ],
+ "Ed McBain::The Blackboard Jungle": [
+  {
+   "file": "ed-mcbain-the-blackboard-jungle-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1954,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32398762045"
+  },
+  {
+   "file": "ed-mcbain-the-blackboard-jungle-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1955,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31410424606"
+  }
+ ],
+ "Ed McBain::The Chisholms": [
+  {
+   "file": "ed-mcbain-the-chisholms-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1976,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32327069883"
+  }
+ ],
+ "Ed McBain::The Con Man": [
+  {
+   "file": "ed-mcbain-the-con-man-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1957,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32487588937"
+  }
+ ],
+ "Ed McBain::The Empty Hours": [
+  {
+   "file": "ed-mcbain-the-empty-hours-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1961,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32483127009"
+  },
+  {
+   "file": "ed-mcbain-the-empty-hours-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1963,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31207316043"
+  }
+ ],
+ "Ed McBain::The Evil Sleep!": [
+  {
+   "file": "ed-mcbain-the-evil-sleep-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1952,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31586026017"
+  }
+ ],
+ "Ed McBain::The Heckler": [
+  {
+   "file": "ed-mcbain-the-heckler-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1960,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32485659664"
+  },
+  {
+   "file": "ed-mcbain-the-heckler-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1961,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32485647389"
+  }
+ ],
+ "Ed McBain::The Mugger": [
+  {
+   "file": "ed-mcbain-the-mugger-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1956,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=852966961"
+  }
+ ],
+ "Ed McBain::The Paper Dragon": [
+  {
+   "file": "ed-mcbain-the-paper-dragon-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1966,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=22397474664"
+  },
+  {
+   "file": "ed-mcbain-the-paper-dragon-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1967,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=30822402952"
+  }
+ ],
+ "Ed McBain::The Pusher": [
+  {
+   "file": "ed-mcbain-the-pusher-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1956,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31419455065"
+  }
+ ],
+ "Ed McBain::The Sentries": [
+  {
+   "file": "ed-mcbain-the-sentries-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1965,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31329177251"
+  }
+ ],
+ "Ed McBain::The Spiked Heel": [
+  {
+   "file": "ed-mcbain-the-spiked-heel-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1956,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31176362026"
+  }
+ ],
+ "Ed McBain::Tomorrow's World": [
+  {
+   "file": "ed-mcbain-tomorrows-world-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1956,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32331256001"
+  }
+ ],
+ "Ed McBain::Where There's Smoke": [
+  {
+   "file": "ed-mcbain-where-theres-smoke-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1975,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31400506930"
+  }
+ ],
+ "Frank Herbert::House Atreides": [
+  {
+   "file": "frank-herbert-house-atreides-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1999,
+   "source": "https://www.ebay.com/itm/327060906926"
+  }
+ ],
+ "Frank Herbert::House Harkonnen": [
+  {
+   "file": "frank-herbert-house-harkonnen-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2000,
+   "source": "https://www.ebay.com/itm/387075240383"
+  }
+ ],
+ "Frank Herbert::House Corrino": [
+  {
+   "file": "frank-herbert-house-corrino-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2001,
+   "source": "https://www.ebay.com/itm/206088024586"
+  }
+ ],
+ "Frank Herbert::The Butlerian Jihad": [
+  {
+   "file": "frank-herbert-the-butlerian-jihad-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2002,
+   "source": "https://www.ebay.com/itm/136898524992"
+  }
+ ],
+ "Frank Herbert::The Machine Crusade": [
+  {
+   "file": "frank-herbert-the-machine-crusade-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2003,
+   "source": "https://www.ebay.com/itm/134751216468"
+  }
+ ],
+ "Frank Herbert::The Road to Dune": [
+  {
+   "file": "frank-herbert-the-road-to-dune-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2005,
+   "source": "https://www.ebay.com/itm/176878065362"
+  }
+ ],
+ "Frank Herbert::Hunters of Dune": [
+  {
+   "file": "frank-herbert-hunters-of-dune-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2006,
+   "source": "https://www.ebay.com/itm/405651946111"
+  }
+ ],
+ "Frank Herbert::Sandworms of Dune": [
+  {
+   "file": "frank-herbert-sandworms-of-dune-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2007,
+   "source": "https://www.ebay.com/itm/157612505514"
+  }
+ ],
+ "Frank Herbert::Paul of Dune": [
+  {
+   "file": "frank-herbert-paul-of-dune-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2008,
+   "source": "https://www.ebay.com/itm/396821915562"
+  }
+ ],
+ "Frank Herbert::The Winds of Dune": [
+  {
+   "file": "frank-herbert-the-winds-of-dune-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2009,
+   "source": "https://www.ebay.com/itm/167997656680"
+  }
+ ],
+ "Frank Herbert::Sisterhood of Dune": [
+  {
+   "file": "frank-herbert-sisterhood-of-dune-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2012,
+   "source": "https://www.ebay.com/itm/157658467177"
+  }
+ ],
+ "Dean Koontz::The Crimson Witch": [
+  {
+   "file": "dean-koontz-the-crimson-witch-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1971,
+   "source": "https://www.ebay.com.au/itm/267824448586"
+  }
+ ],
+ "Dean Koontz::Blood Risk": [
+  {
+   "file": "dean-koontz-blood-risk-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1973,
+   "source": "https://www.ebay.ie/itm/317033280530"
+  }
+ ],
+ "Dean Koontz::The Wall of Masks": [
+  {
+   "file": "dean-koontz-the-wall-of-masks-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1975,
+   "source": "https://www.ebay.ie/itm/166104040116"
+  }
+ ],
+ "Dean Koontz::The Face of Fear": [
+  {
+   "file": "dean-koontz-the-face-of-fear-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1977,
+   "source": "https://www.ebay.ie/itm/227555659626"
+  }
+ ],
+ "Robert Ludlum::The Hades Factor": [
+  {
+   "file": "robert-ludlum-the-hades-factor-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2000,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780312264376"
+  }
+ ],
+ "Robert Ludlum::The Cassandra Compact": [
+  {
+   "file": "robert-ludlum-the-cassandra-compact-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2001,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780312253431"
+  }
+ ],
+ "Robert Ludlum::The Janson Directive": [
+  {
+   "file": "robert-ludlum-the-janson-directive-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2002,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780312253486"
+  },
+  {
+   "file": "robert-ludlum-the-janson-directive-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2003,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780312989385"
+  }
+ ],
+ "Robert Ludlum::The Paris Option": [
+  {
+   "file": "robert-ludlum-the-paris-option-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2002,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780312289874"
+  }
+ ],
+ "Robert Ludlum::The Altman Code": [
+  {
+   "file": "robert-ludlum-the-altman-code-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2003,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780312289904"
+  }
+ ],
+ "Robert Ludlum::The Tristan Betrayal": [
+  {
+   "file": "robert-ludlum-the-tristan-betrayal-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2003,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780312316693"
+  },
+  {
+   "file": "robert-ludlum-the-tristan-betrayal-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2004,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780312990688"
+  }
+ ],
+ "Robert Ludlum::The Lazarus Vendetta": [
+  {
+   "file": "robert-ludlum-the-lazarus-vendetta-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2004,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780312316792"
+  }
+ ],
+ "Robert Ludlum::The Ambler Warning": [
+  {
+   "file": "robert-ludlum-the-ambler-warning-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2005,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780312316716"
+  },
+  {
+   "file": "robert-ludlum-the-ambler-warning-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2006,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780312990695"
+  }
+ ],
+ "Robert Ludlum::The Bancroft Strategy": [
+  {
+   "file": "robert-ludlum-the-bancroft-strategy-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2006,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780312316730"
+  },
+  {
+   "file": "robert-ludlum-the-bancroft-strategy-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2007,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780312990701"
+  }
+ ],
+ "Ray Bradbury::The Vintage Bradbury": [
+  {
+   "file": "ray-bradbury-the-vintage-bradbury-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 1965,
+   "source": "https://www.abebooks.com/servlet/SearchResults?an=Ray+Bradbury&tn=The+Vintage+Bradbury"
+  }
+ ],
+ "Ray Bradbury::The Mummies of Guanajuato": [
+  {
+   "file": "ray-bradbury-the-mummies-of-guanajuato-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1978,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780810913257"
+  }
+ ],
+ "Ray Bradbury::The Ghosts of Forever": [
+  {
+   "file": "ray-bradbury-the-ghosts-of-forever-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1980,
+   "source": "https://www.abebooks.com/servlet/SearchResults?an=Ray+Bradbury&tn=The+Ghosts+of+Forever"
+  }
+ ],
+ "Ray Bradbury::Bradbury Stories: 100 of His Most Celebrated Tales": [
+  {
+   "file": "ray-bradbury-bradbury-stories-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2003,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780060542429"
+  },
+  {
+   "file": "ray-bradbury-bradbury-stories-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2005,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780060544881"
+  }
+ ],
+ "Ray Bradbury::The Day It Rained Forever": [
+  {
+   "file": "ray-bradbury-the-day-it-rained-forever-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1963,
+   "source": "https://www.abebooks.com/servlet/SearchResults?an=Ray+Bradbury&tn=The+Day+It+Rained+Forever"
+  }
+ ],
+ "Ray Bradbury::Match to Flame: The Fictional Paths to Fahrenheit 451": [
+  {
+   "file": "ray-bradbury-match-to-flame-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2006,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9781887368865"
+  }
+ ],
+ "Charles Eric Maine::The Trouble with Ruth": [
+  {
+   "file": "charles-eric-maine-the-trouble-with-ruth-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1960,
+   "source": "https://www.abebooks.com/servlet/SearchResults?an=Charles+Eric+Maine&tn=The+Trouble+with+Ruth"
+  }
+ ],
+ "Charles Eric Maine::Thirst!": [
+  {
+   "file": "charles-eric-maine-thirst-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1977,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780722157206"
+  }
+ ],
+ "Charles Eric Maine::Alph": [
+  {
+   "file": "charles-eric-maine-alph-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1972,
+   "source": "https://www.abebooks.com/servlet/SearchResults?an=Charles+Eric+Maine&tn=Alph"
+  },
+  {
+   "file": "charles-eric-maine-alph-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1972,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780345029041"
+  }
+ ],
+ "Charles Eric Maine::The Big Death": [
+  {
+   "file": "charles-eric-maine-the-big-death-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1978,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780722157190"
+  }
+ ],
+ "Greg Bear::The Mongoliad: Book Two": [
+  {
+   "file": "greg-bear-the-mongoliad-book-two-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2012,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9781612185606"
+  }
+ ],
+ "Greg Bear::The Mongoliad: Book Three": [
+  {
+   "file": "greg-bear-the-mongoliad-book-three-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2013,
+   "source": "https://www.abebooks.com/servlet/SearchResults?an=Greg+Bear&tn=The+Mongoliad+Book+Three"
+  }
+ ],
+ "Frederik Pohl::Demon in the Skull": [
+  {
+   "file": "frederik-pohl-demon-in-the-skull-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1984,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780879979393"
+  }
+ ],
+ "Frederik Pohl::Edge of the City": [
+  {
+   "file": "frederik-pohl-edge-of-the-city-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1957,
+   "source": "https://www.abebooks.com/servlet/SearchResults?an=Frederik+Pohl&tn=Edge+of+the+City"
+  }
+ ],
+ "Dan Simmons::Banished Dreams": [
+  {
+   "file": "dan-simmons-banished-dreams-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1990,
+   "source": "https://www.abebooks.com/servlet/SearchResults?an=Dan+Simmons&tn=Banished+Dreams&kn=Roadkill"
   }
  ]
 });
