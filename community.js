@@ -159,19 +159,15 @@ function collectorCommunity(client, account) {
     const shelfControls=node('div','','community-actions');shelfControls.append(routeLink('My Bookshelf','?view=bookshelf'));share.append(shelfControls);
     const loading=node('p','Loading your collection tools…','muted');holder.append(loading);
     try {
-      const [p,rawOwnedRows,snapshot,rawWants,photos,submissions]=await Promise.all([
+      const [p,rawOwnedRows,snapshot,photos,submissions]=await Promise.all([
         get(client.from('collector_profiles').select(columns).eq('user_id',uid).maybeSingle()),
         pages(()=>client.from('bookshelves').select('book_id,format').eq('user_id',uid).eq('owned',true).order('book_id')),
         get(client.from('shared_shelves').select('book_ids,format_counts,published_at').eq('user_id',uid).maybeSingle()),
-        pages(()=>client.from('collector_wants').select('book_id,edition').eq('user_id',uid).order('book_id')),
         get(client.from('collector_showcases').select('id,title,caption,photo').eq('user_id',uid).order('created_at',{ascending:false}).limit(30)),
         get(client.from('collector_contributions').select('id,kind,title,status,created_at').eq('user_id',uid).order('created_at',{ascending:false}).limit(100))
       ]);
       if(revision!==rev||account()?.id!==uid)return;
-      const ownedRows=knownRows(rawOwnedRows), wants=knownRows(rawWants);
-      const staleWants=[...new Set(rawWants.filter(r=>!known(r.book_id)).map(r=>r.book_id))];
-      for(let i=0;i<staleWants.length;i+=100)await get(client.from('collector_wants').delete().eq('user_id',uid).in('book_id',staleWants.slice(i,i+100)));
-      if(revision!==rev||account()?.id!==uid)return;
+      const ownedRows=knownRows(rawOwnedRows);
       loading.remove();
       profileControls.append(btn(p?'Edit Profile & Privacy':'Create a Collector Profile',()=>$('profileOpen').click()));
       if(p?.profile_public)profileControls.append(routeLink('View My Public Profile',profileHref(p.username)));
@@ -186,11 +182,7 @@ function collectorCommunity(client, account) {
       const snapshotCount=knownIds(snapshot?.book_ids).length;
       note(share,snapshot?'Last shared snapshot: '+snapshotCount+(snapshotCount===1?' work':' works')+(snapshot.published_at?' · '+new Date(snapshot.published_at).toLocaleDateString():'')+'. Updates are manual.':'No snapshot published.');
       if(p?.profile_public&&p.shelf_public){share.append(btn('Publish Current Bookshelf Snapshot',()=>{if(confirm('Publish all '+ownedRows.length+' currently owned catalog titles and format totals? Private notes and email will not be shared.'))void mutate(rev,uid,()=>get(client.rpc('publish_collector_shelf')),'Public bookshelf updated.')}))}
-      const want=details(holder,'Want List');
-      note(want,p?.profile_public&&p.wants_public?'Your want list and edition notes appear on your public profile.':'Your want list is private unless you enable sharing.');
-      const {f:wf,submit:ws}=guardedForm(want,'Add to Want List',async()=>{const id=wbook.value;await get(client.from('collector_wants').upsert({user_id:uid,book_id:id,edition:edition.value.trim()},{onConflict:'user_id,book_id'}));window.collectionUpdateWanted?.(uid,id,true)},rev,uid);
-      const wbook=picker(wf,catalog.map(([id])=>[id,bookLabel(id)]),'Wanted Title');const edition=label(wf,'Desired Edition or Printing (Optional)',input('text',160,'e.g. First mass market paperback'));wf.append(ws);
-      wantsList(want,wants,id=>void mutate(rev,uid,async()=>{await get(client.from('collector_wants').delete().eq('user_id',uid).eq('book_id',id));window.collectionUpdateWanted?.(uid,id,false)},'Want removed.'));
+      const wantLink=routeLink('Want List','?view=wantlist');wantLink.className='community-details community-page-link';holder.append(wantLink);
       const show=details(holder,'Collection Showcase');
       note(show,p?.profile_public&&p.showcase_public?'Your showcase photos are publicly visible. Share only images you are comfortable making public.':'Photos remain private unless you enable showcase sharing in your profile.');
       const {f:sf,submit:ss}=guardedForm(show,'Add Photograph',async()=>{const photo=await photoData(file.files[0]);if(!photo)throw Error('Choose a photograph.');if(revision!==rev||account()?.id!==uid)return;await get(client.from('collector_showcases').insert({user_id:uid,title:stitle.value.trim(),caption:caption.value.trim(),photo}))},rev,uid);
@@ -245,11 +237,39 @@ function collectorCommunity(client, account) {
       if(p.showcase_public){const show=section('Collection Showcase',shell);const photos=await get(client.from('collector_showcases').select('title,caption,photo').eq('user_id',p.user_id).order('created_at',{ascending:false}).limit(30));if(revision!==rev)return;gallery(show,photos)}
     }catch(error){if(revision===rev){shell.replaceChildren();note(shell,'This profile could not be loaded. Return to the directory or refresh.')}}
   }
+  async function privateWantPage(parent,user,rev) {
+    parent.append(routeLink('‹ My Account','?view=collectors'));
+    if(!user){
+      if(window.collectionSession?.())note(parent,window.collectionLoading?.()?'Loading your want list…':'Use Retry Sync to restore your account.');
+      else {note(parent,'Sign in to view and manage your want list.');parent.append(btn('Sign In / Register',()=>$('accountOpen').click()));}
+      return;
+    }
+    const uid=user.id,loading=node('p','Loading your want list…','muted');parent.append(loading);
+    try {
+      const [profile,rawWants]=await Promise.all([
+        get(client.from('collector_profiles').select('profile_public,wants_public').eq('user_id',uid).maybeSingle()),
+        pages(()=>client.from('collector_wants').select('book_id,edition').eq('user_id',uid).order('book_id'))
+      ]);
+      if(revision!==rev||account()?.id!==uid)return;
+      const wants=knownRows(rawWants);
+      loading.remove();
+      note(parent,wants.length+(wants.length===1?' wanted work':' wanted works'));
+      note(parent,profile?.profile_public&&profile.wants_public?'Your want list and edition notes appear on your public profile.':'Your want list is private unless you enable sharing.');
+      wantsList(parent,wants,id=>void mutate(rev,uid,async()=>{await get(client.from('collector_wants').delete().eq('user_id',uid).eq('book_id',id));window.collectionUpdateWanted?.(uid,id,false)},'Want removed.'));
+      const add=details(parent,'Add a Book or Edit Edition Notes');
+      const {f:wf,submit:ws}=guardedForm(add,'Save to Want List',async()=>{const id=wbook.value;await get(client.from('collector_wants').upsert({user_id:uid,book_id:id,edition:edition.value.trim()},{onConflict:'user_id,book_id'}));window.collectionUpdateWanted?.(uid,id,true)},rev,uid);
+      const wbook=picker(wf,catalog.map(([id])=>[id,bookLabel(id)]),'Wanted Title');
+      const edition=label(wf,'Desired Edition or Printing (Optional)',input('text',160,'e.g. First mass market paperback'));
+      wbook.onchange=()=>{edition.value=wants.find(row=>shelfId(row.book_id)===shelfId(wbook.value))?.edition||''};
+      wf.append(ws);
+    }catch(error){if(revision===rev){loading.textContent='Your want list could not be loaded.';parent.append(btn('Retry',()=>void refresh(true)))}}
+  }
   async function refresh(keepMessage=false) {
-    const rev=++revision;if(page!=='collectors'){root.replaceChildren();message.textContent='';return}
+    const rev=++revision;if(page!=='collectors'&&page!=='wantlist'){root.replaceChildren();message.textContent='';return}
     const user=account(),uid=user?.id||null;
     if(uid!==lastUser){followingOnly=false;offset=0;expanded.clear();lastUser=uid}
     root.replaceChildren();if(!keepMessage)message.textContent='';
+    if(page==='wantlist'){await privateWantPage(root,user,rev);return}
     const handle=new URLSearchParams(location.search).get('collector');
     if(handle){await publicProfile(root,handle,user,rev);return}
     if(user)void privateTools(root,user,rev);else {const guestTools=collectorTools(root);if(window.collectionSession?.()){note(guestTools,window.collectionLoading?.()?'Loading your saved collection…':'Your account is signed in. Use Retry Sync to restore your collection.');}else {const controls=node('div','','community-actions');controls.append(btn('Sign In to Use Collector Tools',()=>$('accountOpen').click()));guestTools.append(controls);note(guestTools,'Join Novelography to save your bookshelf across devices, manage your want list, share photographs, and follow collectors. Browsing the catalog and public profiles is open to everyone.');}}
