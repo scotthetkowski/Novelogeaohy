@@ -631,7 +631,7 @@ header{padding-inline:clamp(20px,3vw,48px)}
 .recent-author .muted,.directory-author .muted{white-space:normal;text-align:right}
 .publisher-ladder li{max-width:100%;overflow-wrap:break-word}
 #checkerSearch{margin:0}
-#authorSearch,#q{margin:6px 0 14px}
+#q{margin:6px 0 14px}
 @media(min-width:901px){
  .book-filters label{flex:1 1 120px}
  .book-filters select{width:100%}
@@ -1099,7 +1099,6 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 </section>
 <section id="authorsPage" hidden>
 <h2>Authors</h2>
-<input id="authorSearch" type="search" placeholder="Find an author or pen name…" aria-label="Find an author or pen name">
 <div class="panel" id="authors"></div>
 </section>
 <section id="booksSearch" hidden>
@@ -1141,7 +1140,7 @@ const authorURL=name=>'?author='+encodeURIComponent(name);
 const bookURL=id=>'?view=books&book='+encodeURIComponent(shelfId(id));
 function themeHref(href){const url=new URL(href,location.href);if(document.documentElement.dataset.theme)url.searchParams.set('theme',document.documentElement.dataset.theme);else url.searchParams.set('theme','');url.searchParams.delete('font');return url.pathname+url.search+url.hash;}
 function routeLink(label,href){const link=el('a',label);link.href=themeHref(href);link.onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate(href)};return link}
-function applyRoute(){bookResultLimit=bookResultBatch;const params=new URLSearchParams(location.search);applyPreviewTheme('disaster');$('brandHome').href=themeHref('?view=home');for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);$('backAuthors').href=themeHref('?view=authors');$('backAccount').href=themeHref('?view=collectors');$('backWantAccount').href=themeHref('?view=collectors');$('backDirectory').href=themeHref('?view=directory');const author=params.get('author'),view=params.get('view');active=author&&Object.hasOwn(data,author)?author:null;page=active?'author':(params.has('q')||params.has('book'))?'books':['home','authors','books','bookshelf','wantlist','statistics','showcase','collectors','directory','forum','timeline','rack','checker','artists','publishers','publisher','spotlights'].includes(view)?view:'home';if(page==='collectors'&&params.has('collector'))page='directory';mine=page==='bookshelf';$('q').value=page==='books'?(params.get('q')||'').slice(0,200):'';$('authorSearch').value='';$('artistSearch').value=page==='artists'?(params.get('artist')||''):'';$('category').value='all';$('missing').checked=false;for(const id of ['decade','genre','publisher','format','publicationType'])setFilterValue(id,page==='books'?params.get(id):'');refreshSubgenres(page==='books'?params.get('subgenre'):'');render()}
+function applyRoute(){bookResultLimit=bookResultBatch;const params=new URLSearchParams(location.search);applyPreviewTheme('disaster');$('brandHome').href=themeHref('?view=home');for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);$('backAuthors').href=themeHref('?view=authors');$('backAccount').href=themeHref('?view=collectors');$('backWantAccount').href=themeHref('?view=collectors');$('backDirectory').href=themeHref('?view=directory');const author=params.get('author'),view=params.get('view');active=author&&Object.hasOwn(data,author)?author:null;page=active?'author':(params.has('q')||params.has('book'))?'books':['home','authors','books','bookshelf','wantlist','statistics','showcase','collectors','directory','forum','timeline','rack','checker','artists','publishers','publisher','spotlights'].includes(view)?view:'home';if(page==='collectors'&&params.has('collector'))page='directory';mine=page==='bookshelf';$('q').value=page==='books'?(params.get('q')||'').slice(0,200):'';$('artistSearch').value=page==='artists'?(params.get('artist')||''):'';$('category').value='all';$('missing').checked=false;for(const id of ['decade','genre','publisher','format','publicationType'])setFilterValue(id,page==='books'?params.get(id):'');refreshSubgenres(page==='books'?params.get('subgenre'):'');render()}
 function navigate(href){history.pushState({},'',themeHref(href));applyRoute();window.scrollTo(0,0)}
 window.addEventListener('popstate',applyRoute);
 $('brandHome').onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate('?view=home')};
@@ -2127,7 +2126,7 @@ function renderHome(){const spotlightAuthor=renderHomeSpotlight();const names=Ob
   line.append(link,el('span',profiles[name].years,'muted'));
   recent.append(line);
 }}
-function renderAuthors(){const target=$('authors');target.replaceChildren();let letter='',section=null;const q=$('authorSearch').value.trim().toLowerCase();for(const a of Object.keys(data).sort((x,y)=>surname(x).localeCompare(surname(y))||x.localeCompare(y))){const haystack=(a+' '+data[a].map(b=>b[2]||'').join(' ')+' '+(profiles[a]?.bio||'')+' '+(profiles[a]?.collector||'')).toLowerCase();if(q&&!haystack.includes(q))continue;const l=surname(a)[0].toUpperCase();if(l!==letter){letter=l;section=el('section','','directory-group');section.append(el('h3',l));target.append(section)}const line=el('div','','directory-author');line.append(routeLink(a,authorURL(a)),el('span',data[a].length+' works','muted'));section.append(line)}if(!target.childNodes.length)target.append(el('p','No matching authors.'))}
+function renderAuthors(){const target=$('authors');target.replaceChildren();let letter='',section=null;for(const a of Object.keys(data).sort((x,y)=>surname(x).localeCompare(surname(y))||x.localeCompare(y))){const l=surname(a)[0].toUpperCase();if(l!==letter){letter=l;section=el('section','','directory-group');section.append(el('h3',l));target.append(section)}const line=el('div','','directory-author');line.append(routeLink(a,authorURL(a)),el('span',data[a].length+' works','muted'));section.append(line)}if(!target.childNodes.length)target.append(el('p','No matching authors.'))}
 function compareBookOrder(x,y,order){const title=(a,b)=>a.b[1].localeCompare(b.b[1],undefined,{sensitivity:'base',ignorePunctuation:true});return order==='az'||order==='za'?(order==='az'?1:-1)*title(x,y)||x.b[0]-y.b[0]||x.a.localeCompare(y.a):(order==='desc'?-1:1)*(x.b[0]-y.b[0])||title(x,y)||x.a.localeCompare(y.a)}
 const catalogViewKey='novelography-catalog-view-v1';
 let catalogView='list';
@@ -2309,7 +2308,7 @@ for(let {a,b} of rows){
   (groups.get(a)||destination).append(r)
 }}$('bookShowMore').onclick=()=>{bookResultLimit+=bookResultBatch;render()};$('missing').onchange=()=>{bookResultLimit=bookResultBatch;render()};$('print').onclick=e=>{e.preventDefault();window.print()};$('export').onclick=()=>{if(!window.collectionOwner?.())return;let url=URL.createObjectURL(new Blob([JSON.stringify({version:1,owned:[...owned]},null,2)],{type:'application/json'}));let a=el('a','');a.href=url;a.download='novelography-collection.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};$('import').onclick=()=>{if(window.collectionOwner?.())$('file').click()};$('file').onchange=async()=>{const owner=window.collectionOwner?.(),file=$('file').files[0];try{if(!owner||!file)return;let d=JSON.parse(await file.text());if(window.collectionOwner?.()!==owner)return;if(d.version!==1||!Array.isArray(d.owned)||!d.owned.every(x=>typeof x==='string'))throw Error();owned=new Set([...owned,...d.owned].map(shelfId));save();render();alert('Collection merged successfully.')}catch(e){alert('Invalid backup file.')}finally{$('file').value=''}};
 $('collectionSignIn').onclick=()=>$('accountOpen').click();
-$('authorSearch').oninput=renderAuthors;$('sort').onchange=()=>{bookResultLimit=bookResultBatch;render()};$('category').onchange=render;
+$('sort').onchange=()=>{bookResultLimit=bookResultBatch;render()};$('category').onchange=render;
 for(const id of filterIds)$(id).onchange=()=>{if(id==='genre')refreshSubgenres('');updateBookFilters()};
 $('clearFilters').onclick=()=>{$('q').value='';for(const id of filterIds)$(id).value='';refreshSubgenres('');$('missing').checked=false;updateBookFilters(true)};
 applyRoute();</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
