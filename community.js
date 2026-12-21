@@ -97,7 +97,7 @@ function collectorCommunity(client, account) {
   function wantsList(parent, rows, remove) {
     const entries=knownRows(rows).map(row=>({id:row.book_id,...bookInfo(row.book_id),row}));
     if(!entries.length){note(parent,'No wants listed.');return}
-    const order=bookSortControl(parent,remove?'Sort My Want List':'Sort Shared Want List',remove?privateWantOrder:sharedWantOrder,Boolean(remove&&page==='wantlist'));
+    const order=bookSortControl(parent,remove?'Sort My Want List':'Sort Shared Want List',remove?privateWantOrder:sharedWantOrder);
     const list=node('div','','community-list community-wants');parent.append(list);
     function draw(){
       if(remove)privateWantOrder=order.value;else sharedWantOrder=order.value;
