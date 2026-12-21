@@ -47,8 +47,9 @@ function collectorCommunity(client, account) {
   }
   function bookLine(id) {
     const b=bookInfo(id),line=node('div','','community-line community-book-line'),entry=node('div','','community-book-entry'),text=node('div','','community-book-text');
-    text.append(routeLink(b.title,bookURL(id)));
-    if(b.author)text.append(node('span',b.author+(b.year?' ('+b.year+')':''),'muted'));
+    const titleLink=routeLink(b.title,bookURL(id));titleLink.classList.add('community-book-title');text.append(titleLink);
+    if(b.year)text.append(node('span',String(b.year),'muted community-book-year'));
+    if(b.author)text.append(routeLink(b.author,authorURL(b.author)));
     entry.append(bookThumbnail(id),text);line.append(entry);return line;
   }
   function countBy(ids, field) {const counts=new Map();for(const id of knownIds(ids)){const b=bookInfo(id);for(const value of field(b)){if(value)counts.set(value,(counts.get(value)||0)+1)}}return [...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));}
