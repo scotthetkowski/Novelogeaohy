@@ -3466,3 +3466,46 @@ Object.assign(coverArtists, {"robert-ludlum-the-cry-of-the-halidon-hardcover.jpg
 
 // Charles Eric Maine — traced jacket and paperback credits.
 Object.assign(coverArtists,{"charles-eric-maine-spaceways-paperback.jpg":[["Gerard Quinn","https://bearalley.blogspot.com/2016/08/charles-eric-maine-cover-gallery.html","illustration"]],"charles-eric-maine-crisis-2000-paperback.jpg":[["John Richards","https://bearalley.blogspot.com/2016/08/charles-eric-maine-cover-gallery.html","illustration"]],"charles-eric-maine-timeliner-hardcover.jpg":[["Lawrence S. Kamp","https://sf-encyclopedia.com/entry/maine_charles_eric","illustration"]],"charles-eric-maine-escapement-hardcover.jpg":[["Martin Kaye","https://sf-encyclopedia.com/entry/maine_charles_eric","illustration"]],"charles-eric-maine-high-vacuum-hardcover.jpg":[["Martin Kaye","https://sf-encyclopedia.com/entry/maine_charles_eric","illustration"]],"charles-eric-maine-the-isotope-man-hardcover.jpg":[["Martin Kaye","https://sf-encyclopedia.com/entry/maine_charles_eric","illustration"]],"charles-eric-maine-the-tide-went-out-hardcover.jpg":[["Martin Kaye","https://sf-encyclopedia.com/entry/maine_charles_eric","illustration"]],"charles-eric-maine-the-tide-went-out-paperback.jpg":[["Richard Powers","https://www.parigibooks.com/pages/books/31526/charles-eric-maine-david-mcilwain/the-tide-went-out","illustration"]],"charles-eric-maine-world-without-men-paperback.jpg":[["Ed Emshwiller","https://sf-encyclopedia.com/entry/maine_charles_eric","illustration"]],"charles-eric-maine-count-down-hardcover.jpg":[["Martin Kaye","https://sf-encyclopedia.com/entry/maine_charles_eric","illustration"]],"charles-eric-maine-count-down-paperback.jpg":[["Richard Powers","https://sf-encyclopedia.com/entry/maine_charles_eric","illustration"]],"charles-eric-maine-subterfuge-hardcover.jpg":[["Martin Kaye","https://sf-encyclopedia.com/entry/maine_charles_eric","illustration"]],"charles-eric-maine-subterfuge-paperback.jpg":[["Josh Kirby","https://bearalley.blogspot.com/2016/08/charles-eric-maine-cover-gallery.html","illustration"]],"charles-eric-maine-calculated-risk-hardcover.jpg":[["Martin Kaye","https://sf-encyclopedia.com/entry/maine_charles_eric","illustration"]],"charles-eric-maine-he-owned-the-world-hardcover.jpg":[["Ed Emshwiller","https://sf-encyclopedia.com/entry/maine_charles_eric","illustration"]],"charles-eric-maine-the-mind-of-mr-soames-hardcover.jpg":[["John Woodcock","https://sf-encyclopedia.com/entry/maine_charles_eric","illustration"]],"charles-eric-maine-the-darkest-of-nights-hardcover.jpg":[["John Woodcock","https://sf-encyclopedia.com/entry/maine_charles_eric","illustration"]],"charles-eric-maine-never-let-up-hardcover.jpg":[["John Woodcock","https://sf-encyclopedia.com/entry/maine_charles_eric","illustration"]],"charles-eric-maine-beast-hardcover.jpg":[["Studio Stead","https://sf-encyclopedia.com/entry/maine_charles_eric","illustration"]],"charles-eric-maine-the-random-factor-hardcover.jpg":[["Graphics Partners","https://sf-encyclopedia.com/entry/maine_charles_eric","illustration"]]});
+
+Object.assign(coverArtists,{
+ "john-d-macdonald-the-brass-cupcake-paperback.jpg": [
+  [
+   "Barye Phillips",
+   "https://mysterytribune.com/gold-medal-paperbacks/",
+   "illustration"
+  ]
+ ],
+ "john-d-macdonald-the-deep-blue-good-by-paperback.jpg": [
+  [
+   "Ron Lesser",
+   "https://newmexicoliteracyproject.org/first-edition/author/john-d-macdonald",
+   "illustration"
+  ],
+  [
+   "John McDermott",
+   "https://newmexicoliteracyproject.org/first-edition/author/john-d-macdonald",
+   "illustration"
+  ]
+ ],
+ "john-d-macdonald-nightmare-in-pink-paperback.jpg": [
+  [
+   "Ron Lesser",
+   "https://newmexicoliteracyproject.org/first-edition/author/john-d-macdonald",
+   "illustration"
+  ]
+ ],
+ "john-d-macdonald-a-purple-place-for-dying-paperback.jpg": [
+  [
+   "Ron Lesser",
+   "https://www.existentialennui.com/2012/12/travis-mcgee-in-purple-place-for-dying.html",
+   "illustration"
+  ]
+ ],
+ "john-d-macdonald-the-quick-red-fox-paperback.jpg": [
+  [
+   "Ron Lesser",
+   "https://newmexicoliteracyproject.org/first-edition/author/john-d-macdonald",
+   "illustration"
+  ]
+ ]
+});
