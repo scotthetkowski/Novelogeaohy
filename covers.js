@@ -10103,7 +10103,8 @@ Object.assign(bookCovers,{
   {"format": "paperback", "file": "ian-fleming-dr-no-paperback.jpg", "source": "https://static.wixstatic.com/media/d5ac1c_ab99de6b084d4679b882c0e25999cf5e~mv2.png", "year": 1959, "label": "Mass Market"}
  ],
  "Ian Fleming::Goldfinger": [
-  {"format": "hardcover", "file": "ian-fleming-goldfinger-hardcover.jpg", "source": "https://www.abebooks.com/first-edition/Goldfinger-FLEMING-Ian-Lancaster-1908-1964-New/32380726471/bd", "year": 1959, "label": "Hardcover"}
+  {"format": "hardcover", "file": "ian-fleming-goldfinger-hardcover.jpg", "source": "https://www.abebooks.com/first-edition/Goldfinger-FLEMING-Ian-Lancaster-1908-1964-New/32380726471/bd", "year": 1959, "label": "Hardcover"},
+  {"format": "paperback", "file": "ian-fleming-goldfinger-paperback.jpg", "source": "https://www.007magazine.co.uk/factfiles/factfiles_us_paperbacks.htm", "year": 1960, "label": "Mass Market"}
  ],
  "Ian Fleming::For Your Eyes Only": [
   {"format": "hardcover", "file": "ian-fleming-for-your-eyes-only-hardcover.jpg", "source": "https://www.abebooks.com/first-edition/Your-Eyes-Only-Ian-Fleming-Viking/32441653067/bd", "year": 1960, "label": "Hardcover"}
@@ -10113,7 +10114,8 @@ Object.assign(bookCovers,{
   {"format": "paperback", "file": "ian-fleming-thunderball-paperback.jpg", "source": "https://i.ebayimg.com/images/g/rWcAAeSwrmVqK3Yy/s-l1600.jpg", "year": 1962, "label": "Mass Market"}
  ],
  "Ian Fleming::The Spy Who Loved Me": [
-  {"format": "hardcover", "file": "ian-fleming-the-spy-who-loved-me-hardcover.jpg", "source": "https://www.abebooks.com/first-edition/Spy-Loved-Ian-Fleming-Viking-Press/32381514463/bd", "year": 1962, "label": "Hardcover"}
+  {"format": "hardcover", "file": "ian-fleming-the-spy-who-loved-me-hardcover.jpg", "source": "https://www.abebooks.com/first-edition/Spy-Loved-Ian-Fleming-Viking-Press/32381514463/bd", "year": 1962, "label": "Hardcover"},
+  {"format": "paperback", "file": "ian-fleming-the-spy-who-loved-me-paperback.jpg", "source": "https://www.abebooks.com/first-edition/Spy-Who-Loved-Signet-Book-D2280/31503111645/bd", "year": 1963, "label": "Mass Market"}
  ],
  "Ian Fleming::On Her Majesty's Secret Service": [
   {"format": "hardcover", "file": "ian-fleming-on-her-majestys-secret-service-hardcover.jpg", "source": "https://www.abebooks.com/first-edition/Her-Majestys-Secret-Service-Ian-Fleming/32505164217/bd", "year": 1963, "label": "Hardcover"},
@@ -10139,3 +10141,322 @@ Object.assign(bookCovers,{
  ]
 });
 Object.assign(bookCovers,{"John Wyndham::The Secret People":[{"file":"john-wyndham-the-secret-people-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1935,"source":"https://sf-encyclopedia.com/gallery.php?id=Wyndham-SecretPeople.jpg","detail":"George Newnes UK, 1935"},{"file":"john-wyndham-the-secret-people-paperback.jpg","format":"paperback","label":"Mass Market","year":1964,"source":"https://sf-encyclopedia.com/gallery.php?id=HarrisJB-SecretPeople.jpg","detail":"Lancer US, 1964; as The Secret People"}],"John Wyndham::Planet Plane":[{"file":"john-wyndham-planet-plane-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1936,"source":"https://sf-encyclopedia.com/gallery.php?id=147364.jpg","detail":"George Newnes UK, 1936"}],"John Wyndham::The Day of the Triffids":[{"file":"john-wyndham-the-day-of-the-triffids-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1951,"source":"https://sf-encyclopedia.com/gallery.php?id=135250_1.jpg","detail":"Doubleday US, 1951"},{"file":"john-wyndham-the-day-of-the-triffids-paperback.jpg","format":"paperback","label":"Mass Market","year":1952,"source":"https://sf-encyclopedia.com/gallery.php?id=Wyndham-RevoltTriffids.jpg","detail":"Popular Library US, 1952; as Revolt of the Triffids"}],"John Wyndham::The Kraken Wakes":[{"file":"john-wyndham-the-kraken-wakes-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1953,"source":"https://sf-encyclopedia.com/gallery.php?id=126411.jpg","detail":"Michael Joseph UK, 1953"}],"John Wyndham::Jizzle":[{"file":"john-wyndham-jizzle-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1954,"source":"https://sf-encyclopedia.com/gallery.php?id=139322.jpg","detail":"Dennis Dobson UK, 1954"}],"John Wyndham::The Chrysalids":[{"file":"john-wyndham-the-chrysalids-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1955,"source":"https://sf-encyclopedia.com/gallery.php?id=153567.jpg","detail":"Ballantine US, 1955; as Re-Birth"}],"John Wyndham::The Seeds of Time":[{"file":"john-wyndham-the-seeds-of-time-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1956,"source":"https://sf-encyclopedia.com/gallery.php?id=Wyndham-SeedsOfTime.jpg","detail":"Michael Joseph UK, 1956"}],"John Wyndham::Tales of Gooseflesh and Laughter":[{"file":"john-wyndham-tales-of-gooseflesh-and-laughter-paperback.jpg","format":"paperback","label":"Mass Market","year":1956,"source":"https://sf-encyclopedia.com/gallery.php?id=Wyndham-Gooseflesh.jpg","detail":"Ballantine US, 1956"}],"John Wyndham::The Midwich Cuckoos":[{"file":"john-wyndham-the-midwich-cuckoos-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1957,"source":"https://sf-encyclopedia.com/gallery.php?id=Wyndham-Midwich.jpg","detail":"Michael Joseph UK, 1957"}],"John Wyndham::The Outward Urge":[{"file":"john-wyndham-the-outward-urge-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1959,"source":"https://sf-encyclopedia.com/gallery.php?id=140020.jpg","detail":"Michael Joseph UK, 1959"}],"John Wyndham::Trouble with Lichen":[{"file":"john-wyndham-trouble-with-lichen-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1960,"source":"https://sf-encyclopedia.com/gallery.php?id=Wyndham-Lichen.jpg","detail":"Michael Joseph UK, 1960"}],"John Wyndham::Consider Her Ways and Others":[{"file":"john-wyndham-consider-her-ways-and-others-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1961,"source":"https://sf-encyclopedia.com/gallery.php?id=Wyndham-Consider.jpg","detail":"Michael Joseph UK, 1961"}],"John Wyndham::The Infinite Moment":[{"file":"john-wyndham-the-infinite-moment-paperback.jpg","format":"paperback","label":"Mass Market","year":1961,"source":"https://sf-encyclopedia.com/gallery.php?id=Wyndham-Infinite.jpg","detail":"Ballantine US, 1961"}],"John Wyndham::Chocky":[{"file":"john-wyndham-chocky-paperback.jpg","format":"paperback","label":"Mass Market","year":1968,"source":"https://sf-encyclopedia.com/gallery.php?id=Wyndham-Chocky.jpg","detail":"Ballantine US, 1968"}],"John Wyndham::Sleepers of Mars":[{"file":"john-wyndham-sleepers-of-mars-paperback.jpg","format":"paperback","label":"Mass Market","year":1973,"source":"https://sf-encyclopedia.com/gallery.php?id=Wyndham-Sleepers.jpg","detail":"Coronet UK, 1973"}],"John Wyndham::Wanderers of Time":[{"file":"john-wyndham-wanderers-of-time-paperback.jpg","format":"paperback","label":"Mass Market","year":1973,"source":"https://sf-encyclopedia.com/gallery.php?id=Beynon-Wanderers.jpg","detail":"Coronet UK, 1973"}],"John Wyndham::The Best of John Wyndham":[{"file":"john-wyndham-the-best-of-john-wyndham-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1975,"source":"https://sf-encyclopedia.com/gallery.php?id=Wyndham-ManBeyond.jpg","detail":"Michael Joseph UK, 1975; as The Man from Beyond and Other Stories"}],"John Wyndham::Exiles on Asperus":[{"file":"john-wyndham-exiles-on-asperus-paperback.jpg","format":"paperback","label":"Mass Market","year":1979,"source":"https://sf-encyclopedia.com/gallery.php?id=Wyndham-Exiles.jpg","detail":"Coronet UK, 1979"}],"John Wyndham::Web":[{"file":"john-wyndham-web-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1979,"source":"https://sf-encyclopedia.com/gallery.php?id=Wyndham-Web.jpg","detail":"Michael Joseph UK, 1979"}],"John Wyndham::No Place Like Earth":[{"file":"john-wyndham-no-place-like-earth-hardcover.jpg","format":"hardcover","label":"Hardcover","year":2003,"source":"https://sf-encyclopedia.com/gallery.php?id=Wyndham-NoPlace.jpg","detail":"Darkside Press US, 2003"}],"John Wyndham::Logical Fantasy: The Many Worlds of John Wyndham":[{"file":"john-wyndham-logical-fantasy-hardcover.jpg","format":"hardcover","label":"Hardcover","year":2024,"source":"https://sf-encyclopedia.com/gallery.php?id=Wyndham-LogicalFantasy.jpg","detail":"Subterranean Press US, 2024"}],"John Wyndham::Technical Slip: Collected Stories":[{"file":"john-wyndham-technical-slip-paperback.jpg","format":"paperback","label":"Trade","year":2024,"source":"https://sf-encyclopedia.com/gallery.php?id=Wyndham-TechSlip.jpg","detail":"Modern Library US, 2024"}]});
+
+Object.assign(bookCovers,{
+ "Alistair MacLean::The Guns of Navarone": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-the-guns-of-navarone-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/Guns-Navarone-First-American-Edition-Printing/32509285569/bd",
+   "year": 1957,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "alistair-maclean-the-guns-of-navarone-paperback.jpg",
+   "source": "https://www.abebooks.com/Guns-Navarone-Alistair-MacLean-Permabooks-New/31097944630/bd",
+   "year": 1957,
+   "label": "Mass Market"
+  }
+ ],
+ "Alistair MacLean::South by Java Head": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-south-by-java-head-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/South-Java-Head-Maclean-Alistair-Doubleday/31888270894/bd",
+   "year": 1958,
+   "label": "Hardcover"
+  }
+ ],
+ "Alistair MacLean::Night Without End": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-night-without-end-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/Night-End-Alistair-MacLean-First-American/32404135490/bd",
+   "year": 1960,
+   "label": "Hardcover"
+  }
+ ],
+ "Alistair MacLean::Fear Is the Key": [
+  {
+   "format": "paperback",
+   "file": "alistair-maclean-fear-is-the-key-paperback.jpg",
+   "source": "https://www.abebooks.com/FEAR-KEY-MacLean-Alistair-Pocket-Cardinal/6186254825/bd",
+   "year": 1963,
+   "label": "Mass Market"
+  }
+ ],
+ "Alistair MacLean::The Satan Bug": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-the-satan-bug-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/Satan-Bug-Stuart-Ian-MacLean-Alistair/31109985147/bd",
+   "year": 1962,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "alistair-maclean-the-satan-bug-paperback.jpg",
+   "source": "https://www.abebooks.com/first-edition/SATAN-BUG-Stuart-Ian-Alistair-MacLean/31475024485/bd",
+   "year": 1963,
+   "label": "Mass Market"
+  }
+ ],
+ "Alistair MacLean::Ice Station Zebra": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-ice-station-zebra-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/Ice-Station-Zebra-MacLean-Alistair-Doubleday/32345648070/bd",
+   "year": 1963,
+   "label": "Hardcover"
+  }
+ ],
+ "Alistair MacLean::When Eight Bells Toll": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-when-eight-bells-toll-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/When-Eight-Bells-Toll-Alistair-MacLean/32391399340/bd",
+   "year": 1966,
+   "label": "Hardcover"
+  }
+ ],
+ "Alistair MacLean::Where Eagles Dare": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-where-eagles-dare-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/Where-Eagles-Dare-Alistair-MacLean-Doubleday/32574875068/bd",
+   "year": 1967,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "alistair-maclean-where-eagles-dare-paperback.jpg",
+   "source": "https://www.abebooks.com/first-edition/Where-Eagles-Dare-MacLean-Alistair-Fawcett/32263198565/bd",
+   "year": 1968,
+   "label": "Mass Market"
+  }
+ ],
+ "Alistair MacLean::Force 10 from Navarone": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-force-10-from-navarone-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/Force-Navarone-Alistair-MacLean-First-U.S/32428953446/bd",
+   "year": 1968,
+   "label": "Hardcover"
+  }
+ ],
+ "Alistair MacLean::Puppet on a Chain": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-puppet-on-a-chain-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/Puppet-Chain-MacLean-Alistair-Doubleday-New/31752185239/bd",
+   "year": 1969,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "alistair-maclean-puppet-on-a-chain-paperback.jpg",
+   "source": "https://www.abebooks.com/Puppet-Chain-44901482095-M148295CAFCB-MacLean-Alistair/32544500393/bd",
+   "year": 1970,
+   "label": "Mass Market"
+  }
+ ],
+ "Alistair MacLean::Caravan to Vaccarès": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-caravan-to-vaccares-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/Caravan-Vaccares-Alistair-MacLean-First-U.S/30252688891/bd",
+   "year": 1970,
+   "label": "Hardcover"
+  }
+ ],
+ "Alistair MacLean::Bear Island": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-bear-island-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/Bear-Island-MacLean-Alistair-Doubleday-Garden/32575203309/bd",
+   "year": 1971,
+   "label": "Hardcover"
+  }
+ ],
+ "Alistair MacLean::The Way to Dusty Death": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-the-way-to-dusty-death-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/Way-Dusty-Death-MACLEAN-ALISTAIR-DOUBLEDAY/879925778/bd",
+   "year": 1973,
+   "label": "Hardcover"
+  }
+ ],
+ "Alistair MacLean::Breakheart Pass": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-breakheart-pass-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/Breakheart-Pass-Alistair-Maclean-Doubleday/32073954679/bd",
+   "year": 1974,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "alistair-maclean-breakheart-pass-paperback.jpg",
+   "source": "https://www.abebooks.com/first-edition/Breakheart-Pass-Maclean-Fawcett-Crest-Books/31969449980/bd",
+   "year": 1975,
+   "label": "Mass Market"
+  }
+ ],
+ "Alistair MacLean::Circus": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-circus-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/Circus-MacLean-Alistair-Doubleday/32541441287/bd",
+   "year": 1975,
+   "label": "Hardcover"
+  }
+ ],
+ "Alistair MacLean::The Golden Gate": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-the-golden-gate-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/Golden-Gate-Alistair-MacLean-Garden-City/32339787034/bd",
+   "year": 1976,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "alistair-maclean-the-golden-gate-paperback.jpg",
+   "source": "https://www.abebooks.com/first-edition/GOLDEN-GATE-MacLean-Alistair-Fawcett-Crest/7072833287/bd",
+   "year": 1976,
+   "label": "Mass Market"
+  }
+ ],
+ "Alistair MacLean::Seawitch": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-seawitch-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/Seawitch-Alistair-MacLean-Doubleday-Garden-City/32509231365/bd",
+   "year": 1977,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "alistair-maclean-seawitch-paperback.jpg",
+   "source": "https://www.abebooks.com/first-edition/Seawitch-MacLean-Alistair-Fawcett-Crest-New/22877225169/bd",
+   "year": 1977,
+   "label": "Mass Market"
+  }
+ ],
+ "Alistair MacLean::Goodbye California": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-goodbye-california-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/GOODBYE-CALIFORNIA-MacLean-Alistair-Garden-City/68651694/bd",
+   "year": 1978,
+   "label": "Hardcover"
+  }
+ ],
+ "Alistair MacLean::Athabasca": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-athabasca-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/Athabasca-Alistair-MacLean-Doubleday/32228707468/bd",
+   "year": 1980,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "alistair-maclean-athabasca-paperback.jpg",
+   "source": "https://www.abebooks.com/first-edition/Athabasca-Alistair-Maclean-Fawcett/32086915038/bd",
+   "year": 1982,
+   "label": "Mass Market"
+  }
+ ],
+ "Alistair MacLean::River of Death": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-river-of-death-hardcover.jpg",
+   "source": "https://www.abebooks.com/River-Death-Alistair-MacLean-Doubleday-Company/32559967404/bd",
+   "year": 1982,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "alistair-maclean-river-of-death-paperback.jpg",
+   "source": "https://www.abebooks.com/River-Death-MacLean-Alistair-Fawcett-Crest/22877226549/bd",
+   "year": 1983,
+   "label": "Mass Market"
+  }
+ ],
+ "Alistair MacLean::Partisans": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-partisans-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/inventory/1146918670.jpg",
+   "year": 1983,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "alistair-maclean-partisans-paperback.jpg",
+   "source": "https://www.abebooks.com/first-edition/Partisans-MacLean-Alistair-Fawcett-Crest-New/22877225762/bd",
+   "year": 1984,
+   "label": "Mass Market"
+  }
+ ],
+ "Alistair MacLean::Floodgate": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-floodgate-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/Floodgate-Alistair-MacLean-Doubleday-Company/32578555810/bd",
+   "year": 1984,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "alistair-maclean-floodgate-paperback.jpg",
+   "source": "https://www.abebooks.com/first-edition/FLOODGATE-MacLean-Alistair-Fawcett-Crest-NY/31577941415/bd",
+   "year": 1985,
+   "label": "Mass Market"
+  }
+ ],
+ "Alistair MacLean::San Andreas": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-san-andreas-hardcover.jpg",
+   "source": "https://www.abebooks.com/San-Andreas-MacLean-Alistair-Doubleday-Company/32496467176/bd",
+   "year": 1984,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "alistair-maclean-san-andreas-paperback.jpg",
+   "source": "https://www.abebooks.com/first-edition/San-Andreas-MacLean-Alistair-Fawcett-Crest/22877226512/bd",
+   "year": 1986,
+   "label": "Mass Market"
+  }
+ ],
+ "Alistair MacLean::The Lonely Sea": [
+  {
+   "format": "hardcover",
+   "file": "alistair-maclean-the-lonely-sea-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/Lonely-Sea-Collected-Short-Stories-MacLEAN/2163687641/bd",
+   "year": 1986,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "alistair-maclean-the-lonely-sea-paperback.jpg",
+   "source": "https://www.abebooks.com/Lonely-Sea-Alistair-MacLean-Fawcett-Crest/32579529222/bd",
+   "year": 1987,
+   "label": "Mass Market"
+  }
+ ],
+ "Alistair MacLean::Santorini": [
+  {
+   "format": "paperback",
+   "file": "alistair-maclean-santorini-paperback.jpg",
+   "source": "https://www.abebooks.com/first-edition/SANTORINI-MacLean-Alistair-Fawcett-Crest-NY/5692452066/bd",
+   "year": 1988,
+   "label": "Mass Market"
+  }
+ ]
+});
