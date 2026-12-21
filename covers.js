@@ -11329,3 +11329,1120 @@ Object.assign(bookCovers, {
 });
 Object.assign(bookCovers,{"Elmore Leonard::The Bounty Hunters": [{"format": "hardcover", "file": "elmore-leonard-the-bounty-hunters-hardcover.jpg", "source": "https://www.bonhams.com/auction/27971/lot/197/leonard-elmore-1925-2013-the-bounty-hunters-boston-houghton-mifflin-company-1954/", "year": 1953, "label": "Hardcover"}, {"format": "paperback", "file": "elmore-leonard-the-bounty-hunters-paperback.jpg", "source": "https://www.yeoldbookworm.com/product/333038/The-Bounty-Hunters", "year": 1954, "label": "Mass Market"}], "Elmore Leonard::The Law at Randado": [{"format": "hardcover", "file": "elmore-leonard-the-law-at-randado-hardcover.jpg", "source": "https://www.bibliomania.ws/pages/books/95835/elmore-leonard/the-law-at-randado", "year": 1954, "label": "Hardcover"}], "Elmore Leonard::Escape from Five Shadows": [{"format": "hardcover", "file": "elmore-leonard-escape-from-five-shadows-hardcover.jpg", "source": "https://www.vialibri.net/years/books/97436628/1956-leonard-elmore-escape-from-five-shadows", "year": 1956, "label": "Hardcover"}], "Elmore Leonard::Last Stand at Saber River": [{"format": "paperback", "file": "elmore-leonard-last-stand-at-saber-river-paperback.jpg", "source": "https://www.backintimerarebooks.com/inquiry.php?record=6861&", "year": 1959, "label": "Mass Market"}], "Elmore Leonard::Hombre": [{"format": "paperback", "file": "elmore-leonard-hombre-paperback.jpg", "source": "https://en.wikipedia.org/wiki/Hombre_(novel)", "year": 1961, "label": "Mass Market"}, {"format": "hardcover", "file": "elmore-leonard-hombre-hardcover.jpg", "source": "https://www.picclickimg.com/JCMAAOSw0DBmkKN9/Elmore-Leonard-Hombre-1989-Firmado-Edici%C3%B3n-Limitada.webp", "year": 1989, "label": "Hardcover"}], "Elmore Leonard::The Big Bounce": [{"format": "hardcover", "file": "elmore-leonard-the-big-bounce-hardcover.jpg", "source": "https://www.rrauction.com/auctions/lot-detail/346613906610479-elmore-leonard-2-signed-books/", "year": 1989, "label": "Hardcover"}], "Elmore Leonard::The Moonshine War": [{"format": "hardcover", "file": "elmore-leonard-the-moonshine-war-hardcover.jpg", "source": "https://www.abebooks.com/book-search/title/moonshine/author/elmore-leonard/", "year": 1969, "label": "Hardcover"}, {"format": "paperback", "file": "elmore-leonard-the-moonshine-war-paperback.jpg", "source": "https://www.existentialennui.com/2014/04/the-moonshine-war-by-elmore-leonard.html", "year": 1970, "label": "Mass Market"}], "Elmore Leonard::Valdez Is Coming": [{"format": "paperback", "file": "elmore-leonard-valdez-is-coming-paperback.jpg", "source": "https://www.existentialennui.com/2013/08/book-review-valdez-is-coming-by-elmore.html", "year": 1970, "label": "Mass Market"}], "Elmore Leonard::Fifty-Two Pickup": [{"format": "hardcover", "file": "elmore-leonard-fifty-two-pickup-hardcover.jpg", "source": "https://www.whohou.com/listing/e/315970158531", "year": 1974, "label": "Hardcover"}], "Elmore Leonard::Mr. Majestyk": [{"format": "paperback", "file": "elmore-leonard-mr-majestyk-paperback.jpg", "source": "https://www.juliensauctions.com/", "year": 1974, "label": "Mass Market"}], "Elmore Leonard::Swag": [{"format": "hardcover", "file": "elmore-leonard-swag-hardcover.jpg", "source": "https://thrillingdetective.com/2020/12/21/frank-ryans-10-golden-rules-for-successful-armed-robbery/", "year": 1976, "label": "Hardcover"}, {"format": "paperback", "file": "elmore-leonard-swag-paperback.jpg", "source": "https://bookshopapocalypse.com/", "year": 1978, "label": "Mass Market"}], "Elmore Leonard::The Hunted": [{"format": "paperback", "file": "elmore-leonard-the-hunted-paperback.jpg", "source": "https://en.wikipedia.org/wiki/The_Hunted_(novel)", "year": 1977, "label": "Mass Market"}], "Elmore Leonard::Unknown Man No. 89": [{"format": "hardcover", "file": "elmore-leonard-unknown-man-no-89-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/Unknown_Man_No._89", "year": 1977, "label": "Hardcover"}], "Elmore Leonard::City Primeval": [{"format": "hardcover", "file": "elmore-leonard-city-primeval-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/City_Primeval", "year": 1980, "label": "Hardcover"}], "Elmore Leonard::Gold Coast": [{"format": "paperback", "file": "elmore-leonard-gold-coast-paperback.jpg", "source": "https://en.wikipedia.org/wiki/Gold_Coast_(novel)", "year": 1980, "label": "Mass Market"}], "Elmore Leonard::Split Images": [{"format": "hardcover", "file": "elmore-leonard-split-images-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/Split_Images", "year": 1981, "label": "Hardcover"}], "Elmore Leonard::LaBrava": [{"format": "hardcover", "file": "elmore-leonard-labrava-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/La_Brava_(novel)", "year": 1983, "label": "Hardcover"}], "Elmore Leonard::Stick": [{"format": "hardcover", "file": "elmore-leonard-stick-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/Stick_(novel)", "year": 1983, "label": "Hardcover"}], "Elmore Leonard::Glitz": [{"format": "hardcover", "file": "elmore-leonard-glitz-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/Glitz_(novel)", "year": 1985, "label": "Hardcover"}], "Elmore Leonard::Freaky Deaky": [{"format": "hardcover", "file": "elmore-leonard-freaky-deaky-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780877959755-us.jpg", "year": 1988, "label": "Hardcover"}, {"format": "paperback", "file": "elmore-leonard-freaky-deaky-paperback.jpg", "source": "https://nationalbookswap.com/pbs/xl/96/0396/9780446350396.jpg", "year": 1989, "label": "Mass Market"}], "Elmore Leonard::Killshot": [{"format": "hardcover", "file": "elmore-leonard-killshot-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9781557100412-us.jpg", "year": 1989, "label": "Hardcover"}, {"format": "paperback", "file": "elmore-leonard-killshot-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780446350419-us.jpg", "year": 1990, "label": "Mass Market"}], "Elmore Leonard::Get Shorty": [{"format": "hardcover", "file": "elmore-leonard-get-shorty-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780385301411-us.jpg", "year": 1990, "label": "Hardcover"}], "Elmore Leonard::Maximum Bob": [{"format": "hardcover", "file": "elmore-leonard-maximum-bob-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780385301428-us.jpg", "year": 1991, "label": "Hardcover"}, {"format": "paperback", "file": "elmore-leonard-maximum-bob-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780440212188-us.jpg", "year": 1992, "label": "Mass Market"}], "Elmore Leonard::Rum Punch": [{"format": "hardcover", "file": "elmore-leonard-rum-punch-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780385301435-us.jpg", "year": 1992, "label": "Hardcover"}, {"format": "paperback", "file": "elmore-leonard-rum-punch-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780440214151-us.jpg", "year": 1993, "label": "Mass Market"}], "Elmore Leonard::Pronto": [{"format": "hardcover", "file": "elmore-leonard-pronto-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780385308465-us.jpg", "year": 1993, "label": "Hardcover"}], "Elmore Leonard::Riding the Rap": [{"format": "hardcover", "file": "elmore-leonard-riding-the-rap-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780385308472-us.jpg", "year": 1995, "label": "Hardcover"}, {"format": "paperback", "file": "elmore-leonard-riding-the-rap-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780440214410-us.jpg", "year": 1996, "label": "Mass Market"}], "Elmore Leonard::Out of Sight": [{"format": "hardcover", "file": "elmore-leonard-out-of-sight-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780385308489-us.jpg", "year": 1996, "label": "Hardcover"}], "Elmore Leonard::Cuba Libre": [{"format": "hardcover", "file": "elmore-leonard-cuba-libre-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780385323833-us.jpg", "year": 1998, "label": "Hardcover"}, {"format": "paperback", "file": "elmore-leonard-cuba-libre-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780440225591-us.jpg", "year": 1999, "label": "Mass Market"}], "Elmore Leonard::The Tonto Woman and Other Western Stories": [{"format": "hardcover", "file": "elmore-leonard-the-tonto-woman-and-other-western-stories-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780385323864-us.jpg", "year": 1998, "label": "Hardcover"}, {"format": "paperback", "file": "elmore-leonard-the-tonto-woman-and-other-western-stories-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780385323871-us.jpg", "year": 1998, "label": "Trade"}], "Elmore Leonard::Be Cool": [{"format": "hardcover", "file": "elmore-leonard-be-cool-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780385333917-us.jpg", "year": 1999, "label": "Hardcover"}, {"format": "paperback", "file": "elmore-leonard-be-cool-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780440235057-us.jpg", "year": 2000, "label": "Mass Market"}], "Elmore Leonard::Pagan Babies": [{"format": "hardcover", "file": "elmore-leonard-pagan-babies-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780385333924-us.jpg", "year": 2000, "label": "Hardcover"}, {"format": "paperback", "file": "elmore-leonard-pagan-babies-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780440235064-us.jpg", "year": 2001, "label": "Mass Market"}], "Elmore Leonard::Tishomingo Blues": [{"format": "hardcover", "file": "elmore-leonard-tishomingo-blues-hardcover.jpg", "source": "https://elmoreleonard.com/index.php?/TheCompleteWorks", "year": 2002, "label": "Hardcover"}], "Elmore Leonard::When the Women Come Out to Dance": [{"format": "hardcover", "file": "elmore-leonard-when-the-women-come-out-to-dance-hardcover.jpg", "source": "https://elmoreleonard.com/index.php?/TheCompleteWorks", "year": 2002, "label": "Hardcover"}, {"format": "paperback", "file": "elmore-leonard-when-the-women-come-out-to-dance-paperback.jpg", "source": "https://bookwyrm.social/book/658157/editions", "year": 2004, "label": "Trade"}], "Elmore Leonard::A Coyote's in the House": [{"format": "hardcover", "file": "elmore-leonard-a-coyotes-in-the-house-hardcover.jpg", "source": "https://elmoreleonard.com/index.php?/TheCompleteWorks", "year": 2004, "label": "Hardcover"}], "Elmore Leonard::Mr. Paradise": [{"format": "paperback", "file": "elmore-leonard-mr-paradise-paperback.jpg", "source": "https://www.publishersweekly.com/9780060083953", "year": 2005, "label": "Mass Market"}], "Elmore Leonard::The Complete Western Stories of Elmore Leonard": [{"format": "hardcover", "file": "elmore-leonard-the-complete-western-stories-of-elmore-leonard-hardcover.jpg", "source": "https://elmoreleonard.com/index.php?/TheCompleteWorks", "year": 2004, "label": "Hardcover"}, {"format": "paperback", "file": "elmore-leonard-the-complete-western-stories-of-elmore-leonard-paperback.jpg", "source": "https://www.thriftbooks.com/w/the-complete-western-stories-of-elmore-leonard_elmore-leonard/288009/?resultid=f5217cf4-882d-48d8-ae99-86e4e56d86e7", "year": 2007, "label": "Trade"}], "Elmore Leonard::The Hot Kid": [{"format": "hardcover", "file": "elmore-leonard-the-hot-kid-hardcover.jpg", "source": "https://upload.wikimedia.org/wikipedia/en/d/da/The_Hot_Kid.jpg", "year": 2005, "label": "Hardcover"}, {"format": "paperback", "file": "elmore-leonard-the-hot-kid-paperback.jpg", "source": "https://mysteryfile.com/blog/index.php?s=mysteryfile&paged=314", "year": 2006, "label": "Mass Market"}], "Elmore Leonard::Up in Honey's Room": [{"format": "hardcover", "file": "elmore-leonard-up-in-honeys-room-hardcover.jpg", "source": "https://elmoreleonard.com/index.php?/TheCompleteWorks", "year": 2007, "label": "Hardcover"}, {"format": "paperback", "file": "elmore-leonard-up-in-honeys-room-paperback.jpg", "source": "https://geeksofdoom.com/2008/05/08/book-review-up-in-honeys-room", "year": 2008, "label": "Mass Market"}], "Elmore Leonard::Comfort to the Enemy": [{"format": "hardcover", "file": "elmore-leonard-comfort-to-the-enemy-hardcover.jpg", "source": "https://elmoreleonard.com/index.php?/TheCompleteWorks", "year": 2009, "label": "Hardcover"}, {"format": "paperback", "file": "elmore-leonard-comfort-to-the-enemy-paperback.jpg", "source": "https://www.elmoreleonard.com/index.php?/weblog/more/djibouti_djibouti_djibouti_djibouti", "year": 2010, "label": "Trade"}], "Elmore Leonard::Road Dogs": [{"format": "hardcover", "file": "elmore-leonard-road-dogs-hardcover.jpg", "source": "https://upload.wikimedia.org/wikipedia/en/e/e4/RoadDogsNovel.jpg", "year": 2009, "label": "Hardcover"}], "Elmore Leonard::Djibouti": [{"format": "hardcover", "file": "elmore-leonard-djibouti-hardcover.jpg", "source": "https://en.wikipedia.org/wiki/Djibouti_(novel)", "year": 2010, "label": "Hardcover"}], "Elmore Leonard::Raylan": [{"format": "hardcover", "file": "elmore-leonard-raylan-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780062119469-us.jpg", "year": 2012, "label": "Hardcover"}], "Elmore Leonard::Charlie Martz and Other Stories": [{"format": "hardcover", "file": "elmore-leonard-charlie-martz-and-other-stories-hardcover.jpg", "source": "https://www.kirkusreviews.com/book-reviews/elmore-leonard/charlie-martz-and-other-stories/?page=26", "year": 2015, "label": "Hardcover"}, {"format": "paperback", "file": "elmore-leonard-charlie-martz-and-other-stories-paperback.jpg", "source": "https://WWW.PUBLISHERSWEEKLY.COM/9780062364920", "year": 2016, "label": "Trade"}]});
 Object.assign(bookCovers,{"Frederick Forsyth::The Day of the Jackal": [{"format": "paperback", "file": "frederick-forsyth-the-day-of-the-jackal-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780553142808-us.jpg", "year": 1972, "label": "Mass Market"}], "Frederick Forsyth::The Odessa File": [{"format": "hardcover", "file": "frederick-forsyth-the-odessa-file-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780670520428-us.jpg", "year": 1972, "label": "Hardcover"}], "Frederick Forsyth::The Dogs of War": [{"format": "hardcover", "file": "frederick-forsyth-the-dogs-of-war-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780670277537-us.jpg", "year": 1974, "label": "Hardcover"}], "Frederick Forsyth::The Devil's Alternative": [{"format": "hardcover", "file": "frederick-forsyth-the-devils-alternative-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780670270811-us.jpg", "year": 1979, "label": "Hardcover"}], "Frederick Forsyth::The Negotiator": [{"format": "hardcover", "file": "frederick-forsyth-the-negotiator-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780553053616-us.jpg", "year": 1989, "label": "Hardcover"}], "Frederick Forsyth::The Fist of God": [{"format": "paperback", "file": "frederick-forsyth-the-fist-of-god-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780553572421-us.jpg", "year": 1995, "label": "Mass Market"}, {"format": "hardcover", "file": "frederick-forsyth-the-fist-of-god-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780553091267-us.jpg", "year": 1994, "label": "Hardcover"}], "Frederick Forsyth::Icon": [{"format": "paperback", "file": "frederick-forsyth-icon-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780553574609-us.jpg", "year": 1997, "label": "Mass Market"}, {"format": "hardcover", "file": "frederick-forsyth-icon-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780553091281-us.jpg", "year": 1996, "label": "Hardcover"}], "Frederick Forsyth::The Phantom of Manhattan": [{"format": "paperback", "file": "frederick-forsyth-the-phantom-of-manhattan-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780312975852-us.jpg", "year": 2000, "label": "Mass Market"}, {"format": "hardcover", "file": "frederick-forsyth-the-phantom-of-manhattan-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780312246563-us.jpg", "year": 1999, "label": "Hardcover"}], "Frederick Forsyth::The Veteran": [{"format": "paperback", "file": "frederick-forsyth-the-veteran-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780312983420-us.jpg", "year": 2003, "label": "Mass Market"}], "Frederick Forsyth::Avenger": [{"format": "paperback", "file": "frederick-forsyth-avenger-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780312997229-us.jpg", "year": 2004, "label": "Mass Market"}, {"format": "hardcover", "file": "frederick-forsyth-avenger-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780312319519-us.jpg", "year": 2003, "label": "Hardcover"}], "Frederick Forsyth::The Afghan": [{"format": "paperback", "file": "frederick-forsyth-the-afghan-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451221834-us.jpg", "year": 2007, "label": "Mass Market"}, {"format": "hardcover", "file": "frederick-forsyth-the-afghan-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780399153945-us.jpg", "year": 2006, "label": "Hardcover"}], "Frederick Forsyth::The Cobra": [{"format": "paperback", "file": "frederick-forsyth-the-cobra-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451233561-us.jpg", "year": 2011, "label": "Mass Market"}, {"format": "hardcover", "file": "frederick-forsyth-the-cobra-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780399156809-us.jpg", "year": 2010, "label": "Hardcover"}], "Frederick Forsyth::The Kill List": [{"format": "paperback", "file": "frederick-forsyth-the-kill-list-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780451467638-us.jpg", "year": 2014, "label": "Mass Market"}, {"format": "hardcover", "file": "frederick-forsyth-the-kill-list-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780399165276-us.jpg", "year": 2013, "label": "Hardcover"}], "Frederick Forsyth::The Fox": [{"format": "paperback", "file": "frederick-forsyth-the-fox-paperback.jpg", "source": "https://pictures.abebooks.com/isbn/9780525538431-us.jpg", "year": 2019, "label": "Mass Market"}, {"format": "hardcover", "file": "frederick-forsyth-the-fox-hardcover.jpg", "source": "https://pictures.abebooks.com/isbn/9780525538424-us.jpg", "year": 2018, "label": "Hardcover"}]});
+
+Object.assign(bookCovers,{
+ "James Hadley Chase::No Orchids for Miss Blandish": [
+  {
+   "format": "hardcover",
+   "file": "james-hadley-chase-no-orchids-for-miss-blandish-hardcover.jpg",
+   "source": "https://www.abebooks.com/first-edition/Orchids-Miss-Blandish-CHASE-James-Hadley/30160926964/bd",
+   "year": 1942,
+   "label": "Hardcover"
+  }
+ ],
+ "James Hadley Chase::You're Lonely When You're Dead": [
+  {
+   "format": "paperback",
+   "file": "james-hadley-chase-youre-lonely-when-youre-dead-paperback.jpg",
+   "source": "https://www.abebooks.com/first-edition/Lonely-when-dead-JAMES-HADLEY-CHASE/31577324034/bd",
+   "year": 1951,
+   "label": "Mass Market"
+  }
+ ],
+ "James Hadley Chase::The Flesh of the Orchid": [
+  {
+   "format": "paperback",
+   "file": "james-hadley-chase-the-flesh-of-the-orchid-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780671757175-us.jpg",
+   "year": 1972,
+   "label": "Mass Market"
+  }
+ ],
+ "James Hadley Chase::The Double Shuffle": [
+  {
+   "format": "paperback",
+   "file": "james-hadley-chase-the-double-shuffle-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780451011121-us.jpg",
+   "year": 1954,
+   "label": "Mass Market"
+  }
+ ],
+ "James Hadley Chase::There's Always a Price Tag": [
+  {
+   "format": "paperback",
+   "file": "james-hadley-chase-theres-always-a-price-tag-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780671757380-us.jpg",
+   "year": 1973,
+   "label": "Mass Market"
+  }
+ ],
+ "James Hadley Chase::Come Easy, Go Easy": [
+  {
+   "format": "paperback",
+   "file": "james-hadley-chase-come-easy-go-easy-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780671779276-us.jpg",
+   "year": 1974,
+   "label": "Mass Market"
+  }
+ ],
+ "James Hadley Chase::Just Another Sucker": [
+  {
+   "format": "paperback",
+   "file": "james-hadley-chase-just-another-sucker-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780671779344-us.jpg",
+   "year": 1974,
+   "label": "Mass Market"
+  }
+ ],
+ "James Hadley Chase::Tell It to the Birds": [
+  {
+   "format": "paperback",
+   "file": "james-hadley-chase-tell-it-to-the-birds-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780671777647-us.jpg",
+   "year": 1974,
+   "label": "Mass Market"
+  }
+ ],
+ "James Hadley Chase::The Way the Cookie Crumbles": [
+  {
+   "format": "paperback",
+   "file": "james-hadley-chase-the-way-the-cookie-crumbles-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780671779221-us.jpg",
+   "year": 1974,
+   "label": "Mass Market"
+  }
+ ],
+ "James Hadley Chase::Cade": [
+  {
+   "format": "paperback",
+   "file": "james-hadley-chase-cade-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780671757366-us.jpg",
+   "year": 1973,
+   "label": "Mass Market"
+  }
+ ],
+ "James Hadley Chase::The Whiff of Money": [
+  {
+   "format": "paperback",
+   "file": "james-hadley-chase-the-whiff-of-money-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780671757182-us.jpg",
+   "year": 1972,
+   "label": "Mass Market"
+  }
+ ],
+ "James Hadley Chase::You Have Yourself a Deal": [
+  {
+   "format": "paperback",
+   "file": "james-hadley-chase-you-have-yourself-a-deal-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780802730985-us.jpg",
+   "year": 1984,
+   "label": "Trade"
+  }
+ ]
+});
+
+Object.assign(bookCovers,{
+ "Frederik Pohl::A Town Is Drowning": [
+  {
+   "file": "frederik-pohl-a-town-is-drowning-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1955,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?287029"
+  },
+  {
+   "file": "frederik-pohl-a-town-is-drowning-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1955,
+   "source": "https://www.abebooks.co.uk/first-edition/Town-Drowning-Ballantine-Book-%23123-Pohl/32174886872/bd"
+  }
+ ],
+ "Frederik Pohl::Gladiator-at-Law": [
+  {
+   "file": "frederik-pohl-gladiator-at-law-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1955,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?15491"
+  },
+  {
+   "file": "frederik-pohl-gladiator-at-law-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1955,
+   "source": "https://www.abebooks.com/first-edition/GLADIATOR-AT-LAW-Pohl-Frederik-Cyril-M-Kornbluth/32107470286/bd"
+  }
+ ],
+ "Frederik Pohl::Preferred Risk": [
+  {
+   "file": "frederik-pohl-preferred-risk-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1962,
+   "source": "https://isfdb.org/cgi-bin/title.cgi?188725"
+  },
+  {
+   "file": "frederik-pohl-preferred-risk-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1955,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?26566"
+  }
+ ],
+ "Frederik Pohl::Search the Sky": [
+  {
+   "file": "frederik-pohl-search-the-sky-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1954,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?29367"
+  },
+  {
+   "file": "frederik-pohl-search-the-sky-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1954,
+   "source": "https://www.abebooks.com/first-edition/Search-Sky-Frederik-Pohl-Kornbluth-Ballantine/30858177719/bd"
+  }
+ ],
+ "Frederik Pohl::The Man of Cold Rages": [
+  {
+   "file": "frederik-pohl-the-man-of-cold-rages-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1958,
+   "source": "https://www.abebooks.com/first-edition/MAN-COLD-RAGES-Pyramid-G368-Park/16799242424/bd"
+  }
+ ],
+ "Frederik Pohl::The Space Merchants": [
+  {
+   "file": "frederik-pohl-the-space-merchants-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1953,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?140901"
+  },
+  {
+   "file": "frederik-pohl-the-space-merchants-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1953,
+   "source": "https://www.abebooks.com/first-edition/Space-Merchants-Frederik-Pohl-C.M-Kornbluth/15142898867/bd"
+  }
+ ],
+ "Frederik Pohl::Undersea City": [
+  {
+   "file": "frederik-pohl-undersea-city-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1971,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?3521"
+  },
+  {
+   "file": "frederik-pohl-undersea-city-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1958,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?52760"
+  }
+ ],
+ "Frederik Pohl::Undersea Fleet": [
+  {
+   "file": "frederik-pohl-undersea-fleet-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1971,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?3520"
+  },
+  {
+   "file": "frederik-pohl-undersea-fleet-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1956,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?3520"
+  }
+ ],
+ "Frederik Pohl::Undersea Quest": [
+  {
+   "file": "frederik-pohl-undersea-quest-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1971,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?3519"
+  }
+ ],
+ "Frederik Pohl::Wolfbane": [
+  {
+   "file": "frederik-pohl-wolfbane-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1975,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?3980"
+  }
+ ],
+ "Frederik Pohl::The Man Who Ate the World": [
+  {
+   "file": "frederik-pohl-the-man-who-ate-the-world-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1960,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?43763"
+  }
+ ],
+ "Frederik Pohl::Rogue Star": [
+  {
+   "file": "frederik-pohl-rogue-star-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1969,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?3518"
+  }
+ ],
+ "Frederik Pohl::The Age of the Pussyfoot": [
+  {
+   "file": "frederik-pohl-the-age-of-the-pussyfoot-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1969,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?35045"
+  }
+ ],
+ "Frederik Pohl::Beyond the Blue Event Horizon": [
+  {
+   "file": "frederik-pohl-beyond-the-blue-event-horizon-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1980,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780345286444"
+  },
+  {
+   "file": "frederik-pohl-beyond-the-blue-event-horizon-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1980,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780345275356"
+  }
+ ],
+ "Frederik Pohl::Critical Mass": [
+  {
+   "file": "frederik-pohl-critical-mass-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1977,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780553109481"
+  }
+ ],
+ "Frederik Pohl::Day Million": [
+  {
+   "file": "frederik-pohl-day-million-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1970,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780345019394"
+  }
+ ],
+ "Frederik Pohl::Farthest Star": [
+  {
+   "file": "frederik-pohl-farthest-star-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1975,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780345243300"
+  }
+ ],
+ "Frederik Pohl::Gateway": [
+  {
+   "file": "frederik-pohl-gateway-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1978,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?261027"
+  },
+  {
+   "file": "frederik-pohl-gateway-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1977,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780312317805"
+  }
+ ],
+ "Frederik Pohl::Gold at the Starbow's End": [
+  {
+   "file": "frederik-pohl-gold-at-the-starbow-s-end-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1972,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780345027757"
+  }
+ ],
+ "Frederik Pohl::In the Problem Pit": [
+  {
+   "file": "frederik-pohl-in-the-problem-pit-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1976,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780553088571"
+  }
+ ],
+ "Frederik Pohl::Jem": [
+  {
+   "file": "frederik-pohl-jem-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1979,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780312441555"
+  },
+  {
+   "file": "frederik-pohl-jem-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1980,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780553131345"
+  }
+ ],
+ "Frederik Pohl::Man Plus": [
+  {
+   "file": "frederik-pohl-man-plus-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1976,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780394486765"
+  },
+  {
+   "file": "frederik-pohl-man-plus-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1977,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780553107791"
+  }
+ ],
+ "Frederik Pohl::Practical Politics 1972": [
+  {
+   "file": "frederik-pohl-practical-politics-1972-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1971,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780345023636"
+  }
+ ],
+ "Frederik Pohl::The Best of Frederik Pohl": [
+  {
+   "file": "frederik-pohl-the-best-of-frederik-pohl-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1975,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?35783"
+  },
+  {
+   "file": "frederik-pohl-the-best-of-frederik-pohl-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1975,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780345245076"
+  }
+ ],
+ "Frederik Pohl::The Early Pohl": [
+  {
+   "file": "frederik-pohl-the-early-pohl-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1976,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780385110143"
+  }
+ ],
+ "Frederik Pohl::The Way the Future Was": [
+  {
+   "file": "frederik-pohl-the-way-the-future-was-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1978,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780345277145"
+  },
+  {
+   "file": "frederik-pohl-the-way-the-future-was-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1979,
+   "source": "https://www.abebooks.com/servlet/SearchResults?isbn=9780345260598"
+  }
+ ],
+ "Frederik Pohl::Before the Universe": [
+  {
+   "file": "frederik-pohl-before-the-universe-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1980,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?3898+c"
+  }
+ ],
+ "Frederik Pohl::The Cool War": [
+  {
+   "file": "frederik-pohl-the-cool-war-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1981,
+   "source": "https://isfdb.org/cgi-bin/pl.cgi?37503"
+  },
+  {
+   "file": "frederik-pohl-the-cool-war-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1982,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?275967"
+  }
+ ],
+ "Frederik Pohl::Syzygy": [
+  {
+   "file": "frederik-pohl-syzygy-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1982,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?34177+c"
+  }
+ ],
+ "Frederik Pohl::Planets Three": [
+  {
+   "file": "frederik-pohl-planets-three-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1982,
+   "source": "https://www.abaa.org/book/1780649827"
+  }
+ ],
+ "Frederik Pohl::Starburst": [
+  {
+   "file": "frederik-pohl-starburst-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1982,
+   "source": "https://www.abebooks.com/9780345301956/Starburst-Pohl-Frederik-0345301951/plp"
+  },
+  {
+   "file": "frederik-pohl-starburst-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1983,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?1125"
+  }
+ ],
+ "Frederik Pohl::Wall Around a Star": [
+  {
+   "file": "frederik-pohl-wall-around-a-star-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1983,
+   "source": "https://isfdb.org/cgi-bin/pl.cgi?53668"
+  }
+ ],
+ "Frederik Pohl::Midas World": [
+  {
+   "file": "frederik-pohl-midas-world-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1983,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?29636"
+  },
+  {
+   "file": "frederik-pohl-midas-world-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1984,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?22093+c"
+  }
+ ],
+ "Frederik Pohl::Heechee Rendezvous": [
+  {
+   "file": "frederik-pohl-heechee-rendezvous-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1984,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?1801"
+  },
+  {
+   "file": "frederik-pohl-heechee-rendezvous-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1985,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?16734+c"
+  }
+ ],
+ "Frederik Pohl::The Merchants' War": [
+  {
+   "file": "frederik-pohl-the-merchants-war-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1984,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?44066"
+  },
+  {
+   "file": "frederik-pohl-the-merchants-war-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1986,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?44073"
+  }
+ ],
+ "Frederik Pohl::The Years of the City": [
+  {
+   "file": "frederik-pohl-the-years-of-the-city-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1984,
+   "source": "https://www.abebooks.com/9780671499402/Years-City-Pohl-Frederik-0671499408/plp"
+  },
+  {
+   "file": "frederik-pohl-the-years-of-the-city-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1985,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?349479+c"
+  }
+ ],
+ "Frederik Pohl::Pohlstars": [
+  {
+   "file": "frederik-pohl-pohlstars-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1984,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?26371+c"
+  }
+ ],
+ "Frederik Pohl::Black Star Rising": [
+  {
+   "file": "frederik-pohl-black-star-rising-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1985,
+   "source": "https://isfdb.org/cgi-bin/pl.cgi?4685"
+  },
+  {
+   "file": "frederik-pohl-black-star-rising-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1986,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?11910"
+  }
+ ],
+ "Frederik Pohl::The Coming of the Quantum Cats": [
+  {
+   "file": "frederik-pohl-the-coming-of-the-quantum-cats-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1986,
+   "source": "https://isfdb.stoecker.eu/cgi-bin/pl.cgi?37376"
+  }
+ ],
+ "Frederik Pohl::Terror": [
+  {
+   "file": "frederik-pohl-terror-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1986,
+   "source": "https://isfdb.org/cgi-bin/pl.cgi?34802"
+  }
+ ],
+ "Frederik Pohl::The Annals of the Heechee": [
+  {
+   "file": "frederik-pohl-the-annals-of-the-heechee-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1987,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?35210"
+  },
+  {
+   "file": "frederik-pohl-the-annals-of-the-heechee-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1988,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?35207"
+  }
+ ],
+ "Frederik Pohl::Chernobyl": [
+  {
+   "file": "frederik-pohl-chernobyl-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1987,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?15651"
+  },
+  {
+   "file": "frederik-pohl-chernobyl-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1988,
+   "source": "https://www.abebooks.com/9780553271935/Chernobyl-Novel-Pohl-Frederick-0553271938/plp"
+  }
+ ],
+ "Frederik Pohl::Our Best": [
+  {
+   "file": "frederik-pohl-our-best-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1987,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?656910"
+  }
+ ],
+ "Frederik Pohl::Narabedla, Ltd.": [
+  {
+   "file": "frederik-pohl-narabedla-ltd-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1988,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?11908+0"
+  },
+  {
+   "file": "frederik-pohl-narabedla-ltd-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1989,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?23403+f"
+  }
+ ],
+ "Frederik Pohl::Land's End": [
+  {
+   "file": "frederik-pohl-land-s-end-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1988,
+   "source": "https://www.abebooks.com/9780312930714/Lands-End-Pohl-Frederik-Williamson-0312930712/plp"
+  },
+  {
+   "file": "frederik-pohl-land-s-end-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1989,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?19917"
+  }
+ ],
+ "Frederik Pohl::The Day the Martians Came": [
+  {
+   "file": "frederik-pohl-the-day-the-martians-came-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1988,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?38105+c"
+  },
+  {
+   "file": "frederik-pohl-the-day-the-martians-came-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1989,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?182553+c"
+  }
+ ],
+ "Frederik Pohl::Homegoing": [
+  {
+   "file": "frederik-pohl-homegoing-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1989,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?17212+f"
+  },
+  {
+   "file": "frederik-pohl-homegoing-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1990,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?17209"
+  }
+ ],
+ "Frederik Pohl::The World at the End of Time": [
+  {
+   "file": "frederik-pohl-the-world-at-the-end-of-time-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1990,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?50465"
+  },
+  {
+   "file": "frederik-pohl-the-world-at-the-end-of-time-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1991,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?421873+f"
+  }
+ ],
+ "Frederik Pohl::The Gateway Trip": [
+  {
+   "file": "frederik-pohl-the-gateway-trip-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1990,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?40436"
+  },
+  {
+   "file": "frederik-pohl-the-gateway-trip-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1992,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?188285+c"
+  }
+ ],
+ "Frederik Pohl::The Singers of Time": [
+  {
+   "file": "frederik-pohl-the-singers-of-time-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1991,
+   "source": "https://www.abebooks.com/9780385265072/Singers-Time-Williamson-Jack-Pohl-0385265077/plp"
+  },
+  {
+   "file": "frederik-pohl-the-singers-of-time-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1991,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?47335"
+  }
+ ],
+ "Frederik Pohl::Our Angry Earth": [
+  {
+   "file": "frederik-pohl-our-angry-earth-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1991,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?102893"
+  },
+  {
+   "file": "frederik-pohl-our-angry-earth-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1993,
+   "source": "https://www.abebooks.com/9780812520965/Angry-Earth-Asimov-Isaac-9780812520/plp"
+  }
+ ],
+ "Frederik Pohl::Stopping at Slowyear": [
+  {
+   "file": "frederik-pohl-stopping-at-slowyear-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1992,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?33329"
+  },
+  {
+   "file": "frederik-pohl-stopping-at-slowyear-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1992,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?33327"
+  }
+ ],
+ "Frederik Pohl::Outnumbering the Dead": [
+  {
+   "file": "frederik-pohl-outnumbering-the-dead-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1992,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?380381"
+  }
+ ],
+ "Frederik Pohl::All the Lives He Led": [
+  {
+   "file": "frederik-pohl-all-the-lives-he-led-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2011,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?343114+f"
+  },
+  {
+   "file": "frederik-pohl-all-the-lives-he-led-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2012,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?365233"
+  }
+ ],
+ "Frederik Pohl::Chasing Science": [
+  {
+   "file": "frederik-pohl-chasing-science-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2000,
+   "source": "https://www.abebooks.com/9780312867119/Chasing-Science-Spectator-Sport-Pohl-9780312862/plp"
+  }
+ ],
+ "Frederik Pohl::Mars Plus": [
+  {
+   "file": "frederik-pohl-mars-plus-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1994,
+   "source": "https://www.abebooks.com/first-edition/Mars-Pohl-Frederik-Thomas-T-Baen/31085849963/bd"
+  },
+  {
+   "file": "frederik-pohl-mars-plus-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1995,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32516045299"
+  }
+ ],
+ "Frederik Pohl::Mining the Oort": [
+  {
+   "file": "frederik-pohl-mining-the-oort-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1992,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?1518"
+  },
+  {
+   "file": "frederik-pohl-mining-the-oort-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1993,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?22316+c"
+  }
+ ],
+ "Frederik Pohl::O Pioneer!": [
+  {
+   "file": "frederik-pohl-o-pioneer-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1998,
+   "source": "https://www.abebooks.com/9780312861643/Pioneer-Pohl-Frederik-0312861648/plp"
+  },
+  {
+   "file": "frederik-pohl-o-pioneer-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1999,
+   "source": "https://www.abebooks.com/9780812545449/Pioneer-Pohl-Frederik-0812545443/plp"
+  }
+ ],
+ "Frederik Pohl::Platinum Pohl": [
+  {
+   "file": "frederik-pohl-platinum-pohl-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2005,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?23423"
+  }
+ ],
+ "Frederik Pohl::The Boy Who Would Live Forever": [
+  {
+   "file": "frederik-pohl-the-boy-who-would-live-forever-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2004,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?153224"
+  },
+  {
+   "file": "frederik-pohl-the-boy-who-would-live-forever-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2005,
+   "source": "https://isfdb.stoecker.eu/cgi-bin/pl.cgi?72975"
+  }
+ ],
+ "Frederik Pohl::The Far Shore of Time": [
+  {
+   "file": "frederik-pohl-the-far-shore-of-time-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1999,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?39612+f"
+  },
+  {
+   "file": "frederik-pohl-the-far-shore-of-time-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2000,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?645231"
+  }
+ ],
+ "Frederik Pohl::The Last Theorem": [
+  {
+   "file": "frederik-pohl-the-last-theorem-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2008,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?259244+c"
+  },
+  {
+   "file": "frederik-pohl-the-last-theorem-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 2009,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?870588"
+  }
+ ],
+ "Frederik Pohl::The Other End of Time": [
+  {
+   "file": "frederik-pohl-the-other-end-of-time-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1996,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?44923"
+  },
+  {
+   "file": "frederik-pohl-the-other-end-of-time-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1997,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?44924+c"
+  }
+ ],
+ "Frederik Pohl::The Siege of Eternity": [
+  {
+   "file": "frederik-pohl-the-siege-of-eternity-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1997,
+   "source": "https://www.abebooks.com/9780312863753/Siege-Eternity-Pohl-Frederik-0312863756/plp"
+  },
+  {
+   "file": "frederik-pohl-the-siege-of-eternity-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1998,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?47201+c"
+  }
+ ],
+ "Frederik Pohl::The Voices of Heaven": [
+  {
+   "file": "frederik-pohl-the-voices-of-heaven-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1994,
+   "source": "https://www.abebooks.com/9780312856434/Voices-Heaven-Pohl-Frederik-0312856431/plp"
+  },
+  {
+   "file": "frederik-pohl-the-voices-of-heaven-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1995,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?49412"
+  }
+ ],
+ "Frederik Pohl::Alternating Currents": [
+  {
+   "file": "frederik-pohl-alternating-currents-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1956,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?299358"
+  },
+  {
+   "file": "frederik-pohl-alternating-currents-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1956,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?2308"
+  }
+ ],
+ "Frederik Pohl::Slave Ship": [
+  {
+   "file": "frederik-pohl-slave-ship-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1957,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?30799"
+  },
+  {
+   "file": "frederik-pohl-slave-ship-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1957,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?140871"
+  }
+ ],
+ "Frederik Pohl::The Case Against Tomorrow": [
+  {
+   "file": "frederik-pohl-the-case-against-tomorrow-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1957,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?36784"
+  }
+ ],
+ "Frederik Pohl::Tomorrow Times Seven": [
+  {
+   "file": "frederik-pohl-tomorrow-times-seven-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1959,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?51958"
+  }
+ ],
+ "Frederik Pohl::Drunkard's Walk": [
+  {
+   "file": "frederik-pohl-drunkard-s-walk-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1960,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?11536"
+  }
+ ],
+ "Frederik Pohl::Tiberius": [
+  {
+   "file": "frederik-pohl-tiberius-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1960,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?51350"
+  }
+ ],
+ "Frederik Pohl::Turn Left at Thursday": [
+  {
+   "file": "frederik-pohl-turn-left-at-thursday-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1961,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?52488"
+  }
+ ],
+ "Frederik Pohl::The Wonder Effect": [
+  {
+   "file": "frederik-pohl-the-wonder-effect-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1962,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?50381"
+  }
+ ],
+ "Frederik Pohl::The Abominable Earthman": [
+  {
+   "file": "frederik-pohl-the-abominable-earthman-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1963,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?34973"
+  }
+ ],
+ "Frederik Pohl::The Reefs of Space": [
+  {
+   "file": "frederik-pohl-the-reefs-of-space-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1964,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?45991"
+  }
+ ],
+ "Frederik Pohl::Starchild": [
+  {
+   "file": "frederik-pohl-starchild-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1965,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?32918"
+  }
+ ],
+ "Frederik Pohl::A Plague of Pythons": [
+  {
+   "file": "frederik-pohl-a-plague-of-pythons-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1965,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?281905"
+  }
+ ],
+ "Frederik Pohl::Digits and Dastards": [
+  {
+   "file": "frederik-pohl-digits-and-dastards-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1966,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?331810"
+  }
+ ]
+});

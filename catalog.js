@@ -9050,3 +9050,2940 @@ Object.assign(authorSources,{"Frederick Forsyth":"https://en.wikipedia.org/wiki/
   additionalGenreTags[workId]=genres;
  }
 }
+
+// ---- James Hadley Chase edition records (added 2026-12-21) ----
+// Chase's 90 titles were already catalogued; this block adds the first US
+// hardcover and first US mass-market paperback edition records for each.
+// Research: Bear Alley (Steve Holland) Chase bibliography, Open Library,
+// Google Books, WorldCat/library catalogues (incl. the UB Kelley Collection),
+// Kirkus, Mystery*File and AbeBooks/Biblio dealer listings, reconciled per
+// title. Chase was UK-first (Jarrolds/Robert Hale) and most titles never had
+// a US hardcover; many had no US edition at all. Those slots are honest
+// null-field records whose points state the UK first as context and name the
+// sources swept — they are not US editions. Canadian Harlequin/White Circle
+// paperbacks are documented in points where they precede any US paperback
+// but are never counted as US editions. Audit amendments: the ISBNs Google
+// Books attaches to Want to Stay Alive? trace to two other Chase titles and
+// were removed from that record; the AbeBooks image for I Would Rather Stay
+// Poor's ISBN shows the Corgi edition (no cover installed); One Bright
+// Summer Morning's ISBN image is a publisher placeholder (no cover
+// installed); You Have Yourself a Deal's Walker paperback is recorded as
+// the trade paperback it is, no US mass-market edition existing.
+{
+ const author="James Hadley Chase";
+ const chaseRecords={
+ "No Orchids for Miss Blandish": [
+  {
+   "role": "first-hardcover",
+   "year": 1942,
+   "publisher": "Howell, Soskin",
+   "format": "Hardcover",
+   "country": "US",
+   "pages": 254,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US edition: Howell, Soskin, New York, 1942, 254 pp. (Open Library OL6431741M; Heritage Auctions calls it 'First American edition', publisher's greenish-blue cloth, spine lettered in red, 254 [2] pp.). UK first is Jarrolds, London, May 1939 (context only, not a US edition). TEXT WARNING: the 1942 US text is the 1st revision, based on the Chase/Nesbitt stage adaptation, not the unexpurgated 1939 text (Bear Alley). First printing identified by Howell, Soskin 1942 title page and no later-printing statement on copyright page, per dealer listings opened (AbeBooks/Peter Harrington); no separate points reference was opened, so treat points as dealer-stated.",
+   "pointsSource": "https://openlibrary.org/books/OL6431741M/No_orchids_for_Miss_Blandish",
+   "source": "https://openlibrary.org/books/OL6431741M/No_orchids_for_Miss_Blandish",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1948,
+   "publisher": "Avon",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US paperback verified as a retitled digest: The Villain and the Virgin, Avon Monthly Novel #4, 1948 (eBay seller listing for Avon Monthly Novel #4, digest-sized, US; philsp.com Avon Monthly Novel index lists No.4, 1948, The Villain and the Virgin). CONFLICT: the same retitled text also appeared as Novel Library #11, 1949 (Alamy caption; jottings.ca notes 'Diversey (Avon), 1948, 1949, as The Villain and the Virgin' and that the 1948 Novel Library and 1951 Avon No Orchids are the same revised/edited text). Bear Alley and Mysteryfile instead list the first US paperback under the original title as Avon, 1961 (the 2nd, 1961 revision) and do not list the 1948 retitle, so the 1948 record is provisional. Pages, catalog price not verified; catalog number is the Avon Monthly Novel issue number.",
+   "pointsSource": "https://www.ebay.ie/itm/226878889790?itmmeta=01KC06EANY0KWRVPJQ6Z38YEN6&hash=item34d3091f3e:g:VxMAAeSwA-dofjyb",
+   "source": "https://www.ebay.ie/itm/226878889790?itmmeta=01KC06EANY0KWRVPJQ6Z38YEN6&hash=item34d3091f3e:g:VxMAAeSwA-dofjyb",
+   "verification": "provisional"
+  }
+ ],
+ "The Dead Stay Dumb": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, Wikipedia bibliography): the first edition is UK-only (see points). Later US reprints, where any, are trade paperbacks, not hardcovers. First-printing points cannot be verified for an edition that was not found. UK first: Jarrolds, London, Jan 1940 (Bear Alley gives Jan 1940, though catalog year is 1939).",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1952,
+   "publisher": "Eton",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": "E-112",
+   "price": null,
+   "points": "First US edition of any kind found is this paperback, retitled Kiss My Fist!: Eton E-112, New York, 1952 (Bear Alley: 'as Kiss My Fist!, New York, Eton E-112, 1952'; Open Library OL25336548M: Kiss My Fist!, 1952, Eton, Paperback). It is the revised (1943 Jarrolds) text per Bear Alley. A CGC forum listing calls a copy 'Second Printing May 1952', so a first printing would be the E-112 issue without a second-printing statement; no dedicated points source was opened, so first-printing identification beyond imprint/number is unverified. Pages and cover price not verified.",
+   "pointsSource": "https://openlibrary.org/books/OL25336548M/Kiss_My_Fist%21",
+   "source": "https://openlibrary.org/books/OL25336548M/Kiss_My_Fist%21",
+   "verification": "source-reviewed"
+  }
+ ],
+ "He Won't Need It Now": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, Wikipedia bibliography): the first edition is UK-only (see points). Later US reprints, where any, are trade paperbacks, not hardcovers. First-printing points cannot be verified for an edition that was not found. UK first: as James L. Docherty, Rich & Cowan, London, Nov 1939 (Bear Alley). First US publication found is the Stark House Press trade-paperback combined edition He Won't Need It Now / The Dead Stay Dumb (2016, ISBN 9781944520076), which is not a hardcover and not a mass-market paperback.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, dealer listings): UK paperbacks (Panther/Corgi) and Canadian paperbacks (Harlequin/White Circle, Toronto) are not US editions. First-printing points cannot be verified for an edition that was not found. First US publication found is the Stark House Press trade-paperback combined edition (2016), not a mass-market paperback.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  }
+ ],
+ "Lady, Here's Your Wreath": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, Wikipedia bibliography): the first edition is UK-only (see points). Later US reprints, where any, are trade paperbacks, not hardcovers. First-printing points cannot be verified for an edition that was not found. UK first: as Raymond Marshall, Jarrolds, London, May 1940 (Bear Alley). First US publication found is the Stark House Press trade-paperback combined edition Lady--Here's Your Wreath / Miss Callaghan Comes to Grief (2016, ISBN 9781944520083).",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, dealer listings): UK paperbacks (Panther/Corgi) and Canadian paperbacks (Harlequin/White Circle, Toronto) are not US editions. First-printing points cannot be verified for an edition that was not found. Stark House 2016 combined edition is a trade paperback, not a mass-market paperback.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  }
+ ],
+ "Twelve Chinks and a Woman": [
+  {
+   "role": "first-hardcover",
+   "year": 1941,
+   "publisher": "Howell, Soskin",
+   "format": "Hardcover",
+   "country": "US",
+   "pages": 260,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US edition: Howell, Soskin, New York, 1941, 260 pp. (Open Library OL6420167M: 1941, Howell, Soskin, 260 pp., LCCN 41014542; viaLibri dealer listing calls it 'Sharp First US Edition', 260 pp.). UK first is Jarrolds, London, Aug 1940 (context only). First-printing points not verified in a dedicated points source opened; identification is by the 1941 Howell, Soskin imprint only.",
+   "pointsSource": "https://openlibrary.org/books/OL6420167M/Twelve_Chinks_and_a_woman",
+   "source": "https://openlibrary.org/books/OL6420167M/Twelve_Chinks_and_a_woman",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1942,
+   "publisher": "Handi-Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": "3",
+   "price": null,
+   "points": "First US paperback: as 12 Chinks and a Woman, Handi-Books #3, Quinn Publishing, New York, 1942 (Bear Alley; Bookscans Handi-Books numerical list: '(3) Chase, James Hadley 12 Chinks and a Woman 1942', Quinn Publishing Co., 110 E. 42nd St., New York; early Handi-Books were saddle-stapled paperbacks priced 15 cents and most titles were abridged until the price rose - see Bookscans notes, so this issue is likely abridged). CONFLICT: a Waverly Books dealer list calls an Avon copy (c. mid-1940s) the 'FIRST paperback printing', and Mysteryfile lists Avon Monthly Novel #7, 1948 as the US digest paperback, ignoring Handi-Books; Handi-Books #3 (1942) predates both and is documented by two sources opened, but the conflict is flagged and the record is provisional. Later US retitle: The Doll's Bad News is the UK Panther 1970 title, not a US edition.",
+   "pointsSource": "http://bookscans.com/Publishers/krjohnson/defunctpages/Handi_Books.pdf",
+   "source": "http://bookscans.com/Publishers/krjohnson/defunctpages/Handi_Books.pdf",
+   "verification": "provisional"
+  }
+ ],
+ "Miss Callaghan Comes to Grief": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, Wikipedia bibliography): the first edition is UK-only (see points). Later US reprints, where any, are trade paperbacks, not hardcovers. First-printing points cannot be verified for an edition that was not found. UK first: Jarrolds, London, Mar 1941 (Bear Alley); the book was banned in the UK and Chase/Jarrolds were fined (Wikipedia/Get a Load search results). Open Library's edition list shows only the 1941 Robert Hale/Jarrolds line and modern US reprints (Black Curtain Press 2013 paperback / 2018 hardcover, which are modern print-on-demand reprints, not a period first US hardcover).",
+   "pointsSource": "https://openlibrary.org/books/OL25336559M/Miss_Callaghan_Comes_to_Grief",
+   "source": "https://openlibrary.org/books/OL25336559M/Miss_Callaghan_Comes_to_Grief",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, dealer listings): UK paperbacks (Panther/Corgi) and Canadian paperbacks (Harlequin/White Circle, Toronto) are not US editions. First-printing points cannot be verified for an edition that was not found. Bear Alley notes '(no UK paperback)' and lists no US paperback; the first US publications found are modern trade paperbacks (Black Curtain Press 2013; Stark House combined edition 2016), not mass-market paperbacks.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  }
+ ],
+ "Get a Load of This": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, Wikipedia bibliography): the first edition is UK-only (see points). Later US reprints, where any, are trade paperbacks, not hardcovers. First-printing points cannot be verified for an edition that was not found. UK first: a short-story collection (14 stories) first published in the UK in 1941/1942 - Wikipedia's article on the collection gives publication date 1942 and place UK, and its text says first published early autumn 1941; Bear Alley lists no early edition at all, only 'Get a Load of This (London, Hale, 1988)', a posthumous UK reissue. No US hardcover appears in any source opened.",
+   "pointsSource": "https://en.wikipedia.org/wiki/Get_a_Load_of_This_(short_story_collection)",
+   "source": "https://en.wikipedia.org/wiki/Get_a_Load_of_This_(short_story_collection)",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, dealer listings): UK paperbacks (Panther/Corgi) and Canadian paperbacks (Harlequin/White Circle, Toronto) are not US editions. First-printing points cannot be verified for an edition that was not found. No US mass-market paperback in Bear Alley, Open Library or Google Books edition lists opened; later paperbacks found are UK/Indian reprints (Glass Books, Vasan).",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  }
+ ],
+ "Just the Way It Is": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, Wikipedia bibliography): the first edition is UK-only (see points). Later US reprints, where any, are trade paperbacks, not hardcovers. First-printing points cannot be verified for an edition that was not found. UK first: as Raymond Marshall, Jarrolds, London, Mar 1944 (Bear Alley). First US publication found is the Stark House Press trade-paperback combined edition Just the Way It Is / Blonde's Requiem (2017, ISBN 9781944520267).",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, dealer listings): UK paperbacks (Panther/Corgi) and Canadian paperbacks (Harlequin/White Circle, Toronto) are not US editions. First-printing points cannot be verified for an edition that was not found. Stark House 2017 combined edition is a trade paperback, not a mass-market paperback.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  }
+ ],
+ "Miss Shumway Waves a Wand": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, Wikipedia bibliography): the first edition is UK-only (see points). Later US reprints, where any, are trade paperbacks, not hardcovers. First-printing points cannot be verified for an edition that was not found. UK first: Jarrolds, London, Jan 1944 (Bear Alley). The Stark House Press combined edition No Business of Mine / Miss Shumway Waves a Wand (2018) is described by its publisher/WorldCat as 'two hardboiled 1940s novels which have never been previously published in U.S. paperback' - i.e. no earlier US edition of either format was found, and that 2018 volume is a trade paperback, not a hardcover.",
+   "pointsSource": "https://search.worldcat.org/title/1148194352",
+   "source": "https://search.worldcat.org/title/1148194352",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, dealer listings): UK paperbacks (Panther/Corgi) and Canadian paperbacks (Harlequin/White Circle, Toronto) are not US editions. First-printing points cannot be verified for an edition that was not found. Publisher's own description of the 2018 Stark House trade paperback says the novel had never previously been published in US paperback (Target/Barnes & Noble listings opened).",
+   "pointsSource": "https://www.target.com/p/no-business-of-mine-miss-shumway-waves-a-wand-by-james-hadley-chase-paperback/-/A-94390761",
+   "source": "https://www.target.com/p/no-business-of-mine-miss-shumway-waves-a-wand-by-james-hadley-chase-paperback/-/A-94390761",
+   "verification": "provisional"
+  }
+ ],
+ "Eve": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, Wikipedia bibliography): the first edition is UK-only (see points). Later US reprints, where any, are trade paperbacks, not hardcovers. First-printing points cannot be verified for an edition that was not found. UK first: Jarrolds, London, Sep 1945 (Bear Alley; Open Library OL6485831M lists only the 1945 Jarrolds edition and UK Panther paperbacks). First US publication found is the Stark House Press trade-paperback combined edition Eve / More Deadly Than the Male (2017, ISBN 9781944520403).",
+   "pointsSource": "https://openlibrary.org/books/OL6485831M/Eve",
+   "source": "https://openlibrary.org/books/OL6485831M/Eve",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, dealer listings): UK paperbacks (Panther/Corgi) and Canadian paperbacks (Harlequin/White Circle, Toronto) are not US editions. First-printing points cannot be verified for an edition that was not found. Stark House 2017 combined edition is a trade paperback, not a mass-market paperback.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  }
+ ],
+ "Blonde's Requiem": [
+  {
+   "role": "first-hardcover",
+   "year": 1946,
+   "publisher": "Crown",
+   "format": "Hardcover",
+   "country": "US",
+   "pages": 318,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US edition: Crown, New York, 1946, 318 pp., as by Raymond Marshall, under the plural title Blondes' Requiem (Bear Alley: 'Blondes' Requiem (as by Raymond Marshall, London, Jarrolds, Aug 1945; New York, Crown, 1946)'; Google Books edition record: Crown Publishing, 1946, 318 pages; HathiTrust catalog: 'Blondes' requiem, by Raymond Marshall. Published 1946'). UK first is Jarrolds, Aug 1945 (context only). First-printing points not verified in a dedicated points source opened; identification is by the 1946 Crown imprint and Marshall byline only.",
+   "pointsSource": "https://www.google.com.au/books/edition/_/NmFoayzOpIcC?hl=en&sa=X&ved=2ahUKEwigt6SX7MeYAxVESmwGHSzKCbUQre8FegQICxAH",
+   "source": "https://www.google.com.au/books/edition/_/NmFoayzOpIcC?hl=en&sa=X&ved=2ahUKEwigt6SX7MeYAxVESmwGHSzKCbUQre8FegQICxAH",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, dealer listings): UK paperbacks (Panther/Corgi) and Canadian paperbacks (Harlequin/White Circle, Toronto) are not US editions. First-printing points cannot be verified for an edition that was not found. The only early paperback found is Canadian, not US: Harlequin #317, Toronto, August 1954, as by Raymond Marshall (Canadian Paperback Guide, Bookscans: 'Harlequin Edition Published AUGUST, 1954, Printed in Canada... First published London, Jarrolds, 1946'). Bear Alley notes '(no UK paperback)' and lists no US paperback.",
+   "pointsSource": "http://bookscans.com/Publishers/JimFitzpatrick/Harlequin/Canadian%20Paperback%20Guide%20Harlequin%20301-350.pdf",
+   "source": "http://bookscans.com/Publishers/JimFitzpatrick/Harlequin/Canadian%20Paperback%20Guide%20Harlequin%20301-350.pdf",
+   "verification": "provisional"
+  }
+ ],
+ "I'll Get You for This": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, Wikipedia bibliography): the first edition is UK-only (see points). Later US reprints, where any, are trade paperbacks, not hardcovers. First-printing points cannot be verified for an edition that was not found. UK first: Jarrolds, London, 1946 [Feb 1947] (Bear Alley). Mysteryfile's edition line lists only 'Jarrolds, UK, hardcover, 1946' plus the US paperback below - no US hardcover.",
+   "pointsSource": "https://mysteryfile.com/blog/?m=201004",
+   "source": "https://mysteryfile.com/blog/?m=201004",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1951,
+   "publisher": "Avon",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": "Avon Monthly Novel #18",
+   "price": null,
+   "points": "First US edition found is this paperback: Avon Monthly Novel #18, US, digest-sized paperback, 1951 (Mysteryfile: 'I'll Get You For This. Jarrolds, UK, hardcover, 1946. Avon Monthly Novel #18, US, digest-sized paperback, 1951'; Bear Alley: 'New York, Avon, 1951'). Google Books record for the 1951 edition gives publisher Avon Novels, Incorporated and 126 pages in its edition snippet, but that page count is from a search-result snippet and is not relied on here (pages left null). First-printing points not verified; identification is by the Avon Monthly Novel #18 issue number.",
+   "pointsSource": "https://mysteryfile.com/blog/?m=201004",
+   "source": "https://mysteryfile.com/blog/?m=201004",
+   "verification": "source-reviewed"
+  }
+ ],
+ "Make the Corpse Walk": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, Wikipedia bibliography): the first edition is UK-only (see points). Later US reprints, where any, are trade paperbacks, not hardcovers. First-printing points cannot be verified for an edition that was not found. UK first: as Raymond Marshall, Jarrolds, London, Jul 1946 (Bear Alley, heading 'Make the Corpse Walk'). No US edition in Bear Alley, Open Library or Google Books lists opened.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, dealer listings): UK paperbacks (Panther/Corgi) and Canadian paperbacks (Harlequin/White Circle, Toronto) are not US editions. First-printing points cannot be verified for an edition that was not found.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  }
+ ],
+ "More Deadly Than the Male": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, Wikipedia bibliography): the first edition is UK-only (see points). Later US reprints, where any, are trade paperbacks, not hardcovers. First-printing points cannot be verified for an edition that was not found. UK first: as Ambrose Grant, Eyre & Spottiswoode, London, 1946 [Feb 1947], 271 pp. per Google Books (Bear Alley). First US publication found is the Stark House Press trade-paperback combined edition Eve / More Deadly Than the Male (2017).",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, dealer listings): UK paperbacks (Panther/Corgi) and Canadian paperbacks (Harlequin/White Circle, Toronto) are not US editions. First-printing points cannot be verified for an edition that was not found. The only early paperback found is Canadian, not US: Collins White Circle Pocket Edition #355 (CD355), Toronto, 1948, 192 pp., as by Ambrose Grant (Canadian Paperback Guide, Bookscans; AbeBooks Attic Books listing: 'Collins, Toronto, 1948... White Circle Pocket Edition. 192 p... No. 355').",
+   "pointsSource": "https://www.abebooks.com/servlet/BookDetailsPL?bi=21222954845&cm_sp=collections-_-4SkXQbcelHZ9zLS7W3dA2P_item_1_29-_-bdp",
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=21222954845&cm_sp=collections-_-4SkXQbcelHZ9zLS7W3dA2P_item_1_29-_-bdp",
+   "verification": "provisional"
+  }
+ ],
+ "No Business of Mine": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, Wikipedia bibliography): the first edition is UK-only (see points). Later US reprints, where any, are trade paperbacks, not hardcovers. First-printing points cannot be verified for an edition that was not found. UK first: as Raymond Marshall, Jarrolds, London, Dec 1947 (Bear Alley, which also notes 'no UK paperback'). The 2018 Stark House combined edition is described as a novel 'never previously published in U.S. paperback'; no US hardcover was found in any source opened.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, dealer listings): UK paperbacks (Panther/Corgi) and Canadian paperbacks (Harlequin/White Circle, Toronto) are not US editions. First-printing points cannot be verified for an edition that was not found. Stark House 2018 combined trade paperback (No Business of Mine / Miss Shumway Waves a Wand, ISBN 9781944520496) is not a mass-market paperback.",
+   "pointsSource": "https://search.worldcat.org/title/1148194352",
+   "source": "https://search.worldcat.org/title/1148194352",
+   "verification": "provisional"
+  }
+ ],
+ "The Flesh of the Orchid": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, Wikipedia bibliography): the first edition is UK-only (see points). Later US reprints, where any, are trade paperbacks, not hardcovers. First-printing points cannot be verified for an edition that was not found. UK first: Jarrolds, London, Apr 1948 (Bear Alley). Open Library's edition list for this work shows the 1948 Jarrolds hardcover and paperbacks only - no US hardcover. Christie's lot note likewise describes the Jarrolds [1948] copy as 'FIRST EDITION' with no US hardcover mentioned.",
+   "pointsSource": "https://openlibrary.org/books/OL15060767M/The_flesh_of_the_orchid",
+   "source": "https://openlibrary.org/books/OL15060767M/The_flesh_of_the_orchid",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1972,
+   "publisher": "Pocket Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": 208,
+   "isbn": "9780671757175",
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US mass-market paperback: Pocket Books, New York, 1972, 208 pp., ISBN 9780671757175 (ISBN-10 0671757172) (Bear Alley: 'New York, Pocket Books, 1972'; AbeBooks ISBN record: Pocket Books, 1972, paperback, 208 pp., ISBN 10 0671757172, ISBN 13 9780671757175, edition number 1; Open Library lists 'The Flesh of the Orchid, Mar 20, 1972, Pocket Books, paperback'). An earlier North American paperback exists but is Canadian, not US: Harlequin #111, Toronto, 1951 (seen in eBay/PicClick listing snippets) - excluded as non-US. First-printing points not verified beyond Pocket's edition-number-1 statement on the AbeBooks record.",
+   "pointsSource": "https://www.abebooks.com/9780671757175/Flesh-Orchid-James-Hadley-Chase-0671757172/plp?cm_sp=plped-_-4-_-image",
+   "source": "https://www.abebooks.com/9780671757175/Flesh-Orchid-James-Hadley-Chase-0671757172/plp?cm_sp=plped-_-4-_-image",
+   "verification": "source-reviewed"
+  }
+ ],
+ "Trusted Like the Fox": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, Wikipedia bibliography): the first edition is UK-only (see points). Later US reprints, where any, are trade paperbacks, not hardcovers. First-printing points cannot be verified for an edition that was not found. UK first: as Raymond Marshall, Jarrolds, London, Apr 1948 (Bear Alley; Wikipedia article, cover caption 'first edition, published by Jarrolds'). Open Library lists only Jarrolds 1948, Hale 1977 and Corgi 1979 - no US edition.",
+   "pointsSource": "https://en.wikipedia.org/wiki/Trusted_Like_the_Fox",
+   "source": "https://en.wikipedia.org/wiki/Trusted_Like_the_Fox",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, dealer listings): UK paperbacks (Panther/Corgi) and Canadian paperbacks (Harlequin/White Circle, Toronto) are not US editions. First-printing points cannot be verified for an edition that was not found. The alternate title Ruthless is documented by Wikipedia/LibraryThing as an alternate title, but no US edition under Ruthless was found in sources opened; the 1955 'Ruthless' entry in one books-in-order list has 0 ISBNs and no publisher and is not relied on.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  }
+ ],
+ "The Paw in the Bottle": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, Wikipedia bibliography): the first edition is UK-only (see points). Later US reprints, where any, are trade paperbacks, not hardcovers. First-printing points cannot be verified for an edition that was not found. UK first: as Raymond Marshall, Jarrolds, London, Mar 1949 (Bear Alley). No US hardcover in Bear Alley, Open Library or Google Books lists opened; the title later appears in a US Stark House combined trade-paperback volume with I'll Get You for This, which is not a hardcover.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, dealer listings): UK paperbacks (Panther/Corgi) and Canadian paperbacks (Harlequin/White Circle, Toronto) are not US editions. First-printing points cannot be verified for an edition that was not found.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  }
+ ],
+ "You Never Know with Women": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified in sources opened (Bear Alley Chase bibliography, Open Library edition lists, Wikipedia bibliography): the first edition is UK-only (see points). Later US reprints, where any, are trade paperbacks, not hardcovers. First-printing points cannot be verified for an edition that was not found. UK first: Jarrolds, London, Jan 1949 (Bear Alley). No US hardcover in Bear Alley, Open Library or AbeBooks lists opened (AbeBooks results show Jarrolds hardcovers and the Pocket 1972 paperback only).",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1972,
+   "publisher": "Pocket Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": "0671757164",
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US mass-market paperback: Pocket Books, New York, 1972 (Bear Alley: 'New York, Pocket Books, 1972'; ThriftBooks edition record: Mass Market Paperback, ISBN 0671757164, Release Date January 1972, Publisher Pocket Books; AbeBooks listing: 'Published by pocket, new york, 1972'). Pages not verified for this exact edition (a 208-page figure in secondary lists is work-level and is not relied on). ISBN-13 was not verified in a source opened, so no ISBN cover is claimed. First-printing points not verified.",
+   "pointsSource": "https://www.thriftbooks.com/w/you-never-know-with-women_james-hadley-chase/586742/item/",
+   "source": "https://www.thriftbooks.com/w/you-never-know-with-women_james-hadley-chase/586742/item/",
+   "verification": "source-reviewed"
+  }
+ ],
+ "You're Lonely When You're Dead": [
+  {
+   "role": "first-hardcover",
+   "year": 1950,
+   "publisher": "Duell, Sloan and Pearce",
+   "format": "Hardcover",
+   "country": "US",
+   "pages": 245,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US edition: Duell, Sloan and Pearce, New York, 1950, 245 pp. (Open Library OL6072512M: 1950, Duell, Sloan and Pearce, 245 pp., LCCN 50012089, published New York; Kirkus review: Publisher Duell, Sloan & Pearce, pub date Sept. 14, 1950). UK first is Robert Hale, London, Dec 1949 (Bear Alley: 'London, Hale, Dec 1949; New York, Duell, 1950') - context only. First-printing points not verified in a dedicated points source opened; identification is by the 1950 Duell, Sloan and Pearce imprint only.",
+   "pointsSource": "https://openlibrary.org/books/OL6072512M/You%27re_lonely_when_you%27re_dead",
+   "source": "https://openlibrary.org/books/OL6072512M/You%27re_lonely_when_you%27re_dead",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1951,
+   "publisher": "Popular Library",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": "378",
+   "price": null,
+   "points": "First US mass-market paperback: Popular Library #378, 1951 (AbeBooks dealer listing, Happy Heroes, Monroe NJ: 'Published by Popular Library, us, 1951... popular Library 378... 1st Edition, softcover'; Pulp International likewise identifies a 1951 Popular Library edition with Willard Downes cover art). CONFLICT: Bear Alley lists 'Pocket Books B43, (Aug) 1951, 256pp, 1/9' - the shilling price (1/9) indicates that Pocket Books issue is a UK-priced edition, not the US paperback, and a Canadian Harlequin #95 (1951) also exists and is not US. Pages and US cover price not verified for the Popular Library issue.",
+   "pointsSource": "https://www.abebooks.com/first-edition/Lonely-when-dead-JAMES-HADLEY-CHASE/31577324034/bd",
+   "source": "https://www.abebooks.com/first-edition/Lonely-when-dead-JAMES-HADLEY-CHASE/31577324034/bd",
+   "verification": "source-reviewed"
+  }
+ ],
+ "Figure It Out for Yourself": [
+  {
+   "role": "first-hardcover",
+   "year": 1951,
+   "publisher": "Duell, Sloan & Pearce",
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "UK first: Robert Hale, London, 1950. First US hardcover verified as Duell, Sloan & Pearce, New York, 1951 (Kirkus gives publisher Duell, Sloan & Pearce and pub date Oct. 10, 1951; AbeBooks first-edition listings include 'Published by Duell, Sloan and Pearce, New York, 1951'). First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://www.kirkusreviews.com/book-reviews/a/james-hadley-chase-2/figure-it-out-for-yourself/",
+   "source": "https://www.kirkusreviews.com/book-reviews/a/james-hadley-chase-2/figure-it-out-for-yourself/",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1952,
+   "publisher": "Eton Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": "E116",
+   "price": null,
+   "points": "First US mass-market paperback verified as The Marijuana Mob, Eton Books, 1952, catalog E116, cover art by Victor Olson (AbeBooks listing '1952 Eton Books Edition E116'; eBay listing gives publisher Eton, year 1952, country of origin United States). An earlier paperback, Harlequin #130 (Romance Wiki, calling it a 1951 US edition; a Harlequin inventory lists it as #131), was Toronto/Winnipeg, Canada and printed in Canada, so it is NOT counted as the US edition here. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://www.abebooks.com/Marijuana-Mob-Figure-Out/32156492114/bd",
+   "source": "https://www.abebooks.com/Marijuana-Mob-Figure-Out/32156492114/bd",
+   "verification": "source-reviewed"
+  }
+ ],
+ "Lay Her Among the Lilies": [
+  {
+   "role": "first-hardcover",
+   "year": 1951,
+   "publisher": "Duell, Sloan & Pearce",
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "UK first: Robert Hale, London, 1950 (Open Library OL18378133M). First US hardcover appeared under a different title, Too Dangerous to Be Free: Duell, Sloan & Pearce, 1951 (Kirkus: publisher Duell, Sloan & Pearce, pub date March 16, 1951; University of Pennsylvania Online Books Page lists 'Too dangerous to be free (Duell, Sloan and Pearce, 1951)'). First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://www.kirkusreviews.com/book-reviews/a/james-hadley-chase/too-dangerous-to-be-free/",
+   "source": "https://www.kirkusreviews.com/book-reviews/a/james-hadley-chase/too-dangerous-to-be-free/",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. The first paperback found is Harlequin #135, 1951 (Romance Wiki calls it a US edition, but Harlequin was Toronto/Winnipeg, Canada); Open Library lists only Robert Hale (1950, London), Thriller Book Club (1951, London, book-club - flagged, not a trade first) and later UK Panther/Corgi paperbacks for this work. Sources checked: Open Library, Romance Wiki, AbeBooks. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://openlibrary.org/books/OL18378133M/Lay_Her_Among_the_Lilies",
+   "source": "https://openlibrary.org/books/OL18378133M/Lay_Her_Among_the_Lilies",
+   "verification": "provisional"
+  }
+ ],
+ "Mallory": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. Written as Raymond Marshall. UK first: Jarrolds, 1950 (North Carolina Literary Map lists 'Mallory, Jarrolds, 1950'; Wikipedia Mallory (novel) gives 1950 and pen name Raymond Marshall). Open Library/Google Books edition lists show only UK publishers (Hamilton, Crime Book Society, Panther, Corgi) plus the Canadian Harlequin paperback - no US hardcover in any source opened. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "source": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. First paperback found is Harlequin #300, 1954 (Wikipedia List of Harlequin Romance novels released in 1954: '#300 Mallory Raymond Marshall 1954'; FictionDB lists a 1954 Harlequin mass-market paperback and Wikipedia calls its cover 'the first paperback edition (1954)'). Harlequin was Toronto/Winnipeg, Canada, so this is a Canadian, not US, paperback. No US paperback (Pocket/Avon/Signet/Dell etc.) was found in Open Library, Google Books or AbeBooks searches. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://en.wikipedia.org/wiki/List_of_Harlequin_Romance_novels_released_in_1954",
+   "source": "https://en.wikipedia.org/wiki/List_of_Harlequin_Romance_novels_released_in_1954",
+   "verification": "provisional"
+  }
+ ],
+ "Why Pick on Me?": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. Written as Raymond Marshall. UK first: Jarrolds, 1951. North Carolina Literary Map lists 'Why Pick on Me?, Jarrolds, 1951' as Raymond Marshall; Corrigan #2 (Martin Corridon). No US hardcover appears in Open Library, Google Books, Wikipedia or dealer listings opened for this title. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "source": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in Open Library, Google Books, AbeBooks/Biblio or Wikipedia searches opened for this title. North Carolina Literary Map lists 'Why Pick on Me?, Jarrolds, 1951' as Raymond Marshall; Corrigan #2 (Martin Corridon). First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "source": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "verification": "provisional"
+  }
+ ],
+ "In a Vain Shadow": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. Written as Raymond Marshall. UK first: Jarrolds, 1951. North Carolina Literary Map lists 'In a Vain Shadow, Jarrolds, 1951' as Raymond Marshall. No US hardcover appears in Open Library, Google Books, Wikipedia or dealer listings opened for this title. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "source": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in Open Library, Google Books, AbeBooks/Biblio or Wikipedia searches opened for this title. North Carolina Literary Map lists 'In a Vain Shadow, Jarrolds, 1951' as Raymond Marshall. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "source": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "verification": "provisional"
+  }
+ ],
+ "But a Short Time to Live": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. Written as Raymond Marshall. UK first: Jarrolds, 1951 (Wikipedia But a Short Time to Live: publisher Jarrolds, 1951, originally under pen name Raymond Marshall, and 'In the United States it was known by the alternative title The Pick-up'). No US hardcover under either title was found in Open Library, Google Books or dealer listings opened. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://en.wikipedia.org/wiki/But_a_Short_Time_to_Live",
+   "source": "https://en.wikipedia.org/wiki/But_a_Short_Time_to_Live",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. The US-titled edition found is The Pickup, Harlequin, 1955 (North Carolina Literary Map lists 'The Pickup, Harlequin, 1955' among the Raymond Marshall titles) - Harlequin was Toronto, Canada, so this is Canadian, not US. StopYou'reKillingMe flags The Pickup as 'probably retitled Canadian edition'. No US paperback was verified. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "source": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "verification": "provisional"
+  }
+ ],
+ "Strictly for Cash": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first: Robert Hale, London, 1951, 254 pages (Open Library OL6102458M: R. Hale, 1951, 254p, London; Biblio dealer listing 'UK: Robert Hale, 1951, 1st Edition 1st Impression, 254pp'). Open Library lists no US hardcover - later editions are Hale, Thriller Book Club (London, book-club, flagged) and UK paperbacks. A US edition did not appear until the 1973 Pocket paperback below, described by a dealer as '1st U.S. Ed.' First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://openlibrary.org/books/OL6102458M/Strictly_for_cash",
+   "source": "https://openlibrary.org/books/OL6102458M/Strictly_for_cash",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1973,
+   "publisher": "Pocket Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": 208,
+   "isbn": null,
+   "catalogNumber": "75737",
+   "price": null,
+   "points": "First US mass-market paperback verified as Pocket Books, New York, 1973, 208 pages, Pocket number 75737 (AbeBooks/Chamblin listing: 'Published by Pocket Book Paperback Original #75737, New York, 1973... 1st U.S. Ed.' and 'Pocket Books, 1973. Paperback. 208p.'). An earlier paperback, Harlequin #197, 1952 (AbeBooks: 'Published by Harlequin 197, 1952'; 'Harlequin Books: Toronto, 1952'), is Canadian, not US, and is not counted here. Note: the dealer phrase 'Paperback Original' is a seller description, not a bibliographic PBO claim - the book was first published in hardcover in the UK in 1951. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://www.abebooks.com/book-search/title/strictly-cash/author/chase-james-hadley/",
+   "source": "https://www.abebooks.com/book-search/title/strictly-cash/author/chase-james-hadley/",
+   "verification": "source-reviewed"
+  }
+ ],
+ "The Fast Buck": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first: Robert Hale, 1952, 260 pages (Open Library OL25352682M: Robert Hale, 1952, 260p). Open Library's 11 editions for this work are Hale (UK), Corgi (UK) and later reprints - no US publisher appears. Also known as The Soft Touch (Wikipedia The Fast Buck). First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://openlibrary.org/books/OL25352682M/The_Fast_Buck",
+   "source": "https://openlibrary.org/books/OL25352682M/The_Fast_Buck",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. Open Library lists only UK paperbacks (Corgi 1958/1979) for this work in the sources opened; no Pocket/Avon/Signet/Dell/Popular Library/Pyramid/Gold Medal edition was found. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://openlibrary.org/works/OL2838752W/The_Fast_Buck",
+   "source": "https://openlibrary.org/works/OL2838752W/The_Fast_Buck",
+   "verification": "provisional"
+  }
+ ],
+ "The Wary Transgressor": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. Written as Raymond Marshall. UK first: Jarrolds, 1952. North Carolina Literary Map lists 'The Wary Transgressor, Jarrolds, 1952' as Raymond Marshall. No US hardcover appears in Open Library, Google Books, Wikipedia or dealer listings opened for this title. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "source": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in Open Library, Google Books, AbeBooks/Biblio or Wikipedia searches opened for this title. North Carolina Literary Map lists 'The Wary Transgressor, Jarrolds, 1952' as Raymond Marshall. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "source": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "verification": "provisional"
+  }
+ ],
+ "The Double Shuffle": [
+  {
+   "role": "first-hardcover",
+   "year": 1953,
+   "publisher": "E. P. Dutton & Co.",
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "UK first: Robert Hale, London, 1952, 253 pages (Open Library OL6120057M). First US hardcover verified as E. P. Dutton & Co., New York, 1953, marked '1st ed' in Open Library (OL15001903M: 'Publish Date 1953, Publisher E.P. Dutton & Co., Published in New York', edition list entry 'The double shuffle 1953, E.P. Dutton & Co. in English - 1st ed'); Books and Writers likewise notes 'The Double Shuffle (1952) (1953 Dutton, NY)'. Kirkus reviewed a Dutton edition with pub date Jan. 2, 1952, which conflicts with Open Library's 1953 date - see flags. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "http://openlibrary.org/books/OL15001903M/The_double_shuffle",
+   "source": "http://openlibrary.org/books/OL15001903M/The_double_shuffle",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1954,
+   "publisher": "Signet",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": "9780451011121",
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US mass-market paperback: Signet (Penguin Publishing Group in Open Library), 1954, ISBN-13 9780451011121 (Open Library OL44202633M: 'Publish Date 1954, Publisher Penguin Publishing Group', ISBN 13 9780451011121; Google Books lists the same edition among 'other editions' with 176 pages, but page count is not tied to this edition alone in the source opened, so pages are left null). An earlier paperback, Harlequin #199, 1952 (Romance Wiki), is Canadian, not US. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://openlibrary.org/books/OL44202633M/Double_Shuffle",
+   "source": "https://openlibrary.org/books/OL44202633M/Double_Shuffle",
+   "verification": "source-reviewed"
+  }
+ ],
+ "The Things Men Do": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. Written as Raymond Marshall. UK first: Jarrolds, 1953. North Carolina Literary Map lists 'The Things Men Do, Jarrolds, 1953' as Raymond Marshall. No US hardcover appears in Open Library, Google Books, Wikipedia or dealer listings opened for this title. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "source": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in Open Library, Google Books, AbeBooks/Biblio or Wikipedia searches opened for this title. North Carolina Literary Map lists 'The Things Men Do, Jarrolds, 1953' as Raymond Marshall. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "source": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "verification": "provisional"
+  }
+ ],
+ "I'll Bury My Dead": [
+  {
+   "role": "first-hardcover",
+   "year": 1954,
+   "publisher": "Dutton",
+   "format": "Hardcover",
+   "country": "US",
+   "pages": 220,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "UK first: Hale, London, 1953, 256 pages (Open Library). First US hardcover verified as Dutton, New York, 1954, 220 pages (Open Library OL6136897M: 'Publish Date 1954, Publisher Dutton, Pages 220, Published in New York, LCCN 53010847'). First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://openlibrary.org/books/OL6136897M/I'll_bury_my_dead",
+   "source": "https://openlibrary.org/books/OL6136897M/I'll_bury_my_dead",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "US paperback not cleanly verified - provisional. Open Library lists a Penguin Publishing Group (Signet) paperback with ISBNs 0451011872 / 9780451011879 dated 1960 in one entry, while Google Books records a 1954 paperback of 220 pages with ISBN 0451023560 / 9780451023568 - the two records conflict on date and number, so publisher/year are not asserted here. The first paperback of any kind found is Harlequin #267, January 1954, described by an AbeBooks dealer as 'First Paperback Ed. & 1st Printing' - but Harlequin was Toronto-Winnipeg, Canada, so it is not the US edition. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://openlibrary.org/works/OL2838725W/I%27ll_bury_my_dead",
+   "source": "https://openlibrary.org/works/OL2838725W/I%27ll_bury_my_dead",
+   "verification": "provisional"
+  }
+ ],
+ "This Way for a Shroud": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first: R. Hale, London, 1953, 255 pages (Open Library work OL2838777W lists only 'This way for a shroud 1953, R. Hale' for the first edition; Google Books: R. Hale, 1953, 255 pages). No Dutton/Duell or other US hardcover appears in Open Library's 8 editions for this work. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://openlibrary.org/works/OL2838777W/This_way_for_a_shroud",
+   "source": "https://openlibrary.org/works/OL2838777W/This_way_for_a_shroud",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. First paperback found is Harlequin #316, October 1954 (Bookscans Canadian Paperback Guide transcription: 'Harlequin Edition Published October, 1954, Printed in Canada... First published London: Robert Hale, 1953') - Canadian, not US. Later paperbacks in Open Library are UK Panther/Grafton. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "http://bookscans.com/Publishers/JimFitzpatrick/Harlequin/Canadian%20Paperback%20Guide%20Harlequin%20301-350.pdf",
+   "source": "http://bookscans.com/Publishers/JimFitzpatrick/Harlequin/Canadian%20Paperback%20Guide%20Harlequin%20301-350.pdf",
+   "verification": "provisional"
+  }
+ ],
+ "Tiger by the Tail": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first: Robert Hale, London, 1954, 254 pages (Open Library OL21457846M: Hale, 1954, 254p; Wikipedia Tiger by the Tail: publisher Robert Hale, 1954, UK). Open Library's 9 editions show no US hardcover. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://openlibrary.org/books/OL21457846M/Tiger_by_the_tail.",
+   "source": "https://openlibrary.org/books/OL21457846M/Tiger_by_the_tail.",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. First paperback found is Harlequin #323, 1955 (Science-Fiction Collector Harlequin index lists 'TIGER BY THE TAIL (Harlequin #323) 1955') - Canadian, not US. Open Library lists only UK Panther (1966) and Grafton paperbacks thereafter. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://archive.org/stream/ScienceFictionCollector02ShortRunsFearnBrownbookit/Science-Fiction%20Collector%2002%20-%20short%20runs%20Fearn%20Brown%20%28bookit%29_djvu.txt",
+   "source": "https://archive.org/stream/ScienceFictionCollector02ShortRunsFearnBrownbookit/Science-Fiction%20Collector%2002%20-%20short%20runs%20Fearn%20Brown%20%28bookit%29_djvu.txt",
+   "verification": "provisional"
+  }
+ ],
+ "Safer Dead": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first: Hale, London, 1954, 238 pages (Open Library OL19446481M: Hale, 1954, 238p, London; Wikipedia Safer Dead: first edition published by Robert Hale). The only other hardcover found is the London Thriller Book Club edition (1954) - a book-club edition, flagged and not a trade first, and British in any case. No US hardcover appears in Open Library (5 editions, all UK). First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://openlibrary.org/books/OL19446481M/Safer_dead",
+   "source": "https://openlibrary.org/books/OL19446481M/Safer_dead",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": "Ace Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": "D-135",
+   "price": null,
+   "points": "First US mass-market paperback is reported as the Ace Double edition under the different title Dead Ringer: Ace Books, catalog D-135, bound with Milton Ozaki's Maid for Murder (Goodreads edition note: 'originally published as Dead Ringer as part of Ace Double D-135 along with Ozaki's Maid For Murder'). Dating is NOT settled: sources opened give 1955 for a Dead Ringer thriller edition and a ThriftBooks listing gives Ace (14150) with a 1969 release date (a later Ace reissue number) - so year is left null and this record is provisional. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://www.goodreads.com/en/book/show/10134425",
+   "source": "https://www.goodreads.com/en/book/show/10134425",
+   "verification": "provisional"
+  }
+ ],
+ "The Sucker Punch": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. Written as Raymond Marshall. UK first: Jarrolds, 1954. Wikipedia The Sucker Punch: publisher Jarrolds, 1954, United Kingdom, written under pen name Raymond Marshall. Later editions in Google Books are Hale and Corgi/Granada (UK). No US hardcover appears in Open Library, Google Books, Wikipedia or dealer listings opened for this title. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://en.wikipedia.org/wiki/The_Sucker_Punch",
+   "source": "https://en.wikipedia.org/wiki/The_Sucker_Punch",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in Open Library, Google Books, AbeBooks/Biblio or Wikipedia searches opened for this title. Wikipedia The Sucker Punch: publisher Jarrolds, 1954, United Kingdom, written under pen name Raymond Marshall. Later editions in Google Books are Hale and Corgi/Granada (UK). First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://en.wikipedia.org/wiki/The_Sucker_Punch",
+   "source": "https://en.wikipedia.org/wiki/The_Sucker_Punch",
+   "verification": "provisional"
+  }
+ ],
+ "Mission to Venice": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. Written as Raymond Marshall. UK first: Jarrolds, 1955 (Open Library OL25336366M: 'Publish Date 1955, Publisher Jarrolds'; North Carolina Literary Map lists 'Mission to Siena, Jarrolds, 1955'). Open Library also notes a Panther paperback edition as 'Originally published, London: Hale, 1955' - a UK publisher attribution conflict, see flags. No US edition appears in Open Library or Google Books edition lists opened. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://openlibrary.org/books/OL25336366M/Mission_to_Siena",
+   "source": "https://openlibrary.org/books/OL25336366M/Mission_to_Siena",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. Open Library lists only a UK Panther paperback (1966, 173 pages) before later UK reprints; no US paperback was found. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://openlibrary.org/books/OL25336366M/Mission_to_Siena",
+   "source": "https://openlibrary.org/books/OL25336366M/Mission_to_Siena",
+   "verification": "provisional"
+  }
+ ],
+ "Mission to Siena": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. Written as Raymond Marshall. UK first: Jarrolds, 1955 (Open Library OL25336366M: 'Publish Date 1955, Publisher Jarrolds'; North Carolina Literary Map lists 'Mission to Siena, Jarrolds, 1955'). Open Library also notes a Panther paperback edition as 'Originally published, London: Hale, 1955' - a UK publisher attribution conflict, see flags. No US edition appears in Open Library or Google Books edition lists opened. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://openlibrary.org/books/OL25336366M/Mission_to_Siena",
+   "source": "https://openlibrary.org/books/OL25336366M/Mission_to_Siena",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. Open Library lists only a UK Panther paperback (1966, 173 pages) before later UK reprints; no US paperback was found in the sources opened. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://openlibrary.org/books/OL25336366M/Mission_to_Siena",
+   "source": "https://openlibrary.org/books/OL25336366M/Mission_to_Siena",
+   "verification": "provisional"
+  }
+ ],
+ "You've Got It Coming": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first: Robert Hale Ltd., London, 1955, 250 pages (Open Library: Hale, 1955, 250p; AbeBooks dealer: 'Published by Robert Hale Ltd., London, First Edition 1955... 250, 1 [pages]'). Open Library's 6 editions show no US hardcover. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://openlibrary.org/works/OL2838719W/You%27ve_got_it_coming",
+   "source": "https://openlibrary.org/works/OL2838719W/You%27ve_got_it_coming",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": "Pocket Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": 207,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US mass-market paperback appears to be Pocket Books, 207 pages - provisional: Google Books' edition list for this work includes a Pocket Books paperback of 207 pages, and Goodreads records a 207-page paperback edition, but no source opened ties a specific year or Pocket number to that edition, so year and catalog number are left null. A blog claim that the book was 'First published on 1955 by Pocket Books' is wrong on its face (UK first was Hale, 1955) and was not relied on. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://www.goodreads.com/en/book/show/2228372.You_ve_Got_It_Coming",
+   "source": "https://www.goodreads.com/en/book/show/2228372.You_ve_Got_It_Coming",
+   "verification": "provisional"
+  }
+ ],
+ "There's Always a Price Tag": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first: Robert Hale, London, 1956, 254 pages (AbeBooks first-edition listing: Robert Hale Limited, London, 1956; World of Books: 1956, First Edition, 254 pages, Robert Hale). Open Library lists no US hardcover for this work. Steve Harmas #2 in the catalog note, though some series lists number The Double Shuffle as Harmas #1 in 1952 and this as a later Harmas book. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://openlibrary.org/works/OL2838770W/There%27s_always_a_price_tag",
+   "source": "https://openlibrary.org/works/OL2838770W/There%27s_always_a_price_tag",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1973,
+   "publisher": "Pocket Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": 190,
+   "isbn": "9780671757380",
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US mass-market paperback verified as Pocket Books, 1973, 190 pages, ISBN-13 9780671757380 (Google Books edition record: 'ISBN: 9780671757380, 0671757385, Page count: 190, Published: 1973, Format: Paperback, Publisher: Pocket Books'). No earlier US paperback was found in Open Library or dealer searches; earlier paperbacks are UK Panther/Corgi. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://www.google.co.uz/books/edition/_/Ujn-tAEACAAJ?sa=X&ved=2ahUKEwi7iv64scCXAxX3FFkFHaQ9EPIQ7_IDegQIDxAF",
+   "source": "https://www.google.co.uz/books/edition/_/Ujn-tAEACAAJ?sa=X&ved=2ahUKEwi7iv64scCXAxX3FFkFHaQ9EPIQ7_IDegQIDxAF",
+   "verification": "source-reviewed"
+  }
+ ],
+ "You Find Him, I'll Fix Him": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. Written as Raymond Marshall. UK first: Jarrolds, 1956. North Carolina Literary Map lists 'You Find Him, I'll Fix Him, Jarrolds, 1956' as Raymond Marshall; Books and Writers groups it with the Marshall titles published by Robert Hale after The Sucker Punch - UK attribution varies, no US edition in either source. No US hardcover appears in Open Library, Google Books, Wikipedia or dealer listings opened for this title. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "source": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified in Open Library, Google Books, AbeBooks/Biblio or Wikipedia searches opened for this title. North Carolina Literary Map lists 'You Find Him, I'll Fix Him, Jarrolds, 1956' as Raymond Marshall; Books and Writers groups it with the Marshall titles published by Robert Hale after The Sucker Punch - UK attribution varies, no US edition in either source. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "source": "http://libapps4.uncg.edu/nclitmap/author?au=2083",
+   "verification": "provisional"
+  }
+ ],
+ "The Guilty Are Afraid": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first: R. Hale, London, 1957, 255 pages (Open Library OL6239367M: R. Hale, 1957, 255p, London, LCCN 57058259; Wikipedia: first edition published by Robert Hale). Open Library's editions for this work contain no US hardcover. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "https://openlibrary.org/books/OL6239367M/The_guilty_are_afraid",
+   "source": "https://openlibrary.org/books/OL6239367M/The_guilty_are_afraid",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1959,
+   "publisher": "New American Library",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": 126,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US mass-market paperback: New American Library (Signet), New York, 1959, 126 pages (Open Library OL24509425M: 'Publish Date 1959, Publisher New American Library, Pages 126, Published in New York'). Page count is notably shorter than the 255-page Hale edition, suggesting possible abridgement - flagged, not verified from the physical book, so this record is provisional on that point. First-printing points could not be verified from any source opened for this batch; no source named here states how a first printing of this edition is identified, so no points are claimed.",
+   "pointsSource": "http://openlibrary.org/books/OL24509425M/The_guilty_are_afraid",
+   "source": "http://openlibrary.org/books/OL24509425M/The_guilty_are_afraid",
+   "verification": "source-reviewed"
+  }
+ ],
+ "Hit and Run": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover exists. The book was first published in hardcover under Chase's pen name Raymond Marshall by Robert Hale, London, 1958 (UK first, context only). MysteryFile's review of the novel states 'No US edition,' and Open Library's work record (15 editions) lists only UK and foreign editions (Hale 1958, Panther 1967, Corgi 1978). Bear Alley's Chase bibliography likewise gives no New York entry. First-printing points: not applicable, no US edition to identify.",
+   "pointsSource": "https://mysteryfile.com/blog/?p=1427",
+   "source": "https://mysteryfile.com/blog/?p=1427",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback exists. Sources checked: MysteryFile review (states 'No US edition'), Open Library work record OL2838775W (all 15 editions UK/foreign), Bear Alley bibliography (no New York entry). UK paperback was Panther, 1967 (context only).",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  }
+ ],
+ "Not Safe to Be Free": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover found. UK first: Robert Hale, London, 1958 (context only). Bear Alley's bibliography lists only the Hale edition and the US Signet paperback; Open Library and dealer sweeps produced no US hardcover. The first US edition was the paperback below, under a different title.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1958,
+   "publisher": "Signet (New American Library)",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": 144,
+   "isbn": null,
+   "catalogNumber": "1586",
+   "price": null,
+   "points": "First US edition, published under the different title The Case of the Strangled Starlet: Signet 1586, New American Library, 1958, 144 pp. Chamblin Bookmine's listing for this edition describes its copy as a first printing ('1st ptg'); a collector sale post likewise calls Signet 1586 the '1st US Edition and 1st PB 1958' with cover art by Robert Schulz. UNC Greensboro's NC Literary Map also records 'The Case of the Strangled Starlet, New American Library, 1958.' Pre-ISBN edition, so isbn is null; cover price not verified in any source opened. No separate published first-printing points beyond the dealer's first-printing description were found.",
+   "pointsSource": "https://www.chamblinbookmine.com/pages/books/113286/james-hadley-chase/the-case-of-the-strangled-starlet-1586",
+   "source": "https://www.chamblinbookmine.com/pages/books/113286/james-hadley-chase/the-case-of-the-strangled-starlet-1586",
+   "verification": "source-reviewed"
+  }
+ ],
+ "The World in My Pocket": [
+  {
+   "role": "first-hardcover",
+   "year": 1959,
+   "publisher": "Doubleday (Crime Club)",
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "CONFLICT, unresolved. Open Library lists a 1959 'The Crime Club' edition (OL25352746M) with no ISBN, no pagination and no other identifiers, which if real would be a Doubleday Crime Club US hardcover. However, Bear Alley's Chase bibliography lists no US hardcover for this title and gives the Popular Library 1962 paperback as the New York edition, and an AbeBooks dealer describes that 1962 Popular Library paperback as the 'first U.S.' edition. The Crime Club record could not be corroborated in any other source opened, so this record is provisional and should not be treated as verified. A Five Star 2005 large-print US hardcover also exists (Open Library) but is a much later reprint, not a trade first. UK first: Robert Hale, London, 1959 (context only).",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1962,
+   "publisher": "Popular Library",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US paperback: Popular Library, New York, 1962, a movie tie-in edition (film World in My Pocket, Rod Steiger). AbeBooks dealer Graham Holroyd's listing for this edition calls it the 'first U.S.' edition; Bear Alley's bibliography likewise gives 'New York, Popular Library, 1962' as the US edition. Pre-ISBN edition; pagination, catalog number and cover price not verified in sources opened. First-printing points not documented in the sources opened.",
+   "pointsSource": "https://www.abebooks.com/first-edition/WORLD-POCKET-NOVEL-MADE-FILM-chase/31920892578/bd",
+   "source": "https://www.abebooks.com/first-edition/WORLD-POCKET-NOVEL-MADE-FILM-chase/31920892578/bd",
+   "verification": "source-reviewed"
+  }
+ ],
+ "Shock Treatment": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US trade hardcover found. UK first: Robert Hale, London, 1959 (context only). Bear Alley's bibliography lists only the Hale edition and the US Signet paperback. Open Library's editions for the work are UK (Hale, Thriller Book Club, Panther, Corgi) plus a Thorndike Press 2004 large-print hardcover, a US library reprint, not a trade first. Steve Harmas #3.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1959,
+   "publisher": "Signet (New American Library)",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": "1696",
+   "price": null,
+   "points": "First US edition: Signet 1696, New American Library, 1959, per Bear Alley's bibliography ('New York, Signet 1696, 1959'). Corroborated by an AbeBooks seller describing a copy as 'First printing. Signet # 1696' and by a US copyright-catalog entry for 'New American Library, A Signet book 1696' dated 26 May 1959. Pre-ISBN edition; Signet pagination and cover price not verified (the Hale UK edition's 189 pp must not be transferred). No published first-printing points beyond the dealer's first-printing description were found.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  }
+ ],
+ "Come Easy, Go Easy": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover found. UK first: Robert Hale, London, 1960 (context only). Bear Alley's bibliography lists only the Hale edition and the 1974 Pocket Books US paperback; no US hardcover appears in Open Library, Google Books or dealer sweeps.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1974,
+   "publisher": "Pocket Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": 192,
+   "isbn": "9780671779276",
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US edition: Pocket Books, New York, July 1974, 192 pp, ISBN-10 0671779273 / ISBN-13 9780671779276. The University at Buffalo Kelley Collection catalog records 'New York: Pocket Books, 1974, ©1960, 192 pages'; AbeBooks and ThriftBooks records for this ISBN agree (Pocket, 1974, mass market paperback, 192 pp), and AbeBooks sellers describe copies as '1st PB Printing.' First-printing points beyond that dealer description were not documented in the sources opened. Cover price not verified.",
+   "pointsSource": "https://www.abebooks.com/9780671779276/Easy-Go-Novel-Crime-Desire-0671779273/plp",
+   "source": "https://search.lib.buffalo.edu/discovery/fulldisplay/alma991005904969704801/01SUNY_BUF:everything",
+   "verification": "source-reviewed"
+  }
+ ],
+ "What's Better Than Money?": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover found. UK first: Robert Hale, London, 1960 (context only). Bear Alley's bibliography lists only the Hale edition and a 1972 Pocket Books US paperback; Open Library's work record OL2838772W lists 7 editions, all UK or foreign (Hale 1960, Panther 1962/1978, Grafton 1969, Gallimard 1959).",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1972,
+   "publisher": "Pocket Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "PROVISIONAL, single source: Bear Alley's Chase bibliography gives 'New York, Pocket Books, 1972' as the US edition. No corroborating catalog or dealer record with pagination, ISBN or catalog number was found in the sources opened (Open Library lists no US edition at all), so all other fields are null and this record needs confirmation against a physical copy or a library catalog record. First-printing points not verified.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "provisional"
+  }
+ ],
+ "Just Another Sucker": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover found. UK first: Robert Hale, London, 1961 (context only; Hale reprinted it in hardcover in 1974, still UK). Bear Alley's bibliography lists only Hale and the 1974 Pocket Books US paperback; Open Library's 11 editions for the work are otherwise UK (Hale, Panther, Corgi, Magna Large Print).",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1974,
+   "publisher": "Pocket Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": 190,
+   "isbn": "9780671779344",
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US edition: Pocket Books, New York, August 1974, ISBN-10 0671779346 / ISBN-13 9780671779344, per FictionDB's edition list ('Aug 1974 Pocket ISBN13 9780671779344'). Google Books' edition list independently gives a Pocket Books 1974 paperback at 190 pages. FictionDB labels the format 'Trade Paperback,' but Pocket Books' 77xxx line was its mass-market line and the record is treated as the mass-market first paperback; the format label discrepancy is flagged. First-printing points and cover price not verified in sources opened.",
+   "pointsSource": "https://www.google.ge/books/edition/Just_Another_Sucker/Wlc6AgAAQBAJ?sa=X&ved=2ahUKEwjB77mmt5yXAxW2j4kEHXLnMTQQiKUDegQIHBAK",
+   "source": "https://www.fictiondb.com/book/just-another-sucker~james-hadley-chase~186700.htm",
+   "verification": "source-reviewed"
+  }
+ ],
+ "A Lotus for Miss Quon": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover exists. UK first: Robert Hale, London, 1961. Bear Alley's bibliography gives no New York entry; Open Library's 12 editions for the work are all UK or foreign (Hale 1961, Panther 1963, etc.); the novel's Wikipedia page gives Robert Hale, UK, 1961 only. A Thriller Book Club 1961 edition exists but is a UK book-club edition, not a US trade edition.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback found. Sources checked: Bear Alley bibliography (no US entry), Open Library (12 editions, all UK/foreign, including the UK Panther 1963 paperback), Wikipedia novel page. First US publication of this title appears never to have happened in the period covered.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  }
+ ],
+ "A Coffin from Hong Kong": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover exists. UK first: Robert Hale, London, 1962. Bear Alley's bibliography gives no New York entry; Open Library's editions for the work (12–14) are all UK (Hale 1962, Panther 1964, Grafton), Dutch, or modern reprints.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback found. Sources checked: Bear Alley bibliography (no US entry), Open Library edition list (UK Panther 1964 is the first paperback, and it is British).",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  }
+ ],
+ "I Would Rather Stay Poor": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover found. UK first: Robert Hale, London, 1962 (context only). Bear Alley's bibliography lists only Hale and the 1974 Pocket Books US paperback.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1974,
+   "publisher": "Pocket Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": 191,
+   "isbn": "9780671777739",
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US edition: Pocket Books, New York, October 1974, 191 pp, ISBN-10 0671777734 / ISBN-13 9780671777739. The University at Buffalo Kelley Collection catalog records the 'Pocket book ed., New York, N.Y.: Pocket Books, 1974, ©1962, 191 pages; 18 cm,' and Google Books gives the same ISBN with October 1974 and 191 pages. CONFLICT flagged: a separate Open Library record (OL10589540M) describes a '1974, Pocket Books, 176 pages' edition but carries ISBN 0552094919, which belongs to the Corgi (UK) 1974 edition — that record is corrupt and its 176 pp figure was not used. First-printing points and cover price not verified in sources opened. COVER NOTE from audit: the cover image served by AbeBooks for ISBN 9780671777739 shows the UK Corgi edition of this title, not a Pocket Books cover, so no cover is installed for the US edition; the ISBN itself rests on the Kelley Collection and Google Books records above.",
+   "pointsSource": "https://www.google.co.zm/books/edition/_/VQclAAAACAAJ?sa=X&ved=2ahUKEwjfg77Z54yYAxUNJNAFHbwoLBYQre8FegQIEBAI",
+   "source": "https://search.lib.buffalo.edu/discovery/fulldisplay/alma991016416859704801/01SUNY_BUF:everything",
+   "verification": "source-reviewed"
+  }
+ ],
+ "One Bright Summer Morning": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover found. UK first: Robert Hale, London, 1963 (context only). Bear Alley's bibliography lists only Hale and the 1974 Pocket Books US paperback.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1974,
+   "publisher": "Pocket Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": 190,
+   "isbn": "9780671779238",
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US edition: Pocket Books, New York, June 1974, 190 pp, ISBN-10 0671779230 / ISBN-13 9780671779238. Open Library's edition record OL11075719M ('Pocket Book ed.,' 1974-06-01, 190 pp, ISBN 0671779230 / 9780671779238) and Better World Books' product record (Mass Market Paperbound, Pocket Books, Jun 1974, ISBN-13 9780671779238) agree. First-printing points and cover price not verified in sources opened. COVER NOTE from audit: the only cover image served for this ISBN is a publisher placeholder reading 'This is not the actual book cover', so no cover is installed. A Google Books variant record also attaches this ISBN to Want to Stay Alive?; the placeholder served for the number is titled for this book, and Better World Books agrees with Open Library, so the number is retained here.",
+   "pointsSource": "https://www.betterworldbooks.com/product/detail/9780671779238",
+   "source": "https://openlibrary.org/works/OL8270983W/One_Bright_Summer_Morning?edition=key%3A%2Fbooks%2FOL11075719M&mode=all",
+   "verification": "source-reviewed"
+  }
+ ],
+ "Tell It to the Birds": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover found. UK first: Robert Hale, London, 1963 (context only). Bear Alley's bibliography lists only Hale and the 1974 Pocket Books US paperback. Steve Harmas #4.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1974,
+   "publisher": "Pocket Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": 175,
+   "isbn": "9780671777647",
+   "catalogNumber": "77764",
+   "price": null,
+   "points": "First US edition: Pocket Books no. 77764, New York, September 1974, 175 pp, ISBN-10 0671777645 / ISBN-13 9780671777647. Google Books' edition record gives the ISBN, 175 pp and September 1974; CiNii's catalog record gives 'Pocket Books, 1974, c1963, New York, 175 p.'; a paperback-collector blog identifies the edition as 'Pocket Books 77764 (1st ptg, 1974).' CiNii's series note '(Pocket book, 835)' is anomalous against the 77764 number and was not used. Cover price not verified.",
+   "pointsSource": "https://ci.nii.ac.jp/ncid/BC05938145?l=en",
+   "source": "https://ci.nii.ac.jp/ncid/BC05938145?l=en",
+   "verification": "source-reviewed"
+  }
+ ],
+ "The Soft Centre": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover exists. UK first: Robert Hale, London, 1964 (Wikipedia: 'first published in Great Britain by Robert Hale Ltd. in 1964'). Bear Alley's bibliography gives no New York entry, and Open Library's 10 editions for the work are Hale (1964, 1970, 1975), Corgi, Orion and foreign editions only — no US edition of any kind. Frank Terrell #1.",
+   "pointsSource": "https://openlibrary.org/works/OL11374199W/The_soft_centre",
+   "source": "https://openlibrary.org/works/OL11374199W/The_soft_centre",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback found. Sources checked: Bear Alley bibliography (no US entry), Open Library (10 editions, all UK/foreign; the first paperback is Corgi 1974, British), Wikipedia novel page, Goodreads edition list (Hale, Corgi, Gallimard, Mondadori, Murder Room — no US publisher).",
+   "pointsSource": "https://openlibrary.org/works/OL11374199W/The_soft_centre",
+   "source": "https://openlibrary.org/works/OL11374199W/The_soft_centre",
+   "verification": "source-reviewed"
+  }
+ ],
+ "The Way the Cookie Crumbles": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover found. UK first: Robert Hale, London, 1965 (context only). Bear Alley's bibliography lists only Hale and the 1974 Pocket Books US paperback. Frank Terrell #2.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1974,
+   "publisher": "Pocket Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": 191,
+   "isbn": "9780671779221",
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US edition: Pocket Books, New York, May 1974, 191 pp, ISBN-10 0671779222 / ISBN-13 9780671779221. ThriftBooks, Better World Books and Google Books records for this ISBN agree on Pocket Books, May 1974, 191 pages; Bear Alley's bibliography gives 'New York, Pocket Books, 1974' as the US edition. First-printing points and cover price not verified in sources opened.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  }
+ ],
+ "This Is for Real": [
+  {
+   "role": "first-hardcover",
+   "year": 1967,
+   "publisher": "Walker (Walker & Co.)",
+   "format": "Hardcover",
+   "country": "US",
+   "pages": 191,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US edition: Walker & Co., New York, 1967, 191 pp. Open Library record OL5544837M: 'Published in New York,' edition note 'A Walker mystery — Dust jacket,' 191 p., LCCN 67023111. Kirkus Reviews (issue Sept. 1, 1967) gives publisher Walker and pub date Sept. 27, 1967. UK first: Robert Hale, London, 1965 (context only). Pre-ISBN era for this edition, so isbn is null; cover price not verified. First-printing points not documented in the sources opened. Mark Girland #1.",
+   "pointsSource": "https://www.kirkusreviews.com/book-reviews/a/james-hadley-chase/this-is-for-real/",
+   "source": "https://openlibrary.org/books/OL5544837M/This_is_for_real",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US paperback found. Open Library's edition list for the work shows the Walker 1967 US hardcover and only UK paperbacks (Panther 1968, Corgi) plus the Langtail Press 2011 UK reprint; Bear Alley's bibliography lists no US paperback. The first paperback anywhere was Panther (UK), 1968 (context only).",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  }
+ ],
+ "You Have Yourself a Deal": [
+  {
+   "role": "first-hardcover",
+   "year": 1968,
+   "publisher": "Walker (Walker & Co.)",
+   "format": "Hardcover",
+   "country": "US",
+   "pages": 189,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "First US edition: Walker & Co., New York, 1968, 189 pp. Bear Alley's bibliography gives 'New York, Walker, 1968,' and Google Books' edition list for the work aligns a 1968 Walker hardcover at 189 pages; a dealer listing for the UK first notes the US edition followed two years after the Hale 1966 edition. UK first: Robert Hale, London, 1966, 189 pp (context only). Pre-ISBN era, so isbn is null; cover price not verified. First-printing points not documented in the sources opened. Mark Girland #2.",
+   "pointsSource": "https://www.google.com.au/books/edition/_/UIb9HAAACAAJ?hl=en&sa=X&ved=2ahUKEwjiiJb2j9eYAxXOSmwGHfCODR4Qre8FegQIChAD",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1984,
+   "publisher": "Walker & Co.",
+   "format": "Trade paperback",
+   "country": "US",
+   "pages": 189,
+   "isbn": "9780802730985",
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback from a mass-market house (Pocket/Avon/Signet/Dell) was verified. The first US paperback of any kind found is this Walker & Co. paperback reprint, New York, December 1984, 189 pp, ISBN-10 0802730981 / ISBN-13 9780802730985, in the 'Walker British mystery' series: the Library of Congress MARC record (via Open Library) gives 'New York, N.Y.: Walker, 1984, c1966, 189 p.; 18 cm, ISBN 0802730981 (pbk.),' and Blackwell's lists the same ISBN, publisher Walker, 189 pages. It is a reprint paperback, not a contemporary mass-market edition; the format field follows the batch schema and this note governs. The first paperback anywhere was Panther (UK), 1968 (context only).",
+   "pointsSource": "https://openlibrary.org/books/OL5661874M/You_have_yourself_a_deal",
+   "source": "https://blackwells.co.uk/bookshop/product/You-Have-Yourself-a-Deal-by-James-Hadley-Chase-Andrew-J-Rhodes-Copyright-Paperback-Collection-Library-of-Congress/9780802730985",
+   "verification": "source-reviewed"
+  }
+ ],
+ "Cade": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover found. UK first: Robert Hale, London, 1966 (context only). Bear Alley's bibliography lists only Hale and the 1973 Pocket Books US paperback. A Thriller Book Club 1967 hardcover exists but is a UK book-club edition, not a US trade edition.",
+   "pointsSource": "https://bearalley.blogspot.com/2015/08/",
+   "source": "https://bearalley.blogspot.com/2015/08/",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1973,
+   "publisher": "Pocket Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": "9780671757366",
+   "catalogNumber": "75736",
+   "price": null,
+   "points": "First US edition: Pocket Books, New York, January 1973, ISBN-10 0671757369 / ISBN-13 9780671757366. ThriftBooks records this ISBN as Pocket, release date January 1973; AbeBooks' record for the ISBN gives Pocket, 1973, 'Edition number 1,' and an AbeBooks seller describes a Pocket Books 1973 copy as 'First Edition... 75736,' giving the Pocket book number 75736. Pagination and cover price not verified in sources opened; first-printing points beyond the sellers' first-edition descriptions were not documented.",
+   "pointsSource": "https://www.abebooks.com/9780671757366/Cade-Chase-James-Hadley-0671757369/plp?cm_sp=plped-_-5-_-image",
+   "source": "https://www.thriftbooks.com/w/cade_james-hadley-chase/1733614/?resultid=7e67ccee-4624-4039-b68e-8f14ca93f6d8",
+   "verification": "source-reviewed"
+  }
+ ],
+ "Have This One on Me": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition was Robert Hale (London) — Google Books lists a 1969 hardcover among other editions alongside Panther paperbacks (159pp, 1969, ISBN 9780586029169 for the Panther paperback) — which is NOT a US edition and is not recorded here. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks/Biblio dealer listings, Wikipedia Chase bibliography) list only the UK Hale hardcover and later UK paperback/large-print/reprint editions; no Dodd, Mead, Knopf or other US trade hardcover was found. First-printing points for a US hardcover therefore cannot be stated. Treat as: no US hardcover found, not proof none exists.",
+   "pointsSource": "https://www.google.ca/books/edition/_/g6yKOAAACAAJ?sa=X&ved=2ahUKEwiv5eGgjsqYAxXChIkEHZvHD-YQre8FegQIEBAE",
+   "source": "https://www.google.ca/books/edition/_/g6yKOAAACAAJ?sa=X&ved=2ahUKEwiv5eGgjsqYAxXChIkEHZvHD-YQre8FegQIEBAE",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. Google Books other-editions list shows only Panther (1969 paperback, 159pp), Corgi (1986) and House of Stratus editions. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks dealer listings) list only UK paperbacks (Panther/Corgi/Grafton) and later reprints for this title; no Pocket Books, Bantam or Fawcett US mass-market edition was documented. First-printing points cannot be verified — Pocket/Bantam points were not documented in any source opened for this title.",
+   "pointsSource": "https://www.google.fi/books/edition/_/lNBqAAAACAAJ?sa=X&ved=2ahUKEwiTmemSp46XAxUOmWoFHZ-TG9sQ8fIDegQIERAN",
+   "source": "https://www.google.fi/books/edition/_/lNBqAAAACAAJ?sa=X&ved=2ahUKEwiTmemSp46XAxUOmWoFHZ-TG9sQ8fIDegQIERAN",
+   "verification": "provisional"
+  }
+ ],
+ "Well Now, My Pretty": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition was Robert Hale (London) — AbeBooks first-edition listing: Robert Hale, London, 1967, hardcover — which is NOT a US edition and is not recorded here. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks/Biblio dealer listings, Wikipedia Chase bibliography) list only the UK Hale hardcover and later UK paperback/large-print/reprint editions; no Dodd, Mead, Knopf or other US trade hardcover was found. First-printing points for a US hardcover therefore cannot be stated. Treat as: no US hardcover found, not proof none exists.",
+   "pointsSource": "https://www.abebooks.com/first-edition/Now-Pretty-James-Hadley-Chase-Robert/31265490816/bd",
+   "source": "https://www.abebooks.com/first-edition/Now-Pretty-James-Hadley-Chase-Robert/31265490816/bd",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1972,
+   "publisher": "Pocket Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": "9780671757199",
+   "catalogNumber": "0671757199",
+   "price": null,
+   "points": "AbeBooks dealer listing (Happy Heroes, Monroe NJ) documents a Pocket Books, US, 1972 softcover, ISBN-10 0671757199 / ISBN-13 9780671757199. Its Pocket number is immediately adjacent to The Whiff of Money's verified first US Pocket number (75718), supporting — but not explicitly stating — first US mass-market status, so this record is provisional, not source-reviewed as a first. No cover price or page count was given in the listing opened. First-printing points not documented in the source opened; cannot be verified honestly.",
+   "pointsSource": "https://www.abebooks.com/Now-Pretty-James-Hadley-Chase-pocket/31577220176/bd",
+   "source": "https://www.abebooks.com/Now-Pretty-James-Hadley-Chase-pocket/31577220176/bd",
+   "verification": "provisional"
+  }
+ ],
+ "Believed Violent": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition was Robert Hale (London) — AbeBooks: Robert Hale, 1968, ISBN-10 0709101570 / ISBN-13 9780709101574; FictionMags Index also records 'Believed Violent, Robert Hale, 1968' — which is NOT a US edition and is not recorded here. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks/Biblio dealer listings, Wikipedia Chase bibliography) list only the UK Hale hardcover and later UK paperback/large-print/reprint editions; no Dodd, Mead, Knopf or other US trade hardcover was found. First-printing points for a US hardcover therefore cannot be stated. Treat as: no US hardcover found, not proof none exists.",
+   "pointsSource": "https://www.abebooks.com/Believed-Violent-Robert-hale-James-Hadley/31511603516/bd",
+   "source": "https://www.abebooks.com/Believed-Violent-Robert-hale-James-Hadley/31511603516/bd",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. A 1969 Odhams omnibus 'Pendulum / Nick the Click / Believed Violent' (Man's Book Club) is a UK book-club omnibus — flagged, not a US trade or mass-market edition. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks dealer listings) list only UK paperbacks (Panther/Corgi/Grafton) and later reprints for this title; no Pocket Books, Bantam or Fawcett US mass-market edition was documented. First-printing points cannot be verified — Pocket/Bantam points were not documented in any source opened for this title.",
+   "pointsSource": "https://openlibrary.org/books/OL9832574M/The_Whiff_of_Money",
+   "source": "https://openlibrary.org/books/OL9832574M/The_Whiff_of_Money",
+   "verification": "provisional"
+  }
+ ],
+ "An Ear to the Ground": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition was Robert Hale (London) — Open Library: Hale, 1968, hardcover, ISBN 070910328X / 9780709103288, 191pp (Google Books) — which is NOT a US edition and is not recorded here. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks/Biblio dealer listings, Wikipedia Chase bibliography) list only the UK Hale hardcover and later UK paperback/large-print/reprint editions; no Dodd, Mead, Knopf or other US trade hardcover was found. First-printing points for a US hardcover therefore cannot be stated. Treat as: no US hardcover found, not proof none exists.",
+   "pointsSource": "https://openlibrary.org/books/OL29137226M/Ear_to_the_Ground",
+   "source": "https://openlibrary.org/books/OL29137226M/Ear_to_the_Ground",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. Open Library edition list: Panther 1970 paperback (0586033394), Corgi 1981, House of Stratus 2000 — all UK. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks dealer listings) list only UK paperbacks (Panther/Corgi/Grafton) and later reprints for this title; no Pocket Books, Bantam or Fawcett US mass-market edition was documented. First-printing points cannot be verified — Pocket/Bantam points were not documented in any source opened for this title.",
+   "pointsSource": "https://openlibrary.org/books/OL29137226M/Ear_to_the_Ground",
+   "source": "https://openlibrary.org/books/OL29137226M/Ear_to_the_Ground",
+   "verification": "provisional"
+  }
+ ],
+ "The Whiff of Money": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition was Robert Hale (London) — Wikipedia infobox and Open Library: first edition Robert Hale, 1969, ISBN 0-7091-0631-9, 192pp (Hale) — which is NOT a US edition and is not recorded here. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks/Biblio dealer listings, Wikipedia Chase bibliography) list only the UK Hale hardcover and later UK paperback/large-print/reprint editions; no Dodd, Mead, Knopf or other US trade hardcover was found. First-printing points for a US hardcover therefore cannot be stated. Treat as: no US hardcover found, not proof none exists.",
+   "pointsSource": "https://en.wikipedia.org/wiki/The_Whiff_of_Money",
+   "source": "https://en.wikipedia.org/wiki/The_Whiff_of_Money",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1972,
+   "publisher": "Pocket Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": 174,
+   "isbn": "9780671757182",
+   "catalogNumber": "0671757180",
+   "price": null,
+   "points": "AbeBooks edition details state verbatim: '1972, (this title was published in English in 1969) this is the 1st mass market paperback edition in the US, Pocketbooks, NY. 174 pages.' Publisher Pocket Books, ISBN-10 0671757180 / ISBN-13 9780671757182, Edition number 1. No cover price was given in the source opened. First-printing identification rests on that dealer's '1st mass market paperback edition in the US' / Edition 1 statement — no number-line or printing-history points were documented in the source opened, so no further points are claimed.",
+   "pointsSource": "https://www.abebooks.com/9780671757182/Whiff-Money-James-Hadley-Chase-0671757180/plp",
+   "source": "https://www.abebooks.com/9780671757182/Whiff-Money-James-Hadley-Chase-0671757180/plp",
+   "verification": "source-reviewed"
+  }
+ ],
+ "The Vulture Is a Patient Bird": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition was Robert Hale (London) — Open Library: Hale, The Crowood Press, London, 1969, hardcover — which is NOT a US edition and is not recorded here. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks/Biblio dealer listings, Wikipedia Chase bibliography) list only the UK Hale hardcover and later UK paperback/large-print/reprint editions; no Dodd, Mead, Knopf or other US trade hardcover was found. First-printing points for a US hardcover therefore cannot be stated. Treat as: no US hardcover found, not proof none exists.",
+   "pointsSource": "https://openlibrary.org/books/OL17073807M/The_vulture_is_a_patient_bird",
+   "source": "https://openlibrary.org/books/OL17073807M/The_vulture_is_a_patient_bird",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. Open Library: Panther 1971 paperback, 175pp, ISBN 0586035400 — UK Panther, not US. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks dealer listings) list only UK paperbacks (Panther/Corgi/Grafton) and later reprints for this title; no Pocket Books, Bantam or Fawcett US mass-market edition was documented. First-printing points cannot be verified — Pocket/Bantam points were not documented in any source opened for this title.",
+   "pointsSource": "https://openlibrary.org/books/OL21560404M/The_vulture_is_a_patient_bird",
+   "source": "https://openlibrary.org/books/OL21560404M/The_vulture_is_a_patient_bird",
+   "verification": "provisional"
+  }
+ ],
+ "There's a Hippie on the Highway": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition was Robert Hale (London) — Open Library: Hale, The Crowood Press, London, 1970, 192pp, ISBN 0709113153 / 9780709113157, OCLC 30293110; Biblio dealer listing confirms Robert Hale Ltd, London, 1970, 1st Edition hardcover — which is NOT a US edition and is not recorded here. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks/Biblio dealer listings, Wikipedia Chase bibliography) list only the UK Hale hardcover and later UK paperback/large-print/reprint editions; no Dodd, Mead, Knopf or other US trade hardcover was found. First-printing points for a US hardcover therefore cannot be stated. Treat as: no US hardcover found, not proof none exists.",
+   "pointsSource": "https://openlibrary.org/books/OL15133761M/There%27s_a_hippie_on_the_highway",
+   "source": "https://openlibrary.org/books/OL15133761M/There%27s_a_hippie_on_the_highway",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. Open Library lists only a 1972 Panther/Grafton paperback (0586037454, 160pp; mislabelled 'Hardcover / HarperCollins' in one OL record — Blackwell's identifies ISBN 9780586037454 as Panther) and a 1980 Magna large-print — both UK. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks dealer listings) list only UK paperbacks (Panther/Corgi/Grafton) and later reprints for this title; no Pocket Books, Bantam or Fawcett US mass-market edition was documented. First-printing points cannot be verified — Pocket/Bantam points were not documented in any source opened for this title.",
+   "pointsSource": "https://openlibrary.org/books/OL15133761M/There%27s_a_hippie_on_the_highway",
+   "source": "https://openlibrary.org/books/OL15133761M/There%27s_a_hippie_on_the_highway",
+   "verification": "provisional"
+  }
+ ],
+ "Like a Hole in the Head": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition was Robert Hale (London) — Open Library: Hale, London, 1970, 192pp, ISBN 070911608X, LCCN 74856808; a dealer (The First Edition) describes the Hale first edition, 192pp, 'First Published in Great Britain' statement — which is NOT a US edition and is not recorded here. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks/Biblio dealer listings, Wikipedia Chase bibliography) list only the UK Hale hardcover and later UK paperback/large-print/reprint editions; no Dodd, Mead, Knopf or other US trade hardcover was found. First-printing points for a US hardcover therefore cannot be stated. Treat as: no US hardcover found, not proof none exists.",
+   "pointsSource": "https://openlibrary.org/books/OL5173295M/Like_a_hole_in_the_head",
+   "source": "https://openlibrary.org/books/OL5173295M/Like_a_hole_in_the_head",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1974,
+   "publisher": "Pocket Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": 175,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "Google Books other-editions list for this work includes a Pocket Books paperback dated Sep 1974, 175 pages (listed alongside Hale 1970 hardcover, Corgi 1979 and House of Stratus editions). Pocket Books is the US mass-market house and no earlier US paperback was found in the sources swept (Open Library lists only Hale 1970 and Panther 1972, 157pp, ISBN 0586037810 — UK). No ISBN for the Pocket edition was captured in the source opened and first-US status is inferred from the absence of any earlier US edition, so this record is provisional. First-printing points not documented in any source opened.",
+   "pointsSource": "https://www.google.iq/books/edition/_/iHZTAAAACAAJ?hl=en&sa=X&ved=2ahUKEwigmJb2p72YAxVcGFkFHcFwM_YQ8fIDegQIDhAM",
+   "source": "https://www.google.iq/books/edition/_/iHZTAAAACAAJ?hl=en&sa=X&ved=2ahUKEwigmJb2p72YAxVcGFkFHcFwM_YQ8fIDegQIDhAM",
+   "verification": "provisional"
+  }
+ ],
+ "An Ace Up My Sleeve": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition was Robert Hale (London) —  — which is NOT a US edition and is not recorded here. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks/Biblio dealer listings, Wikipedia Chase bibliography) list only the UK Hale hardcover and later UK paperback/large-print/reprint editions; no Dodd, Mead, Knopf or other US trade hardcover was found. First-printing points for a US hardcover therefore cannot be stated. Treat as: no US hardcover found, not proof none exists.",
+   "pointsSource": "https://openlibrary.org/works/OL2838774W/An_ace_up_my_sleeve?edition=key%3A/books/OL19999569M&mode=all",
+   "source": "https://openlibrary.org/works/OL2838774W/An_ace_up_my_sleeve?edition=key%3A/books/OL19999569M&mode=all",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. Goodreads editions list only Hale 1971 hardcover (192pp, First Edition), Corgi 1986 and foreign editions; no US paperback documented. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks dealer listings) list only UK paperbacks (Panther/Corgi/Grafton) and later reprints for this title; no Pocket Books, Bantam or Fawcett US mass-market edition was documented. First-printing points cannot be verified — Pocket/Bantam points were not documented in any source opened for this title.",
+   "pointsSource": "https://www.booksandwriters.co.uk/C/james-hadley-chase.html",
+   "source": "https://www.booksandwriters.co.uk/C/james-hadley-chase.html",
+   "verification": "provisional"
+  }
+ ],
+ "Want to Stay Alive?": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition was Robert Hale (London) — AbeBooks: Robert Hale, 1971, hardcover, ISBN-10 0709122349 / ISBN-13 9780709122340, 192pp, listed as First Edition (UK) — which is NOT a US edition and is not recorded here. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks/Biblio dealer listings, Wikipedia Chase bibliography) list only the UK Hale hardcover and later UK paperback/large-print/reprint editions; no Dodd, Mead, Knopf or other US trade hardcover was found. First-printing points for a US hardcover therefore cannot be stated. Treat as: no US hardcover found, not proof none exists.",
+   "pointsSource": "https://www.abebooks.com/9780709122340/Want-Stay-Alive-Chase-James-0709122349/plp",
+   "source": "https://www.abebooks.com/9780709122340/Want-Stay-Alive-Chase-James-0709122349/plp",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": 1974,
+   "publisher": "Pocket Books",
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": 191,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "Provisional: Google Books documents a Pocket Books paperback of this title dated May 1974, 191 pages, publisher rendered 'Pocket (FR)', under ISBN 9780671779221 / 0671779222. CONFLICT found on audit: the traced cover for ISBN 9780671779221 is The Way the Cookie Crumbles (Pocket Books, May 1974), and the variant number Google Books also attaches to this title, 9780671779238, traces to One Bright Summer Morning — both numbers belong to other Chase titles, so no ISBN is recorded here and the Pocket attribution rests on Google Books alone. An earlier UK Panther paperback exists (1972, 160 pp, ISBN 9780586038505) — not a US edition. First-printing points not documented in any source opened.",
+   "pointsSource": "https://www.google.ws/books/edition/_/lWEcAgAACAAJ?sa=X&ved=2ahUKEwiHwa3l8LOXAxX_l4kEHX5NH7YQre8FegQIDhAE",
+   "source": "https://www.google.ws/books/edition/_/lWEcAgAACAAJ?sa=X&ved=2ahUKEwiHwa3l8LOXAxX_l4kEHX5NH7YQre8FegQIDhAE",
+   "verification": "provisional"
+  }
+ ],
+ "Just a Matter of Time": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition was Robert Hale (London) — Wikipedia: first edition Robert Hale, 1972, ISBN 978-0-7091-2908-0; Open Library: R. Hale, The Crowood Press, 1972, 191pp — which is NOT a US edition and is not recorded here. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks/Biblio dealer listings, Wikipedia Chase bibliography) list only the UK Hale hardcover and later UK paperback/large-print/reprint editions; no Dodd, Mead, Knopf or other US trade hardcover was found. First-printing points for a US hardcover therefore cannot be stated. Treat as: no US hardcover found, not proof none exists.",
+   "pointsSource": "https://en.wikipedia.org/wiki/Just_a_Matter_of_Time_(novel)",
+   "source": "https://en.wikipedia.org/wiki/Just_a_Matter_of_Time_(novel)",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. Open Library: Panther 1973 paperback, 158pp, ISBN 0586037829 — UK. A 2002 Thorndike Press (Waterville, ME) large-print edition exists — US, but a large-print reprint, not a mass-market paperback and not a first. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks dealer listings) list only UK paperbacks (Panther/Corgi/Grafton) and later reprints for this title; no Pocket Books, Bantam or Fawcett US mass-market edition was documented. First-printing points cannot be verified — Pocket/Bantam points were not documented in any source opened for this title.",
+   "pointsSource": "https://openlibrary.org/books/OL15080953M/Just_a_matter_of_time.",
+   "source": "https://openlibrary.org/books/OL15080953M/Just_a_matter_of_time.",
+   "verification": "provisional"
+  }
+ ],
+ "You're Dead Without Money": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition was Robert Hale (London) — Open Library: Hale, The Crowood Press, London, 1972, hardcover, 175pp, ISBN 070913262X, LCCN 72170557 — which is NOT a US edition and is not recorded here. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks/Biblio dealer listings, Wikipedia Chase bibliography) list only the UK Hale hardcover and later UK paperback/large-print/reprint editions; no Dodd, Mead, Knopf or other US trade hardcover was found. First-printing points for a US hardcover therefore cannot be stated. Treat as: no US hardcover found, not proof none exists.",
+   "pointsSource": "https://openlibrary.org/works/OL2838745W?edition=key%3A/books/OL9887602M&mode=all",
+   "source": "https://openlibrary.org/works/OL2838745W?edition=key%3A/books/OL9887602M&mode=all",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. Open Library: Panther, St Albans, 1974 paperback, 172pp, ISBN 0586039384 — UK Panther, not US. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks dealer listings) list only UK paperbacks (Panther/Corgi/Grafton) and later reprints for this title; no Pocket Books, Bantam or Fawcett US mass-market edition was documented. First-printing points cannot be verified — Pocket/Bantam points were not documented in any source opened for this title.",
+   "pointsSource": "https://openlibrary.org/books/OL15081048M/You%27re_dead_without_money",
+   "source": "https://openlibrary.org/books/OL15081048M/You%27re_dead_without_money",
+   "verification": "provisional"
+  }
+ ],
+ "Have a Change of Scene": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition was Robert Hale (London) — Open Library/Google Books: Hale, 1973, hardcover, 189pp, ISBN 0709136161 / 9780709136163 — which is NOT a US edition and is not recorded here. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks/Biblio dealer listings, Wikipedia Chase bibliography) list only the UK Hale hardcover and later UK paperback/large-print/reprint editions; no Dodd, Mead, Knopf or other US trade hardcover was found. First-printing points for a US hardcover therefore cannot be stated. Treat as: no US hardcover found, not proof none exists.",
+   "pointsSource": "https://openlibrary.org/books/OL29137223M/Have_a_Change_of_Scene",
+   "source": "https://openlibrary.org/books/OL29137223M/Have_a_Change_of_Scene",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. Open Library: Corgi 1974 paperback, ISBN 0552096482 — UK Corgi, not US. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks dealer listings) list only UK paperbacks (Panther/Corgi/Grafton) and later reprints for this title; no Pocket Books, Bantam or Fawcett US mass-market edition was documented. First-printing points cannot be verified — Pocket/Bantam points were not documented in any source opened for this title.",
+   "pointsSource": "https://openlibrary.org/books/OL29137223M/Have_a_Change_of_Scene",
+   "source": "https://openlibrary.org/books/OL29137223M/Have_a_Change_of_Scene",
+   "verification": "provisional"
+  }
+ ],
+ "Knock, Knock! Who's There?": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition was Robert Hale (London) — Open Library: Robert Hale, 1973, ISBN 070913925X / 9780709139256; Goodreads editions: Robert Hale 1973, 1st Ed., hardcover, 184pp — which is NOT a US edition and is not recorded here. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks/Biblio dealer listings, Wikipedia Chase bibliography) list only the UK Hale hardcover and later UK paperback/large-print/reprint editions; no Dodd, Mead, Knopf or other US trade hardcover was found. First-printing points for a US hardcover therefore cannot be stated. Treat as: no US hardcover found, not proof none exists.",
+   "pointsSource": "https://openlibrary.org/books/OL29137215M/Knock_Knock!_Who's_There",
+   "source": "https://openlibrary.org/books/OL29137215M/Knock_Knock!_Who's_There",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. Open Library: Corgi 1975 paperback, ISBN 0552097799 — UK Corgi, not US. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks dealer listings) list only UK paperbacks (Panther/Corgi/Grafton) and later reprints for this title; no Pocket Books, Bantam or Fawcett US mass-market edition was documented. First-printing points cannot be verified — Pocket/Bantam points were not documented in any source opened for this title.",
+   "pointsSource": "https://openlibrary.org/books/OL29137215M/Knock_Knock!_Who's_There",
+   "source": "https://openlibrary.org/books/OL29137215M/Knock_Knock!_Who's_There",
+   "verification": "provisional"
+  }
+ ],
+ "So What Happens to Me?": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition was Robert Hale (London) — Open Library: Hale, The Crowood Press, London, 1974, 189pp, ISBN 0709140606, LCCN 74167162, OCLC 969888 — which is NOT a US edition and is not recorded here. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks/Biblio dealer listings, Wikipedia Chase bibliography) list only the UK Hale hardcover and later UK paperback/large-print/reprint editions; no Dodd, Mead, Knopf or other US trade hardcover was found. First-printing points for a US hardcover therefore cannot be stated. Treat as: no US hardcover found, not proof none exists.",
+   "pointsSource": "https://openlibrary.org/books/OL5095441M/So_what_happens_to_me",
+   "source": "https://openlibrary.org/books/OL5095441M/So_what_happens_to_me",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. Google Books other-editions list shows only Hale 1974 hardcover, Corgi 1975 paperback, House of Stratus 2000 and Orion 2013 — all UK. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks dealer listings) list only UK paperbacks (Panther/Corgi/Grafton) and later reprints for this title; no Pocket Books, Bantam or Fawcett US mass-market edition was documented. First-printing points cannot be verified — Pocket/Bantam points were not documented in any source opened for this title.",
+   "pointsSource": "https://openlibrary.org/books/OL5095441M/So_what_happens_to_me",
+   "source": "https://openlibrary.org/books/OL5095441M/So_what_happens_to_me",
+   "verification": "provisional"
+  }
+ ],
+ "Goldfish Have No Hiding Place": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition was Robert Hale (London) — Google Books other-editions list: Hale 1974 hardcover, 189pp — which is NOT a US edition and is not recorded here. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks/Biblio dealer listings, Wikipedia Chase bibliography) list only the UK Hale hardcover and later UK paperback/large-print/reprint editions; no Dodd, Mead, Knopf or other US trade hardcover was found. First-printing points for a US hardcover therefore cannot be stated. Treat as: no US hardcover found, not proof none exists.",
+   "pointsSource": "https://www.google.ca/books/edition/_/J_toMgEACAAJ?sa=X&ved=2ahUKEwizn9TvndmYAxXMhIkEHR5kB74Qre8FegQIDhAN",
+   "source": "https://www.google.ca/books/edition/_/J_toMgEACAAJ?sa=X&ved=2ahUKEwizn9TvndmYAxXMhIkEHR5kB74Qre8FegQIDhAN",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. Google Books other-editions list: Corgi 1976 paperback, 174pp — UK Corgi, not US; plus House of Stratus 2000 hardcover and Orion 2013. Sources swept (Open Library edition list, Google Books other-editions list, AbeBooks dealer listings) list only UK paperbacks (Panther/Corgi/Grafton) and later reprints for this title; no Pocket Books, Bantam or Fawcett US mass-market edition was documented. First-printing points cannot be verified — Pocket/Bantam points were not documented in any source opened for this title.",
+   "pointsSource": "https://www.google.ca/books/edition/_/J_toMgEACAAJ?sa=X&ved=2ahUKEwizn9TvndmYAxXMhIkEHR5kB74Qre8FegQIDhAN",
+   "source": "https://www.google.ca/books/edition/_/J_toMgEACAAJ?sa=X&ved=2ahUKEwizn9TvndmYAxXMhIkEHR5kB74Qre8FegQIDhAN",
+   "verification": "provisional"
+  }
+ ],
+ "Believe This, You'll Believe Anything": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition (context only): Robert Hale, London, 1975, ISBN 0709147597, 189 pp (AbeBooks/ABAA dealer listings). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://www.abebooks.com/9780709147596/Believe-This.Youll-Anything-Chase-James-0709147597/plp",
+   "source": "https://openlibrary.org/books/OL17346530M/Believe_This...You'll_Believe_Anything",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. The only contemporary paperback found is UK: Corgi, 1976, ISBN 055210275X, 172 pp (Open Library OL15060796M). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/books/OL17346530M/Believe_This...You'll_Believe_Anything",
+   "source": "https://openlibrary.org/books/OL15060796M/Believe_This..._You%27ll_Believe_Anything",
+   "verification": "provisional"
+  }
+ ],
+ "The Joker in the Pack": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition (context only): Robert Hale, London, 1975, ISBN 0709150873 (Open Library). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition. Helga Rolfe #2.",
+   "pointsSource": "https://openlibrary.org/books/OL22792225M/The_Joker_in_the_Pack",
+   "source": "https://openlibrary.org/books/OL22792225M/The_Joker_in_the_Pack",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. The only contemporary paperback found is UK: Corgi, 1977, ISBN 0552104264, 175 pp (Open Library edition list). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/books/OL22792225M/The_Joker_in_the_Pack",
+   "source": "https://openlibrary.org/books/OL22792225M/The_Joker_in_the_Pack",
+   "verification": "provisional"
+  }
+ ],
+ "Do Me a Favour, Drop Dead": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition (context only): Robert Hale, London, 1976, ISBN 070915383X, 192 pp (Open Library; AbeBooks). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://www.abebooks.com/9780709153832/Favour-Drop-Dead-CHASE-JAMES-HADLEY-070915383X/plp",
+   "source": "https://openlibrary.org/books/OL18845364M/Do_Me_A_Favour_--_Drop_Dead",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. The only contemporary paperback found is UK: Corgi, 1977, ISBN 0552105740, 173 pp (Open Library OL19101806M). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/books/OL18845364M/Do_Me_A_Favour_--_Drop_Dead",
+   "source": "https://openlibrary.org/books/OL19101806M/Do_me_a_favour_-_drop_dead",
+   "verification": "provisional"
+  }
+ ],
+ "I Hold the Four Aces": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition (context only): Hale, London, 1977, ISBN 0709156340, 189 pp (Open Library/Google Books). Open Library also lists a 1978 Thriller Book Club edition — a UK book-club edition, NOT a trade first and NOT US. Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition. Helga Rolfe #3.",
+   "pointsSource": "https://openlibrary.org/works/OL2838617W/I_hold_four_aces",
+   "source": "https://openlibrary.org/works/OL2838617W/I_hold_four_aces",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. The only contemporary paperback found is UK: Corgi, 1978, ISBN 0552107158, 174 pp (Open Library). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/works/OL2838617W/I_hold_four_aces",
+   "source": "https://openlibrary.org/works/OL2838617W/I_hold_four_aces",
+   "verification": "provisional"
+  }
+ ],
+ "My Laugh Comes Last": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition (context only): Hale, London, 1977, ISBN 0709161190, 190-192 pp (Open Library; Heritage Auctions calls the Hale copy 'First English edition'). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://historical.ha.com/itm/books/fiction/james-hadley-chase-inscribed-my-laugh-comes-last-robert-hale-1977-first-english/a/201318-90048.s",
+   "source": "https://openlibrary.org/books/OL17262489M/My_laugh_comes_last",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. The only contemporary paperback found is UK: Corgi, 1978, ISBN 0552108766, 174 pp (Open Library OL15061055M). A 1979 Thriller Book Club edition (UK book club) also appears — not a trade edition, not US. Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/books/OL17262489M/My_laugh_comes_last",
+   "source": "https://openlibrary.org/books/OL15061055M/My_laugh_comes_last",
+   "verification": "provisional"
+  }
+ ],
+ "Consider Yourself Dead": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition (context only): Hale, London, 1978, ISBN 0709165129, 188 pp (Open Library MARC record: 'London : Hale, 1978', 188p.). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/works/OL21496531W/Consider_Yourself_Dead",
+   "source": "https://openlibrary.org/works/OL21496531W/Consider_Yourself_Dead",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. The only contemporary paperback found is UK: Corgi Books, 1979, ISBN 0552110426 (Open Library OL7790284M). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/works/OL21496531W/Consider_Yourself_Dead",
+   "source": "https://openlibrary.org/books/OL7790284M/CONSIDER_YOURSELF_DEAD",
+   "verification": "provisional"
+  }
+ ],
+ "You Must Be Kidding": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition (context only): Hale, London, 1979, ISBN 0709173008, 188 pp (Open Library MARC record: 'London : Hale, 1979', 188p.). A second Hale ISBN (0709174020) in Open Library is a large-print variant, still UK. Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/books/OL11239447M/You_Must_Be_Kidding",
+   "source": "https://openlibrary.org/books/OL10589626M/You_Must_Be_Kidding",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. The only contemporary paperback found is UK: Corgi, 21 March 1980, ISBN 0552113085, 192 pp (Open Library). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/books/OL10589626M/You_Must_Be_Kidding",
+   "source": "https://openlibrary.org/books/OL10589626M/You_Must_Be_Kidding",
+   "verification": "provisional"
+  }
+ ],
+ "A Can of Worms": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition (context only): Hale, London, 1979, ISBN 0709176457 (Open Library: 'Originally published, London, Hale, 1979'). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/works/OL2838721W/A_can_of_worms",
+   "source": "https://openlibrary.org/works/OL2838721W/A_can_of_worms",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. The only contemporary paperback found is UK: Corgi, 1981, ISBN 0552115983 (Open Library OL15061440M). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/works/OL2838721W/A_can_of_worms",
+   "source": "https://openlibrary.org/works/OL2838721W/A_can_of_worms",
+   "verification": "provisional"
+  }
+ ],
+ "You Can Say That Again": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition (context only): Hale, London, 1980, ISBN 0709180799, 160 pp (Open Library: published in London). A Weiss Auctions lot from the Otto Penzler collection groups this title among 'James Hadley Chase British First Editions'. Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://weissauctions.nextlot.com/auctions/1887759/lots?page=1",
+   "source": "https://openlibrary.org/books/OL15144658M/You_can_say_that_again",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. The only contemporary paperback found is UK: Corgi, 1981 (Google Books edition list: Hale 1980 hardcover, Corgi 1981 paperback). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/books/OL15144658M/You_can_say_that_again",
+   "source": "https://openlibrary.org/books/OL15144658M/You_can_say_that_again",
+   "verification": "provisional"
+  }
+ ],
+ "Try This One for Size": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition (context only): Hale, London, 1980, ISBN 0709185537 (Open Library). Weiss Auctions' Penzler-collection lot lists this title among Chase 'British First Editions'. Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://weissauctions.nextlot.com/auctions/1887759/lots?page=1",
+   "source": "https://openlibrary.org/books/OL10589649M/Try_This_One_for_Size",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. The only contemporary paperback found is UK: Corgi, 23 Oct 1981, ISBN 0552118176, 176 pp (Open Library). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/books/OL10589649M/Try_This_One_for_Size",
+   "source": "https://openlibrary.org/books/OL10589649M/Try_This_One_for_Size",
+   "verification": "provisional"
+  }
+ ],
+ "Hand Me a Fig Leaf": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition (context only): Hale, London, 1981, ISBN 0709189273 (Open Library: 'Originally published, London, Hale, 1981'). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/books/OL17165212M/Hand_me_a_fig-leaf",
+   "source": "https://openlibrary.org/books/OL17165212M/Hand_me_a_fig-leaf",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. The only contemporary paperback found is UK: Corgi, 1982, ISBN 0552120472, 175 pp (Open Library OL15061728M). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/books/OL17165212M/Hand_me_a_fig-leaf",
+   "source": "https://openlibrary.org/books/OL15061728M/Hand_me_a_fig_leaf",
+   "verification": "provisional"
+  }
+ ],
+ "Have a Nice Night": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition (context only): R. Hale, London, 1982, 176 pp (Google Books edition list). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/works/OL2838756W/Have_a_nice_night",
+   "source": "https://openlibrary.org/works/OL2838756W/Have_a_nice_night",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. The only contemporary paperback found is UK: Corgi, Feb 1983, ISBN 0552121266, 188 pp (Open Library MARC record: 'London : Corgi, 1983, ©1982', 'Originally published: London : Hale, 1982'). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/show-records/ia:havenicenight0000chas",
+   "source": "https://openlibrary.org/works/OL2838756W/Have_a_nice_night?edition=key%3A%2Fbooks%2FOL10589661M&mode=all",
+   "verification": "provisional"
+  }
+ ],
+ "We'll Share a Double Funeral": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "NO US EDITION AT ALL — stated explicitly by Mystery*File's review (bibliographic note taken from Allen J. Hubin's Crime Fiction tradition): 'Robert Hale, UK, hardcover, 1982. Corgi, UK, paperback, 1983 & 1988. No US edition.' UK first edition (context only): Hale, London, 1982, ISBN 0709198019 (Open Library). First-printing points for a US edition cannot be stated because none exists.",
+   "pointsSource": "https://mysteryfile.com/blog/?p=41680",
+   "source": "https://mysteryfile.com/blog/?p=41680",
+   "verification": "source-reviewed"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "NO US EDITION AT ALL — Mystery*File states 'No US edition' for this title; the paperbacks it lists are Corgi, UK, 1983 (ISBN 0552122750, 175 pp) and a 1988 Corgi reissue. First-printing points for a US edition cannot be stated because none exists.",
+   "pointsSource": "https://mysteryfile.com/blog/?p=41680",
+   "source": "https://mysteryfile.com/blog/?p=41680",
+   "verification": "source-reviewed"
+  }
+ ],
+ "Not My Thing": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US hardcover verified. UK first edition (context only): Robert Hale, London, 1983, ISBN 0709007078, 176 pp (Google Books; Brenner's Books dealer listing: 'London: Robert Hale Ltd, 1983. 1st Edition. Hardcover… 176 pp', jacket price £7.75). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://www.brennersbooks.com/searchResults.php?action=browse&category_id=206&orderBy=author&recordsLength=25&p=10",
+   "source": "https://openlibrary.org/works/OL2838734W/Not_my_thing",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US mass-market paperback verified. The only contemporary paperback found is UK: Panther, 1984, ISBN 0586060855, 189 pp (Open Library OL15082571M; Panther is a UK Granada imprint). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/works/OL2838734W/Not_my_thing",
+   "source": "https://openlibrary.org/books/OL15082571M/Not_my_thing",
+   "verification": "provisional"
+  }
+ ],
+ "Hit Them Where It Hurts": [
+  {
+   "role": "first-hardcover",
+   "year": null,
+   "publisher": null,
+   "format": "Hardcover",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US trade hardcover verified. UK first edition (context only): Hale, London, 1984, ISBN 0709015399 (Open Library: 'Originally published, London, Hale, 1984'; Goodreads lists the Hale edition as First Edition, Hardcover, 192 pp). Open Library's complete edition list for this work, Google Books' edition list, and AbeBooks dealer listings were checked; every edition found is British (Robert Hale hardcover; Corgi/Panther paperback; UK large-print/book-club reprints) or a modern UK Orion/Murder Room reprint. No Dodd, Mead, Pocket Books, Bantam or any other US trade edition appears. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://openlibrary.org/books/OL19278515M/Hit_them_where_it_hurts",
+   "source": "https://openlibrary.org/works/OL2838616W/Hit_Them_Where_It_Hurts_%28Popular_Series%29",
+   "verification": "provisional"
+  },
+  {
+   "role": "first-paperback",
+   "year": null,
+   "publisher": null,
+   "format": "Mass market paperback",
+   "country": "US",
+   "pages": null,
+   "isbn": null,
+   "catalogNumber": null,
+   "price": null,
+   "points": "No US MASS-MARKET paperback verified. The contemporary paperback is UK: Panther, 1985, ISBN 0586060863, 158 pp (Open Library). A US-published large-print paperback DOES exist — Thorndike Press, 1988, 'Thorndike Large Print Popular Series', ISBN 1850575207, 158 pp (AbeBooks edition record) — but large print is not a mass-market edition, so it is flagged here rather than recorded as the first US paperback. First-printing points cannot be stated: no US edition was verified, so there is no US first printing to identify. This is stated honestly rather than inferred from the UK Hale edition.",
+   "pointsSource": "https://www.abebooks.com/9781850575207/Hit-Where-Hurts-Thorndike-Large-1850575207/plp?cm_sp=plped-_-5-_-image",
+   "source": "https://www.abebooks.com/9781850575207/Hit-Where-Hurts-Thorndike-Large-1850575207/plp?cm_sp=plped-_-5-_-image",
+   "verification": "provisional"
+  }
+ ]
+};
+ for(const [title,records] of Object.entries(chaseRecords)){
+  const workId=author+"::"+title;
+  for(const e of records){
+   const rec={id:workId+"::"+e.role,workId,role:e.role,title,year:e.year??null,publisher:e.publisher??null,format:e.format??null,country:e.country??"US",pages:e.pages??null,isbn:e.isbn??null,catalogNumber:e.catalogNumber??null,printingNote:e.points||null,points:e.points||null,pointsSource:e.pointsSource||null,source:e.source||null,cover:null,coverSource:null,coverLabel:null,verification:e.verification||"provisional"};
+   if(e.price)rec.coverPrice=e.price;
+   if(!editions.some(x=>x.id===rec.id))editions.push(rec);
+  }
+ }
+}
+
+// ===== Frederik Pohl reference-standard pass (2026-12-21) =====
+// First US hardcover + first US mass-market paperback records for every
+// catalogued Pohl title, reconciled against ISFDB (primary), the SF
+// Encyclopedia, publisher and seller records cited per record. Unverified
+// fields are null, never guessed; conflicts are stated in the points.
+// Kornbluth / Williamson / del Rey / Asimov / Thomas / Clarke collaborations
+// are lifetime co-authorships and stay in the main list. Pen-name bylines
+// (Edson McCann, Jordan Park, Ernst Mason) are in bookBylines above.
+{
+ const author="Frederik Pohl";
+ const pohlRecords=[["The Space Merchants", {"role": "first-hardcover", "title": "The Space Merchants", "year": 1953, "publisher": "Ballantine Books", "format": "Hardcover", "country": "US", "pages": 179, "isbn": null, "catalogNumber": "H 21", "price": "$1.50", "points": "Co-authored with C. M. Kornbluth. Ballantine issued cloth and paperback simultaneously in 1953, no priority between them. First-printing point traced by ISFDB from the printing history in the 1960 third printing: 'FIRST PRINTING--April, 1953 / Published--May, 1953'. Catalog number H 21 is misprinted as 'H 2' on the front flap of the dust jacket (one AbeBooks seller repeats the jacket's 'H2'); the H 21 form is from Carl Bennett's Ballantine Checklist via ISFDB. Jacket price $1.50 (unclipped, per Currey/AbeBooks seller). Cover artist credited on the copyright page. Serialized as 'Gravy Planet' in Galaxy, 1952.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?47604+c", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?47604+c", "verification": "source-reviewed"}], ["The Space Merchants", {"role": "first-paperback", "title": "The Space Merchants", "year": 1953, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 179, "isbn": null, "catalogNumber": "21", "price": "$0.35", "points": "Co-authored with C. M. Kornbluth. Simultaneous with the Ballantine cloth edition, April 1953, no priority. ISFDB gives the April paperback pagination as [8]+179; a June 1953 paperback record with the same catalog number 21 and price is also listed, so the April issue is the first paperback state to collect. Same Richard Powers cover art as the hardcover record in ISFDB.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?1159", "source": "https://www.isfdb.org/cgi-bin/title.cgi?1159", "verification": "source-reviewed"}], ["Search the Sky", {"role": "first-hardcover", "title": "Search the Sky", "year": 1954, "publisher": "Ballantine Books", "format": "Hardcover", "country": "US", "pages": 165, "isbn": null, "catalogNumber": "H 61", "price": "$2.50", "points": "Co-authored with C. M. Kornbluth. Ballantine cloth and paperback issued simultaneously, February 1954; the month is taken from the copyright page of the 1963 paperback edition (ISFDB hardcover record note). LCCN 54-6478. ISFDB marks the $2.50 price with a query. TRAP: an AbeBooks seller of the signed hardcover states its Powers jacket art is DIFFERENT from the paperback edition's art, although ISFDB credits Richard Powers for both records - do not reuse one format's photo for the other. Text expanded by Pohl for the 1985 Baen edition; that is a different text.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?3979", "source": "https://www.isfdb.org/cgi-bin/title.cgi?3979", "verification": "source-reviewed"}], ["Search the Sky", {"role": "first-paperback", "title": "Search the Sky", "year": 1954, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 165, "isbn": null, "catalogNumber": "61", "price": "$0.35", "points": "Co-authored with C. M. Kornbluth. Simultaneous with the Ballantine hardcover, February 1954; sellers describe it as a paperback original issued simultaneously with the hardcover. Copyright page states 'This is an original novel - not a reprint' (per an AbeBooks first-printing copy). Cover art by Richard Powers, but a hardcover seller warns the hardcover jacket art differs from the paperback art - use only a photo of an actual #61 paperback copy for this slot.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?3979", "source": "https://www.abebooks.com/first-edition/Search-Sky-Frederik-Pohl-Kornbluth-Ballantine/30858177719/bd", "verification": "source-reviewed"}], ["Undersea Quest", {"role": "first-hardcover", "title": "Undersea Quest", "year": 1954, "publisher": "Gnome Press", "format": "Hardcover", "country": "US", "pages": 189, "isbn": null, "catalogNumber": null, "price": "$2.50", "points": "Co-authored with Jack Williamson; Jim Eden/Undersea #1, a juvenile. First-printing point: 'FIRST EDITION' stated on the copyright page (Gnome Press bibliography). Copyright registration 25 November 1954; Library of Congress catalog card no. 54-7256 (the ISFDB publication record gives the LCCN in the form 54007256). 5,000 copies printed. Light green cloth, spine lettered in maroon; jacket design by Emsh (Ed Emshwiller). No US mass-market paperback until 1971 (see paperback record).", "pointsSource": "https://gnomepress.com/bibliography-publication-order/", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?52764+c", "verification": "source-reviewed"}], ["Undersea Quest", {"role": "first-paperback", "title": "Undersea Quest", "year": 1971, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 154, "isbn": "0-345-02207-6", "catalogNumber": null, "price": "$0.75", "points": "Co-authored with Jack Williamson. First US mass-market paperback, April 1971, seventeen years after the Gnome Press hardcover; the 1977 Del Rey reprint's printing history states 'First Edition: April 1971' (ISFDB). Cover by Gino D'Achille - not the Emshwiller hardcover art. ISBN as given by ISFDB and AbeBooks for this edition.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?278241", "source": "https://www.isfdb.org/cgi-bin/title.cgi?3519", "verification": "source-reviewed"}], ["Undersea Fleet", {"role": "first-hardcover", "title": "Undersea Fleet", "year": 1956, "publisher": "Gnome Press", "format": "Hardcover", "country": "US", "pages": 187, "isbn": null, "catalogNumber": null, "price": "$2.75", "points": "Co-authored with Jack Williamson; Jim Eden/Undersea #2, a juvenile. DATE CONFLICT: the site previously dated this 1955 and the SF Encyclopedia's Pohl checklist also lists 1955, but ISFDB, the SF Encyclopedia's Williamson checklist, Wikipedia and the Gnome Press bibliography all give 1956; the Gnome bibliography gives copyright registration 1 September 1956 and LCCN 55-12189 - the '55' LCCN prefix is the likely source of the 1955 error. First-printing point: 'FIRST EDITION' stated on copyright page (Gnome Press bibliography). 5,000 copies printed 1956. Cover by Ed Emshwiller ('Ed Emsh'). An AbeBooks first-edition copy (turquoise/cloth-like boards, 187 pp) corroborates 1956. No US mass-market paperback until 1971.", "pointsSource": "https://gnomepress.com/58-undersea-fleet/", "source": "https://www.isfdb.org/cgi-bin/title.cgi?3520", "verification": "source-reviewed"}], ["Undersea Fleet", {"role": "first-paperback", "title": "Undersea Fleet", "year": 1971, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 154, "isbn": "0-345-02208-4", "catalogNumber": null, "price": "$0.75", "points": "Co-authored with Jack Williamson. First US mass-market paperback, April 1971 (ISFDB title record), fifteen years after the Gnome Press hardcover. Cover by Gino D'Achille - not the Emshwiller hardcover art. Later Del Rey printings (1977, 1983) use different covers (Van Dongen, Mattingly) and must not stand in for this record.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?3520", "source": "https://www.isfdb.org/cgi-bin/title.cgi?3520", "verification": "source-reviewed"}], ["Gladiator-at-Law", {"role": "first-hardcover", "title": "Gladiator-at-Law", "year": 1955, "publisher": "Ballantine Books", "format": "Hardcover", "country": "US", "pages": 171, "isbn": null, "catalogNumber": "H-107", "price": "$2.00", "points": "Co-authored with C. M. Kornbluth. Ballantine cloth and paperback issued simultaneously in 1955. First-printing point: NO statement of printing (ISFDB hardcover record, citing Currey; Currey's own listing repeats 'No statement of printing'). MONTH CONFLICT: ISFDB dates both 1955 issues May 1955, but the printing history in the 1969 Ballantine paperback states 'First Printing: June, 1955' and Wikipedia gives June 1955. LCCN 55-9559. Serialized in Galaxy June-August 1954 as 'Gladiator at Law' (no hyphens). Revised by Pohl for the 1986 Baen edition - a different text.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?15491+c", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?15491+c", "verification": "source-reviewed"}], ["Gladiator-at-Law", {"role": "first-paperback", "title": "Gladiator-at-Law", "year": 1955, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 171, "isbn": null, "catalogNumber": "107", "price": "$0.35", "points": "Co-authored with C. M. Kornbluth. Simultaneous with the Ballantine hardcover H-107. No statement of printing (Currey, for the wrappers issue as for the cloth). ISFDB dates it May 1955 while the printing history printed in the 1969 reprint says first printing June 1955 - see hardcover record. Cover art by Richard Powers (Currey wrappers listing).", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?1873", "source": "https://www.lwcurrey.com/pages/books/175981/frederik-pohl-m-kornbluth-yril/gladiator-at-law", "verification": "source-reviewed"}], ["Preferred Risk", {"role": "first-hardcover", "title": "Preferred Risk", "year": 1955, "publisher": "Simon & Schuster", "format": "Hardcover", "country": "US", "pages": 248, "isbn": null, "catalogNumber": null, "price": "$2.75", "points": "Byline is the joint pen name Edson McCann, used by Frederik Pohl and Lester del Rey for this novel only; lifetime co-authorship, main list. First-printing point: first printing so stated on the copyright page (L. W. Currey listing). Jacket by Dick Dodge. Written for the Galaxy-Simon & Schuster novel contest after no acceptable outside entry was received, and billed on the first edition as winner of that contest; serialized in Galaxy June-September 1955. Green paper over quarter cloth boards per AbeBooks first-edition seller.", "pointsSource": "https://www.lwcurrey.com/pages/books/162272/frederik-pohl-lester-del-rey-edson-mccann/preferred-risk-by-edson-mccann-pseudonym", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?26566", "verification": "source-reviewed"}], ["Preferred Risk", {"role": "first-paperback", "title": "Preferred Risk", "year": 1962, "publisher": "Dell", "format": "Mass market paperback", "country": "US", "pages": 190, "isbn": "0440181143", "catalogNumber": "R114", "price": "$0.40", "points": "Byline Edson McCann (Pohl and del Rey). First paperback edition: Dell R114, March 1962; an AbeBooks seller of this edition states 'First paperback edition, first printing March 1962 (stated)' and gives 190 pages and Powers cover art. ISFDB records the same Dell R114 record dated 1962-03 at $0.40 (with a Canadian-price variant) and credits the cover to R. M. Powers. The ISBN shown is the ISBN-10 AbeBooks assigns to this Dell edition (0440181143); the 1962 original itself predates ISBNs. TRAP: the 1980 Del Rey/Ballantine paperback (0-345-28575-1, Chris Barbieri cover) is a later paperback, not the first.", "pointsSource": "https://www.abebooks.com/Preferred-Risk-Vintage-SF-R114-Edson/32547373215/bd", "source": "https://isfdb.org/cgi-bin/title.cgi?188725", "verification": "source-reviewed"}], ["A Town Is Drowning", {"role": "first-hardcover", "title": "A Town Is Drowning", "year": 1955, "publisher": "Ballantine Books", "format": "Hardcover", "country": "US", "pages": null, "isbn": null, "catalogNumber": null, "price": null, "points": "PROVISIONAL: co-authored with C. M. Kornbluth; a mainstream (non-SF) novel published under their own names. ISFDB's hardcover record for this title is nearly empty - no catalog number, price, pages or cover artist - so those fields are left null rather than guessed (do NOT assume the paperback's number 123 with an H- prefix). Heritage Auctions sold a copy as 'First edition. Small octavo, cloth. Among the rarest of the Ballantine hardcovers', confirming a cloth issue with dust jacket exists. The SF Encyclopedia Pohl checklist credits the hardcover jacket to Ed Emshwiller [hb/Ed Emshwiller] while its Kornbluth checklist leaves the hardcover artist blank - the Emshwiller credit is adopted provisionally on the Pohl checklist alone.", "pointsSource": "https://sf-encyclopedia.com/entry/pohl_frederik", "source": "https://www.isfdb.org/cgi-bin/title.cgi?110489", "verification": "provisional"}], ["A Town Is Drowning", {"role": "first-paperback", "title": "A Town Is Drowning", "year": 1955, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 153, "isbn": null, "catalogNumber": "123", "price": "$0.35", "points": "Co-authored with C. M. Kornbluth; mainstream novel under their own names. Ballantine 123, issued the same year as the rare cloth edition. First-printing points from the ISFDB publication record: no edition or publication date stated, only the 1955 copyright; no number line. LCCN 55-12407. Cover artist not credited in the book; the 'Emsh' signature is visible on the art (ISFDB).", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?1304", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?1304", "verification": "source-reviewed"}], ["Presidential Year", {"role": "first-hardcover", "title": "Presidential Year", "year": 1956, "publisher": "Ballantine Books", "format": "Hardcover", "country": "US", "pages": 187, "isbn": null, "catalogNumber": "H-144", "price": "$2.00", "points": "Co-authored with C. M. Kornbluth; mainstream political novel under their own names. Ballantine cloth and paperback issued the same year (an AbeBooks paperback seller states there was also a simultaneous hardcover publication). Heritage Auctions sold the cloth issue as 'First edition... An uncommon Ballantine hardcover'. CONFLICTS: the SF Encyclopedia Pohl checklist misdates the book 1955 and marks it [hb/] only, while the Kornbluth checklist gives 1956 and marks it [pb/] only; ISFDB lists both the H-144 cloth and the 144 paperback in 1956 - both are recorded here. ISFDB gives no cover artist for either issue, so coverArtist is null. LCCN 56-9441.", "pointsSource": "https://www.isfdb.org/cgi-bin/publisheryear.cgi?19+1956", "source": "https://historical.ha.com/itm/books/pulps/frederik-pohl-and-cyril-m-kornbluth-presidential-year-new-york-ballantine-books-1956-/a/201613-95153.s?ic16=ViewItem-Auction-Open-ActionBar-PreviousLot-090315", "verification": "source-reviewed"}], ["Presidential Year", {"role": "first-paperback", "title": "Presidential Year", "year": 1956, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 187, "isbn": null, "catalogNumber": "144", "price": "$0.35", "points": "Co-authored with C. M. Kornbluth. Ballantine 144, simultaneous with the H-144 cloth edition; sellers call it a paperback original with a simultaneous hardcover. TRAP: the cover image attached to the ISFDB paperback publication record is supplied by Open Library - rejected as a cover source for this site; no verified seller photo was found, so this record's cover is an honest gap. ISFDB credits no cover artist for this issue.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?137711", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?137711", "verification": "source-reviewed"}], ["Sorority House", {"role": "first-paperback", "title": "Sorority House", "year": 1956, "publisher": "Lion Library", "format": "Mass market paperback", "country": "US", "pages": 191, "isbn": null, "catalogNumber": "LL97", "price": "$0.35", "points": "Byline is the joint pen name Jordan Park, used by Frederik Pohl and C. M. Kornbluth; lifetime co-authorship, main list. Paperback original (sellers mark it PBO), Lion Library LL97, May 1956 (ISFDB publication record). NO US hardcover exists: ISFDB lists this paperback as the title's only publication, so only the paperback record is included. Cover by Hulings - Clark Hulings, per the AbeBooks first-edition seller and the Lion Books bibliography at Mystery File; ISFDB credits only 'Hulings'. SPELLING TRAP: the SF Encyclopedia Pohl checklist spells the pen name 'Jordan Parks' (and 'by Jordan Parks'); the book's byline and the site use Jordan Park. One Lion bibliography lists the authorship under Kornbluth alone - the Pohl/Kornbluth joint authorship follows ISFDB and the SF Encyclopedia.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?31298", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?31298", "verification": "source-reviewed"}], ["Alternating Currents", {"role": "first-hardcover", "title": "Alternating Currents", "year": 1956, "publisher": "Ballantine Books", "format": "Hardcover", "country": "US", "pages": 154, "isbn": null, "catalogNumber": "H-130", "price": "$2.00", "points": "Short-story collection. Ballantine cloth and paperback issued simultaneously, February 1956 (ISFDB title record lists both dated 1956-02). Cover by Richard Powers for both records in ISFDB. TRAP: the 1966 Penguin edition is a revised collection (one story dropped, one added, cover by Erich Hartmann) and is a UK edition besides - not this record.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?38138", "source": "https://www.isfdb.org/cgi-bin/title.cgi?38138", "verification": "source-reviewed"}], ["Alternating Currents", {"role": "first-paperback", "title": "Alternating Currents", "year": 1956, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 154, "isbn": null, "catalogNumber": "130", "price": "$0.35", "points": "Short-story collection. Simultaneous with the Ballantine hardcover H-130, February 1956. Contents listing at philsp.com confirms 'Ballantine 130, 1956, 35c, 154pp, pb. Also available in hc.' Cover by Richard Powers (ISFDB).", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?38138", "source": "http://www.philsp.com/resources/isfac/t174.htm", "verification": "source-reviewed"}], ["Slave Ship", {"role": "first-hardcover", "title": "Slave Ship", "year": 1957, "publisher": "Ballantine Books", "format": "Hardcover", "country": "US", "pages": 147, "isbn": null, "catalogNumber": "H-192", "price": "$2.75", "points": "Ballantine cloth and paperback issued simultaneously, February 1957, no priority (AbeBooks seller of the signed first edition: 'Simultaneous release with paperback run - no priority'; the hardcover run was small and mostly distributed to libraries). First-printing point: the ISFDB hardcover record notes 'No statement of printing'; the month comes from the copyright page of the second paperback printing. LCCN 56-13477 (from the 1966 paperback record). TRAP: ISFDB also lists a 1957 Thomas Allen hardcover - that is a Canadian edition, excluded here as US-only. Cover by Richard Powers (ISFDB); one seller calls the art uncredited in the book itself.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?30799+c", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?30799+c", "verification": "source-reviewed"}], ["Slave Ship", {"role": "first-paperback", "title": "Slave Ship", "year": 1957, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 148, "isbn": null, "catalogNumber": "192", "price": "$0.35", "points": "Simultaneous with the Ballantine hardcover H-192, February 1957, no priority. First-printing points from the ISFDB publication record: there is no publication/printing data on the copyright page other than the 1957 copyright; the publication month is from the copyright page of the second printing. Note the paperback pagination (148) differs from the hardcover's 147 in ISFDB. TRAP: the 1966 Ballantine U2177 reprint reuses the title but its cover is an uncredited photograph of a sculpture, not the 1957 Powers art.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?140871", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?140871", "verification": "source-reviewed"}], ["The Case Against Tomorrow", {"role": "first-paperback", "title": "The Case Against Tomorrow", "year": 1957, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 150, "isbn": null, "catalogNumber": "206", "price": "$0.35", "points": "Short-story collection. Paperback original: Ballantine 206, May 1957. NO US hardcover exists - ISFDB lists only paperback printings of this collection (1957, 1965, 1970), so only the paperback record is included. First-printing points from the ISFDB publication record: the only dates on the copyright page are those of the individual stories; the May 1957 date comes from the copyright page of the second printing and from Contento. Cover artist not credited in the book; 'powers' is on the cover (ISFDB) - Richard Powers. TRAP: the 1970 third printing (01945) has a different cover by Ian Robertson.", "pointsSource": "https://isfdb.org/cgi-bin/pl.cgi?36784", "source": "https://isfdb.org/cgi-bin/pl.cgi?36784", "verification": "source-reviewed"}], ["Undersea City", {"role": "first-hardcover", "title": "Undersea City", "year": 1958, "publisher": "Gnome Press", "format": "Hardcover", "country": "US", "pages": 188, "isbn": null, "catalogNumber": null, "price": "$2.75", "points": "Co-authored with Jack Williamson; Jim Eden/Undersea #3, a juvenile. First-printing point: 'First Edition' stated on the copyright page (Gnome Press bibliography). Copyright registration 1 July 1958; LCCN 57-14673. 5,000 copies printed but only about 3,000 bound (2,000 in black in 1958, 1,000 in gray in 1959?, some in red, rest remaindered - Gnome bibliography); Currey via AbeBooks calls the black boards with spine lettered in red the first binding and a gray cloth binding second. Jacket design by Wallace Wood. TRAP: Wikipedia's infobox gives 224 pages for this book; ISFDB and the Gnome bibliography both give 188 - 188 is used. No US mass-market paperback until 1971.", "pointsSource": "https://gnomepress.com/70-undersea-city/", "source": "https://www.isfdb.org/cgi-bin/title.cgi?3521", "verification": "source-reviewed"}], ["Undersea City", {"role": "first-paperback", "title": "Undersea City", "year": 1971, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 151, "isbn": "0-345-02209-2", "catalogNumber": null, "price": "$0.75", "points": "Co-authored with Jack Williamson. First US mass-market paperback, April 1971 (ISFDB title record), thirteen years after the Gnome Press hardcover. Cover by Gino D'Achille - not Wallace Wood's hardcover jacket art. Later Del Rey printings (1977 Van Dongen cover, 1983 Mattingly cover) must not stand in for this record.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?3521", "source": "https://www.isfdb.org/cgi-bin/title.cgi?3521", "verification": "source-reviewed"}], ["The Man of Cold Rages", {"role": "first-paperback", "title": "The Man of Cold Rages", "year": 1958, "publisher": "Pyramid Books", "format": "Mass market paperback", "country": "US", "pages": 192, "isbn": null, "catalogNumber": "G368", "price": "$0.35", "points": "Byline is the joint pen name Jordan Park, used by Frederik Pohl and C. M. Kornbluth; lifetime co-authorship, main list (the site's later correction adds 'as Jordan Park' to this title's note). Paperback original: Pyramid Books G368, 1958. First-printing point is WEAK: the ISFDB publication record notes only ''Pyramid Books edition 1958' on copyright page' and calls this an 'Assumed 1st printing' for a nongenre title - hence provisional. NO US hardcover: ISFDB lists this paperback as the title's only publication, so only the paperback record is included. Cover by Harry Schaare (ISFDB and SF Encyclopedia agree). A University at Buffalo library record confirms Pyramid G368, 192 pages, 1958, noting Jordan Park as a Kornbluth pseudonym (it omits Pohl).", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?269454", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?269454", "verification": "provisional"}], ["Wolfbane", {"role": "first-paperback", "title": "Wolfbane", "year": 1959, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 140, "isbn": null, "catalogNumber": "335K", "price": "$0.35", "points": "Co-author C. M. Kornbluth (lifetime collaboration). True first edition: Ballantine paperback original, expanded from the 1957 Galaxy serial. Copyright page states 'First Ballantine Edition, 1959'; printing not stated, no number line (ISFDB). Some secondary sources (Wikipedia infobox media type; a fan blog) claim a simultaneous 1959 Ballantine hardback, but ISFDB's full publication list, the SF Encyclopedia checklist (pb only) and Currey's first-edition listing (pictorial wrappers) show no 1959 US cloth issue; the first US hardcover is the 1975 Garland reprint (see hardcover record).", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?55229", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?55229", "verification": "source-reviewed"}], ["Wolfbane", {"role": "first-hardcover", "title": "Wolfbane", "year": 1975, "publisher": "Garland Publishing", "format": "Hardcover", "country": "US", "pages": 140, "isbn": "0-8240-1428-6", "catalogNumber": null, "price": "$11.00", "points": "First US hardcover: Garland Publishing, Garland Library of Science Fiction series — a reprint-house/library issue, 16 years after the paperback original; the intervening hardcovers were UK only (Gollancz 1960; UK SFBC 1962). No first-printing statement for the Garland issue was traced in the sources opened, so verification is provisional.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?3980", "source": "https://www.isfdb.org/cgi-bin/title.cgi?3980", "verification": "provisional"}], ["Tomorrow Times Seven", {"role": "first-paperback", "title": "Tomorrow Times Seven", "year": 1959, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 160, "isbn": null, "catalogNumber": "325K", "price": "$0.35", "points": "Paperback original. Copyright page states 'First Ballantine Edition, 1959'; printing not stated, no number line; month from the second printing (ISFDB). No US hardcover edition exists in ISFDB's publication list or the SF Encyclopedia checklist — this paperback is the only US record.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?51958", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?51958", "verification": "source-reviewed"}], ["Drunkard's Walk", {"role": "first-paperback", "title": "Drunkard's Walk", "year": 1960, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 142, "isbn": null, "catalogNumber": "439K", "price": "$0.35", "points": "True first edition: Ballantine paperback original (Galaxy serial, June-August 1960). No statement of publication/printing on the copyright page other than (c)1960; month from the 3rd Ballantine printing (ISFDB). Cover signed Puspurica; artist not otherwise credited.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?11536", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?11536", "verification": "source-reviewed"}], ["Drunkard's Walk", {"role": "first-hardcover", "title": "Drunkard's Walk", "year": 1961, "publisher": "Gnome Press", "format": "Hardcover", "country": "US", "pages": 160, "isbn": null, "catalogNumber": null, "price": "$2.75", "points": "First hardcover edition (Currey; Heritage). No statement of printing on copyright page. Date conflict: Chalker and Eshbach say 1960; Currey and ISFDB say 1961 — the Gnome Press bibliography concludes early 1961 (the edition was planned as simultaneous with the paperback, using Ballantine's plates, but Gnome was foundering and it appeared late; book itself states only Copyright 1960, no LCCN). 3,000 copies printed; tan boards, jacket by W. I. Van der Poel, Jr.", "pointsSource": "https://www.lwcurrey.com/pages/books/73887/frederik-pohl/drunkards-walk", "source": "https://gnomepress.com/83-drunkards-walk/", "verification": "source-reviewed"}], ["The Man Who Ate the World", {"role": "first-paperback", "title": "The Man Who Ate the World", "year": 1960, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 144, "isbn": null, "catalogNumber": "397K", "price": "$0.35", "points": "Paperback original. Copyright page has (c)1960 and no other date, printing statement or number line (ISFDB); cover artwork is not credited or signed, so the artist is unverified. No US hardcover edition exists in ISFDB's publication list — this paperback is the only US record.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?43763", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?43763", "verification": "source-reviewed"}], ["Tiberius", {"role": "first-paperback", "title": "Tiberius", "year": 1960, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 143, "isbn": null, "catalogNumber": "361K", "price": "$0.35", "points": "Byline is the pen name Ernst Mason (Frederik Pohl). Paperback original and the only US edition in ISFDB — no US hardcover exists. Genre trap: ISFDB types this NONFICTION (a biography; Encyclopedia.com likewise lists it as '(biography)'), not a historical novel, despite the sensational cover billing 'The Life of Tiberius Claudius Nero, Pervert, Murderer, Tyrant'. Copyright page: 'Copyright (c) 1960 by Ernst Mason'; dedication 'For Fletcher Pratt'. Cover adapts Thomas Couture's 1847 painting Les Romains de la decadence. One Open Library record erroneously gives the Ballantine number as 316K; ISFDB and seller records give 361K.", "pointsSource": "https://isfdb.org/cgi-bin/pl.cgi?51350", "source": "https://isfdb.org/cgi-bin/pl.cgi?51350", "verification": "source-reviewed"}], ["Turn Left at Thursday", {"role": "first-paperback", "title": "Turn Left at Thursday", "year": 1961, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 159, "isbn": null, "catalogNumber": "476K", "price": "$0.35", "points": "Paperback original. No statement of publishing/printing on the copyright page other than (c)1961; date from the 2nd printing's copyright page and Contento (ISFDB). Trap: cover and title page bill '3 Novelettes and 3 Stories' but the book actually contains 7 titles. No US hardcover edition exists in ISFDB's publication list — this paperback is the only US record.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?52488", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?52488", "verification": "source-reviewed"}], ["The Wonder Effect", {"role": "first-paperback", "title": "The Wonder Effect", "year": 1962, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 159, "isbn": null, "catalogNumber": "F638", "price": "$0.50", "points": "Co-authors C. M. Kornbluth and Frederik Pohl (lifetime collaboration). Paperback original. Copyright page shows only (c)1962; month (September 1962, US printing, printed in the US) from the printing history on the second printing's copyright page (ISFDB). ISFDB also lists a November 1962 Ballantine record with the same number — that is the Canadian printing (cover printed in the US, book printed in Canada), not a second US edition. No US hardcover exists; the first hardcover was UK (Gollancz, 1967).", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?50381", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?50381", "verification": "source-reviewed"}], ["The Abominable Earthman", {"role": "first-paperback", "title": "The Abominable Earthman", "year": 1963, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 159, "isbn": null, "catalogNumber": "F685", "price": "$0.50", "points": "Paperback original; 'An Original Ballantine Book' on the cover. Copyright page: (c)1963, no other statement of printing or publication, no number line; month (January 1963) from the 2nd printing (ISFDB). No US hardcover edition exists in ISFDB's publication list — this paperback is the only US record.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?34973", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?34973", "verification": "source-reviewed"}], ["The Reefs of Space", {"role": "first-paperback", "title": "The Reefs of Space", "year": 1964, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 188, "isbn": null, "catalogNumber": "U2172", "price": "$0.50", "points": "Co-author Jack Williamson (lifetime collaboration). Paperback original, following the 1963 If serial. No US hardcover of this title alone exists: the first hardcover was UK (Dennis Dobson, 1965); in the US the novel appeared in hardcover only inside the Science Fiction Book Club omnibus The Starchild Trilogy (1977). First-printing points beyond the Ballantine first-edition status in ISFDB's synopsis note were not traced, so this record is provisional.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?3516", "source": "https://www.isfdb.org/cgi-bin/title.cgi?3516", "verification": "provisional"}], ["Starchild", {"role": "first-paperback", "title": "Starchild", "year": 1965, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 191, "isbn": null, "catalogNumber": "U2176", "price": "$0.50", "points": "Co-author Jack Williamson (lifetime collaboration). Paperback original, following the 1965 If serial; seller records confirm Ballantine number U2176 and 50-cent price for the first edition. No US hardcover of this title alone exists: the first hardcover was UK (Dennis Dobson, 1966); in the US it appeared in hardcover only inside the SFBC omnibus The Starchild Trilogy (1977). First-printing points were not traced beyond ISFDB, so this record is provisional.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?3517", "source": "https://www.isfdb.org/cgi-bin/title.cgi?3517", "verification": "provisional"}], ["A Plague of Pythons", {"role": "first-paperback", "title": "A Plague of Pythons", "year": 1965, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 158, "isbn": null, "catalogNumber": "U2174", "price": "$0.50", "points": "Paperback original, expanded from the 1962 Galaxy serial. Printing history in the 1969 third printing states 'First Printing: September 1965' (ISFDB). No US hardcover exists: the first hardcover edition overall was UK (Gollancz, May 1966; ISFDB notes it 'First hardcover edition'). Text trap: Pohl heavily revised this novel as Demon in the Skull (1984) — a different text, catalogued separately; do not merge them. Cover-artist conflict: ISFDB credits Ralph Brillhart for this Ballantine issue, while the SF Encyclopedia checklist and Wikipedia credit Richard Powers; ISFDB is followed here.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?281905", "source": "https://www.isfdb.org/cgi-bin/title.cgi?1384", "verification": "source-reviewed"}], ["Digits and Dastards", {"role": "first-paperback", "title": "Digits and Dastards", "year": 1966, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 192, "isbn": null, "catalogNumber": "U2178", "price": "$0.50", "points": "Paperback original. The same-issue Canadian printing's copyright page states 'First Edition: June 1966', printing not stated, no number line (ISFDB); the US record itself carries no traced printing statement, so this record is provisional. Cover artist is uncredited with no visible signature (ISFDB leaves it blank). No US hardcover exists; the first hardcover was UK (Dennis Dobson, 1968).", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?331810+c", "source": "https://www.isfdb.org/cgi-bin/title.cgi?38169", "verification": "provisional"}], ["Rogue Star", {"role": "first-paperback", "title": "Rogue Star", "year": 1969, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 213, "isbn": "0-345-01797-8", "catalogNumber": "01797", "price": "$0.75", "points": "Co-author Jack Williamson (lifetime collaboration). Paperback original, following the 1968 If serial; seller record for a first printing states '1st printing, Dec. 1969; #01797' with cover art by Paul Lehr. No US hardcover of this title alone exists: the first hardcover was UK (Dennis Dobson, 1972); in the US it appeared in hardcover only inside the SFBC omnibus The Starchild Trilogy (1977).", "pointsSource": "https://www.abebooks.com/signed-first-edition/ROGUE-STAR-Starchild-%233-Pohl-Frederik/30132133724/bd", "source": "https://www.isfdb.org/cgi-bin/title.cgi?3518", "verification": "source-reviewed"}], ["The Age of the Pussyfoot", {"role": "first-hardcover", "title": "The Age of the Pussyfoot", "year": 1969, "publisher": "Trident Press", "format": "Hardcover", "country": "US", "pages": 191, "isbn": null, "catalogNumber": null, "price": "$4.95", "points": "First edition in book form (expanded from the 1965-66 Galaxy serial). No statement of printing on the copyright page [Currey, via ISFDB]. Date conflict: Tuck gives 1968; OCLC, Reginald and Clute give 1969 (ISFDB follows 1969). LCCN 69-13009. Publisher is Trident Press (New York), a Simon & Schuster imprint. ISFDB gives 191 pages; Wikipedia's 212 pages is the paperback's pagination, not the hardcover's.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?35045+c", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?35045+c", "verification": "source-reviewed"}], ["The Age of the Pussyfoot", {"role": "first-paperback", "title": "The Age of the Pussyfoot", "year": 1969, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 212, "isbn": "0-345-01732-3", "catalogNumber": "01732", "price": "$0.75", "points": "First paperback, issued the same year as the Trident hardcover (October 1969): the Del Rey reprint's copyright page carries the printing history 'First Edition: October 1969' / 'Second Printing: November 1977' (ISFDB). Pagination is v + 212 in ISFDB; 212 is used here. It reuses Robert Foster's hardcover jacket art.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?421845", "source": "https://www.isfdb.org/cgi-bin/title.cgi?8156", "verification": "source-reviewed"}], ["Day Million", {"role": "first-paperback", "title": "Day Million", "year": 1970, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 213, "isbn": "0-345-01939-3", "catalogNumber": null, "price": "$0.95", "points": "Paperback original. Copyright page states \"First Printing: June 1970\" (ISFDB publication record). No US hardcover exists: the only hardcovers are UK (Gollancz, 1971) and the UK Science Fiction Book Club (1972). Cover by Ian Robertson.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?9277", "source": "https://www.isfdb.org/cgi-bin/title.cgi?38334", "verification": "source-reviewed"}], ["Practical Politics 1972", {"role": "first-paperback", "title": "Practical Politics 1972", "year": 1971, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 241, "isbn": "0-345-02363-3", "catalogNumber": "02363", "price": "$1.25", "points": "NONFICTION (ISFDB type NONFICTION). Paperback original; pagination xiii+241. Copyright page states \"First Printing: October 1971\"; the ISBN is derived from the SBN printed on the copyright page and spine (ISFDB publication record). No hardcover edition exists. Cover art not credited in the book and no signature (ISFDB).", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?26540", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?26540", "verification": "source-reviewed"}], ["Gold at the Starbow's End", {"role": "first-paperback", "title": "Gold at the Starbow's End", "year": 1972, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 215, "isbn": "0-345-02775-2", "catalogNumber": null, "price": "$1.25", "points": "Paperback original. Copyright page states \"First Printing: August 1972\" (ISFDB publication record). ISFDB titles the collection \"The Gold at the Starbow's End\"; the site drops the leading \"The\". No US hardcover exists: the only hardcovers are UK (Gollancz, 1973) and the UK Science Fiction Book Club (1974). A second Ballantine printing (October 1974) carries ISBN 0-345-22775-1. Cover by John Berkey.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?421847", "source": "https://www.isfdb.org/cgi-bin/title.cgi?38022", "verification": "source-reviewed"}], ["Farthest Star", {"role": "first-paperback", "title": "Farthest Star", "year": 1975, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 246, "isbn": "0-345-24330-7", "catalogNumber": null, "price": "$1.50", "points": "Paperback original, a fixup of the 1973 novella \"Doomship\"; co-authored with Jack Williamson (lifetime collaboration). ISFDB's record of the February 1975 Ballantine edition notes a stated 1st printing (printed in the USA). No US hardcover of Farthest Star alone exists; the first US hardcover appearance is the 1983 SFBC omnibus The Saga of Cuckoo. Cover by Philip Perlman.", "pointsSource": "https://isfdb.stoecker.eu/cgi-bin/pl.cgi?322055", "source": "https://www.isfdb.org/cgi-bin/title.cgi?3512", "verification": "source-reviewed"}], ["The Best of Frederik Pohl", {"role": "first-hardcover", "title": "The Best of Frederik Pohl", "year": 1975, "publisher": "Nelson Doubleday / SFBC", "format": "Hardcover", "country": "US", "pages": 306, "isbn": null, "catalogNumber": "6486", "price": "$2.49", "points": "BOOK-CLUB-ONLY first hardcover: a Science Fiction Book Club selection for March 1975 issued under Doubleday's Nelson Doubleday imprint; there is no US trade hardcover (the 1977 Taplinger hardcover is a reissue). First edition not stated in the book; no printed price or publication date in the book itself — price and date come from the SFBC announcement flyer (ISFDB). A seller collation gives the first-printing code Q6. Cover by John Berkey.", "pointsSource": "https://isfdb.org/cgi-bin/pl.cgi?35783", "source": "https://isfdb.org/cgi-bin/pl.cgi?35783", "verification": "source-reviewed"}], ["The Best of Frederik Pohl", {"role": "first-paperback", "title": "The Best of Frederik Pohl", "year": 1975, "publisher": "Ballantine Books", "format": "Mass market paperback", "country": "US", "pages": 363, "isbn": "0-345-24507-5", "catalogNumber": null, "price": "$1.95", "points": "First paperback, June 1975, in Ballantine's Classic Library of Science Fiction; pagination xvi+363. Reprinted April 1976 under the same ISBN, so printing must be checked copy by copy; formal first-printing points unverified. Cover by Dean Ellis.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?38123", "source": "https://www.isfdb.org/cgi-bin/title.cgi?38123", "verification": "provisional"}], ["Man Plus", {"role": "first-hardcover", "title": "Man Plus", "year": 1976, "publisher": "Random House", "format": "Hardcover", "country": "US", "pages": 215, "isbn": "0-394-48676-5", "catalogNumber": null, "price": "$7.95", "points": "First edition, August 1976. ISFDB's publication record notes that a number line 98765432 indicates a first printing for Random House editions. The Random House / SFBC book-club hardcover (October 1976, catalog 3007, 183 pp) is a separate, later issue and is not the trade first. Jacket by Paul Gamarello. Nebula Award winner for Best Novel (1976 award).", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?21322", "source": "https://www.isfdb.org/cgi-bin/title.cgi?1580", "verification": "source-reviewed"}], ["Man Plus", {"role": "first-paperback", "title": "Man Plus", "year": 1977, "publisher": "Bantam Books", "format": "Mass market paperback", "country": "US", "pages": 246, "isbn": "0-553-10779-8", "catalogNumber": null, "price": "$1.95", "points": "First paperback, Bantam edition September 1977; the printing history printed in later Bantam printings lists a 2nd printing also dated September 1977 and a 3rd in December 1978 (ISFDB record of the 1980 printing). Cover art is uncredited with no visible signature (ISFDB; seller collations agree). A Nebula-winner banner on this paperback is legitimate first-printing dress: the award (for 1976) predates the paperback.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?248635", "source": "https://www.isfdb.org/cgi-bin/title.cgi?1580", "verification": "source-reviewed"}], ["In the Problem Pit", {"role": "first-paperback", "title": "In the Problem Pit", "year": 1976, "publisher": "Bantam Books", "format": "Mass market paperback", "country": "US", "pages": 193, "isbn": "0-553-08857-2", "catalogNumber": null, "price": "$1.50", "points": "Paperback original. Copyright page reads \"A Bantam Book / June 1976\" with no statement of printing and no number line, so first printings are identified by that date line alone (ISFDB publication record). No US hardcover exists; the only other early edition is the UK Corgi paperback (October 1976, different cover). Cover by Eddie Jones, reusing his art from the 1972 German edition Die Zeit der Katzenpfoten; the artist is not credited in the book.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?18113", "source": "https://www.isfdb.org/cgi-bin/title.cgi?38162", "verification": "source-reviewed"}], ["The Early Pohl", {"role": "first-hardcover", "title": "The Early Pohl", "year": 1976, "publisher": "Doubleday", "format": "Hardcover", "country": "US", "pages": 183, "isbn": "0-385-11014-6", "catalogNumber": null, "price": "$5.95", "points": "First edition, Doubleday Science Fiction, 1976. No US mass-market paperback exists in ISFDB records (the only other edition is the UK Dennis Dobson hardcover, 1980); a Doubleday / SFBC book-club hardcover (June 1976, catalog 2601) shares the Peter Rauch jacket art. First-printing points unverified, hence provisional. Note: the LCCN 79-14837 found on an Archive.org copy's copyright page is incorrect per ISFDB.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?38981", "source": "https://www.isfdb.org/cgi-bin/title.cgi?38141", "verification": "provisional"}], ["Gateway", {"role": "first-hardcover", "title": "Gateway", "year": 1977, "publisher": "St. Martin's Press", "format": "Hardcover", "country": "US", "pages": 313, "isbn": "0-312-31780-8", "catalogNumber": null, "price": "$8.95", "points": "Trade hardcover, April 1977 — the counted first edition. L. W. Currey's collation states there is NO statement of printing on the copyright page; the first is identified by the St. Martin's Press imprint, navy boards, and the unclipped $8.95 jacket price. CONFLICT: some web first-edition guides claim a stated \"First Edition\" with a number line ending in 1; Currey's copy-based collation contradicts them and is followed here. The St. Martin's / SFBC book-club hardcover (May 1977, catalog 1810, 278 pp, $2.49) shares the Boris Vallejo jacket art but is NOT the trade first. Page-count conflict: ISFDB gives the trade edition 313 pp; some seller/Goodreads records give 278 pp, which matches the SFBC issue. Jacket by Boris Vallejo.", "pointsSource": "https://www.lwcurrey.com/pages/books/172825/frederik-pohl/gateway", "source": "https://www.isfdb.org/cgi-bin/title.cgi?1884", "verification": "source-reviewed"}], ["Gateway", {"role": "first-paperback", "title": "Gateway", "year": 1978, "publisher": "Del Rey / Ballantine", "format": "Mass market paperback", "country": "US", "pages": 313, "isbn": "0-345-25378-7", "catalogNumber": null, "price": "$1.95", "points": "First paperback. Copyright page states \"First Ballantine Books Edition: January 1978\"; printing not stated and no number line (ISFDB publication record, copy examined). January 1978 predates both the Nebula win (spring 1978) and the Hugo win (September 1978), so the true first printing carries NO award banner; copies of this ISBN with Hugo/Nebula banners are later printings (a March 1978 US printing and later ones are recorded by ISFDB under the same ISBN). Cover art by Boris Vallejo, credited on the copyright page and signed on the artwork.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?261027", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?261027", "verification": "source-reviewed"}], ["Critical Mass", {"role": "first-paperback", "title": "Critical Mass", "year": 1977, "publisher": "Bantam Books", "format": "Mass market paperback", "country": "US", "pages": 179, "isbn": "0-553-10948-0", "catalogNumber": null, "price": "$1.75", "points": "Paperback original; pagination xi+179. Co-authored collection with C. M. Kornbluth (lifetime collaboration, completed and assembled by Pohl). Copyright page reads \"A Bantam Book / October 1977\" with no statement of printing and no number line (ISFDB publication record). No US hardcover exists. Cover by Eddie Jones (wraparound art reused from The Best of Clifford D. Simak, 1975); the artist is not credited in the book, though EDDIE JONES appears on the artwork itself.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?8280", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?8280", "verification": "source-reviewed"}], ["The Way the Future Was", {"role": "first-hardcover", "title": "The Way the Future Was", "year": 1978, "publisher": "Del Rey / Ballantine", "format": "Hardcover", "country": "US", "pages": 312, "isbn": "0-345-27714-7", "catalogNumber": null, "price": "$8.95", "points": "MEMOIR / nonfiction (ISFDB type NONFICTION), full title The Way the Future Was: A Memoir. Trade hardcover, August 1978; pagination vii+312. Do not confuse with the Del Rey / Ballantine / SFBC book-club hardcover (November 1978, catalog 1650, $3.98), which is shorter (254 pp + 16 pp of plates). First-printing points unverified, hence provisional. Cover by Joseph Lombardero.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?25819", "source": "https://www.isfdb.org/cgi-bin/title.cgi?25819", "verification": "provisional"}], ["The Way the Future Was", {"role": "first-paperback", "title": "The Way the Future Was", "year": 1979, "publisher": "Del Rey / Ballantine", "format": "Mass market paperback", "country": "US", "pages": 293, "isbn": "0-345-26059-7", "catalogNumber": null, "price": "$1.95", "points": "First paperback, May 1979; pagination vii+293. First-printing points unverified, hence provisional. Cover by Joseph Lombardero, as on the hardcover.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?25819", "source": "https://www.isfdb.org/cgi-bin/title.cgi?25819", "verification": "provisional"}], ["Jem", {"role": "first-hardcover", "title": "Jem", "year": 1979, "publisher": "St. Martin's Press", "format": "Hardcover", "country": "US", "pages": 359, "isbn": "0-312-44155-X", "catalogNumber": null, "price": "$10.00", "points": "First edition, April 1979; seller collations describe the first as \"First Edition, Stated\" (Biblio). The St. Martin's / SFBC book-club hardcover (September 1979, catalog 5603, 314 pp, $3.50) is a separate later issue sharing the jacket design. Jacket by Irv Freeman (Irving Freeman). Serialised in Galaxy, November–December 1978, before book publication. National Book Award winner (Science Fiction category).", "pointsSource": "https://www.biblio.com/details.php?dcx=1102878476&aid=eurobuch", "source": "https://isfdb.org/cgi-bin/title.cgi?1688", "verification": "source-reviewed"}], ["Jem", {"role": "first-paperback", "title": "Jem", "year": 1980, "publisher": "Bantam Books", "format": "Mass market paperback", "country": "US", "pages": 312, "isbn": "0-553-13134-6", "catalogNumber": null, "price": "$2.50", "points": "First paperback, \"Bantam edition / April 1980\" (copyright page). Printings are told apart by the number line: ISFDB's examined copy is the second printing (number line 098765432), and its note records that the month comes from the copyright page of the fourth printing — the first printing carries the number line ending in 1. Cover is not credited (ISFDB).", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?313476", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?313476", "verification": "source-reviewed"}], ["Survival Kit", {"role": "original-candidate", "title": "Survival Kit", "year": 1979, "publisher": "Panther / Granada", "format": "Mass market paperback", "country": "UK", "pages": 192, "isbn": "0-586-04963-0", "catalogNumber": null, "price": "£0.85", "points": "UK-ONLY title: ISFDB records no US edition of any kind — no US hardcover and no US mass-market paperback exists. This Panther (Granada) paperback is the true first edition under this title, an abridged reissue of part of The Frederik Pohl Omnibus (Gollancz hardcover, 1966). Copyright page: \"Published by Granada Publishing Limited in Panther Books 1979\"; printing not stated, no number line (ISFDB). TRAP: a probable second printing under the same ISBN (cover price £1.25) substitutes a John Harris cover for the first printing's Colin Hay cover, so ISBN-level cover images cannot be trusted to be the first printing. Cover by Colin Hay (not credited in the book, no visible signature).", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?118161", "source": "https://www.isfdb.org/cgi-bin/title.cgi?39659", "verification": "source-reviewed"}], ["Beyond the Blue Event Horizon", {"role": "first-hardcover", "title": "Beyond the Blue Event Horizon", "year": 1980, "publisher": "Del Rey / Ballantine", "format": "Hardcover", "country": "US", "pages": 327, "isbn": "0-345-28644-8", "catalogNumber": null, "price": "$9.95", "points": "First hardcover edition, February 1980 (dated 1980-02-18 in ISFDB); the printing history printed in later Del Rey printings reads \"First Hardcover Edition: February 1980\" (ISFDB record of the 1991 printing). The Del Rey / Ballantine / SFBC book-club hardcover (October 1980, catalog 3867, 279 pp, $3.50) is a separate later issue. Cover by Wayne Barlowe (Wayne Douglas Barlowe).", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?218645", "source": "https://www.isfdb.org/cgi-bin/title.cgi?2372", "verification": "source-reviewed"}], ["Beyond the Blue Event Horizon", {"role": "first-paperback", "title": "Beyond the Blue Event Horizon", "year": 1980, "publisher": "Del Rey / Ballantine", "format": "Mass market paperback", "country": "US", "pages": 309, "isbn": "0-345-27535-7", "catalogNumber": null, "price": "$2.50", "points": "First mass-market edition, December 1980, per the printing history printed in later Del Rey printings: \"First Mass Market Edition: December 1980\" (ISFDB record of the 1991 printing). A second printing followed in August 1981 under the same ISBN. Cover by Wayne Barlowe, as on the hardcover.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?218645", "source": "https://www.isfdb.org/cgi-bin/title.cgi?2372", "verification": "source-reviewed"}], ["Before the Universe", {"role": "first-paperback", "title": "Before the Universe and Other Stories", "year": 1980, "publisher": "Bantam Books", "format": "Mass market paperback", "country": "US", "pages": 203, "isbn": "0-553-11042-X", "catalogNumber": null, "price": "$1.95", "points": "Co-authored with C. M. Kornbluth (lifetime collaboration). ISFDB publication record: 'A Bantam Book / July 1980'; first printing, full number line 0987654321. Cover and spine read 'Before the Universe'; the title page adds 'and Other Stories'. Cover art is uncredited in the book; the painting had previously been used and credited to Paul Lehr. No US hardcover edition is listed by ISFDB or the SF Encyclopedia - this paperback original is the only US record.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?3898+c", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?3898+c", "verification": "source-reviewed"}], ["The Cool War", {"role": "first-hardcover", "title": "The Cool War", "year": 1981, "publisher": "Del Rey / Ballantine", "format": "Hardcover", "country": "US", "pages": 282, "isbn": "0-345-29383-5", "catalogNumber": null, "price": "$10.95", "points": "'First Edition: April 1981' stated on the copyright page with a complete number line '9 8 7 6 5 4 3 2 1'; copyright page carries the full LoC CIP data with ISBN 0-345-29383-5 and LCCN 80-23589; jacket price $10.95. TRAP: Wikipedia gives the ISBN as 0-394-29383-5, a transposition - ISFDB, the NYPL catalogue and HathiTrust all give 0-345-29383-5. A Del Rey/SFBC book-club hardcover followed in October 1981 (catalog 5907, 278pp) and is not the trade first.", "pointsSource": "https://isfdb.org/cgi-bin/pl.cgi?37503", "source": "https://isfdb.org/cgi-bin/pl.cgi?37503", "verification": "source-reviewed"}], ["The Cool War", {"role": "first-paperback", "title": "The Cool War", "year": 1982, "publisher": "Del Rey / Ballantine", "format": "Mass market paperback", "country": "US", "pages": 282, "isbn": "0-345-30137-4", "catalogNumber": null, "price": "$2.75", "points": "'Paperback Format: First Edition: March 1982' stated; printing not stated, no number line (per ISFDB US record). Same Murray Tinkelman cover art as the hardcover. A Canadian-priced variant ($3.25) shares this ISBN - the US record is the $2.75 one.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?275967", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?275967", "verification": "source-reviewed"}], ["Syzygy", {"role": "first-paperback", "title": "Syzygy", "year": 1982, "publisher": "Bantam Books", "format": "Mass market paperback", "country": "US", "pages": 248, "isbn": "0-553-20527-7", "catalogNumber": null, "price": "$3.50", "points": "Paperback original. ISFDB: 'A Bantam Book / January 1982'; first printing, full number line 0987654321. CONFLICT on year: the book is copyright 1981 and the US copyright registration gives a publication date of 7 December 1981 ('1982 [i.e. 1981]'), while ISFDB and the SF Encyclopedia date the Bantam edition January 1982; the site catalogue year is 1981. Cover artist is not credited in the book; the artwork is signed 'L.F. \\'81' and ISFDB notes the style strongly suggests Lou Feck, whom the SF Encyclopedia credits outright. No US hardcover edition was found in ISFDB or the SF Encyclopedia - this is the only US record.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?34177+c", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?34177+c", "verification": "source-reviewed"}], ["Planets Three", {"role": "first-paperback", "title": "Planets Three", "year": 1982, "publisher": "Berkley Books", "format": "Mass market paperback", "country": "US", "pages": 225, "isbn": "0-425-05224-9", "catalogNumber": null, "price": "$2.50", "points": "Paperback original (so described by an ABAA seller listing: 'First edition. Paperback original. Cover art by Gregg Hinlicky'). ISFDB gives xi+225pp, January 1982, $2.50; Black Gate's page count of 237 is the same pagination counted with front matter, not a different edition. PROVISIONAL on printing points: no number-line or printing statement for this record was traced in the sources opened, so first-printing identification is unverified. No US hardcover edition is listed by ISFDB or the SF Encyclopedia - this is the only US record. Site catalogue note: the site previously dated this title 1981; ISFDB, the SF Encyclopedia and Berkley listings all give 1982.", "pointsSource": "https://www.abaa.org/book/1780649827", "source": "https://www.isfdb.org/cgi-bin/title.cgi?77568", "verification": "provisional"}], ["Starburst", {"role": "first-hardcover", "title": "Starburst", "year": 1982, "publisher": "Del Rey / Ballantine", "format": "Hardcover", "country": "US", "pages": 219, "isbn": "0-345-30195-1", "catalogNumber": null, "price": "$12.50", "points": "Stated First Edition (AbeBooks seller listings for this ISBN describe 'Stated First Edition' copies; one signed copy is described as first edition, first printing). ISFDB gives June 1982, $12.50, 219pp, David B. Mattingly cover. TRAP: some retailer/Goodreads records give a hardcover ISBN 0-394-30195-1 - a transposition of the Del Rey ISBN digits; ISFDB's 0-345-30195-1 is the trade hardcover. A Del Rey/SFBC book-club hardcover (catalog 6491, December 1982) is not the trade first. Number line not traced in the sources opened - provisional on that point only.", "pointsSource": "https://www.abebooks.com/9780345301956/Starburst-Pohl-Frederik-0345301951/plp", "source": "https://www.isfdb.org/cgi-bin/title.cgi?1125", "verification": "provisional"}], ["Starburst", {"role": "first-paperback", "title": "Starburst", "year": 1983, "publisher": "Del Rey / Ballantine", "format": "Mass market paperback", "country": "US", "pages": 219, "isbn": "0-345-27537-3", "catalogNumber": null, "price": "$2.75", "points": "First paperback edition, December 1983 (AbeBooks first-edition listings describe copies as '[1st printing] Dec. 1983'; a photographed copyright page reads 'First Paperback Edition December 1983'). ISFDB gives December 1983, $2.75 US (a $3.50 Canadian-priced variant shares the ISBN), 219pp, same Mattingly art. Later Del Rey paperbacks use a different ISBN (0-345-33928-2, 1988) - do not substitute.", "pointsSource": "https://www.abebooks.com/book-search/title/starburst/author/frederik-pohl/first-edition/", "source": "https://www.isfdb.org/cgi-bin/title.cgi?1125", "verification": "source-reviewed"}], ["Wall Around a Star", {"role": "first-paperback", "title": "Wall Around a Star", "year": 1983, "publisher": "Del Rey / Ballantine", "format": "Mass market paperback", "country": "US", "pages": 275, "isbn": "0-345-28995-1", "catalogNumber": null, "price": "$2.95", "points": "Co-authored with Jack Williamson (lifetime collaboration). Paperback original: ISFDB record states 'First Edition: February 1983', no printing number line in the book; back cover carries 'First Time in Print'; copyright 1983 by Frederik Pohl and Jack Williamson; LCCN 82-90495. No standalone US hardcover edition exists in ISFDB: the only US hardcover appearance is inside the SFBC omnibus The Saga of Cuckoo (Nelson Doubleday, September 1983, catalog 6228, with Farthest Star), which is not a standalone first hardcover and is not counted here.", "pointsSource": "https://isfdb.org/cgi-bin/pl.cgi?53668", "source": "https://isfdb.org/cgi-bin/pl.cgi?53668", "verification": "source-reviewed"}], ["Midas World", {"role": "first-hardcover", "title": "Midas World", "year": 1983, "publisher": "St. Martin's Press", "format": "Hardcover", "country": "US", "pages": 276, "isbn": "0-312-53182-6", "catalogNumber": null, "price": "$12.95", "points": "ISFDB title record: St. Martin's Press, July 1983, $12.95, 276pp, cover by Paul Stinson. The book is labelled a novel on the title page but is a collection of separately copyrighted stories (per ISFDB's note on the UK edition). PROVISIONAL: no first-printing statement or number line for the US hardcover was traced in the sources opened, so printing identification is unverified. The Gollancz hardcover (October 1983) is the UK edition, not counted.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?29636", "source": "https://www.isfdb.org/cgi-bin/title.cgi?29636", "verification": "provisional"}], ["Midas World", {"role": "first-paperback", "title": "Midas World", "year": 1984, "publisher": "Tor", "format": "Mass market paperback", "country": "US", "pages": 316, "isbn": "0-812-54925-2", "catalogNumber": null, "price": "$2.95", "points": "'First TOR printing, February 1984'; no number line; cover states 'First Paperback Publication' (ISFDB). US ISBN 0-812-54925-2 - the Canadian ISBN printed in the book is 0-812-54926-0 and must not be used for the US record. Cover art credited on the copyright page to Alan Gutierrez.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?22093+c", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?22093+c", "verification": "source-reviewed"}], ["Heechee Rendezvous", {"role": "first-hardcover", "title": "Heechee Rendezvous", "year": 1984, "publisher": "Del Rey / Ballantine", "format": "Hardcover", "country": "US", "pages": 311, "isbn": "0-345-30062-9", "catalogNumber": null, "price": "$14.95", "points": "ISFDB title record: Del Rey / Ballantine, May 1984, $14.95, 311pp, cover by Darrell K. Sweet. PROVISIONAL on printing points: no stated-first-edition or number-line data was traced in the sources opened. A Del Rey/SFBC book-club hardcover (November 1984, catalog 3827, 274pp) followed and is not the trade first.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?1801", "source": "https://www.isfdb.org/cgi-bin/title.cgi?1801", "verification": "provisional"}], ["Heechee Rendezvous", {"role": "first-paperback", "title": "Heechee Rendezvous", "year": 1985, "publisher": "Del Rey / Ballantine", "format": "Mass market paperback", "country": "US", "pages": 331, "isbn": "0-345-30055-6", "catalogNumber": null, "price": "$3.50", "points": "ISFDB publication record: 'First Ballantine Books Edition: April 1985'; printing not stated, no number line; xviii+331pp, $3.50, same Darrell K. Sweet art as the hardcover. The same ISBN was reprinted many times (later printings reach at least a 16th, at prices up to $5.99) - only the April 1985 first paperback printing counts.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?16734+c", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?16734+c", "verification": "source-reviewed"}], ["The Merchants' War", {"role": "first-hardcover", "title": "The Merchants' War", "year": 1984, "publisher": "St. Martin's Press", "format": "Hardcover", "country": "US", "pages": 209, "isbn": "0-312-53010-2", "catalogNumber": null, "price": "$13.95", "points": "Solo sequel by Pohl (Kornbluth, his co-author on The Space Merchants, is not a co-author here). ISFDB publication record: no stated publication date other than the year in the LoC CIP data; the December 1984 month comes from Locus; copyright page carries the full CIP data with ISBN 0-312-53010-2 and LCCN 84-18394; jacket art copyright 1984 by Izumi Inoue. CONFLICT: Wikipedia gives 336 pages - ISFDB and the LoC record give 209pp for this hardcover; 336pp-class figures belong to omnibus/reprint contexts. An ABAA seller describes a copy as 'First Edition; First Printing'.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?44066", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?44066", "verification": "source-reviewed"}], ["The Merchants' War", {"role": "first-paperback", "title": "The Merchants' War", "year": 1986, "publisher": "St. Martin's Press", "format": "Mass market paperback", "country": "US", "pages": 296, "isbn": "0-312-90240-9", "catalogNumber": null, "price": "$3.50", "points": "ISFDB publication record: 'Mass Market edition / March 1986'; printing not stated, no number line; copyright 1984 by Frederik Pohl; Canada price $4.50. ISFDB's 296pp conflicts with some retailer listings of 320pp for the same ISBN - ISFDB is followed here. Cover artist not credited in the ISFDB record consulted - left null rather than guessed (the hardcover's Inoue art must not be assumed).", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?44073", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?44073", "verification": "source-reviewed"}], ["The Years of the City", {"role": "first-hardcover", "title": "The Years of the City", "year": 1984, "publisher": "Timescape Books", "format": "Hardcover", "country": "US", "pages": 334, "isbn": "0-671-49940-8", "catalogNumber": null, "price": "$15.95", "points": "Timescape Books (Simon & Schuster), October 1984, $15.95, 334pp, Howard Koslow jacket (ISFDB). Seller listings for this edition describe the first edition as having the correct number line 10-1 (Bookleggers, including copies from Pohl's own estate). AbeBooks listings variously name the publisher as Simon & Schuster or Timescape Books / Simon and Schuster - Timescape was Simon & Schuster's SF imprint, so these are the same edition.", "pointsSource": "https://www.bookleggers.com/searchResults.php?action=browse&category_id=209&p=9", "source": "https://www.isfdb.org/cgi-bin/title.cgi?772", "verification": "source-reviewed"}], ["The Years of the City", {"role": "first-paperback", "title": "The Years of the City", "year": 1985, "publisher": "Pocket Books", "format": "Mass market paperback", "country": "US", "pages": 376, "isbn": "0-671-46047-1", "catalogNumber": null, "price": "$3.95", "points": "ISFDB publication record: 'First Pocket Books mass-market printing August, 1985'; first printing by number line 10-1; cover artwork credited to Paul Lehr on the copyright page. ISFDB gives vii+376pp for the US record (a Canadian-market variant of the same ISBN is listed viii+376pp). The 1995 Baen paperback (0-671-87639-2, David Mattingly cover) is a later reprint, not the first paperback.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?349479+c", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?349479+c", "verification": "source-reviewed"}], ["Pohlstars", {"role": "first-paperback", "title": "Pohlstars", "year": 1984, "publisher": "Del Rey / Ballantine", "format": "Mass market paperback", "country": "US", "pages": 257, "isbn": "0-345-31545-6", "catalogNumber": null, "price": "$2.95", "points": "Paperback original: ISFDB publication record states 'First Edition: October 1984'; x+257pp, $2.95, LCCN 84-91034 on the copyright page, cover by Rick Sternbach. No US hardcover edition exists in ISFDB: the first hardcover is the UK Gollancz edition (January 1986, 0-575-03718-0), which is not a US record and also drops one story - it is not counted here.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?26371+c", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?26371+c", "verification": "source-reviewed"}], ["Black Star Rising", {"role": "first-hardcover", "title": "Black Star Rising", "year": 1985, "publisher": "Del Rey / Ballantine", "format": "Hardcover", "country": "US", "pages": 282, "isbn": "0-345-31903-6", "catalogNumber": null, "price": "$15.95", "points": "ISFDB publication record: 'First Edition: May 1985'; copyright page carries the full LoC CIP data with ISBN 0-345-31903-6 and LCCN 84-24204; $15.95, 282pp, cover by Michael Whelan. A Del Rey/SFBC book-club hardcover (November 1985, catalog 01730, 214pp) is not the trade first.", "pointsSource": "https://isfdb.org/cgi-bin/pl.cgi?4685", "source": "https://isfdb.org/cgi-bin/pl.cgi?4685", "verification": "source-reviewed"}], ["Black Star Rising", {"role": "first-paperback", "title": "Black Star Rising", "year": 1986, "publisher": "Del Rey / Ballantine", "format": "Mass market paperback", "country": "US", "pages": 293, "isbn": "0-345-31902-8", "catalogNumber": null, "price": "$3.50", "points": "ISFDB records the first paperback at April 1986, $3.50, 293pp, with the 1985 Whelan art; a Canadian-priced variant record of the same ISBN states 'First Paperback Edition: April 1986'. Note the paperback ISBN 0-345-31902-8 differs from the hardcover's 0-345-31903-6 by one digit - a classic transposition trap. Later printings of this ISBN (e.g. stated 3rd printing, September 1987) are not the first paperback printing.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?11910", "source": "https://www.isfdb.org/cgi-bin/title.cgi?11910", "verification": "source-reviewed"}], ["The Coming of the Quantum Cats", {"role": "first-hardcover", "title": "The Coming of the Quantum Cats", "year": 1986, "publisher": "Bantam Books / SFBC", "format": "Hardcover", "country": "US", "pages": 243, "isbn": "0-553-05129-6", "catalogNumber": "05346", "price": "$4.98", "points": "BOOK-CLUB-ONLY US hardcover: no US trade hardcover was found. ISFDB lists only a Bantam Books / SFBC hardcover, July 1986, catalog 05346, $4.98, 243pp, cover by Richard R. Berry. CONFLICTS, all flagged rather than merged: ISFDB gives the SFBC edition no ISBN, but AbeBooks/Biblio sellers assign ISBN 0-553-05129-6 to 1986 Bantam hardcover copies they explicitly describe as 'Book club edition' (one with gutter code Q28), and Wikipedia and Publishers Weekly likewise list 0-553-05129-6 as a Bantam hardcover - PW/Biblio give 304pp against ISFDB's and AbeBooks' 243pp; and Wikipedia credits Todd Schorr as cover artist, which is the paperback's art, against ISFDB's Berry credit for the SFBC jacket. PROVISIONAL for ISBN, pages and artist because the sources conflict.", "pointsSource": "https://www.abebooks.com/9780553051292/Coming-Quantum-Cats-Frederik-Pohl-0553051296/plp", "source": "https://www.isfdb.org/cgi-bin/title.cgi?2207", "verification": "provisional"}], ["The Coming of the Quantum Cats", {"role": "first-paperback", "title": "The Coming of the Quantum Cats", "year": 1986, "publisher": "Bantam Spectra", "format": "Mass market paperback", "country": "US", "pages": 296, "isbn": "0-553-25786-2", "catalogNumber": null, "price": "$3.50", "points": "Paperback original, preceding the book-club hardcover: ISFDB publication record - 'A Bantam Spectra Book / May 1986'; first printing by number line H 0987654321; 296pp, $3.50, cover by Todd Schorr. The 1987 Bantam Spectra paperback (0-553-27016-8, $3.95) is a reissue under a new ISBN, not the first paperback.", "pointsSource": "https://isfdb.stoecker.eu/cgi-bin/pl.cgi?37376", "source": "https://isfdb.stoecker.eu/cgi-bin/pl.cgi?37376", "verification": "source-reviewed"}], ["Terror", {"role": "first-paperback", "title": "Terror", "year": 1986, "publisher": "Berkley Books", "format": "Mass market paperback", "country": "US", "pages": 220, "isbn": "0-425-09106-6", "catalogNumber": null, "price": "$2.95", "points": "Paperback original: ISFDB publication record - 'Berkley Edition / August 1986'; no statement of printing, no number line, so first-printing identification rests on the edition statement alone - provisional on that point. 220pp, $2.95, cover by John Berkey; the SF Encyclopedia likewise lists it only as '[pb/John Berkey]'. No US hardcover edition is listed by ISFDB or the SF Encyclopedia - this is the only US record.", "pointsSource": "https://isfdb.org/cgi-bin/pl.cgi?34802", "source": "https://isfdb.org/cgi-bin/pl.cgi?34802", "verification": "provisional"}], ["The Annals of the Heechee", {"role": "first-hardcover", "title": "The Annals of the Heechee", "year": 1987, "publisher": "Del Rey / Ballantine", "format": "Hardcover", "country": "US", "pages": 338, "isbn": "0-345-32565-6", "catalogNumber": null, "price": "$16.95", "points": "Stated 'First Edition: March 1987' on copyright page with complete number line '10 9 8 7 6 5 4 3 2 1'; jacket price $16.95; LCCN 86-26584.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?35210", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?35210", "verification": "source-reviewed"}], ["The Annals of the Heechee", {"role": "first-paperback", "title": "The Annals of the Heechee", "year": 1988, "publisher": "Del Rey / Ballantine", "format": "Mass market paperback", "country": "US", "pages": 341, "isbn": "0-345-32566-4", "catalogNumber": null, "price": "$3.95", "points": "Stated 'First Mass Market Edition: May 1988'; printing not stated, no number line, first printing assumed per ISFDB publication notes.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?35207", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?35207", "verification": "source-reviewed"}], ["Chernobyl", {"role": "first-hardcover", "title": "Chernobyl", "year": 1987, "publisher": "Bantam Books", "format": "Hardcover", "country": "US", "pages": 355, "isbn": "0-553-05210-1", "catalogNumber": null, "price": "$18.95", "points": "Provisional: seller listings describe a first edition/first printing with a full number line ending in 1 ('10-1'), and an unclipped jacket; ISFDB publication notes with traced points were not opened, so the number line rests on seller sources only. ISFDB types the book as a non-genre novel. A simultaneous UK Bantam trade paperback (0-553-17502-5) is not the US hardcover.", "pointsSource": "https://www.abaa.org/book/856191312", "source": "https://www.isfdb.org/cgi-bin/title.cgi?15651", "verification": "provisional"}], ["Chernobyl", {"role": "first-paperback", "title": "Chernobyl", "year": 1988, "publisher": "Bantam Spectra", "format": "Mass market paperback", "country": "US", "pages": 357, "isbn": "0-553-27193-8", "catalogNumber": null, "price": "$4.50", "points": "Provisional: first-printing points not verified from a source opened; ISFDB records this April 1988 Bantam Spectra paperback as the first US mass-market edition, reusing Brad Holland's hardcover art.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?15651", "source": "https://www.isfdb.org/cgi-bin/title.cgi?15651", "verification": "provisional"}], ["Our Best", {"role": "first-paperback", "title": "Our Best: The Best of Frederik Pohl and C. M. Kornbluth", "year": 1987, "publisher": "Baen Books", "format": "Mass market paperback", "country": "US", "pages": 286, "isbn": "0-671-65620-1", "catalogNumber": null, "price": "$2.95", "points": "Paperback original and the only US edition in ISFDB: no US hardcover edition exists in ISFDB. First-printing points not verified from a source opened, so this record is provisional. Co-author C. M. Kornbluth (lifetime collaboration). Full title: Our Best: The Best of Frederik Pohl and C. M. Kornbluth.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?656910", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?656910", "verification": "provisional"}], ["Narabedla, Ltd.", {"role": "first-hardcover", "title": "Narabedla, Ltd.", "year": 1988, "publisher": "Del Rey / Ballantine", "format": "Hardcover", "country": "US", "pages": 375, "isbn": "0-345-33974-6", "catalogNumber": null, "price": "$16.95", "points": "Provisional: a seller copy is described as a stated first edition with a full number sequence and an unclipped $16.95 jacket, but no ISFDB publication-note points were opened. Date conflict: ISFDB dates the hardcover April 1988, while Locus lists it Mar '88 [Feb '88]. A Del Rey/SFBC book-club hardcover (catalog 13867, 309 pp.) followed in September 1988 and is not this edition.", "pointsSource": "https://www.biblio.com/book/narabedla-ltd-pohl-frederik/d/1397949510", "source": "https://www.isfdb.org/cgi-bin/title.cgi?11908+0", "verification": "provisional"}], ["Narabedla, Ltd.", {"role": "first-paperback", "title": "Narabedla, Ltd.", "year": 1989, "publisher": "Del Rey / Ballantine", "format": "Mass market paperback", "country": "US", "pages": 313, "isbn": "0-345-36026-5", "catalogNumber": null, "price": "$4.95", "points": "Stated 'First Mass Market Edition: April 1989' per ISFDB publication notes; LCCN 87-47810.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?23403+f", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?23403+f", "verification": "source-reviewed"}], ["Land's End", {"role": "first-hardcover", "title": "Land's End", "year": 1988, "publisher": "Tor", "format": "Hardcover", "country": "US", "pages": 369, "isbn": "0-312-93071-2", "catalogNumber": null, "price": "$18.95", "points": "Provisional: first-printing points not verified; ISFDB publication notes give the month from Locus and flag a page-count conflict (ISFDB 369 pp. vs. Locus 370 pp.). Co-author Jack Williamson (lifetime collaboration). A Tor/SFBC book-club hardcover (catalog 14329) followed in December 1988 and is not this edition.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?19916+f", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?19916+f", "verification": "provisional"}], ["Land's End", {"role": "first-paperback", "title": "Land's End", "year": 1989, "publisher": "Tor", "format": "Mass market paperback", "country": "US", "pages": 370, "isbn": "0-812-50024-5", "catalogNumber": null, "price": "$4.95", "points": "Stated first mass-market edition, November 1989, with full number line '0987654321' per ISFDB publication notes.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?19917", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?19917", "verification": "source-reviewed"}], ["The Day the Martians Came", {"role": "first-hardcover", "title": "The Day the Martians Came", "year": 1988, "publisher": "Thomas Dunne Books / St. Martin's Press", "format": "Hardcover", "country": "US", "pages": 248, "isbn": "0-312-02183-6", "catalogNumber": null, "price": "$15.95", "points": "Provisional: this is the first US trade hardcover, but it is not the earliest US hardcover issue — an Easton Press Signed First Editions of Science Fiction hardcover (catalog 106-004, [14]+248+[1] pp., no ISBN) is dated November 1988, a month earlier, and the St. Martin's copyright page itself notes 'A signed first edition of this book is available from Easton Press.' First-printing number-line points for the trade edition were not verified. LCCN 88-14780.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?38105+c", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?38105+c", "verification": "provisional"}], ["The Day the Martians Came", {"role": "first-paperback", "title": "The Day the Martians Came", "year": 1989, "publisher": "St. Martin's Press", "format": "Mass market paperback", "country": "US", "pages": 248, "isbn": "0-312-91781-3", "catalogNumber": null, "price": "$3.95", "points": "Stated 'First St. Martin's Press mass market edition / December 1989' per ISFDB publication notes. Cover artist is not credited in the book and no signature is visible, so coverArtist is null.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?182553+c", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?182553+c", "verification": "source-reviewed"}], ["Homegoing", {"role": "first-hardcover", "title": "Homegoing", "year": 1989, "publisher": "Del Rey / Ballantine", "format": "Hardcover", "country": "US", "pages": 279, "isbn": "0-345-33975-4", "catalogNumber": null, "price": "$16.95", "points": "Provisional: first-printing points not verified from a source opened; ISFDB records this April 1989 Del Rey hardcover as the first edition. Later 1989 hardcover issues (Easton Press signed edition, catalog 106-008; Del Rey/SFBC book club, catalog 15362) are not this edition.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?17212+f", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?17212+f", "verification": "provisional"}], ["Homegoing", {"role": "first-paperback", "title": "Homegoing", "year": 1990, "publisher": "Del Rey / Ballantine", "format": "Mass market paperback", "country": "US", "pages": 283, "isbn": "0-345-36550-X", "catalogNumber": null, "price": "$4.95", "points": "Stated 'First Mass Market Edition: February 1990' per ISFDB publication notes.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?17209", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?17209", "verification": "source-reviewed"}], ["The World at the End of Time", {"role": "first-hardcover", "title": "The World at the End of Time", "year": 1990, "publisher": "Del Rey / Ballantine", "format": "Hardcover", "country": "US", "pages": 393, "isbn": "0-345-33976-2", "catalogNumber": null, "price": "$17.95", "points": "Stated 'First Edition: June 1990' per ISFDB publication notes; LCCN 89-18462. A BOMC hardcover reprint followed in October 1990.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?50465", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?50465", "verification": "source-reviewed"}], ["The World at the End of Time", {"role": "first-paperback", "title": "The World at the End of Time", "year": 1991, "publisher": "Del Rey / Ballantine", "format": "Mass market paperback", "country": "US", "pages": 407, "isbn": "0-345-37197-6", "catalogNumber": null, "price": "$5.95", "points": "Provisional: stated 'First Mass Market Edition: June 1991' in the ISFDB publication record opened, which was the Canadian-priced variant of the same ISBN; the US-priced record was not separately opened. A QPBC trade paperback (February 1991) preceded it and is not the mass market.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?421873+f", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?421873+f", "verification": "provisional"}], ["The Gateway Trip", {"role": "first-hardcover", "title": "The Gateway Trip: Tales and Vignettes of the Heechee", "year": 1990, "publisher": "Del Rey / Ballantine", "format": "Hardcover", "country": "US", "pages": 241, "isbn": "0-345-36301-9", "catalogNumber": null, "price": "$18.95", "points": "Stated 'First Edition: November 1990' per ISFDB publication notes; illustrated by Frank Kelly Freas; LCCN 90-555. Full title: The Gateway Trip: Tales and Vignettes of the Heechee.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?40436", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?40436", "verification": "source-reviewed"}], ["The Gateway Trip", {"role": "first-paperback", "title": "The Gateway Trip: Tales and Vignettes of the Heechee", "year": 1992, "publisher": "Del Rey / Ballantine", "format": "Mass market paperback", "country": "US", "pages": 245, "isbn": "0-345-37544-0", "catalogNumber": null, "price": "$4.99", "points": "Stated 'First Mass Market Edition: January 1992' per ISFDB publication notes.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?188285+c", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?188285+c", "verification": "source-reviewed"}], ["The Singers of Time", {"role": "first-hardcover", "title": "The Singers of Time", "year": 1991, "publisher": "Doubleday Foundation", "format": "Hardcover", "country": "US", "pages": 358, "isbn": "0-385-26507-7", "catalogNumber": null, "price": "$21.95", "points": "Provisional: a seller copy shows the Doubleday number line '1 3 5 7 9 10 8 6 4 2' and an unclipped $21.95 jacket, matching ISFDB's $21.95 price — but Locus and the Library of Congress MARC record give the hardcover price as $19.95, an unresolved conflict. Doubleday issued a simultaneous trade paperback (0-385-41526-5, $10.95 ISFDB / $9.95 MARC) in February 1991. Co-author Jack Williamson (lifetime collaboration). LCCN 90-44053.", "pointsSource": "https://www.biblio.com/9780385265072", "source": "https://www.isfdb.org/cgi-bin/title.cgi?3515", "verification": "provisional"}], ["The Singers of Time", {"role": "first-paperback", "title": "The Singers of Time", "year": 1991, "publisher": "Bantam Spectra", "format": "Mass market paperback", "country": "US", "pages": 340, "isbn": "0-553-29432-6", "catalogNumber": null, "price": "$4.99", "points": "Provisional: ISFDB publication notes record 'Bantam edition / October 1991' and a partial number line, but a complete first-printing line was not verified from the record opened. Cover art credited to Michael Whelan on the copyright page; wraparound cover.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?47335", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?47335", "verification": "provisional"}], ["Our Angry Earth", {"role": "first-hardcover", "title": "Our Angry Earth", "year": 1991, "publisher": "Tor", "format": "Hardcover", "country": "US", "pages": 323, "isbn": "0-312-85252-5", "catalogNumber": null, "price": "$19.95", "points": "Provisional: first-printing points not verified from a source opened; seller listings describe the Tor November 1991 hardcover as the first edition. NONFICTION (subtitled 'A Ticking Ecological Bomb'), co-authored with Isaac Asimov (lifetime collaboration). LCCN 91-019919. An SFBC hardcover (catalog 19656-8) followed in April 1992.", "pointsSource": "https://www.biblio.com/book/our-angry-earth-asimov-isaac-pohl/d/1396580604", "source": "https://www.isfdb.org/cgi-bin/title.cgi?102893", "verification": "provisional"}], ["Our Angry Earth", {"role": "first-paperback", "title": "Our Angry Earth", "year": 1993, "publisher": "Tor", "format": "Mass market paperback", "country": "US", "pages": 429, "isbn": "0-812-52096-3", "catalogNumber": null, "price": "$5.99", "points": "Provisional: first-printing points not verified. This April 1993 mass market is not a straight reprint — per Locus it adds a new 30-page afterword/update by Pohl. NONFICTION, with Isaac Asimov.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?102893", "source": "https://www.isfdb.org/cgi-bin/title.cgi?102893", "verification": "provisional"}], ["Stopping at Slowyear", {"role": "first-hardcover", "title": "Stopping at Slowyear", "year": 1992, "publisher": "Axolotl Press / Pulphouse Publishing", "format": "Hardcover", "country": "US", "pages": 118, "isbn": null, "catalogNumber": "21", "price": "$35.00", "points": "Provisional: the true first edition is NOT a Tor double or trade format — it is a small-press Axolotl/Pulphouse chapbook issued January 1992 in simultaneous limited states, all signed: this 300-copy numbered hardcover ($35.00), a 525-copy trade paperback, and a 75-copy deluxe leatherbound. ISFDB gives no ISBN for the hardcover (its catalog ID is 21); Locus abbreviates the hardcover ISBN as '-146-6', so the full ISBN is left null rather than guessed. Date conflict: ISFDB and Locus date publication January 1992 with a 1991 copyright, while Heritage and AbeBooks sellers date the Axolotl edition 1991.", "pointsSource": "https://www.locusmag.com/index/b378.htm#A5545", "source": "https://www.isfdb.org/cgi-bin/title.cgi?11824", "verification": "provisional"}], ["Stopping at Slowyear", {"role": "original-candidate", "title": "Stopping at Slowyear", "year": 1992, "publisher": "Axolotl Press / Pulphouse Publishing", "format": "Trade paperback", "country": "US", "pages": 118, "isbn": "1-56146-116-4", "catalogNumber": null, "price": "$10.00", "points": "Simultaneous trade-paperback state of the true first edition (January 1992), limited to 525 signed copies per Locus; issued at the same time as the 300-copy hardcover and 75-copy deluxe states, so neither state has clear priority. Recorded honestly as a trade paperback chapbook, not a mass market.", "pointsSource": "https://www.locusmag.com/index/b378.htm#A5545", "source": "https://www.isfdb.org/cgi-bin/title.cgi?11824", "verification": "provisional"}], ["Stopping at Slowyear", {"role": "first-paperback", "title": "Stopping at Slowyear", "year": 1992, "publisher": "Bantam Spectra", "format": "Mass market paperback", "country": "US", "pages": 151, "isbn": "0-553-29487-3", "catalogNumber": null, "price": "$3.50", "points": "Stated 'Bantam Edition / June 1992'; first printing with full number line 'RAD 0987654321' per ISFDB publication notes. Cover art credited to Don Dixon on the copyright page.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?33327", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?33327", "verification": "source-reviewed"}], ["Outnumbering the Dead", {"role": "first-hardcover", "title": "Outnumbering the Dead", "year": 1992, "publisher": "St. Martin's Press", "format": "Hardcover", "country": "US", "pages": 110, "isbn": "0-312-07755-6", "catalogNumber": null, "price": "$14.95", "points": "Provisional: first US hardcover and first American edition (per Locus), but NOT the true first edition, which is UK: Legend/Century, London, issued in hardcover (0-7126-3692-7) and trade paperback (0-7126-4576-4) — ISFDB dates the UK edition December 1990, while Locus calls the St. Martin's edition a reprint of 'Legend 1991', an unresolved dating conflict. No US mass-market paperback edition exists in ISFDB; the only other US issue is an SFBC hardcover (catalog 01808-5, July 1992). First-printing points for the St. Martin's edition were not verified. Illustrated by Steve Crisp, who is also the cover artist.", "pointsSource": "https://locusmag.com/index/t450.htm", "source": "https://www.isfdb.org/cgi-bin/title.cgi?380381", "verification": "provisional"}], ["Mining the Oort", {"role": "first-hardcover", "title": "Mining the Oort", "year": 1992, "publisher": "Del Rey / Ballantine", "format": "Hardcover", "country": "US", "pages": 264, "isbn": "0-345-37199-2", "catalogNumber": null, "price": "$19.00", "points": "First-printing points unverified in the sources opened, so this record is provisional. ISFDB also records a December 1992 Del Rey / SFBC hardcover (catalog ID 03863, $8.98) — a book-club issue, not the trade first. A UK HarperCollins hardcover followed in November 1993. Cover by Barclay Shaw.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?1518", "source": "https://www.isfdb.org/cgi-bin/title.cgi?1518", "verification": "provisional"}], ["Mining the Oort", {"role": "first-paperback", "title": "Mining the Oort", "year": 1993, "publisher": "Del Rey / Ballantine", "format": "Mass market paperback", "country": "US", "pages": 279, "isbn": "0-345-37200-X", "catalogNumber": null, "price": "$4.99", "points": "\"First Mass Market Edition: July 1993\" stated on the copyright page; printing not stated and no number line (ISFDB publication record). Page count differs from the hardcover (279 vs 264) — different typesetting, not an error. Cover art by Barclay Shaw (uncredited in the book; credited by Locus).", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?22316+c", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?22316+c", "verification": "source-reviewed"}], ["Mars Plus", {"role": "first-hardcover", "title": "Mars Plus", "year": 1994, "publisher": "Baen Books", "format": "Hardcover", "country": "US", "pages": 342, "isbn": "0-671-87605-8", "catalogNumber": null, "price": "$20.00", "points": "Lifetime collaboration with Thomas T. Thomas (sequel to Man Plus, 1976). An AbeBooks seller (Uncle Hugo's) lists this Baen hardcover as 1st Edition / 1st Printing, but no number-line or stated-edition data is verified in the ISFDB record, so the record is provisional. CONFLICT/TRAP: library records also show a 1994 Baen ISBN 1-55594-051-X for this title, which ISFDB's publication list does not include — unresolved, possibly a book-club issue; do not merge it into this record. Cover by Stephen Hickman.", "pointsSource": "https://www.abebooks.com/first-edition/Mars-Pohl-Frederik-Thomas-T-Baen/31085849963/bd", "source": "https://www.isfdb.org/cgi-bin/title.cgi?1581", "verification": "provisional"}], ["Mars Plus", {"role": "first-paperback", "title": "Mars Plus", "year": 1995, "publisher": "Baen Books", "format": "Mass market paperback", "country": "US", "pages": 342, "isbn": "0-671-87665-1", "catalogNumber": null, "price": "$5.99", "points": "First-printing points unverified in the sources opened, so this record is provisional. With Thomas T. Thomas. Cover by Stephen Hickman (same art as the hardcover).", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?1581", "source": "https://www.isfdb.org/cgi-bin/title.cgi?1581", "verification": "provisional"}], ["The Voices of Heaven", {"role": "first-hardcover", "title": "The Voices of Heaven", "year": 1994, "publisher": "Tor", "format": "Hardcover", "country": "US", "pages": 347, "isbn": "0-312-85643-1", "catalogNumber": null, "price": "$21.95", "points": "TRAP: the ISFDB-verified variant copy of this ISBN carries NO statement of edition and an incomplete number line (\"3 5 7 9 0 8 6...\") — that is a later printing sharing the first edition's ISBN, so a copy is not a first printing merely because it bears this ISBN. First-printing points are not directly verified in the sources opened, so this record is provisional; AbeBooks sellers list first editions with the $21.95 jacket price present. A Tor / SFBC book-club hardcover (catalog 05177, 280pp) followed in September 1994. Cover by Ron Walotsky.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?310261", "source": "https://www.isfdb.org/cgi-bin/title.cgi?917+2", "verification": "provisional"}], ["The Voices of Heaven", {"role": "first-paperback", "title": "The Voices of Heaven", "year": 1995, "publisher": "Tor", "format": "Mass market paperback", "country": "US", "pages": 343, "isbn": "0-812-53518-9", "catalogNumber": null, "price": "$5.99", "points": "\"First mass market edition: July 1995\" stated; first printing has the full number line 0987654321 (ISFDB publication record). Publishers Weekly's listing gives 352 pages against ISFDB's 343 — ISFDB figure used. Cover by Ron Walotsky.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?49412", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?49412", "verification": "source-reviewed"}], ["The Other End of Time", {"role": "first-hardcover", "title": "The Other End of Time", "year": 1996, "publisher": "Tor", "format": "Hardcover", "country": "US", "pages": 348, "isbn": "0-312-85644-X", "catalogNumber": null, "price": "$23.95", "points": "\"First Edition: October 1996\" stated on the copyright page with a complete number line \"0 9 8 7 6 5 4 3 2 1\" (ISFDB publication record). CONFLICT: Kirkus Reviews gives a page count of 384; ISFDB and the book itself give 348 — the Kirkus figure is treated as an error. Jacket art by John Harris.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?44923", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?44923", "verification": "source-reviewed"}], ["The Other End of Time", {"role": "first-paperback", "title": "The Other End of Time", "year": 1997, "publisher": "Tor", "format": "Mass market paperback", "country": "US", "pages": 348, "isbn": "0-812-53519-7", "catalogNumber": null, "price": "$6.99", "points": "\"First mass market edition: July 1997\" stated; first printing, full number line 0987654321 (ISFDB publication record). Some seller/publisher listings give 352 pages against ISFDB's 348 — ISFDB figure used. Cover by John Harris.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?44924+c", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?44924+c", "verification": "source-reviewed"}], ["The Siege of Eternity", {"role": "first-hardcover", "title": "The Siege of Eternity", "year": 1997, "publisher": "Tor", "format": "Hardcover", "country": "US", "pages": 317, "isbn": "0-312-86375-6", "catalogNumber": null, "price": "$22.95", "points": "\"First Edition: November 1997\" stated on the copyright page with a complete number line \"0 9 8 7 6 5 4 3 2 1\" (ISFDB publication record). CONFLICT inside that record: its notes text gives LCCN 95-15567 while its external-ID field gives 97-15567 — left unresolved. Cover by John Harris.", "pointsSource": "https://isfdb.stoecker.eu/cgi-bin/pl.cgi?47200", "source": "https://www.isfdb.org/cgi-bin/title.cgi?10533", "verification": "source-reviewed"}], ["The Siege of Eternity", {"role": "first-paperback", "title": "The Siege of Eternity", "year": 1998, "publisher": "Tor", "format": "Mass market paperback", "country": "US", "pages": 346, "isbn": "0-812-57766-3", "catalogNumber": null, "price": "$6.99", "points": "\"First mass market edition: October 1998\" stated; first printing, full number line 0987654321 (ISFDB publication record). Cover by John Harris.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?47201+c", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?47201+c", "verification": "source-reviewed"}], ["O Pioneer!", {"role": "first-hardcover", "title": "O Pioneer!", "year": 1998, "publisher": "Tor", "format": "Hardcover", "country": "US", "pages": 254, "isbn": "0-312-86164-8", "catalogNumber": null, "price": "$21.95", "points": "\"First Edition: May 1998\" stated (ISFDB publication record). CONFLICT: the US Catalog of Copyright entry (TX0004750292) puts the publication date at 1998-04-06, a month earlier than the book's stated May 1998. A G. K. Hall large-print hardcover (0-7838-0397-4, 328pp) followed in December 1998 — not the trade first. Serialized in Analog, October-December 1997. Cover by Jim Burns.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?24644+c", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?24644+c", "verification": "source-reviewed"}], ["O Pioneer!", {"role": "first-paperback", "title": "O Pioneer!", "year": 1999, "publisher": "Tor", "format": "Mass market paperback", "country": "US", "pages": 254, "isbn": "0-812-54544-3", "catalogNumber": null, "price": "$6.99", "points": "First-printing points unverified in the sources opened, so this record is provisional. Locus lists it as an April 1999 reprint of the Tor 1998 hardcover, cover by Jim Burns (same art as the hardcover).", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?12058", "source": "https://www.isfdb.org/cgi-bin/title.cgi?12058", "verification": "provisional"}], ["The Far Shore of Time", {"role": "first-hardcover", "title": "The Far Shore of Time", "year": 1999, "publisher": "Tor", "format": "Hardcover", "country": "US", "pages": 317, "isbn": "0-312-86618-6", "catalogNumber": null, "price": "$23.95", "points": "\"First Edition: July 1999\" stated (ISFDB publication record). Cover by John Harris.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?39612+f", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?39612+f", "verification": "source-reviewed"}], ["The Far Shore of Time", {"role": "first-paperback", "title": "The Far Shore of Time", "year": 2000, "publisher": "Tor", "format": "Mass market paperback", "country": "US", "pages": 317, "isbn": "0-812-57783-3", "catalogNumber": null, "price": "$6.99", "points": "TRAP: the ISFDB-verified copy of this record is a SECOND printing — its copyright page states \"First mass market edition: March 2000\" but its number line is 098765432 (ending in 2). A first printing carries the same stated first-mass-market-edition line with the full number line ending in 1. Cover art is the same John Harris art as the hardcover (artist not credited in the paperback itself).", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?645231", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?645231", "verification": "source-reviewed"}], ["Chasing Science", {"role": "first-hardcover", "title": "Chasing Science: Science As Spectator Sport", "year": 2000, "publisher": "Tor", "format": "Hardcover", "country": "US", "pages": 251, "isbn": "0-312-86711-5", "catalogNumber": null, "price": "$23.95", "points": "NONFICTION. No US mass-market edition exists: ISFDB lists only this 2000 Tor hardcover and a revised and updated TRADE paperback (Tor, December 2003, 0-765-30829-0, $14.95, 303pp, with two new chapters), so only the hardcover record is included. CONFLICT: page count is 251 in ISFDB/Locus but 256 in Publishers Weekly and AbeBooks listings — ISFDB figure used. First-printing points unverified in the sources opened, so this record is provisional. No cover artist is credited in the ISFDB record.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?27721", "source": "https://www.isfdb.org/cgi-bin/title.cgi?27721", "verification": "provisional"}], ["Platinum Pohl", {"role": "first-hardcover", "title": "Platinum Pohl: The Collected Best Stories", "year": 2005, "publisher": "Tor", "format": "Hardcover", "country": "US", "pages": 463, "isbn": "0-312-87527-4", "catalogNumber": null, "price": "$27.95", "points": "DATE TRAP: this book was announced for 2001 (sometimes listed as 2002) and the site catalogues it under 2001, but ISFDB's title note states publication was delayed and the verified Tor edition (0-312-87527-4) is dated December 2005, with a 2005 copyright and a Frenkel introduction dated 1 March 2005; ISFDB explicitly asks anyone holding a pre-2005 copy to report it, and none is verified. No US mass-market edition exists: after this hardcover came only a January 2006 Tor / SFBC book-club hardcover and a January 2007 Orb trade paperback (0-765-30145-8), so only the hardcover record is included. COVER CREDIT CONFLICT: the ISFDB trade record credits \"Digital Art / Corbis\" while Locus, via the SFBC record, credits David Gallo. First-printing points unverified, so this record is provisional.", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?23423", "source": "https://www.isfdb.org/cgi-bin/title.cgi?23423", "verification": "provisional"}], ["The Boy Who Would Live Forever", {"role": "first-hardcover", "title": "The Boy Who Would Live Forever", "year": 2004, "publisher": "Tor", "format": "Hardcover", "country": "US", "pages": 380, "isbn": "0-765-31049-X", "catalogNumber": null, "price": "$25.95", "points": "\"First Edition: October 2004\" stated on the copyright page (full-text scan of the edition, which also gives the CIP entry \"—1st ed.\" and EAN 978-0765-31049-1). A Tor / SFBC book-club hardcover (catalog 1770981) appeared the same month. Subtitle: A Novel of Gateway. Cover by John Harris.", "pointsSource": "https://f.openpdfs.org/N7jgkpME2MV.pdf", "source": "https://www.isfdb.org/cgi-bin/title.cgi?153224", "verification": "source-reviewed"}], ["The Boy Who Would Live Forever", {"role": "first-paperback", "title": "The Boy Who Would Live Forever", "year": 2005, "publisher": "Tor", "format": "Mass market paperback", "country": "US", "pages": 465, "isbn": "0-765-34935-3", "catalogNumber": null, "price": "$7.99", "points": "Copyright page states \"First edition: October 2004 / First mass market edition: November 2005\"; first printing, full number line 0987654321 (ISFDB publication record). Cover by John Harris (same art as the hardcover).", "pointsSource": "https://isfdb.stoecker.eu/cgi-bin/pl.cgi?72975", "source": "https://isfdb.stoecker.eu/cgi-bin/pl.cgi?72975", "verification": "source-reviewed"}], ["The Last Theorem", {"role": "first-hardcover", "title": "The Last Theorem", "year": 2008, "publisher": "Del Rey / Ballantine", "format": "Hardcover", "country": "US", "pages": 299, "isbn": "978-0-345-47021-8", "catalogNumber": null, "price": "$27.00", "points": "Lifetime collaboration: begun by Arthur C. Clarke and completed by Frederik Pohl (Clarke's final novel). Copyright page of the US edition states \"First Edition\" with the number line \"2 4 6 8 9 7 5 3 1\" (Random House style, ending in 1); jacket price $27.00 US / $32.00 Canada. Page count is xiv + 299 in ISFDB. NOTE: the UK HarperVoyager hardcover preceded the US edition by about a month (July 2008), so the true first edition overall is British; this record is the first US hardcover, per site rules. A Del Rey / SFBC book-club hardcover (catalog 1262697) appeared the same month. Cover by David Stevenson.", "pointsSource": "https://s3.us-west-1.wasabisys.com/luminist/EB/C/Clarke%20-%20The%20Last%20Theorem.pdf", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?259244+c", "verification": "source-reviewed"}], ["The Last Theorem", {"role": "first-paperback", "title": "The Last Theorem", "year": 2009, "publisher": "Del Rey / Ballantine", "format": "Mass market paperback", "country": "US", "pages": 416, "isbn": "978-0-345-47022-5", "catalogNumber": null, "price": "$7.99", "points": "With Arthur C. Clarke. TRAP: do not confuse this 416-page mass-market edition (28 July 2009, $7.99) with the 336-page Del Rey TRADE paperback (978-0-345-47023-2, $15.00, August 2009) issued weeks later. First-printing points unverified in the sources opened, so this record is provisional. Cover by David Stevenson (ISFDB credits him for the hardcover; the paperback reuses the art).", "pointsSource": "https://www.isfdb.org/cgi-bin/title.cgi?870588", "source": "https://www.isfdb.org/cgi-bin/title.cgi?870588", "verification": "provisional"}], ["All the Lives He Led", {"role": "first-hardcover", "title": "All the Lives He Led", "year": 2011, "publisher": "Tor", "format": "Hardcover", "country": "US", "pages": 347, "isbn": "978-0-7653-2176-3", "catalogNumber": null, "price": "$25.99", "points": "\"First Edition: April 2011\" stated; first printing by number line 0987654321 (ISFDB publication record). CONFLICT: Publishers Weekly gives 368 pages, which matches the Tor / SFBC book-club issue (catalog 1340623); the trade hardcover is 347 pages per ISFDB. Jacket art is Joseph Wright's painting \"An Eruption of Vesuvius, Seen from Portici,\" credited on the inside rear flap.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?343114+f", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?343114+f", "verification": "source-reviewed"}], ["All the Lives He Led", {"role": "first-paperback", "title": "All the Lives He Led", "year": 2012, "publisher": "Tor", "format": "Mass market paperback", "country": "US", "pages": 385, "isbn": "978-0-7653-6145-5", "catalogNumber": null, "price": "$7.99", "points": "\"First Mass Market Edition: January 2012\" stated (ISFDB publication record). TRAP: a Tor trade paperback (978-0-7653-3667-5, 352pp, $19.99) was issued the same week (3 January 2012) — a different format and ISBN, not this record. Cover reuses Joseph Wright's \"An Eruption of Vesuvius, Seen from Portici,\" credited on the back cover.", "pointsSource": "https://www.isfdb.org/cgi-bin/pl.cgi?365233", "source": "https://www.isfdb.org/cgi-bin/pl.cgi?365233", "verification": "source-reviewed"}]];
+ for(const [title,e] of pohlRecords){
+  const workId=author+"::"+title;
+  const rec={id:workId+"::"+e.role,workId,role:e.role,title:e.title,year:e.year??null,publisher:e.publisher??null,format:e.format??null,country:e.country??"US",pages:e.pages??null,isbn:e.isbn??null,catalogNumber:e.catalogNumber??null,printingNote:e.points||null,points:e.points||null,pointsSource:e.pointsSource||null,source:e.source||null,cover:null,coverSource:null,coverLabel:null,verification:e.verification||"provisional"};
+  if(e.price)rec.coverPrice=e.price;
+  if(!editions.some(x=>x.id===rec.id))editions.push(rec);
+ }
+ const pohlDesc=[["The Space Merchants", "In a future ruled by advertising agencies, a star-class copywriter is sabotaged and exiled to the Venus colony he helped sell."], ["Search the Sky", "A clerk on a decaying colony world hops between lost Earth colonies, each frozen into a grotesque single-trait society."], ["Undersea Quest", "Cadet Jim Eden joins the undersea service at the domed city of Marinia and is drawn into sabotage and a missing relative's secret."], ["Undersea Fleet", "Jim Eden and the undersea fleet confront sea serpents and a lost undersea kingdom in the second Undersea novel."], ["Gladiator-at-Law", "A crusading lawyer takes on the corporate housing slums of Belly Rave and ends up fighting as a literal gladiator for the people's cause."], ["Preferred Risk", "A claims adjuster for the all-powerful Company that regulates war, disease and daily life begins to question the system he serves."], ["A Town Is Drowning", "A mainstream novel of a small town overwhelmed by a flood and the people caught in the disaster."], ["Presidential Year", "A contemporary political novel following a U.S. presidential campaign in an election year."], ["Sorority House", "A lesbian pulp novel of guilt and desire in a college sorority house, written under the Jordan Park pen name."], ["Alternating Currents", "A collection of Pohl's 1950s short fiction, including 'The Tunnel Under the World' and 'The Mapmakers'."], ["Slave Ship", "When researchers crack the language of animals, the discovery is turned toward war in this short novel of animal communication."], ["The Case Against Tomorrow", "A collection of Pohl's short fiction headed by 'The Midas Plague', his satire of a world drowning in consumer goods."], ["Undersea City", "Jim Eden returns in the final Undersea novel, where an undersea city faces destruction by earthquake."], ["The Man of Cold Rages", "A political suspense novel whose hero, Leslie Greene, is caught up in cold political intrigue, written under the Jordan Park pen name."], ["Wolfbane", "Alien Pyramids steal the Earth from its orbit and enslave humanity as living computer components, until the outlawed 'Wolves' organize a revolt."], ["Tomorrow Times Seven", "A collection of seven of Pohl's 1950s science fiction stories."], ["Drunkard's Walk", "A mathematics professor driven toward suicide discovers evil telepaths are behind his urges — and that alcohol shields his mind from them."], ["The Man Who Ate the World", "A collection of five Pohl stories, including the title novelette and 'The Wizards of Pung's Corners'."], ["Tiberius", "A popular life of the Roman emperor Tiberius Claudius Nero, published under Pohl's Ernst Mason pen name."], ["Turn Left at Thursday", "A collection of Pohl stories and novelettes, including 'Mars by Moonlight' and 'The Seven Deadly Virtues'."], ["The Wonder Effect", "A joint collection of Pohl and Kornbluth stories, including 'Critical Mass' and 'The Quaker Cannon', with an introduction by Pohl on their collaboration."], ["The Abominable Earthman", "A collection of Pohl's early-1960s science fiction stories, headed by the title novelette."], ["The Reefs of Space", "Prisoner Steve Ryeland, collared with an explosive charge by the totalitarian Plan of Man, is given one chance: develop a jetless drive to reach the fabled Reefs of Space."], ["Starchild", "The second Starchild novel: the Plan of Man's totalitarian grip is challenged by the emergence of the godlike Starchild."], ["A Plague of Pythons", "In a collapsed America, a man discovers he can possess other people's minds — and is hunted by those who already wield that power."], ["Digits and Dastards", "A collection of Pohl stories and pieces, including 'The Children of Night', 'Father of the Stars' and the essay 'On Binary Digits and Human Habits'."], ["Rogue Star", "The final Starchild novel: a sentient star, made from the stuff of creation, seeks companionship — and other life to feed on."], ["The Age of the Pussyfoot", "A 20th-century man cryopreserved at death is resurrected 600 years in the future and struggles to fit into its radically changed society."], ["Day Million", "A collection of Pohl's short fiction built around the title story, a far-future romance told across a single day a thousand years from now."], ["Practical Politics 1972", "A nonfiction handbook on how ordinary citizens can make politics and politicians work for them, written ahead of the 1972 elections."], ["Gold at the Starbow's End", "A collection of Pohl's recent short fiction headed by the title novella, in which a starship crew's reports home grow stranger as relativity and politics pull Earth and ship apart."], ["Farthest Star", "Ben Pertin is duplicated by tachyon transmission to a dying alien starship, joining a multi-species crew racing to reach the enigmatic object Cuckoo before it destroys them."], ["The Best of Frederik Pohl", "Nineteen of Pohl's best short works, selected and introduced by Lester del Rey for Ballantine's Classic Library of Science Fiction, with an afterword by Pohl."], ["Man Plus", "Astronaut Roger Torraway is surgically rebuilt into a cyborg who can survive unaided on Mars — but the man inside the machine begins to change in ways his makers never planned."], ["In the Problem Pit", "A collection of Pohl's short fiction framed by his essay on science fiction as game-playing literature, headed by the title novella of a man trapped servicing machines in a pit on a colony world."], ["The Early Pohl", "Pohl's earliest stories from the pulp years, several written under his James MacCreigh pseudonym, interleaved with autobiographical commentary on his Futurian beginnings."], ["Gateway", "Penniless prospector Robinette Broadhead wins a lottery ticket to Gateway, the abandoned Heechee asteroid station, where gamblers ride alien ships to unknown destinations — and not all of them come back."], ["Critical Mass", "Ten stories from Pohl's partnership with C. M. Kornbluth, most never before collected, with an introduction and afterword by Pohl on writing with his late collaborator."], ["The Way the Future Was", "Pohl's memoir of the early years of science fiction — the Futurians, the pulp magazines, and his years as an editor and agent — subtitled A Memoir."], ["Jem", "Three rival power blocs race to colonise the planet Jem, each planting its own utopia among the planet's three native species — with savage ironic results."], ["Survival Kit", "A short collection of Pohl novelettes — an abridged paperback selection from The Frederik Pohl Omnibus (Gollancz, 1966)."], ["Beyond the Blue Event Horizon", "Robinette Broadhead, now rich from Gateway, finances an expedition to a Heechee food factory drifting in the outer solar system — where the crew finds a boy raised by the station's machines and something far older waking up."], ["Before the Universe", "A collection of the early stories Frederik Pohl and C. M. Kornbluth wrote together before the Second World War, framed by Pohl's introduction and afterword."], ["The Cool War", "A fix-up novel in which a secret, deniable 'cool war' of sabotage and engineered disasters is waged between rival powers."], ["Syzygy", "As a rare alignment of the planets approaches in March 1982, panic, cults and land speculators converge on a California braced for a predicted catastrophe that may never come."], ["Planets Three", "Three early space-opera novellas - Figurehead, Red Moon of Danger and Donovan Had a Dream - written in the late 1940s and early 1950s under Pohl's James MacCreigh pseudonym, collected in book form for the first time."], ["Starburst", "The supremely intelligent crew of the Constitution, sent on a bogus deep-space mission to force them to solve Earth's problems, return home with superhuman powers and a grievance."], ["Wall Around a Star", "Linguist Jen Babylon returns to Cuckoo, the vast alien habitat built around a star, to translate the records of its vanished builders."], ["Midas World", "A linked collection built around Amalfi Amadeus's cheap fusion power, whose flood of free energy and enforced consumption turns Earth into a Midas world of too much."], ["Heechee Rendezvous", "Robinette Broadhead, dying and desperate to contact the vanished Heechee, finally meets them as an ancient enemy stirs beyond the galaxy."], ["The Merchants' War", "A generation after The Space Merchants, advertising executive Tennison Tarb returns from an ad-free, conservationist Venus to an Earth still ruled by the agencies, and is drawn into a plot to reignite the cold war between the worlds."], ["The Years of the City", "Five linked novelettes follow several New York families across a century as the city rebuilds itself into a working utopia."], ["Pohlstars", "A collection of Pohl stories from across his career, including The Sweet, Sad Queen of the Grazing Isles and the re-translated oddity The Wizard-Masters of Peng-Shi Angle."], ["Black Star Rising", "After a nuclear war leaves America a Chinese vassal state, a Mississippi rice farmer is swept up by alien visitors and a lost American space colony determined to liberate Earth."], ["The Coming of the Quantum Cats", "Invasions from parallel Americas - fascist, communist and otherwise - collide with our own timeline in an alternate-history adventure about who gets to rule the multiverse."], ["Terror", "Terrorists and a covert American project race for a doomsday device that can trigger a volcanic eruption large enough to darken the world's skies."], ["The Annals of the Heechee", "Robinette Broadhead, now a wealthy uploaded consciousness, confronts the ancient Foe threatening the Heechee and humanity."], ["Chernobyl", "A fictionalised account of the 1986 Chernobyl nuclear disaster and its human fallout in a small Ukrainian town."], ["Our Best", "A joint retrospective collection of the best short fiction of Frederik Pohl and C. M. Kornbluth, solo and collaborative."], ["Narabedla, Ltd.", "Accountant and former opera singer Nolly Stennis investigates an alien-run foundation whose signed performers keep vanishing."], ["Land's End", "After a comet destroys Earth's ozone layer, survivors sheltering under the sea face a godlike alien entity awakening in the depths."], ["The Day the Martians Came", "A fix-up of linked stories and new bridging material about how the first Martian visit changes the lives of ordinary people."], ["Homegoing", "Sandy Washington, a human boy raised aboard an alien starship, is finally brought home to an Earth he has never known."], ["The World at the End of Time", "Colonist Viktor Sorricaine's world is swept to the end of time by the star-dwelling Wan-To's war among his own sibling selves."], ["The Gateway Trip", "Nine Heechee vignettes plus 'The Merchants of Venus' fill in the history of Gateway and the vanished Heechee."], ["The Singers of Time", "When the Turtle aliens' home world vanishes into a black hole, a mixed human-Turtle expedition sets out to rescue the Mother, their only breeding female."], ["Our Angry Earth", "Asimov and Pohl survey the ecological threats facing Earth and propose a plan to save the planet from humankind."], ["Stopping at Slowyear", "A starship crew stops at Slowyear, a colony whose nineteen-year year has bred a death-lottery justice system and a lethal sheep-borne disease."], ["Outnumbering the Dead", "Actor Rafiel, one of the few mortals in a world of immortals, faces death in a society that has forgotten it."], ["Mining the Oort", "Mars-born Dekker DeWoe comes to Earth to train as an Oort-cloud comet miner just as the project that could give Mars an atmosphere is cancelled, amid rumours of a deadly scheme to force its revival."], ["Mars Plus", "Fifty years after Man Plus, Mars's cyborg and human colonists depend on a computer net that seems to be developing a dangerous mind of its own."], ["The Voices of Heaven", "Barry di Hoa is shanghaied from the Moon to the colony planet Pava, where a small human colony struggles to survive with the help of intelligent indigenous aliens despite scarce supplies from Earth and religious zealotry."], ["The Other End of Time", "Government agent Dan Dannerman joins an expedition to an abandoned orbital station that has been receiving alien messages, and is abducted and cloned by the aliens who call themselves the Beloved Leaders."], ["The Siege of Eternity", "Dan Dannerman and his fellow abductees escape the Beloved Leaders and return to Earth to find their clones already there, as the aliens' elaborate deception deepens."], ["O Pioneer!", "On a colony planet inhabited by five alien species, political paranoia is rife and justified as a human newcomer is drawn into the settlers' intrigues."], ["The Far Shore of Time", "Captured by aliens and cloned twice over, federal agent Dan Dannerman undergoes painful experiments and fights to free humanity from the warring alien powers contending for eternity."], ["Chasing Science", "Pohl's nonfiction celebration of science as a spectator sport — part memoir, part travel guide to the places where science happens, and part science primer."], ["Platinum Pohl", "A career-spanning collection of Pohl's best short stories, from the 1930s onward, selected and introduced by editor James Frenkel."], ["The Boy Who Would Live Forever", "A young Gateway prospector's story grows into a new Heechee novel, built from Pohl's 1999 Far Horizons novelette of the same name and two related stories."], ["The Last Theorem", "Sri Lankan mathematician Ranjit Subramanian finds a three-page proof of Fermat's Last Theorem and is swept into fame, danger, and the attention of alien observers of Earth."], ["All the Lives He Led", "After a Yellowstone eruption devastates America, refugee Brad Sheridan signs on as an indentured worker at the Pompeii theme park in 2079 and stumbles toward a terrorist plot of unprecedented scale."]];
+ for(const [title,d] of pohlDesc){const wid=author+"::"+title;if(!bookDescriptions[wid])bookDescriptions[wid]=d;}
+ const pohlGenres=[["The Space Merchants", {"Science Fiction": ["Satire"]}], ["Search the Sky", {"Science Fiction": ["Satire"]}], ["Undersea Quest", {"Science Fiction": []}], ["Undersea Fleet", {"Science Fiction": []}], ["Gladiator-at-Law", {"Science Fiction": ["Satire"]}], ["Preferred Risk", {"Science Fiction": []}], ["A Town Is Drowning", {"Fiction": []}], ["Presidential Year", {"Fiction": []}], ["Sorority House", {"Fiction": ["Pulp"]}], ["Alternating Currents", {"Science Fiction": []}], ["Slave Ship", {"Science Fiction": []}], ["The Case Against Tomorrow", {"Science Fiction": []}], ["Undersea City", {"Science Fiction": []}], ["The Man of Cold Rages", {"Crime": []}], ["Wolfbane", {"Science Fiction": ["Space Opera"]}], ["Tomorrow Times Seven", {"Science Fiction": []}], ["Drunkard's Walk", {"Science Fiction": []}], ["The Man Who Ate the World", {"Science Fiction": []}], ["Tiberius", {"Historical": ["Biography"]}], ["Turn Left at Thursday", {"Science Fiction": []}], ["The Wonder Effect", {"Science Fiction": []}], ["The Abominable Earthman", {"Science Fiction": []}], ["The Reefs of Space", {"Science Fiction": ["Space Opera"]}], ["Starchild", {"Science Fiction": ["Space Opera"]}], ["A Plague of Pythons", {"Science Fiction": []}], ["Digits and Dastards", {"Science Fiction": []}], ["Rogue Star", {"Science Fiction": ["Space Opera"]}], ["The Age of the Pussyfoot", {"Science Fiction": []}], ["Day Million", {"Science Fiction": []}], ["Practical Politics 1972", {"Nonfiction": []}], ["Gold at the Starbow's End", {"Science Fiction": []}], ["Farthest Star", {"Science Fiction": ["Space Opera"]}], ["The Best of Frederik Pohl", {"Science Fiction": []}], ["Man Plus", {"Science Fiction": []}], ["In the Problem Pit", {"Science Fiction": []}], ["The Early Pohl", {"Science Fiction": []}], ["Gateway", {"Science Fiction": ["Space Opera"]}], ["Critical Mass", {"Science Fiction": []}], ["The Way the Future Was", {"Nonfiction": ["Memoir"]}], ["Jem", {"Science Fiction": []}], ["Survival Kit", {"Science Fiction": []}], ["Beyond the Blue Event Horizon", {"Science Fiction": ["Space Opera"]}], ["Before the Universe", {"Science Fiction": []}], ["The Cool War", {"Science Fiction": []}], ["Syzygy", {"Science Fiction": []}], ["Planets Three", {"Science Fiction": []}], ["Starburst", {"Science Fiction": []}], ["Wall Around a Star", {"Science Fiction": ["Space Opera"]}], ["Midas World", {"Science Fiction": []}], ["Heechee Rendezvous", {"Science Fiction": ["Space Opera"]}], ["The Merchants' War", {"Science Fiction": ["Satire"]}], ["The Years of the City", {"Science Fiction": []}], ["Pohlstars", {"Science Fiction": []}], ["Black Star Rising", {"Science Fiction": []}], ["The Coming of the Quantum Cats", {"Science Fiction": ["Alternate History"]}], ["Terror", {"Science Fiction": []}], ["The Annals of the Heechee", {"Science Fiction": ["Space Opera"]}], ["Chernobyl", {"Fiction": []}], ["Our Best", {"Science Fiction": []}], ["Narabedla, Ltd.", {"Science Fiction": []}], ["Land's End", {"Science Fiction": []}], ["The Day the Martians Came", {"Science Fiction": []}], ["Homegoing", {"Science Fiction": []}], ["The World at the End of Time", {"Science Fiction": ["Space Opera"]}], ["The Gateway Trip", {"Science Fiction": ["Space Opera"]}], ["The Singers of Time", {"Science Fiction": []}], ["Our Angry Earth", {"Nonfiction": []}], ["Stopping at Slowyear", {"Science Fiction": []}], ["Outnumbering the Dead", {"Science Fiction": []}], ["Mining the Oort", {"Science Fiction": ["Space Opera"]}], ["Mars Plus", {"Science Fiction": ["Space Opera"]}], ["The Voices of Heaven", {"Science Fiction": []}], ["The Other End of Time", {"Science Fiction": ["Alien Contact"]}], ["The Siege of Eternity", {"Science Fiction": ["Alien Contact"]}], ["O Pioneer!", {"Science Fiction": []}], ["The Far Shore of Time", {"Science Fiction": ["Alien Contact"]}], ["Chasing Science", {"Nonfiction": []}], ["Platinum Pohl", {"Science Fiction": []}], ["The Boy Who Would Live Forever", {"Science Fiction": ["Space Opera"]}], ["The Last Theorem", {"Science Fiction": []}], ["All the Lives He Led", {"Science Fiction": []}]];
+ for(const [title,g] of pohlGenres){const wid=author+"::"+title;if(!additionalGenreTags[wid])additionalGenreTags[wid]=g;}
+ const pohlGapNotes=[["Demon in the Skull", "NO US HARDCOVER EXISTS at any date. Sources swept: (1) ISFDB title record 15650, whose complete publication list for Demon in the Skull is only the DAW Books US paperback (July 1984, DAW Collectors #585, 0-87997-939-9), its DAW / New American Library of Canada issue, and the Penguin Books UK paperback (July 1985, 0-14-007583-6); (2) the SF Encyclopedia Pohl entry, which lists the book as \"Demon in the Skull (New York: DAW Books, 1984) [rev vt of A Plague of Pythons: pb/Don Maitz]\"; (3) the Locus Index, which lists only the DAW paperback ($2.50, 158pp); (4) L. W. Currey, whose listing of the 1985 Penguin issue calls it the \"First British edition of this text\" — a paperback; (5) AbeBooks and Biblio seller listings, all paperback. No trade, book-club, or library hardcover appears in any of them, so no first-hardcover record is included. The existing site record (1984 DAW paperback original, DAW Collectors #585, cover by Don Maitz) stands as the only US edition."], ["Edge of the City", "NO US HARDCOVER EXISTS at any date. Sources swept: (1) ISFDB — the title's only publication record is the Ballantine Books paperback (1957, catalog #199, $0.35, 156pp, publication record 39031), and ISFDB's Ballantine-by-author list for Pohl shows his other 1950s Ballantine titles in simultaneous cloth (H-) issues but Edge of the City in paperback only; (2) the SF Encyclopedia Pohl entry, which lists it as \"Edge of the City (New York: Ballantine Books, 1957) [tie to the film: pb/]\"; (3) the Frederik Pohl bibliography (Wikipedia), which calls it a \"Ballantine paperback\"; (4) Encyclopedia.com's Pohl writings list (Ballantine, 1957, no hardcover mentioned); (5) AbeBooks seller listings, all softcover/mass-market. Note the trap that Ballantine issued many 1957 titles in simultaneous hardcover — this title was not one of them. The existing site record (1957 Ballantine paperback original, catalog #199) stands as the only US edition."]];
+ for(const [title,note] of pohlGapNotes){const e=editions.find(x=>x.workId===author+"::"+title&&x.role==="original-candidate");if(e&&!(e.printingNote||'').includes('No US hardcover')){e.printingNote=(e.printingNote?e.printingNote+' ':'')+note;e.points=e.printingNote;}}
+}

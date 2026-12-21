@@ -3784,3 +3784,790 @@ Object.assign(coverArtists, {
  ]
 });
 Object.assign(coverArtists,{"elmore-leonard-last-stand-at-saber-river-paperback.jpg": [["John O'Hara Cosgrave II", "https://www.pressmark.co/authors/elmore-leonard", "illustration"]], "elmore-leonard-valdez-is-coming-paperback.jpg": [["Frank McCarthy", "https://www.existentialennui.com/2013/08/book-review-valdez-is-coming-by-elmore.html", "illustration"]], "elmore-leonard-gold-coast-paperback.jpg": [["Freelance Photographers Guild", "https://www.existentialennui.com/2013_08_11_archive.html", "cover"]], "elmore-leonard-stick-hardcover.jpg": [["Antler & Baldwin, Inc.", "https://www.existentialennui.com/2013/07/stick-by-elmore-leonard-arbor-house.html", "design"]], "elmore-leonard-get-shorty-hardcover.jpg": [["Andrew Newman", "https://newmexicoliteracyproject.org/first-edition/get-shorty", "design"], ["Joan Leonard", "https://newmexicoliteracyproject.org/first-edition/get-shorty", "cover"]], "elmore-leonard-out-of-sight-hardcover.jpg": [["Artparts Studio", "https://www.zenosbooks.com/zeno-s-picks.html?start=494", "illustration"]], "elmore-leonard-cuba-libre-hardcover.jpg": [["Chip Kidd", "https://en.wikipedia.org/wiki/Cuba_Libre_(novel)", "design"]], "elmore-leonard-a-coyotes-in-the-house-hardcover.jpg": [["Lauren Child", "https://www.Encyclopedia.Com/children/scholarly-magazines/child-lauren-1965-0", "illustration"]]});
+
+Object.assign(coverArtists,{
+ "frederik-pohl-a-town-is-drowning-hardcover.jpg": [
+  [
+   "Ed Emshwiller",
+   "https://www.isfdb.org/cgi-bin/title.cgi?110489",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-a-town-is-drowning-paperback.jpg": [
+  [
+   "Ed Emshwiller",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?1304",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-gladiator-at-law-hardcover.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?15491+c",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-gladiator-at-law-paperback.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?15491+c",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-preferred-risk-paperback.jpg": [
+  [
+   "Richard Powers",
+   "https://isfdb.org/cgi-bin/title.cgi?188725",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-preferred-risk-hardcover.jpg": [
+  [
+   "Dick Dodge",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?26566",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-search-the-sky-hardcover.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/title.cgi?3979",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-search-the-sky-paperback.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/title.cgi?3979",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-man-of-cold-rages-paperback.jpg": [
+  [
+   "Harry Schaare",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?269454",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-space-merchants-paperback.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/title.cgi?1159",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-space-merchants-hardcover.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?47604+c",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-undersea-city-paperback.jpg": [
+  [
+   "Gino D'Achille",
+   "https://www.isfdb.org/cgi-bin/title.cgi?3521",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-undersea-city-hardcover.jpg": [
+  [
+   "Wallace Wood",
+   "https://www.isfdb.org/cgi-bin/title.cgi?3521",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-undersea-fleet-paperback.jpg": [
+  [
+   "Gino D'Achille",
+   "https://www.isfdb.org/cgi-bin/title.cgi?3520",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-undersea-fleet-hardcover.jpg": [
+  [
+   "Ed Emshwiller",
+   "https://www.isfdb.org/cgi-bin/title.cgi?3520",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-undersea-quest-paperback.jpg": [
+  [
+   "Gino D'Achille",
+   "https://www.isfdb.org/cgi-bin/title.cgi?3519",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-rogue-star-paperback.jpg": [
+  [
+   "Paul Lehr",
+   "https://www.isfdb.org/cgi-bin/title.cgi?3518",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-age-of-the-pussyfoot-hardcover.jpg": [
+  [
+   "Robert Foster",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?35045+c",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-beyond-the-blue-event-horizon-hardcover.jpg": [
+  [
+   "Wayne Barlowe",
+   "https://www.isfdb.org/cgi-bin/title.cgi?2372",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-beyond-the-blue-event-horizon-paperback.jpg": [
+  [
+   "Wayne Barlowe",
+   "https://www.isfdb.org/cgi-bin/title.cgi?2372",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-critical-mass-paperback.jpg": [
+  [
+   "Eddie Jones",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?8280",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-day-million-paperback.jpg": [
+  [
+   "Ian Robertson",
+   "https://www.isfdb.org/cgi-bin/title.cgi?38334",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-farthest-star-paperback.jpg": [
+  [
+   "Philip Perlman",
+   "https://www.isfdb.org/cgi-bin/title.cgi?3512",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-gateway-paperback.jpg": [
+  [
+   "Boris Vallejo",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?261027",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-gateway-hardcover.jpg": [
+  [
+   "Boris Vallejo",
+   "https://www.isfdb.org/cgi-bin/title.cgi?1884",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-gold-at-the-starbow-s-end-paperback.jpg": [
+  [
+   "John Berkey",
+   "https://www.isfdb.org/cgi-bin/title.cgi?38022",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-in-the-problem-pit-paperback.jpg": [
+  [
+   "Eddie Jones",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?18113",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-jem-hardcover.jpg": [
+  [
+   "Irv Freeman",
+   "https://isfdb.org/cgi-bin/title.cgi?1688",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-man-plus-hardcover.jpg": [
+  [
+   "Paul Gamarello",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?21322",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-best-of-frederik-pohl-hardcover.jpg": [
+  [
+   "John Berkey",
+   "https://isfdb.org/cgi-bin/pl.cgi?35783",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-best-of-frederik-pohl-paperback.jpg": [
+  [
+   "Dean Ellis",
+   "https://www.isfdb.org/cgi-bin/title.cgi?38123",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-early-pohl-hardcover.jpg": [
+  [
+   "Peter Rauch",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?38981",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-way-the-future-was-hardcover.jpg": [
+  [
+   "Joseph Lombardero",
+   "https://www.isfdb.org/cgi-bin/title.cgi?25819",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-way-the-future-was-paperback.jpg": [
+  [
+   "Joseph Lombardero",
+   "https://www.isfdb.org/cgi-bin/title.cgi?25819",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-before-the-universe-paperback.jpg": [
+  [
+   "Paul Lehr",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?3898+c",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-cool-war-hardcover.jpg": [
+  [
+   "Murray Tinkelman",
+   "https://isfdb.org/cgi-bin/pl.cgi?37503",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-cool-war-paperback.jpg": [
+  [
+   "Murray Tinkelman",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?275967",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-syzygy-paperback.jpg": [
+  [
+   "Lou Feck",
+   "https://sf-encyclopedia.com/entry/pohl_frederik",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-planets-three-paperback.jpg": [
+  [
+   "Gregg Hinlicky",
+   "https://www.abaa.org/book/1780649827",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-starburst-hardcover.jpg": [
+  [
+   "David B. Mattingly",
+   "https://www.isfdb.org/cgi-bin/title.cgi?1125",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-starburst-paperback.jpg": [
+  [
+   "David B. Mattingly",
+   "https://www.isfdb.org/cgi-bin/title.cgi?1125",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-wall-around-a-star-paperback.jpg": [
+  [
+   "David B. Mattingly",
+   "https://isfdb.org/cgi-bin/pl.cgi?53668",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-midas-world-hardcover.jpg": [
+  [
+   "Paul Stinson",
+   "https://www.isfdb.org/cgi-bin/title.cgi?29636",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-midas-world-paperback.jpg": [
+  [
+   "Alan Gutierrez",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?22093+c",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-heechee-rendezvous-hardcover.jpg": [
+  [
+   "Darrell K. Sweet",
+   "https://www.isfdb.org/cgi-bin/title.cgi?1801",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-heechee-rendezvous-paperback.jpg": [
+  [
+   "Darrell K. Sweet",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?16734+c",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-merchants-war-hardcover.jpg": [
+  [
+   "Izumi Inoue",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?44066",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-years-of-the-city-hardcover.jpg": [
+  [
+   "Howard Koslow",
+   "https://www.isfdb.org/cgi-bin/title.cgi?772",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-years-of-the-city-paperback.jpg": [
+  [
+   "Paul Lehr",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?349479+c",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-pohlstars-paperback.jpg": [
+  [
+   "Rick Sternbach",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?26371+c",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-black-star-rising-hardcover.jpg": [
+  [
+   "Michael Whelan",
+   "https://isfdb.org/cgi-bin/pl.cgi?4685",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-black-star-rising-paperback.jpg": [
+  [
+   "Michael Whelan",
+   "https://www.isfdb.org/cgi-bin/title.cgi?11910",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-coming-of-the-quantum-cats-paperback.jpg": [
+  [
+   "Todd Schorr",
+   "https://isfdb.stoecker.eu/cgi-bin/pl.cgi?37376",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-terror-paperback.jpg": [
+  [
+   "John Berkey",
+   "https://isfdb.org/cgi-bin/pl.cgi?34802",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-annals-of-the-heechee-hardcover.jpg": [
+  [
+   "Darrell K. Sweet",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?35210",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-annals-of-the-heechee-paperback.jpg": [
+  [
+   "Darrell K. Sweet",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?35207",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-chernobyl-hardcover.jpg": [
+  [
+   "Brad Holland",
+   "https://www.isfdb.org/cgi-bin/title.cgi?138528",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-chernobyl-paperback.jpg": [
+  [
+   "Brad Holland",
+   "https://www.isfdb.org/cgi-bin/title.cgi?138528",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-our-best-paperback.jpg": [
+  [
+   "Isidre Monés",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?656910",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-narabedla-ltd-hardcover.jpg": [
+  [
+   "Barclay Shaw",
+   "https://sf-encyclopedia.com/entry/pohl_frederik",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-narabedla-ltd-paperback.jpg": [
+  [
+   "Barclay Shaw",
+   "https://sf-encyclopedia.com/entry/pohl_frederik",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-land-s-end-hardcover.jpg": [
+  [
+   "Ron Miller",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?19916+f",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-land-s-end-paperback.jpg": [
+  [
+   "Ron Miller",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?19917",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-day-the-martians-came-hardcover.jpg": [
+  [
+   "Yolanda Sitjar",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?38105+c",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-homegoing-hardcover.jpg": [
+  [
+   "Barclay Shaw",
+   "https://sf-encyclopedia.com/entry/pohl_frederik",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-homegoing-paperback.jpg": [
+  [
+   "Barclay Shaw",
+   "https://sf-encyclopedia.com/entry/pohl_frederik",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-world-at-the-end-of-time-hardcover.jpg": [
+  [
+   "Barclay Shaw",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?50465",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-world-at-the-end-of-time-paperback.jpg": [
+  [
+   "Barclay Shaw",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?421873+f",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-gateway-trip-hardcover.jpg": [
+  [
+   "Frank Kelly Freas",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?40436",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-gateway-trip-paperback.jpg": [
+  [
+   "Frank Kelly Freas",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?188285+c",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-singers-of-time-hardcover.jpg": [
+  [
+   "Michael Whelan",
+   "https://www.isfdb.org/cgi-bin/title.cgi?3515",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-singers-of-time-paperback.jpg": [
+  [
+   "Michael Whelan",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?47335",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-our-angry-earth-hardcover.jpg": [
+  [
+   "Joe Curcio",
+   "https://www.isfdb.org/cgi-bin/title.cgi?102893",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-our-angry-earth-paperback.jpg": [
+  [
+   "Joe Curcio",
+   "https://www.isfdb.org/cgi-bin/title.cgi?102893",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-stopping-at-slowyear-hardcover.jpg": [
+  [
+   "Rob Alexander",
+   "https://www.isfdb.org/cgi-bin/title.cgi?11824",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-stopping-at-slowyear-paperback.jpg": [
+  [
+   "Don Dixon",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?33327",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-outnumbering-the-dead-hardcover.jpg": [
+  [
+   "Steve Crisp",
+   "https://www.isfdb.org/cgi-bin/title.cgi?380381",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-all-the-lives-he-led-hardcover.jpg": [
+  [
+   "Joseph Wright",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?343114+f",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-all-the-lives-he-led-paperback.jpg": [
+  [
+   "Joseph Wright",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?365233",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-mars-plus-hardcover.jpg": [
+  [
+   "Stephen Hickman",
+   "https://www.isfdb.org/cgi-bin/title.cgi?1581",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-mars-plus-paperback.jpg": [
+  [
+   "Stephen Hickman",
+   "https://www.isfdb.org/cgi-bin/title.cgi?1581",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-mining-the-oort-hardcover.jpg": [
+  [
+   "Barclay Shaw",
+   "https://www.isfdb.org/cgi-bin/title.cgi?1518",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-mining-the-oort-paperback.jpg": [
+  [
+   "Barclay Shaw",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?22316+c",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-o-pioneer-hardcover.jpg": [
+  [
+   "Jim Burns",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?24644+c",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-o-pioneer-paperback.jpg": [
+  [
+   "Jim Burns",
+   "https://www.isfdb.org/cgi-bin/title.cgi?12058",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-platinum-pohl-hardcover.jpg": [
+  [
+   "Digital Art / Corbis",
+   "https://www.isfdb.org/cgi-bin/title.cgi?23423",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-boy-who-would-live-forever-hardcover.jpg": [
+  [
+   "John Harris",
+   "https://www.isfdb.org/cgi-bin/title.cgi?153224",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-boy-who-would-live-forever-paperback.jpg": [
+  [
+   "John Harris",
+   "https://isfdb.stoecker.eu/cgi-bin/pl.cgi?72975",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-far-shore-of-time-hardcover.jpg": [
+  [
+   "John Harris",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?39612+f",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-far-shore-of-time-paperback.jpg": [
+  [
+   "John Harris",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?645231",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-last-theorem-hardcover.jpg": [
+  [
+   "David Stevenson",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?259244+c",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-last-theorem-paperback.jpg": [
+  [
+   "David Stevenson",
+   "https://www.isfdb.org/cgi-bin/title.cgi?870588",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-other-end-of-time-hardcover.jpg": [
+  [
+   "John Harris",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?44923",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-other-end-of-time-paperback.jpg": [
+  [
+   "John Harris",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?44924+c",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-siege-of-eternity-hardcover.jpg": [
+  [
+   "John Harris",
+   "https://www.isfdb.org/cgi-bin/title.cgi?10533",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-siege-of-eternity-paperback.jpg": [
+  [
+   "John Harris",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?47201+c",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-voices-of-heaven-hardcover.jpg": [
+  [
+   "Ron Walotsky",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?49412",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-voices-of-heaven-paperback.jpg": [
+  [
+   "Ron Walotsky",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?49412",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-alternating-currents-hardcover.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/title.cgi?38138",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-alternating-currents-paperback.jpg": [
+  [
+   "Richard Powers",
+   "http://www.philsp.com/resources/isfac/t174.htm",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-slave-ship-hardcover.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?30799+c",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-slave-ship-paperback.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?140871",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-case-against-tomorrow-paperback.jpg": [
+  [
+   "Richard Powers",
+   "https://isfdb.org/cgi-bin/pl.cgi?36784",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-tomorrow-times-seven-paperback.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?51958",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-drunkard-s-walk-paperback.jpg": [
+  [
+   "Nik Puspurica",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?11536",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-tiberius-paperback.jpg": [
+  [
+   "Thomas Couture",
+   "https://isfdb.org/cgi-bin/pl.cgi?51350",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-turn-left-at-thursday-paperback.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?52488",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-wonder-effect-paperback.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?50381",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-abominable-earthman-paperback.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?34973",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-the-reefs-of-space-paperback.jpg": [
+  [
+   "Jacques Wyrs",
+   "https://www.isfdb.org/cgi-bin/title.cgi?3516",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-starchild-paperback.jpg": [
+  [
+   "Bill Edwards",
+   "https://www.isfdb.org/cgi-bin/title.cgi?3517",
+   "illustration"
+  ]
+ ],
+ "frederik-pohl-a-plague-of-pythons-paperback.jpg": [
+  [
+   "Ralph Brillhart",
+   "https://www.isfdb.org/cgi-bin/title.cgi?1384",
+   "illustration"
+  ]
+ ]
+});
