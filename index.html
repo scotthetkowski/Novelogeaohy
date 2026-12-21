@@ -48,16 +48,16 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 .book{grid-template-columns:85px minmax(0,1fr) 72px;gap:14px;padding:12px 0;align-items:start}
 .book .inline-book-title{font:bold 1.0625rem/1.3 Arial,Helvetica,sans-serif;margin:0 0 4px;color:#173e80}
 .book .year{font-size:0.9375rem;line-height:1.35;margin:0 0 6px;font-weight:bold;color:#333}
-.book .edition-line{display:block;margin:3px 0;font-size:0.8125rem;line-height:1.4;color:#555e6b}
-.book .edition-biblio{display:block;margin:1px 0 3px;font-size:0.75rem;line-height:1.4;color:#555e6b;overflow-wrap:anywhere}
-.book .edition-points{display:block;margin:1px 0 3px;font-size:0.75rem;line-height:1.4;color:#555e6b;overflow-wrap:anywhere}
-.book .edition-year{font-size:0.875rem;font-weight:bold;color:#333}
+.book .edition-line{display:block;margin:3px 0;font-size:0.9375rem;line-height:1.4;color:#555e6b}
+.book .edition-biblio{display:block;margin:1px 0 3px;font-size:0.875rem;line-height:1.4;color:#555e6b;overflow-wrap:anywhere}
+.book .edition-points{display:block;margin:1px 0 3px;font-size:0.875rem;line-height:1.4;color:#555e6b;overflow-wrap:anywhere}
+.book .edition-year{font-size:0.9375rem;font-weight:bold;color:#333}
 .book .book-context{font-size:0.75rem;line-height:1.4;margin:3px 0 6px;color:#555e6b}
 .book .book-byline{font-size:0.78125rem;line-height:1.4;margin:2px 0 4px;color:#555e6b;font-style:italic}
 .book .cover-wrap{display:flex;flex-direction:column;gap:7px;width:85px}
 .book .cover{width:85px;height:125px}
 .book .cover-note{display:block;font-size:0.625rem;line-height:1.3;margin:3px 0 0;text-align:center;white-space:pre-line;text-decoration:none}
-.book .book-source{font-size:0.75rem;margin:6px 0 0;color:#555e6b}
+.book .book-source{font-size:0.875rem;margin:6px 0 0;color:#555e6b}
 .book-source summary{cursor:pointer;color:#173e80;width:fit-content}
 .book-source p{margin:4px 0;overflow-wrap:anywhere}
 .book .checklabel{justify-self:end;margin-top:3px;white-space:nowrap}
@@ -729,6 +729,9 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
   @media(max-width:320px){#list.catalog-grid,#list.catalog-grid .shelf-book-group:not([hidden]){grid-template-columns:minmax(0,1fr)}}
 }
 @media print{:is(#catalogViewControls,.community-view-controls){display:none!important}.catalog-grid-year{display:none!important}}
+
+/* Consistent reading text for biographies, edition notes and synopses. */
+.author-profile .author-bio-content,.author-profile .author-bio-content p,.book .edition-points,.book .book-synopsis,.book .book-synopsis .book-description,.book .book-source{font-size:0.75rem}
 </style><link rel="stylesheet" href="./community.css?v=relative-type-1"><link rel="stylesheet" href="./forum.css?v=relative-type-1"><header><h1><a id="brandHome" href="?view=home" aria-label="Novelography home">novelography.</a></h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation menu"><span class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-current" id="navCurrent">Menu</span><span class="nav-chevron" aria-hidden="true">&#9662;</span></button><div class="nav-links" id="navLinks"><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=spotlights" data-view="spotlights">Spotlights</a><a href="?view=artists" data-view="artists" aria-label="Cover Artists"><span class="nav-long">Cover Artists</span><span class="nav-short">Artists</span></a><a href="?view=publishers" data-view="publishers">Publishers</a><a href="?view=rack" data-view="rack" aria-label="Spinner Rack"><span class="nav-long">Spinner Rack</span><span class="nav-short">Rack</span></a><a href="?view=timeline" data-view="timeline" aria-label="Cover Price"><span class="nav-long">Cover Price</span><span class="nav-short">Cover Price</span></a><a href="?view=checker" data-view="checker" aria-label="First Edition?"><span class="nav-long">First Edition?</span><span class="nav-short">First Edition?</span></a><a href="?view=directory" data-view="directory">Collector Directory</a><a href="?view=forum" data-view="forum">Forum</a><a href="?view=collectors" data-view="collectors">My Account</a></div></nav><style>
 #globalSearch{position:relative;max-width:600px;width:calc(100% - 40px);margin:12px auto 0;z-index:20}
 #globalSearch input{width:100%;margin:0;padding:9px 12px;background:var(--bookshop-input);color:var(--bookshop-text);border:1px solid var(--bookshop-border);border-radius:3px}
