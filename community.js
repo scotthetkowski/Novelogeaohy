@@ -13,7 +13,7 @@ function collectorCommunity(client, account) {
   const formats = ['Hardcover','Mass market paperback','Trade paperback','Other paperback','Other'];
   const displayLabel = value => ({'Mass market paperback':'Mass Market Paperback','Trade paperback':'Trade Paperback','Other paperback':'Other Paperback','Cover artwork':'Cover Artwork','Publication information':'Publication Information','Missing book or edition':'Missing Book or Edition',pending:'Pending',accepted:'Accepted',declined:'Declined'})[value] || value;
   const columns = 'user_id,username,bio,favorite_authors,avatar,profile_public,live_shelf_public,wants_public,showcase_public';
-  let revision = 0, filter = '', followingOnly = false, offset = 0, lastUser = null;
+  let revision = 0, filter = '', directoryFilter = 'all', offset = 0, lastUser = null;
   const expanded = new Set();
   const profileHref = name => '?view=directory&collector='+encodeURIComponent(name);
   const isPhoto = src => typeof src === 'string' && /^data:image\/jpeg;base64,[A-Za-z0-9+/]+=*$/.test(src);
@@ -238,16 +238,17 @@ function collectorCommunity(client, account) {
     const panel=node('section');parent.append(panel);note(panel,'Find public collector profiles, share collections, and discover books. Private profiles do not appear here.');
     const tools=node('div','','community-actions');const search=input('search',24,'Search Usernames');search.value=filter;search.setAttribute('aria-label','Search Collector Usernames');
     const form=node('form','','community-search');form.append(search);const find=node('button','Search');find.type='submit';form.append(find);form.onsubmit=e=>{e.preventDefault();filter=search.value.trim().toLowerCase();offset=0;void refresh()};tools.append(form);
-    if(user){const toggle=btn(followingOnly?'Show All Collectors':'Show Following',()=>{followingOnly=!followingOnly;offset=0;void refresh()});tools.append(toggle)}panel.append(tools);
+    panel.append(tools);
+    if(user){const tabs=node('div','','community-directory-filters');tabs.setAttribute('role','group');tabs.setAttribute('aria-label','Filter Collectors');for(const [value,label] of [['all','All Collectors'],['following','Following'],['followers','Followers']]){const tab=btn(label,()=>{if(directoryFilter===value)return;directoryFilter=value;offset=0;void refresh()});tab.setAttribute('aria-pressed',String(directoryFilter===value));tabs.append(tab)}panel.append(tabs)}
     const list=node('div','','community-directory');panel.append(list);note(list,'Loading collectors…');
-    let followed=[];
+    let related=[];
     try{
-      if(user&&followingOnly)followed=(await pages(()=>client.from('collector_follows').select('followed_id').eq('follower_id',user.id).order('followed_id'))).map(r=>r.followed_id);
+      if(user&&directoryFilter!=='all'){const incoming=directoryFilter==='followers',own=incoming?'followed_id':'follower_id',other=incoming?'follower_id':'followed_id';related=(await pages(()=>client.from('collector_follows').select(other).eq(own,user.id).order(other))).map(r=>r[other]);}
       if(revision!==rev)return;
-      if(followingOnly&&user&&!followed.length){list.replaceChildren();note(list,'You are not following any collectors yet.');return}
+      if(user&&directoryFilter!=='all'&&!related.length){list.replaceChildren();note(list,directoryFilter==='followers'?'No public collectors are following you yet.':'You are not following any collectors yet.');return}
       let query=client.from('collector_profiles').select('user_id,username,bio,avatar,live_shelf_public,wants_public,showcase_public').eq('profile_public',true);
       if(filter)query=query.ilike('username','%'+filter.replace(/[^a-z0-9_]/g,'')+'%');
-      if(user&&followingOnly)query=query.in('user_id',followed);
+      if(user&&directoryFilter!=='all')query=query.in('user_id',related);
       const rows=await get(query.order('username').range(offset,offset+35));if(revision!==rev)return;
       list.replaceChildren();if(!rows.length)note(list,'No matching public collectors.');
       for(const p of rows){const card=node('div','','community-collector');const avatar=img(p.avatar,'','community-avatar');if(avatar)card.append(avatar);const info=node('div');info.append(routeLink('@'+p.username,profileHref(p.username)));if(p.bio)info.append(node('p',p.bio));const visibility=[p.live_shelf_public?'Public Bookshelf':'Private Bookshelf',p.wants_public?'Want List':null,p.showcase_public?'Showcase':null].filter(Boolean);if(visibility.length)info.append(node('span',visibility.join(' · '),'muted'));card.append(info);list.append(card)}
@@ -319,7 +320,7 @@ function collectorCommunity(client, account) {
   async function refresh(keepMessage=false) {
     const rev=++revision;if(page!=='collectors'&&page!=='wantlist'&&page!=='statistics'&&page!=='showcase'&&page!=='directory'){root.replaceChildren();message.textContent='';return}
     const user=account(),uid=user?.id||null;
-    if(uid!==lastUser){followingOnly=false;offset=0;expanded.clear();lastUser=uid}
+    if(uid!==lastUser){directoryFilter='all';offset=0;expanded.clear();lastUser=uid}
     root.replaceChildren();if(!keepMessage)message.textContent='';
     if(page==='wantlist'){await privateWantPage(root,user,rev);return}
     if(page==='statistics'){await privateStatisticsPage(root,user,rev);return}
