@@ -99,3 +99,9 @@
 .collector-tools .community-actions{display:grid;grid-template-columns:minmax(0,1fr)}
 .collector-tools .community-actions > :is(button,a),.collector-tools .community-details > button,.collector-tools .community-form > button[type="submit"]{width:100%;box-sizing:border-box;justify-content:center;text-align:center;white-space:normal}
 .collector-tools .community-form{align-items:stretch}
+
+/* Signed-in directory filters, one compact full-width row. */
+.community-directory-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 14px;border:1px solid var(--bookshop-border)}
+#communityPage .community-directory-filters button{min-width:0;width:100%;margin:0;padding:10px 4px;border:0;border-radius:0;font-size:13px;line-height:1.3;white-space:normal;overflow-wrap:normal;box-sizing:border-box}
+#communityPage .community-directory-filters button+button{border-left:1px solid var(--bookshop-border)}
+#communityPage .community-directory-filters button[aria-pressed=true]{background:var(--bookshop-header);color:var(--bookshop-on-dark);font-weight:700}
