@@ -12446,3 +12446,437 @@ Object.assign(bookCovers,{
   }
  ]
 });
+
+// ---- J.G. Ballard first-edition covers (added 2026-12-21) ----
+// Traced first-edition photos: AbeBooks ISBN image service / AbeBooks first-edition
+// seller listings, L. W. Currey, Mostly Dystopian Books; Wind from Nowhere via the
+// Wikipedia first-edition file. Named gaps (no traceable first-edition photo found):
+// The Drowned World Berkley F655 PB, The Burning World F961 PB, Terminal Beach F928 PB,
+// The Terminal Beach Penguin US PB, The Crystal World Berkley X1380 PB,
+// The Four-Dimensional Nightmare Gollancz HC, The Day of Forever Panther PB,
+// The Disaster Area Cape HC, The Overloaded Man Panther PB.
+Object.assign(bookCovers,{
+ "J.G. Ballard::The Wind from Nowhere": [
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-the-wind-from-nowhere-paperback.jpg",
+   "source": "https://en.wikipedia.org/wiki/File:The_Wind_from_Nowhere_1st.jpg",
+   "year": 1962,
+   "label": "Mass Market"
+  }
+ ],
+ "J.G. Ballard::The Drowned World": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-the-drowned-world-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780871404060-us.jpg",
+   "year": 2012,
+   "label": "Hardcover"
+  }
+ ],
+ "J.G. Ballard::The Voices of Time and Other Stories": [
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-the-voices-of-time-and-other-stories-paperback.jpg",
+   "source": "https://www.abebooks.com/first-edition/Voices-Time-Stories-Ballard-J-G/31830077371/bd",
+   "year": 1962,
+   "label": "Mass Market"
+  }
+ ],
+ "J.G. Ballard::Billenium": [
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-billenium-paperback.jpg",
+   "source": "https://www.mostlydystopianbooks.com/pages/books/10574/j-g-ballard/billenium",
+   "year": 1962,
+   "label": "Mass Market"
+  }
+ ],
+ "J.G. Ballard::Passport to Eternity": [
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-passport-to-eternity-paperback.jpg",
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=31992668877&dest=usa",
+   "year": 1963,
+   "label": "Mass Market"
+  }
+ ],
+ "J.G. Ballard::The Drought": [
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-the-drought-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780140027532-us.jpg",
+   "year": 1977,
+   "label": "Mass Market"
+  }
+ ],
+ "J.G. Ballard::The Crystal World": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-the-crystal-world-hardcover.jpg",
+   "source": "https://www.abebooks.com/CRYSTAL-WORLD-Ballard-James-Graham-Farrar/31252762960/bd",
+   "year": 1966,
+   "label": "Hardcover"
+  }
+ ],
+ "J.G. Ballard::The Impossible Man and Other Stories": [
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-the-impossible-man-and-other-stories-paperback.jpg",
+   "source": "https://www.lwcurrey.com/pages/books/175204/ballard/the-impossible-man-and-other-stories",
+   "year": 1966,
+   "label": "Mass Market"
+  }
+ ],
+ "J.G. Ballard::Chronopolis and Other Stories": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-chronopolis-and-other-stories-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780399101410-us.jpg",
+   "year": 1971,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-chronopolis-and-other-stories-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780425022122-us.jpg",
+   "year": 1972,
+   "label": "Mass Market"
+  }
+ ],
+ "J.G. Ballard::The Atrocity Exhibition": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-the-atrocity-exhibition-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780394482774-us.jpg",
+   "year": 1972,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-the-atrocity-exhibition-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780940642188-us.jpg",
+   "year": 1990,
+   "label": "Trade"
+  }
+ ],
+ "J.G. Ballard::Vermilion Sands": [
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-vermilion-sands-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780425019801-us.jpg",
+   "year": 1971,
+   "label": "Mass Market"
+  }
+ ],
+ "J.G. Ballard::Crash": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-crash-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780374130725-us.jpg",
+   "year": 1973,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-crash-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780523004235-us.jpg",
+   "year": 1974,
+   "label": "Mass Market"
+  }
+ ],
+ "J.G. Ballard::Concrete Island": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-concrete-island-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780374128074-us.jpg",
+   "year": 1974,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-concrete-island-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780394741079-us.jpg",
+   "year": 1985,
+   "label": "Mass Market"
+  }
+ ],
+ "J.G. Ballard::High-Rise": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-high-rise-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780030206511-us.jpg",
+   "year": 1977,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-high-rise-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780445041813-us.jpg",
+   "year": 1978,
+   "label": "Mass Market"
+  }
+ ],
+ "J.G. Ballard::Low-Flying Aircraft and Other Stories": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-low-flying-aircraft-and-other-stories-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780224013116-us.jpg",
+   "year": 1976,
+   "label": "Hardcover"
+  }
+ ],
+ "J.G. Ballard::The Best of J.G. Ballard": [
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-the-best-of-j-g-ballard-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780860079439-us.jpg",
+   "year": 1977,
+   "label": "Mass Market"
+  }
+ ],
+ "J.G. Ballard::The Best Short Stories of J.G. Ballard": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-the-best-short-stories-of-j-g-ballard-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780030425066-us.jpg",
+   "year": 1978,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-the-best-short-stories-of-j-g-ballard-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780030456619-us.jpg",
+   "year": 1978,
+   "label": "Trade"
+  }
+ ],
+ "J.G. Ballard::The Unlimited Dream Company": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-the-unlimited-dream-company-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780030524318-us.jpg",
+   "year": 1979,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-the-unlimited-dream-company-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780671605377-us.jpg",
+   "year": 1985,
+   "label": "Mass Market"
+  }
+ ],
+ "J.G. Ballard::The Venus Hunters": [
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-the-venus-hunters-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780586051870-us.jpg",
+   "year": 1980,
+   "label": "Mass Market"
+  }
+ ],
+ "J.G. Ballard::Hello America": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-hello-america-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780881844559-us.jpg",
+   "year": 1988,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-hello-america-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780881845471-us.jpg",
+   "year": 1989,
+   "label": "Mass Market"
+  }
+ ],
+ "J.G. Ballard::Myths of the Near Future": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-myths-of-the-near-future-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780224029360-us.jpg",
+   "year": 1982,
+   "label": "Hardcover"
+  }
+ ],
+ "J.G. Ballard::Empire of the Sun": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-empire-of-the-sun-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780671530518-us.jpg",
+   "year": 1984,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-empire-of-the-sun-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780671530532-us.jpg",
+   "year": 1985,
+   "label": "Mass Market"
+  }
+ ],
+ "J.G. Ballard::The Day of Creation": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-the-day-of-creation-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780374135270-us.jpg",
+   "year": 1988,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-the-day-of-creation-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780374525774-us.jpg",
+   "year": 1999,
+   "label": "Trade"
+  }
+ ],
+ "J.G. Ballard::Memories of the Space Age": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-memories-of-the-space-age-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780870541575-us.jpg",
+   "year": 1988,
+   "label": "Hardcover"
+  }
+ ],
+ "J.G. Ballard::Running Wild": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-running-wild-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780374252885-us.jpg",
+   "year": 1989,
+   "label": "Hardcover"
+  }
+ ],
+ "J.G. Ballard::War Fever": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-war-fever-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780374286453-us.jpg",
+   "year": 1991,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-war-fever-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780374525767-us.jpg",
+   "year": 1999,
+   "label": "Trade"
+  }
+ ],
+ "J.G. Ballard::The Kindness of Women": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-the-kindness-of-women-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780374181109-us.jpg",
+   "year": 1991,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-the-kindness-of-women-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780156471145-us.jpg",
+   "year": 1993,
+   "label": "Trade"
+  }
+ ],
+ "J.G. Ballard::Rushing to Paradise": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-rushing-to-paradise-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780312131647-us.jpg",
+   "year": 1995,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-rushing-to-paradise-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780312134150-us.jpg",
+   "year": 1996,
+   "label": "Trade"
+  }
+ ],
+ "J.G. Ballard::Cocaine Nights": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-cocaine-nights-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9781887178662-us.jpg",
+   "year": 1998,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-cocaine-nights-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9781582430171-us.jpg",
+   "year": 1999,
+   "label": "Trade"
+  }
+ ],
+ "J.G. Ballard::Super-Cannes": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-super-cannes-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780312284190-us.jpg",
+   "year": 2001,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-super-cannes-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780312306090-us.jpg",
+   "year": 2002,
+   "label": "Trade"
+  }
+ ],
+ "J.G. Ballard::The Complete Short Stories": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-the-complete-short-stories-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780393072624-us.jpg",
+   "year": 2009,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-the-complete-short-stories-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780393339291-us.jpg",
+   "year": 2010,
+   "label": "Trade"
+  }
+ ],
+ "J.G. Ballard::Millennium People": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-millennium-people-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780393081770-us.jpg",
+   "year": 2011,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-millennium-people-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780871404053-us.jpg",
+   "year": 2012,
+   "label": "Trade"
+  }
+ ],
+ "J.G. Ballard::Kingdom Come": [
+  {
+   "format": "hardcover",
+   "file": "j-g-ballard-kingdom-come-hardcover.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780871404039-us.jpg",
+   "year": 2012,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "j-g-ballard-kingdom-come-paperback.jpg",
+   "source": "https://pictures.abebooks.com/isbn/9780871403193-us.jpg",
+   "year": 2013,
+   "label": "Trade"
+  }
+ ]
+});

@@ -4571,3 +4571,299 @@ Object.assign(coverArtists,{
   ]
  ]
 });
+
+// ---- J.G. Ballard cover artists (added 2026-12-21; credits per ISFDB as cited) ----
+Object.assign(coverArtists,{
+ "j-g-ballard-the-wind-from-nowhere-paperback.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/title.cgi?3567",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-the-drowned-world-hardcover.jpg": [
+  [
+   "Philippe Bourseiller",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?378056",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-the-voices-of-time-and-other-stories-paperback.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/title.cgi?10359",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-billenium-paperback.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/title.cgi?12475",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-passport-to-eternity-paperback.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/title.cgi?10357",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-the-drought-paperback.jpg": [
+  [
+   "David Pelham",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?375507",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-the-crystal-world-hardcover.jpg": [
+  [
+   "Max Ernst",
+   "https://www.abebooks.com/CRYSTAL-WORLD-Ballard-James-Graham-Farrar/31252762960/bd",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-the-impossible-man-and-other-stories-paperback.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/title.cgi?12478",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-chronopolis-and-other-stories-hardcover.jpg": [
+  [
+   "Nicole De Jurenev",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?299692",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-chronopolis-and-other-stories-paperback.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?299693",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-the-atrocity-exhibition-paperback.jpg": [
+  [
+   "Phoebe Gloeckner",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?299705",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-vermilion-sands-paperback.jpg": [
+  [
+   "Richard Powers",
+   "https://www.isfdb.org/cgi-bin/title.cgi?12479",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-crash-hardcover.jpg": [
+  [
+   "Lawrence Ratzkin",
+   "https://www.isfdb.org/cgi-bin/title.cgi?12482",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-crash-paperback.jpg": [
+  [
+   "R. Shore",
+   "https://www.isfdb.org/cgi-bin/title.cgi?10346",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-concrete-island-hardcover.jpg": [
+  [
+   "Paul Bacon",
+   "https://www.isfdb.org/cgi-bin/title.cgi?12483",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-concrete-island-paperback.jpg": [
+  [
+   "Chris Moore",
+   "https://www.isfdb.org/cgi-bin/title.cgi?10347",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-high-rise-hardcover.jpg": [
+  [
+   "Carlos Ochagavia",
+   "https://www.isfdb.org/cgi-bin/title.cgi?10350",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-low-flying-aircraft-and-other-stories-hardcover.jpg": [
+  [
+   "Bill Botten",
+   "https://www.isfdb.org/cgi-bin/title.cgi?12486",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-the-best-of-j-g-ballard-paperback.jpg": [
+  [
+   "Bob Layzell",
+   "https://www.isfdb.org/cgi-bin/title.cgi?12487",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-the-best-short-stories-of-j-g-ballard-hardcover.jpg": [
+  [
+   "Carlos Ochagavia",
+   "https://www.isfdb.org/cgi-bin/title.cgi?12489",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-the-best-short-stories-of-j-g-ballard-paperback.jpg": [
+  [
+   "Carlos Ochagavia",
+   "https://www.isfdb.org/cgi-bin/title.cgi?12489",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-the-unlimited-dream-company-hardcover.jpg": [
+  [
+   "Carlos Ochagavia",
+   "https://www.isfdb.org/cgi-bin/title.cgi?12490",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-the-unlimited-dream-company-paperback.jpg": [
+  [
+   "Carlos Ochagavia",
+   "https://www.isfdb.org/cgi-bin/title.cgi?12490",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-the-venus-hunters-paperback.jpg": [
+  [
+   "Peter Gudynas",
+   "https://www.isfdb.org/cgi-bin/title.cgi?10358",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-hello-america-hardcover.jpg": [
+  [
+   "Tim White",
+   "https://www.isfdb.org/cgi-bin/title.cgi?10351",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-hello-america-paperback.jpg": [
+  [
+   "Tim White",
+   "https://www.isfdb.org/cgi-bin/title.cgi?10351",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-myths-of-the-near-future-hardcover.jpg": [
+  [
+   "Bill Botten",
+   "https://www.isfdb.org/cgi-bin/title.cgi?12492",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-empire-of-the-sun-hardcover.jpg": [
+  [
+   "Phil Huling",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?299717",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-empire-of-the-sun-paperback.jpg": [
+  [
+   "Phil Huling",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?299718",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-the-day-of-creation-hardcover.jpg": [
+  [
+   "Wendell Minor",
+   "https://www.isfdb.org/cgi-bin/title.cgi?12495",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-memories-of-the-space-age-hardcover.jpg": [
+  [
+   "Max Ernst",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?299721",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-running-wild-hardcover.jpg": [
+  [
+   "Chip Kidd",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?299729",
+   "illustration"
+  ],
+  [
+   "Barbara de Wilde",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?299729",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-war-fever-hardcover.jpg": [
+  [
+   "Peter Maynard",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?299732",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-the-kindness-of-women-hardcover.jpg": [
+  [
+   "Neil Stuart",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?299735",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-the-kindness-of-women-paperback.jpg": [
+  [
+   "Peter Maynard",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?299736",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-rushing-to-paradise-hardcover.jpg": [
+  [
+   "Jeremy Wolff",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?299737",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-cocaine-nights-hardcover.jpg": [
+  [
+   "Tamara de Lempicka",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?299740",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-cocaine-nights-paperback.jpg": [
+  [
+   "Tamara de Lempicka",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?299741",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-super-cannes-paperback.jpg": [
+  [
+   "Craig Kalpakjian",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?299746",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-the-complete-short-stories-hardcover.jpg": [
+  [
+   "David Levenson",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?299743",
+   "illustration"
+  ]
+ ],
+ "j-g-ballard-millennium-people-hardcover.jpg": [
+  [
+   "Richard Green",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?299748",
+   "illustration"
+  ]
+ ]
+});
