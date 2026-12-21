@@ -767,6 +767,12 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 #homeFeatureHeading,#homeRecentHeading{font:bold calc(1.375rem / var(--type-scale, 1)) Fraunces,Georgia,"Times New Roman",serif;margin:18px 0 10px}
 #homeFeature,#homeRecent{margin-top:0;border:2px solid var(--bookshop-border,#a47b53);border-radius:12px}
 #homeRecent>.recent-author:first-child{border-top:0}
+#homeRecent>.recent-author>a{flex:1 1 0;min-width:0}
+#homeRecent>.recent-author>.muted{flex:0 0 auto;max-width:40%;white-space:nowrap;text-align:right}
+#homeRecent>.recent-author>.muted:empty{display:none}
+#homeRecent>.recent-author.recent-author-long-dates{display:grid;grid-template-columns:minmax(0,1fr);gap:2px}
+#homeRecent>.recent-author.recent-author-long-dates>.muted{max-width:100%;white-space:normal;text-align:left;margin-left:52px}
+@media(max-width:600px){#homeRecent>.recent-author.recent-author-long-dates>.muted{margin-left:40px}}
 @media(min-width:761px){
   .community-list .community-book-text{display:flex;flex-direction:column;gap:3px;line-height:1.4}
 }
@@ -2127,7 +2133,13 @@ function renderHome(){const spotlightAuthor=renderHomeSpotlight();const names=Ob
   const link=routeLink(name,authorURL(name));
   link.replaceChildren(el('span',name));
   link.prepend(portraitPrint(name,true));
-  line.append(link,el('span',profiles[name].years,'muted'));
+  const fullYears=String(profiles[name].years||'').trim();
+  const dateOnly=fullYears.match(/^(\d{4}\s*[–-]\s*(?:\d{4})?)\s*\(([^)]+)\)$/);
+  const years=dateOnly?(/provisional|uncertain|unverified/i.test(dateOnly[2])?'c. ':'')+dateOnly[1].trim():fullYears;
+  const dateLabel=el('span',years,'muted');
+  if(fullYears!==years)dateLabel.title=fullYears;
+  if(years.length>16)line.classList.add('recent-author-long-dates');
+  line.append(link,dateLabel);
   recent.append(line);
 }}
 function renderAuthors(){const target=$('authors');target.replaceChildren();let letter='',section=null;for(const a of Object.keys(data).sort((x,y)=>surname(x).localeCompare(surname(y))||x.localeCompare(y))){const l=surname(a)[0].toUpperCase();if(l!==letter){letter=l;section=el('section','','directory-group');section.append(el('h3',l));target.append(section)}const line=el('div','','directory-author');const link=routeLink(a,authorURL(a));link.replaceChildren(portraitPrint(a,true),el('span',a));line.append(link,el('span',data[a].length+' works','muted'));section.append(line)}if(!target.childNodes.length)target.append(el('p','No matching authors.'))}
