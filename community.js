@@ -139,6 +139,7 @@ function collectorCommunity(client, account) {
     search.oninput=fill;fill();return choice;
   }
   function details(parent,title) {const s=node('details','','community-details'),summary=node('summary',title);s.append(summary);s.open=expanded.has(title);s.ontoggle=()=>{if(s.open)expanded.add(title);else expanded.delete(title)};parent.append(s);return s;}
+  function collectorTools(parent) {const holder=node('section','','community-details');holder.append(node('h3','My Collector Tools'));parent.append(holder);return holder;}
   function guardedForm(parent, submitLabel, handler, rev, uid) {
     const f=node('form','','community-form'), submit=node('button',submitLabel);submit.type='submit';
     f.onsubmit=async e=>{e.preventDefault();submit.disabled=true;message.textContent='Saving…';try{if(revision!==rev||account()?.id!==uid)return;await handler();if(revision===rev&&account()?.id===uid){message.textContent='Saved.';void refresh(true)}}catch(error){if(revision===rev)message.textContent=error.message||'Could not save. Please try again.'}finally{submit.disabled=false}};
@@ -151,8 +152,7 @@ function collectorCommunity(client, account) {
   }
   async function privateTools(parent,user,rev) {
     const uid=user.id;
-    const holder=details(parent,'My Collector Tools');holder.open=expanded.has('My Collector Tools')||!expanded.has('collector-tools-initialized');
-    expanded.add('collector-tools-initialized');
+    const holder=collectorTools(parent);
     const controls=node('div','','community-actions');controls.append(routeLink('My Bookshelf','?view=bookshelf'));holder.append(controls);
     const loading=node('p','Loading your collection tools…','muted');holder.append(loading);
     try {
@@ -249,7 +249,7 @@ function collectorCommunity(client, account) {
     root.replaceChildren();if(!keepMessage)message.textContent='';
     const handle=new URLSearchParams(location.search).get('collector');
     if(handle){await publicProfile(root,handle,user,rev);return}
-    if(user)void privateTools(root,user,rev);else {const guestTools=details(root,'My Collector Tools');guestTools.open=true;if(window.collectionSession?.()){note(guestTools,window.collectionLoading?.()?'Loading your saved collection…':'Your account is signed in. Use Retry Sync to restore your collection.');}else {const controls=node('div','','community-actions');controls.append(btn('Sign In to Use Collector Tools',()=>$('accountOpen').click()));guestTools.append(controls);note(guestTools,'Join Novelography to save your bookshelf across devices, manage your want list, share photographs, and follow collectors. Browsing the catalog and public profiles is open to everyone.');}}
+    if(user)void privateTools(root,user,rev);else {const guestTools=collectorTools(root);if(window.collectionSession?.()){note(guestTools,window.collectionLoading?.()?'Loading your saved collection…':'Your account is signed in. Use Retry Sync to restore your collection.');}else {const controls=node('div','','community-actions');controls.append(btn('Sign In to Use Collector Tools',()=>$('accountOpen').click()));guestTools.append(controls);note(guestTools,'Join Novelography to save your bookshelf across devices, manage your want list, share photographs, and follow collectors. Browsing the catalog and public profiles is open to everyone.');}}
     await directory(root,user,rev);
   }
   return refresh;
