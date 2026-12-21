@@ -68,3 +68,9 @@
 .community-wants .community-book-line{flex-direction:column;align-items:stretch}
 .community-wants .community-book-line>button{align-self:center}
 }
+
+/* Keep the title and author/year readable in compact mobile collection rows. */
+@media(max-width:760px){
+.community-book-text{display:flex;flex-direction:column;gap:3px;line-height:1.4}
+.community-book-text .muted{display:block}
+}
