@@ -153,7 +153,10 @@ function collectorCommunity(client, account) {
   async function privateTools(parent,user,rev) {
     const uid=user.id;
     const holder=collectorTools(parent);
-    const controls=node('div','','community-actions');controls.append(routeLink('My Bookshelf','?view=bookshelf'));holder.append(controls);
+    const profile=details(holder,'My Profile');
+    const profileControls=node('div','','community-actions');profile.append(profileControls);
+    const share=details(holder,'Bookshelf');
+    const shelfControls=node('div','','community-actions');shelfControls.append(routeLink('My Bookshelf','?view=bookshelf'));share.append(shelfControls);
     const loading=node('p','Loading your collection tools…','muted');holder.append(loading);
     try {
       const [p,rawOwnedRows,snapshot,rawWants,photos,submissions]=await Promise.all([
@@ -170,15 +173,15 @@ function collectorCommunity(client, account) {
       for(let i=0;i<staleWants.length;i+=100)await get(client.from('collector_wants').delete().eq('user_id',uid).in('book_id',staleWants.slice(i,i+100)));
       if(revision!==rev||account()?.id!==uid)return;
       loading.remove();
-      controls.append(btn(p?'Edit Profile & Privacy':'Create a Collector Profile',()=>$('profileOpen').click()));
-      if(p?.profile_public)controls.append(routeLink('View My Public Profile',profileHref(p.username)));
+      profileControls.append(btn(p?'Edit Profile & Privacy':'Create a Collector Profile',()=>$('profileOpen').click()));
+      if(p?.profile_public)profileControls.append(routeLink('View My Public Profile',profileHref(p.username)));
       const stat=details(holder,'Collection Statistics');const formatCounts={};for(const r of ownedRows){const f=formats.includes(r.format)?r.format:'Unspecified';formatCounts[f]=(formatCounts[f]||0)+1}
       showStats(stat,ownedRows.map(r=>r.book_id),formatCounts);
       note(stat,'Record one collected format per title for format statistics. This is optional; your private bookshelf stays unchanged.');
       if(ownedRows.length){const {f,submit}=guardedForm(stat,'Save Format',async()=>{await get(client.from('bookshelves').update({format:format.value||null}).eq('user_id',uid).eq('book_id',chosen.value).eq('owned',true).select('book_id').single())},rev,uid);
         const chosen=picker(f,ownedRows.map(r=>[r.book_id,bookLabel(r.book_id)]),'Owned Title');const format=label(f,'Collected Format',select(formats,'Unspecified'));chosen.onchange=()=>{const r=ownedRows.find(x=>x.book_id===chosen.value);format.value=formats.includes(r?.format)?r.format:''};f.append(submit);
       }
-      const share=details(holder,'Public Bookshelf');
+      share.append(node('h4','Public Bookshelf'));
       note(share,p?.profile_public&&p.shelf_public?'Your saved snapshot is visible on your public profile. Your live private bookshelf is never exposed.':'Sharing is off. Enable public profile and bookshelf sharing in your profile settings if desired.');
       const snapshotCount=knownIds(snapshot?.book_ids).length;
       note(share,snapshot?'Last shared snapshot: '+snapshotCount+(snapshotCount===1?' work':' works')+(snapshot.published_at?' · '+new Date(snapshot.published_at).toLocaleDateString():'')+'. Updates are manual.':'No snapshot published.');
