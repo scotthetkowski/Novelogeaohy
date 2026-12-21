@@ -86,7 +86,7 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 .featured{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 6px}
 .featured button{font-weight:bold;padding:6px 10px;font-size:14px}
 .featured button[aria-pressed="true"]{background:#263f65;color:#fff;border-color:#263f65}
-.author-profile{border-top:1px solid #cbd4df;border-bottom:1px solid #cbd4df;padding:12px 0;margin:10px 0 14px;max-width:100%;font-size:14px;line-height:1.55}
+.author-profile{border-top:0;border-bottom:1px solid #cbd4df;padding:0 0 12px;margin:0 0 14px;max-width:100%;font-size:14px;line-height:1.55}
 .author-profile p{margin:5px 0 8px}
 .author-portrait{float:left;width:142px;max-width:35%;margin:0 14px 8px 0;font-size:10px;line-height:1.35;overflow-wrap:anywhere}
 .portrait-print{display:block;position:relative;aspect-ratio:4/5;overflow:hidden;border:5px solid #faf2de;outline:1px solid #b7aa8f;box-shadow:1px 2px 4px #32220c29;margin:2px 1px 7px;background:#e6d6b8}
@@ -2052,7 +2052,7 @@ function render(){
  $('heading').textContent=mine?'My Bookshelf':authorPage?active:'Book Results';
  const profile=$('authorProfile'),authorInfo=authorPage?profiles[active]:null;
  if(authorInfo){const dates=el('div',authorInfo.years+' · '+authorInfo.location,'author-dates');dates.style.cssText='font:700 14px/1.55 "Source Sans 3",Arial,Helvetica,sans-serif;color:var(--bookshop-muted,#555e6b);margin-top:2px';$('heading').append(dates)}
- profile.replaceChildren();profile.hidden=!authorInfo;if(authorInfo){addAuthorPortrait(profile,active);const bl=el('p','Author Biography');bl.style.cssText='font-weight:bold;margin:0';profile.append(bl);const bp=el('p',authorInfo.bio);bp.style.marginTop='2px';profile.append(bp);if(authorInfo.collector){const cl=el('p','Collector Notes');cl.style.cssText='font-weight:bold;margin:10px 0 0';profile.append(cl);const cp=el('p',authorInfo.collector);cp.style.marginTop='2px';profile.append(cp)}const refs=el('details','','book-source');refs.append(el('summary','Author References'));for(const [label,url] of authorInfo.links||[]){const p=el('p','');p.append(sourceLink(url,label));refs.append(p)}profile.append(refs)}
+ profile.replaceChildren();profile.hidden=!authorInfo;if(authorInfo){addAuthorPortrait(profile,active);const bp=el('p',authorInfo.bio);bp.style.marginTop='0';profile.append(bp);if(authorInfo.collector){const cl=el('p','Collector Notes');cl.style.cssText='font-weight:bold;margin:10px 0 0';profile.append(cl);const cp=el('p',authorInfo.collector);cp.style.marginTop='2px';profile.append(cp)}const refs=el('details','','book-source');refs.append(el('summary','Author References'));for(const [label,url] of authorInfo.links||[]){const p=el('p','');p.append(sourceLink(url,label));refs.append(p)}profile.append(refs)}
  $('count').textContent=$('missing').checked&&!mine?rows.length+' missing of '+total+' works':booksPage?rows.length+' of '+allRows.length+' works':rows.length+(mine?' owned ':' ')+(rows.length===1?'work':'works');
  $('list').replaceChildren();if(!rows.length)$('list').append(el('p',mine?'Your bookshelf is empty. Mark books as Owned to add them.':$('missing').checked&&total?'Collection Complete!':booksPage?'No documented matches yet. Try removing a filter; some edition and genre records are still incomplete.':'No matching books.'));
  const matchedCount=rows.length;
