@@ -98,10 +98,10 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 .author-portrait{float:left;width:142px;max-width:35%;margin:0 14px 8px 0;font-size:0.625rem;line-height:1.35;overflow-wrap:anywhere}
 .portrait-print{display:block;position:relative;aspect-ratio:4/5;overflow:hidden;border:5px solid #faf2de;outline:1px solid #b7aa8f;box-shadow:1px 2px 4px #32220c29;margin:2px 1px 7px;background:#e6d6b8}
 .portrait-print.unavailable{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#57452f;text-align:center;font:italic 0.9375rem/1.15 Georgia,serif}
-.unavailable::before{content:"";width:55%;aspect-ratio:1;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%236e593d' stroke-width='3' stroke-linecap='round'%3E%3Crect x='5' y='9' width='38' height='30' rx='2'/%3E%3Ccircle cx='31' cy='18' r='3'/%3E%3Cpath d='M6 33l11-12 9 10 5-5 11 11M3 3l42 42'/%3E%3C/svg%3E")}
+.unavailable::before,#list.catalog-grid .cover.cover-pending::before{content:"";width:55%;aspect-ratio:1;background:center/contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48' fill='none' stroke='%236e593d' stroke-width='3' stroke-linecap='round'%3E%3Crect x='5' y='9' width='38' height='30' rx='2'/%3E%3Ccircle cx='31' cy='18' r='3'/%3E%3Cpath d='M6 33l11-12 9 10 5-5 11 11M3 3l42 42'/%3E%3C/svg%3E")}
 .recent-author .unavailable::before{width:78%}
 .portrait-print img{position:absolute;max-width:none;width:var(--size);height:auto;left:var(--x);top:var(--y);filter:saturate(.72)}
-.portrait-print:after{content:"";position:absolute;inset:0;background:radial-gradient(#20202020 .55px,transparent .8px) 0 0/3px 3px;box-shadow:inset 0 0 16px #20202020;pointer-events:none}
+.portrait-print:after,#list.catalog-grid .cover.cover-pending::after{content:"";position:absolute;inset:0;background:radial-gradient(#20202020 .55px,transparent .8px) 0 0/3px 3px;box-shadow:inset 0 0 16px #20202020;pointer-events:none}
 .author-portrait figcaption{font:0.5rem/1.35 "Source Sans 3",Arial,Helvetica,sans-serif;text-transform:uppercase;letter-spacing:.04em;padding-left:3px}
 .author-profile,#homeFeature{display:flow-root}
 @media(max-width:480px){.author-portrait{width:104px;margin-right:10px}}
@@ -702,13 +702,17 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
   #list.catalog-grid .book{display:flex;flex-direction:column;align-items:stretch;gap:8px;min-width:0;padding:10px 0 0;border-top:1px solid var(--bookshop-rule)}
   #list.catalog-grid .book>div:first-child{display:flex;flex-direction:column;align-items:stretch;text-align:center;min-width:0}
   #list.catalog-grid .edition-rows{order:-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;align-items:start;margin:0 0 8px}
-  #list.catalog-grid .catalog-single-cover .edition-rows{grid-template-columns:minmax(0,1fr)}
+  #list.catalog-grid .catalog-single-cover .edition-row.grid-cover-ready{grid-column:1/-1;width:calc((100% - 6px)/2);justify-self:center}
   #list.catalog-grid .edition-row{display:block;min-width:0}
-  #list.catalog-grid .has-grid-covers .edition-row:not(.grid-cover-ready),#list.catalog-grid .book:not(.has-grid-covers) .edition-row:not(:first-child){display:none}
+  #list.catalog-grid .edition-row:not(.grid-cover-ready){display:none}
   #list.catalog-grid .edition-cover{width:100%;max-width:120px;margin:0 auto;min-width:0}
-  #list.catalog-grid .catalog-single-cover .edition-cover{max-width:150px}
+  
   #list.catalog-grid .edition-cover .cover{width:100%;height:auto;aspect-ratio:2/3;box-sizing:border-box;display:flex;align-items:center;justify-content:center}
   #list.catalog-grid .edition-cover .cover img{width:100%;height:100%;object-fit:contain}
+  #list .edition-cover .pending-cover-note{display:none}
+  #list.catalog-grid .edition-cover .pending-cover-note{display:block}
+  #list.catalog-grid .cover.cover-pending{flex-direction:column;gap:4px;padding:3px;background:#e6d6b8;color:#57452f;font:italic 0.6875rem/1.15 Georgia,serif;overflow-wrap:anywhere}
+  #list.catalog-grid .cover.cover-pending::before{width:46%;flex-shrink:0}
   #list.catalog-grid .edition-cover .cover-note{font-size:0.625rem;white-space:normal;overflow-wrap:anywhere;line-height:1.25}
   #list.catalog-grid .inline-book-title{font-size:0.875rem;line-height:1.3;text-align:center;margin:0;overflow-wrap:anywhere}
   #list.catalog-grid .catalog-grid-year{display:block;color:var(--bookshop-muted);font-size:0.75rem;line-height:1.4;margin:2px 0 0}
@@ -2201,8 +2205,6 @@ for(let {a,b} of rows){
   const coverWrap=el('div','','cover-wrap');
   const formatName=e=>{const f=e?.format||'';if(/large print/i.test(f))return 'Large Print';if(/mass.market paperback/i.test(f))return 'Mass Market Paperback';if(/trade paperback/i.test(f))return 'Trade Paperback';if(/hardcover|hardback/i.test(f))return 'Hardcover';if(/paperback/i.test(f))return 'Paperback (Type Unconfirmed)';return 'Format Unconfirmed'};
   const photos=renderCovers(coverWrap,key(a,b));
-  r.classList.toggle('has-grid-covers',photos.length>0);
-  r.classList.toggle('catalog-single-cover',photos.length<=1);
   const coverGroups=photos.map((photo,i)=>({photo,group:coverWrap.children[i],used:false}));
   const editionEntries=[{record:original,isOriginal:true},...(pb?[{record:pb,isOriginal:false}]:[]),...(hc?[{record:hc,isOriginal:false}]:[]),...other.map(record=>({record,isOriginal:false})),...alternate.map(record=>({record,isOriginal:false}))];
   const recordYear=record=>record?.year||Number(String(record?.date||'').slice(0,4))||null;
@@ -2240,7 +2242,13 @@ for(let {a,b} of rows){
       editionRow.append(matched.group);
     }else{
       const coverCell=el('div','','edition-cover');
-      coverCell.append(el('div','Cover pending','cover'));
+      coverCell.append(el('div','Cover pending','cover cover-pending'));
+      const documented=record&&recordFormat(record)&&record.publisher&&recordYear(record)&&record.source&&['original-candidate','first-paperback','first-hardcover'].includes(record.role);
+      if(documented){
+        editionRow.classList.add('grid-cover-ready');
+        const label={mass:'Mass Market',trade:'Trade',hardcover:'Hardcover',paperback:'Paperback'}[formatKey(record.format)]||'Paperback';
+        coverCell.append(el('span','First Edition\n'+label,'cover-note pending-cover-note'));
+      }
       editionRow.append(coverCell);
     }
     const info=el('div','','edition-info');
@@ -2269,6 +2277,11 @@ for(let {a,b} of rows){
     editionRow.append(item.group,el('div','','edition-info'));
     editionRows.append(editionRow);
   }
+  // Grid thumbnails represent real edition records, even if artwork is pending.
+  let gridCount=editionRows.querySelectorAll('.grid-cover-ready').length;
+  if(!gridCount&&editionRows.firstElementChild){editionRows.firstElementChild.classList.add('grid-cover-ready');gridCount=1}
+  r.classList.toggle('has-grid-covers',gridCount>0);
+  r.classList.toggle('catalog-single-cover',gridCount<=1);
   const bookDescription=typeof bookDescriptions!=='undefined'?bookDescriptions[key(a,b)]:null;
   if(bookDescription){const synopsis=el('details','','book-source book-synopsis');synopsis.append(el('summary','Synopsis'),el('p',bookDescription,'book-description'));c.append(synopsis)}
   if(context){const cx=el('p',context,'book-context');cx.style.fontStyle='italic';c.append(cx)}
