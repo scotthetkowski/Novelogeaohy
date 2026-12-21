@@ -47,7 +47,7 @@ function collectorCommunity(client, account) {
   }
   function bookLine(id) {
     const b=bookInfo(id),line=node('div','','community-line community-book-line'),entry=node('div','','community-book-entry'),text=node('div','','community-book-text');
-    text.append(routeLink(b.title,'?view=books&q='+encodeURIComponent(b.title)));
+    text.append(routeLink(b.title,bookURL(id)));
     if(b.author)text.append(node('span',b.author+(b.year?' ('+b.year+')':''),'muted'));
     entry.append(bookThumbnail(id),text);line.append(entry);return line;
   }
