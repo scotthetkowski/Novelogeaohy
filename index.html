@@ -2163,7 +2163,7 @@ function render(){
    if(authorInfo.collector){const notes=profileSection('notes','Notes');notes.append(el('p',authorInfo.collector))}
    const refs=profileSection('references','Author References');for(const [label,url] of authorInfo.links||[]){const p=el('p','');p.append(sourceLink(url,label));refs.append(p)}
  }
- $('count').textContent=authorPage&&canCollect&&$('missing').checked?rows.length+' missing of '+total+' works':booksPage?rows.length+' of '+allRows.length+' works':rows.length+(mine?' owned ':' ')+(rows.length===1?'work':'works');
+ $('count').textContent=authorPage&&canCollect&&$('missing').checked?rows.length+' of '+total+' works':booksPage?rows.length+' of '+allRows.length+' works':rows.length+(mine?' owned ':' ')+(rows.length===1?'work':'works');
  $('list').replaceChildren();if(!rows.length)$('list').append(el('p',mine?'Your bookshelf is empty. Mark books as Owned to add them.':authorPage&&canCollect&&$('missing').checked&&total?'Collection Complete!':booksPage?'No documented matches yet. Try removing a filter; some edition and genre records are still incomplete.':'No matching books.'));
  const matchedCount=rows.length;
  if(booksPage&&matchedCount>bookResultLimit){rows=rows.slice(0,bookResultLimit);$('count').textContent='Showing '+rows.length+' of '+matchedCount+' matching works · '+allRows.length+' in catalog';$('bookResultsMore').hidden=false;$('bookShowMore').textContent='Show More ('+Math.min(bookResultBatch,matchedCount-rows.length)+' of '+(matchedCount-rows.length)+' remaining)';}
