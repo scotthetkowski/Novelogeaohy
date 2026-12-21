@@ -94,3 +94,8 @@
 .community-photo-dialog{max-width:min(94vw,960px);max-height:94vh;background:var(--bookshop-panel);color:var(--bookshop-text);border:1px solid var(--bookshop-border);padding:12px;text-align:center}
 .community-photo-dialog::backdrop{background:#0009}
 .community-photo-large{display:block;max-width:100%;max-height:75vh;object-fit:contain;margin:8px auto}
+
+/* Full-width primary actions within the signed-in account tools only. */
+.collector-tools .community-actions{display:grid;grid-template-columns:minmax(0,1fr)}
+.collector-tools .community-actions > :is(button,a),.collector-tools .community-details > button,.collector-tools .community-form > button[type="submit"]{width:100%;box-sizing:border-box;justify-content:center;text-align:center;white-space:normal}
+.collector-tools .community-form{align-items:stretch}
