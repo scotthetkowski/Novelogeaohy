@@ -708,6 +708,10 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
   #list.catalog-grid .book-collection-actions{display:flex;flex-direction:row;justify-content:center;align-items:center;gap:12px;width:100%;margin-top:auto}
   #list.catalog-grid .book-collection-actions .checklabel{display:flex;flex-direction:row;align-items:center;gap:4px;font-size:12px;margin:0}
   #list.catalog-grid .book-collection-actions input{width:18px;height:18px;margin:0}
+  @media(max-width:760px){
+    :is(#catalogViewControls,.community-view-controls){width:100%;justify-content:stretch}
+    :is(#catalogViewControls,.community-view-controls) button{flex:0 0 50%;width:50%;min-width:0;box-sizing:border-box;min-height:44px;text-align:center}
+  }
   @media(max-width:560px){
     #list.catalog-grid,#list.catalog-grid .shelf-book-group:not([hidden]){grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}
     :is(#catalogViewControls,.community-view-controls) button{min-height:44px;padding:6px 16px}
