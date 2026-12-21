@@ -199,6 +199,12 @@ function collectorCommunity(client, account) {
       const stat=details(holder,'Collection Statistics');
       showStatsSummary(stat,collectionStatsData(ownedRows.map(r=>r.book_id),ownedFormatCounts(ownedRows)));
       const statActions=node('div','','community-actions');statActions.append(routeLink('View My Statistics','?view=statistics'));stat.append(statActions);
+      note(stat,'Record one collected format per title for format statistics. This is optional; your private bookshelf stays unchanged.');
+      if(ownedRows.length){
+        const {f,submit}=guardedForm(stat,'Save Format',async()=>{await get(client.from('bookshelves').update({format:format.value||null}).eq('user_id',uid).eq('book_id',chosen.value).eq('owned',true).select('book_id').single())},rev,uid);
+        const chosen=picker(f,ownedRows.map(r=>[r.book_id,bookLabel(r.book_id)]),'Owned Title');
+        const format=label(f,'Collected Format',select(formats,'Unspecified'));chosen.onchange=()=>{const r=ownedRows.find(x=>x.book_id===chosen.value);format.value=formats.includes(r?.format)?r.format:''};f.append(submit);
+      }else note(stat,'Add books to your bookshelf to record collected formats.');
       share.append(node('h4','Public Bookshelf'));
       note(share,p?.profile_public&&p.shelf_public?'Your saved snapshot is visible on your public profile. Your live private bookshelf is never exposed.':'Sharing is off. Enable public profile and bookshelf sharing in your profile settings if desired.');
       const snapshotCount=knownIds(snapshot?.book_ids).length;
@@ -291,13 +297,6 @@ function collectorCommunity(client, account) {
       if(revision!==rev||account()?.id!==uid)return;
       const ownedRows=knownRows(rows);loading.remove();
       showStats(parent,ownedRows.map(r=>r.book_id),ownedFormatCounts(ownedRows),true);
-      const editor=details(parent,'Record Collected Format');
-      note(editor,'Record one collected format per title for format statistics. This is optional; your private bookshelf stays unchanged.');
-      if(ownedRows.length){
-        const {f,submit}=guardedForm(editor,'Save Format',async()=>{await get(client.from('bookshelves').update({format:format.value||null}).eq('user_id',uid).eq('book_id',chosen.value).eq('owned',true).select('book_id').single())},rev,uid);
-        const chosen=picker(f,ownedRows.map(r=>[r.book_id,bookLabel(r.book_id)]),'Owned Title');
-        const format=label(f,'Collected Format',select(formats,'Unspecified'));chosen.onchange=()=>{const r=ownedRows.find(x=>x.book_id===chosen.value);format.value=formats.includes(r?.format)?r.format:''};f.append(submit);
-      }else note(editor,'Add books to your bookshelf to record collected formats.');
     }catch(error){if(revision===rev){loading.textContent='Collection statistics could not be loaded.';parent.append(btn('Retry',()=>void refresh(true)))}}
   }
   async function privateShowcasePage(parent,user,rev) {
