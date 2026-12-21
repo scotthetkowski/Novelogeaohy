@@ -139,7 +139,7 @@ function collectorCommunity(client, account) {
     search.oninput=fill;fill();return choice;
   }
   function details(parent,title) {const s=node('details','','community-details'),summary=node('summary',title);s.append(summary);s.open=expanded.has(title);s.ontoggle=()=>{if(s.open)expanded.add(title);else expanded.delete(title)};parent.append(s);return s;}
-  function collectorTools(parent) {const holder=node('section','','community-details');holder.append(node('h3','My Collector Tools'));parent.append(holder);return holder;}
+  function collectorTools(parent) {const holder=node('div','','collector-tools');parent.append(holder);return holder;}
   function guardedForm(parent, submitLabel, handler, rev, uid) {
     const f=node('form','','community-form'), submit=node('button',submitLabel);submit.type='submit';
     f.onsubmit=async e=>{e.preventDefault();submit.disabled=true;message.textContent='Saving…';try{if(revision!==rev||account()?.id!==uid)return;await handler();if(revision===rev&&account()?.id===uid){message.textContent='Saved.';void refresh(true)}}catch(error){if(revision===rev)message.textContent=error.message||'Could not save. Please try again.'}finally{submit.disabled=false}};
