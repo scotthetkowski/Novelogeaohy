@@ -2186,7 +2186,7 @@ function render(){
    const refs=profileSection('references','Author References');for(const [label,url] of authorInfo.links||[]){const p=el('p','');p.append(sourceLink(url,label));refs.append(p)}
  }
  $('count').textContent=authorPage&&canCollect&&$('missing').checked?rows.length+' of '+total+' works':booksPage?rows.length+' of '+allRows.length+' works':rows.length+(mine?' owned ':' ')+(rows.length===1?'work':'works');
- $('list').replaceChildren();if(!rows.length)$('list').append(el('p',mine?'Your bookshelf is empty. Mark books as Owned to add them.':authorPage&&canCollect&&$('missing').checked&&total?'Collection Complete!':booksPage?'No documented matches yet. Try removing a filter; some edition and genre records are still incomplete.':'No matching books.'));
+ $('list').replaceChildren();if(!rows.length)$('list').append(el('p',mine?'Your bookshelf is empty. Check Own to add books to your bookshelf.':authorPage&&canCollect&&$('missing').checked&&total?'Collection Complete!':booksPage?'No documented matches yet. Try removing a filter; some edition and genre records are still incomplete.':'No matching books.'));
  const matchedCount=rows.length;
  if(booksPage&&matchedCount>bookResultLimit){rows=rows.slice(0,bookResultLimit);$('count').textContent='Showing '+rows.length+' of '+matchedCount+' matching works · '+allRows.length+' in catalog';$('bookResultsMore').hidden=false;$('bookShowMore').textContent='Show More ('+Math.min(bookResultBatch,matchedCount-rows.length)+' of '+(matchedCount-rows.length)+' remaining)';}
  let destination=$('list'),groups=new Map();
@@ -2298,7 +2298,7 @@ for(let {a,b} of rows){
     const id=shelfId(key(a,b)),actions=el('div','','book-collection-actions');
     const cb=el('input','');cb.type='checkbox';cb.className='owned';cb.checked=owned.has(id);cb.setAttribute('aria-label','Own '+b[1]);
     cb.onchange=()=>{if(!window.collectionOwner?.())return;if(cb.checked)owned.add(id);else owned.delete(id);save();render()};
-    const label=el('label','','checklabel');label.append(cb,document.createTextNode('Owned'));actions.append(label);
+    const label=el('label','','checklabel');label.append(cb,document.createTextNode('Own'));actions.append(label);
     const wc=el('input','');wc.type='checkbox';wc.className='owned';wc.setAttribute('aria-label','Want '+b[1]);wc.checked=window.collectionIsWanted?.(id)===true;
     wc.disabled=!window.collectionWantReady?.()||window.collectionWantPending?.(id)===true;
     const wl=el('label','','checklabel');wl.append(wc,document.createTextNode('Want'));if(wc.disabled&&!window.collectionWantReady?.())wl.title='Want list is loading or unavailable';
