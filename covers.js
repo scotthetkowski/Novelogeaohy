@@ -12880,3 +12880,431 @@ Object.assign(bookCovers,{
   }
  ]
 });
+
+// Standardization pass 2026-12-21: Le Guin first-edition covers, each verified against its edition record (ISFDB / AbeBooks / eBay seller photos). See novelography-completeness-audit.md.
+Object.assign(bookCovers,{
+ "Ursula K. Le Guin::Rocannon's World": [
+  {
+   "file": "ursula-k-le-guin-rocannons-world-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1966,
+   "source": "https://www.ebay.com/itm/336838488399"
+  },
+  {
+   "file": "ursula-k-le-guin-rocannons-world-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1977,
+   "source": "https://www.downtownbrown.com/pages/books/361431/ursula-k-le-guin/rocannons-world"
+  }
+ ],
+ "Ursula K. Le Guin::Planet of Exile": [
+  {
+   "file": "ursula-k-le-guin-planet-of-exile-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1966,
+   "source": "https://www.abebooks.com/first-edition/Mankind-Under-Leash-Planet-Exile-Thomas/32438994675/bd"
+  }
+ ],
+ "Ursula K. Le Guin::City of Illusions": [
+  {
+   "file": "ursula-k-le-guin-city-of-illusions-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1967,
+   "source": "https://www.abebooks.com/first-edition/City-Illusions-Ursula-K-Guin-Ace/32488084450/bd"
+  }
+ ],
+ "Ursula K. Le Guin::A Wizard of Earthsea": [
+  {
+   "file": "ursula-k-le-guin-a-wizard-of-earthsea-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1968,
+   "source": "https://www.abebooks.com/first-edition/Wizard-Earthsea-1st-Trade-Edition-Printing/32231762232/bd"
+  },
+  {
+   "file": "ursula-k-le-guin-a-wizard-of-earthsea-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1970,
+   "source": "https://www.abebooks.com/signed-first-edition/WIZARD-EARTHSEA-SIGNED-GUIN-LEO-DIANE/31844072757/bd"
+  }
+ ],
+ "Ursula K. Le Guin::The Left Hand of Darkness": [
+  {
+   "file": "ursula-k-le-guin-the-left-hand-of-darkness-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1969,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32465579229"
+  },
+  {
+   "file": "ursula-k-le-guin-the-left-hand-of-darkness-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1969,
+   "source": "https://www.robertgavora.com/pages/books/58965/ursula-k-le-guin/the-left-hand-of-darkness"
+  }
+ ],
+ "Ursula K. Le Guin::The Tombs of Atuan": [
+  {
+   "file": "ursula-k-le-guin-the-tombs-of-atuan-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1971,
+   "source": "https://www.bidsquare.com/online-auctions/potter-potter/le-guin-ursula-k-1929-2018-the-tombs-of-atuan-illustr-8756906"
+  }
+ ],
+ "Ursula K. Le Guin::The Lathe of Heaven": [
+  {
+   "file": "ursula-k-le-guin-the-lathe-of-heaven-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1971,
+   "source": "https://www.abebooks.com/signed-first-edition/Lathe-Heaven-Guin-Ursula-K-Charles/31724741959/bd"
+  }
+ ],
+ "Ursula K. Le Guin::The Farthest Shore": [
+  {
+   "file": "ursula-k-le-guin-the-farthest-shore-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1972,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32465354038"
+  },
+  {
+   "file": "ursula-k-le-guin-the-farthest-shore-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1975,
+   "source": "https://booksfromthecrypt.chrislands.com/products/category/3/~/product_author_asc?page=102"
+  }
+ ],
+ "Ursula K. Le Guin::The Dispossessed": [
+  {
+   "file": "ursula-k-le-guin-the-dispossessed-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1974,
+   "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32359285809"
+  },
+  {
+   "file": "ursula-k-le-guin-the-dispossessed-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1975,
+   "source": "https://www.ebay.com/itm/206580002563"
+  }
+ ],
+ "Ursula K. Le Guin::The Wind's Twelve Quarters": [
+  {
+   "file": "ursula-k-le-guin-the-winds-twelve-quarters-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1975,
+   "source": "https://www.abebooks.com/first-edition/WINDS-TWELVE-QUARTERS-Guin-Ursula-K/32359284833/bd"
+  },
+  {
+   "file": "ursula-k-le-guin-the-winds-twelve-quarters-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1976,
+   "source": "https://openlibrary.org/isbn/055302907X"
+  }
+ ],
+ "Ursula K. Le Guin::The Word for World Is Forest": [
+  {
+   "file": "ursula-k-le-guin-the-word-for-world-is-forest-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1976,
+   "source": "https://openlibrary.org/isbn/0399117164"
+  },
+  {
+   "file": "ursula-k-le-guin-the-word-for-world-is-forest-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1976,
+   "source": "https://openlibrary.org/isbn/0425032795"
+  }
+ ],
+ "Ursula K. Le Guin::Very Far Away from Anywhere Else": [
+  {
+   "file": "ursula-k-le-guin-very-far-away-from-anywhere-else-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1976,
+   "source": "https://www.abebooks.com/signed-first-edition/Far-Away-Anywhere-Guin-Ursula-K/32227315181/bd"
+  }
+ ],
+ "Ursula K. Le Guin::Orsinian Tales": [
+  {
+   "file": "ursula-k-le-guin-orsinian-tales-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1976,
+   "source": "https://www.abebooks.com/signed-first-edition/Orsinian-Tales-Guin-Ursula-K-Harper/31639683243/bd"
+  }
+ ],
+ "Ursula K. Le Guin::Malafrena": [
+  {
+   "file": "ursula-k-le-guin-malafrena-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1979,
+   "source": "https://www.abebooks.com/signed-first-edition/Malafrena-Guin-Ursula-K-Putnam/32018337421/bd"
+  },
+  {
+   "file": "ursula-k-le-guin-malafrena-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1980,
+   "source": "https://openlibrary.org/isbn/0425046478"
+  }
+ ],
+ "Ursula K. Le Guin::The Compass Rose": [
+  {
+   "file": "ursula-k-le-guin-the-compass-rose-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1982,
+   "source": "https://www.abebooks.co.uk/signed/COMPASS-ROSE-Signed-Guin-Ursula-K/32520847734/bd"
+  },
+  {
+   "file": "ursula-k-le-guin-the-compass-rose-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1983,
+   "source": "https://isfdb.org/cgi-bin/pl.cgi?101291"
+  }
+ ],
+ "Ursula K. Le Guin::The Eye of the Heron": [
+  {
+   "file": "ursula-k-le-guin-the-eye-of-the-heron-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1983,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?7660"
+  },
+  {
+   "file": "ursula-k-le-guin-the-eye-of-the-heron-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1991,
+   "source": "https://www.isfdb.org/cgi-bin/publisheryear.cgi?421+1991"
+  }
+ ],
+ "Ursula K. Le Guin::Always Coming Home": [
+  {
+   "file": "ursula-k-le-guin-always-coming-home-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1985,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?109001+c"
+  },
+  {
+   "file": "ursula-k-le-guin-always-coming-home-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 1985,
+   "source": "https://isfdb.stoecker.eu/cgi-bin/pl.cgi?104671+c"
+  }
+ ],
+ "Ursula K. Le Guin::Buffalo Gals and Other Animal Presences": [
+  {
+   "file": "ursula-k-le-guin-buffalo-gals-and-other-animal-presences-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1987,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?39287"
+  },
+  {
+   "file": "ursula-k-le-guin-buffalo-gals-and-other-animal-presences-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 1988,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?111571+c"
+  }
+ ],
+ "Ursula K. Le Guin::The New Atlantis": [
+  {
+   "file": "ursula-k-le-guin-the-new-atlantis-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1989,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?36136"
+  }
+ ],
+ "Ursula K. Le Guin::Tehanu": [
+  {
+   "file": "ursula-k-le-guin-tehanu-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1990,
+   "source": "https://isfdb.stoecker.eu/cgi-bin/pl.cgi?34656+f"
+  },
+  {
+   "file": "ursula-k-le-guin-tehanu-paperback.jpg",
+   "format": "paperback",
+   "label": "Mass Market",
+   "year": 1991,
+   "source": "https://isfdb.stoecker.eu/cgi-bin/pl.cgi?34652+c"
+  }
+ ],
+ "Ursula K. Le Guin::Searoad: Chronicles of Klatsand": [
+  {
+   "file": "ursula-k-le-guin-searoad-chronicles-of-klatsand-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1991,
+   "source": "https://isfdb.org/cgi-bin/pl.cgi?29376"
+  }
+ ],
+ "Ursula K. Le Guin::A Fisherman of the Inland Sea": [
+  {
+   "file": "ursula-k-le-guin-a-fisherman-of-the-inland-sea-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1994,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?577+c"
+  }
+ ],
+ "Ursula K. Le Guin::Four Ways to Forgiveness": [
+  {
+   "file": "ursula-k-le-guin-four-ways-to-forgiveness-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1995,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?36813"
+  }
+ ],
+ "Ursula K. Le Guin::Unlocking the Air and Other Stories": [
+  {
+   "file": "ursula-k-le-guin-unlocking-the-air-and-other-stories-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 1996,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?52881+c"
+  }
+ ],
+ "Ursula K. Le Guin::The Telling": [
+  {
+   "file": "ursula-k-le-guin-the-telling-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2000,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?48386+c"
+  }
+ ],
+ "Ursula K. Le Guin::Tales from Earthsea": [
+  {
+   "file": "ursula-k-le-guin-tales-from-earthsea-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2001,
+   "source": "https://isfdb.stoecker.eu/cgi-bin/title.cgi?39404+0"
+  }
+ ],
+ "Ursula K. Le Guin::The Other Wind": [
+  {
+   "file": "ursula-k-le-guin-the-other-wind-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2001,
+   "source": "https://www.isfdb.org/cgi-bin/pl.cgi?44957"
+  }
+ ],
+ "Ursula K. Le Guin::The Birthday of the World and Other Stories": [
+  {
+   "file": "ursula-k-le-guin-the-birthday-of-the-world-and-other-stories-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2002,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?102067"
+  }
+ ],
+ "Ursula K. Le Guin::Changing Planes": [
+  {
+   "file": "ursula-k-le-guin-changing-planes-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2003,
+   "source": "https://locusmag.com/index/yr2003/t29.htm"
+  }
+ ],
+ "Ursula K. Le Guin::Gifts": [
+  {
+   "file": "ursula-k-le-guin-gifts-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2004,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?152853"
+  }
+ ],
+ "Ursula K. Le Guin::Voices": [
+  {
+   "file": "ursula-k-le-guin-voices-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2006,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?348591"
+  }
+ ],
+ "Ursula K. Le Guin::Powers": [
+  {
+   "file": "ursula-k-le-guin-powers-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2007,
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?657813"
+  }
+ ],
+ "Ursula K. Le Guin::Lavinia": [
+  {
+   "file": "ursula-k-le-guin-lavinia-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2008,
+   "source": "https://www.abebooks.com/9780151014248/Lavinia-Guin-Ursula-K-0151014248/plp"
+  }
+ ],
+ "Ursula K. Le Guin::The Wild Girls": [
+  {
+   "file": "ursula-k-le-guin-the-wild-girls-paperback.jpg",
+   "format": "paperback",
+   "label": "Trade",
+   "year": 2011,
+   "source": "https://pmpress.org/product/the-wild-girls"
+  }
+ ],
+ "Ursula K. Le Guin::The Unreal and the Real: Where on Earth": [
+  {
+   "file": "ursula-k-le-guin-the-unreal-and-the-real-where-on-earth-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2012,
+   "source": "https://smallbeerpress.com/books/2012/11/27/the-unreal-and-the-real-where-on-earth/"
+  }
+ ],
+ "Ursula K. Le Guin::The Unreal and the Real: Outer Space, Inner Lands": [
+  {
+   "file": "ursula-k-le-guin-the-unreal-and-the-real-outer-space-inner-lands-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2012,
+   "source": "https://smallbeerpress.com/books/2012/11/27/the-unreal-and-the-real-outer-space-inner-lands/"
+  }
+ ],
+ "Ursula K. Le Guin::The Found and the Lost": [
+  {
+   "file": "ursula-k-le-guin-the-found-and-the-lost-hardcover.jpg",
+   "format": "hardcover",
+   "label": "Hardcover",
+   "year": 2016,
+   "source": "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?51706+37"
+  }
+ ]
+});
