@@ -476,8 +476,9 @@ header p{font-size:calc(1rem / var(--type-scale, 1))}
 .spotlight-author-link{font-weight:700}
 #homeSpotlight{padding:0;border:0;background:transparent;box-shadow:none}
 #homeSpotlight > h3{margin:0 0 10px}
-.spotlight-controls{display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap}
-.spotlight-controls button{padding:8px 14px;font-size:0.875rem;cursor:pointer}
+.spotlight-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;align-items:stretch;margin-top:12px}
+.spotlight-controls button{width:100%;min-width:0;box-sizing:border-box;padding:8px 6px;font-size:0.875rem;cursor:pointer;text-align:center}
+.spotlight-controls button+button{border-left:0}
 .spotlight-position{font-size:0.8125rem;color:var(--bookshop-muted,#6b574a)}
 @media(max-width:600px){.spotlight-grid{grid-template-columns:1fr}.spotlight-media figure,.spotlight-entry{flex-basis:92px}.spotlight-media .portrait-print,.spotlight-entry img{width:92px}}
 @media(prefers-reduced-motion:reduce){.spotlight-entry img{transition:none}.spotlight-entry:hover img{transform:none}}
@@ -631,7 +632,7 @@ header{padding-inline:clamp(20px,3vw,48px)}
 .recent-author .muted,.directory-author .muted{white-space:normal;text-align:right}
 .publisher-ladder li{max-width:100%;overflow-wrap:break-word}
 #checkerSearch{margin:0}
-#authorSearch,#q{margin:6px 0 14px}
+#q{margin:6px 0 14px}
 @media(min-width:901px){
  .book-filters label{flex:1 1 120px}
  .book-filters select{width:100%}
@@ -759,7 +760,9 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 .community-wants .community-book-text>a:not(.community-book-title){font-size:0.875rem;font-weight:400}
 .community-wants .community-book-text>.community-book-year{font-size:0.75rem;font-weight:400}
 #list:not(.catalog-grid) .book :is(.inline-book-title,.catalog-grid-author,.edition-year){font-size:0.875rem}
-</style><link rel="stylesheet" href="./community.css?v=bookshelf-caption-2"><link rel="stylesheet" href="./forum.css?v=chancellor-1"><header><h1><a id="brandHome" href="?view=home" aria-label="Novelography home">novelography.</a></h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation menu"><span class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-current" id="navCurrent">Menu</span><span class="nav-chevron" aria-hidden="true">&#9662;</span></button><div class="nav-links" id="navLinks"><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=spotlights" data-view="spotlights">Spotlights</a><a href="?view=artists" data-view="artists" aria-label="Cover Artists"><span class="nav-long">Cover Artists</span><span class="nav-short">Artists</span></a><a href="?view=publishers" data-view="publishers">Publishers</a><a href="?view=rack" data-view="rack" aria-label="Spinner Rack"><span class="nav-long">Spinner Rack</span><span class="nav-short">Rack</span></a><a href="?view=timeline" data-view="timeline" aria-label="Cover Price"><span class="nav-long">Cover Price</span><span class="nav-short">Cover Price</span></a><a href="?view=checker" data-view="checker" aria-label="First Editions"><span class="nav-long">First Editions</span><span class="nav-short">First Editions</span></a><a href="?view=directory" data-view="directory">Collector Directory</a><a href="?view=forum" data-view="forum">Forum</a><a href="?view=collectors" data-view="collectors">My Account</a></div></nav><script>
+#homeFeatureHeading,#homeRecentHeading{font:bold calc(1.375rem / var(--type-scale, 1)) Fraunces,Georgia,"Times New Roman",serif;margin:18px 0 10px}
+#homeFeature,#homeRecent{margin-top:0;border:2px solid var(--bookshop-border,#a47b53);border-radius:12px}
+</style><link rel="stylesheet" href="./community.css?v=chancellor-1"><link rel="stylesheet" href="./forum.css?v=chancellor-1"><header><h1><a id="brandHome" href="?view=home" aria-label="Novelography home">novelography.</a></h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation menu"><span class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-current" id="navCurrent">Menu</span><span class="nav-chevron" aria-hidden="true">&#9662;</span></button><div class="nav-links" id="navLinks"><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=spotlights" data-view="spotlights">Spotlights</a><a href="?view=artists" data-view="artists" aria-label="Cover Artists"><span class="nav-long">Cover Artists</span><span class="nav-short">Artists</span></a><a href="?view=publishers" data-view="publishers">Publishers</a><a href="?view=rack" data-view="rack" aria-label="Spinner Rack"><span class="nav-long">Spinner Rack</span><span class="nav-short">Rack</span></a><a href="?view=timeline" data-view="timeline" aria-label="Cover Price"><span class="nav-long">Cover Price</span><span class="nav-short">Cover Price</span></a><a href="?view=checker" data-view="checker" aria-label="First Editions"><span class="nav-long">First Editions</span><span class="nav-short">First Editions</span></a><a href="?view=directory" data-view="directory">Collector Directory</a><a href="?view=forum" data-view="forum">Forum</a><a href="?view=collectors" data-view="collectors">My Account</a></div></nav><script>
 (()=>{const nav=document.getElementById('siteNav');if(!nav)return;const fit=()=>{const v=window.visualViewport;const bottom=v?v.offsetTop+v.height:window.innerHeight;nav.style.setProperty('--nav-available-height',Math.max(0,bottom-nav.getBoundingClientRect().bottom-8)+'px')};new MutationObserver(fit).observe(nav,{attributes:true,attributeFilter:['class']});window.addEventListener('resize',fit);window.addEventListener('scroll',fit,{passive:true});if(window.visualViewport){window.visualViewport.addEventListener('resize',fit);window.visualViewport.addEventListener('scroll',fit)}fit()})();
 </script><style>
 #globalSearch{position:relative;max-width:600px;width:calc(100% - 40px);margin:12px auto 0;z-index:20}
@@ -800,7 +803,7 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 </dialog>
 <script src="./profile.js?v=chancellor-1"></script>
 <script src="./community.js?v=chancellor-1"></script>
-<script src="./forum.js?v=2"></script>
+<script src="./forum.js?v=chancellor-1"></script>
 <dialog id="authDialog"><h2>Welcome to Novelography</h2><form id="authForm"><label>Email<input id="email" type="email" required autocomplete="email"></label><label>Password<input id="password" type="password" minlength="8" required autocomplete="current-password"></label><div class="tools"><button type="submit" value="login">Sign In</button><button type="submit" value="signup">Register</button><button type="button" id="resetPassword">Reset Password</button><button type="button" id="closeAuth">Close</button></div></form><p id="authStatus" role="status"></p></dialog><section class="panel" id="forumPage" hidden><h2>Forum</h2><p id="forumMessage" role="status" aria-live="polite"></p><div id="forumContent"><p class="muted">Loading forum…</p></div></section><section class="panel" id="communityPage" hidden><a href="?view=collectors" id="backWantAccount" class="back-link" hidden>My Account</a><a href="?view=directory" id="backDirectory" class="back-link" hidden>Collector Directory</a><h2 id="communityHeading">My Account</h2><p id="communityMessage" role="status" aria-live="polite"></p><div id="communityContent"><details open class="community-details"><summary>My Collector Tools</summary><p class="muted">Sign in or register to start your bookshelf.</p></details><p class="muted">Loading collectors…</p></div></section>
 <section id="homePage" hidden>
 <div class="home-intro" lang="en">
@@ -811,7 +814,9 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 <p class="intro">Novelography is designed for portability and field use while actively shopping for first editions, whether in a used bookstore, at a library sale, or in a thrift-store aisle, phone in one hand and a possible first printing in the other. The interface is intentionally mobile-first; on desktop it may appear unconventional, and that is by design. Browse the Cover Artists gallery, spin Spinner Rack, read Cover Price, verify a copy with First Editions, maintain your collection and want list on My Bookshelf, and discuss paperbacks with other collectors in the Forum. The catalog remains a growing work in progress, built by collectors and verified against physical copies. Its purpose is simple: to help great books find their way back into the hands of readers.</p>
 </div>
 <div class="panel" id="homeSpotlight"></div>
+<h3 id="homeFeatureHeading" hidden>Featured Author</h3>
 <div class="panel" id="homeFeature"></div>
+<h3 id="homeRecentHeading" hidden>Recent Author Profiles</h3>
 <div class="panel" id="homeRecent"></div>
 </section>
 <section id="timelinePage" hidden>
@@ -1073,18 +1078,12 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 <section id="artistsPage" hidden>
 <h2>Cover Artists</h2>
 <p class="artists-intro">The painters behind the rack. Every cover below is a traced first edition from the catalog, grouped by its credited cover artist. Only traced credits are shown — where the artist is uncredited or untraced, the cover is honestly left out rather than guessed. Tap a cover to open that author's page.</p>
-<div class="artists-controls">
-<label>Search Artist<input id="artistSearch" type="search" placeholder="Start typing an artist name…" autocomplete="off" aria-describedby="artistsStatus"></label>
-</div>
 <p class="artists-status" id="artistsStatus" role="status"></p>
 <div id="artistsGallery"></div>
 </section>
 <section id="publishersPage" hidden>
 <h2>Publishers</h2>
 <p class="publishers-intro">The houses behind the rack. Each major mass-market publisher gets its history, imprints, catalog numbering, and letter-prefix price ladder where it used one — plus every edition in this catalog that it published, covers included. Read a letter against its publisher, never on its own: A is 75 cents at Ace and 35 cents at Bantam.</p>
-<div class="publishers-controls">
-<label>Search Publisher<input id="publisherSearch" type="search" placeholder="Start typing a publisher or imprint…" autocomplete="off" aria-describedby="publishersStatus"></label>
-</div>
 <p class="publishers-status" id="publishersStatus" role="status"></p>
 <div id="publishersList"></div>
 </section>
@@ -1099,7 +1098,6 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 </section>
 <section id="authorsPage" hidden>
 <h2>Authors</h2>
-<input id="authorSearch" type="search" placeholder="Find an author or pen name…" aria-label="Find an author or pen name">
 <div class="panel" id="authors"></div>
 </section>
 <section id="booksSearch" hidden>
@@ -1141,7 +1139,7 @@ const authorURL=name=>'?author='+encodeURIComponent(name);
 const bookURL=id=>'?view=books&book='+encodeURIComponent(shelfId(id));
 function themeHref(href){const url=new URL(href,location.href);if(document.documentElement.dataset.theme)url.searchParams.set('theme',document.documentElement.dataset.theme);else url.searchParams.set('theme','');url.searchParams.delete('font');return url.pathname+url.search+url.hash;}
 function routeLink(label,href){const link=el('a',label);link.href=themeHref(href);link.onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate(href)};return link}
-function applyRoute(){bookResultLimit=bookResultBatch;const params=new URLSearchParams(location.search);applyPreviewTheme('disaster');$('brandHome').href=themeHref('?view=home');for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);$('backAuthors').href=themeHref('?view=authors');$('backAccount').href=themeHref('?view=collectors');$('backWantAccount').href=themeHref('?view=collectors');$('backDirectory').href=themeHref('?view=directory');const author=params.get('author'),view=params.get('view');active=author&&Object.hasOwn(data,author)?author:null;page=active?'author':(params.has('q')||params.has('book'))?'books':['home','authors','books','bookshelf','wantlist','statistics','showcase','collectors','directory','forum','timeline','rack','checker','artists','publishers','publisher','spotlights'].includes(view)?view:'home';if(page==='collectors'&&params.has('collector'))page='directory';mine=page==='bookshelf';$('q').value=page==='books'?(params.get('q')||'').slice(0,200):'';$('authorSearch').value='';$('artistSearch').value=page==='artists'?(params.get('artist')||''):'';$('category').value='all';$('missing').checked=false;for(const id of ['decade','genre','publisher','format','publicationType'])setFilterValue(id,page==='books'?params.get(id):'');refreshSubgenres(page==='books'?params.get('subgenre'):'');render()}
+function applyRoute(){bookResultLimit=bookResultBatch;const params=new URLSearchParams(location.search);applyPreviewTheme('disaster');$('brandHome').href=themeHref('?view=home');for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);$('backAuthors').href=themeHref('?view=authors');$('backAccount').href=themeHref('?view=collectors');$('backWantAccount').href=themeHref('?view=collectors');$('backDirectory').href=themeHref('?view=directory');const author=params.get('author'),view=params.get('view');active=author&&Object.hasOwn(data,author)?author:null;page=active?'author':(params.has('q')||params.has('book'))?'books':['home','authors','books','bookshelf','wantlist','statistics','showcase','collectors','directory','forum','timeline','rack','checker','artists','publishers','publisher','spotlights'].includes(view)?view:'home';if(page==='collectors'&&params.has('collector'))page='directory';mine=page==='bookshelf';$('q').value=page==='books'?(params.get('q')||'').slice(0,200):'';$('category').value='all';$('missing').checked=false;for(const id of ['decade','genre','publisher','format','publicationType'])setFilterValue(id,page==='books'?params.get(id):'');refreshSubgenres(page==='books'?params.get('subgenre'):'');render()}
 function navigate(href){history.pushState({},'',themeHref(href));applyRoute();window.scrollTo(0,0)}
 window.addEventListener('popstate',applyRoute);
 $('brandHome').onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate('?view=home')};
@@ -1834,11 +1832,12 @@ function renderArtists(){
  const gallery=$('artistsGallery'),status=$('artistsStatus');
  const groups=buildArtistGroups();
  const totalCovers=groups.reduce((n,g)=>n+g.items.length,0);
- const q=$('artistSearch').value.trim().toLowerCase();
+ const artistQuery=(new URLSearchParams(location.search).get('artist')||'').trim();
+ const q=artistQuery.toLowerCase();
  const shown=q?groups.filter(g=>g.artist.toLowerCase().includes(q)):groups;
  const shownCovers=shown.reduce((n,g)=>n+g.items.length,0);
  status.textContent=q
-  ? shown.length+' artist'+(shown.length===1?'':'s')+' · '+shownCovers+' credited cover'+(shownCovers===1?'':'s')+' matching “'+$('artistSearch').value.trim()+'”'
+  ? shown.length+' artist'+(shown.length===1?'':'s')+' · '+shownCovers+' credited cover'+(shownCovers===1?'':'s')+' matching “'+artistQuery+'”'
   : groups.length+' cover artists · '+totalCovers+' credited first-edition covers';
  gallery.replaceChildren();
  if(!shown.length){gallery.append(el('p','No credited cover artist matches that name yet.','artists-empty'));return}
@@ -1866,7 +1865,6 @@ function renderArtists(){
   gallery.append(section);
  }
 }
-$('artistSearch').addEventListener('input',()=>{if(page==='artists')renderArtists()});
 
 /* Publisher pages: curated house histories live in publishers.js; book lists
    are derived from catalog edition records so they can never drift. Raw
@@ -1930,13 +1928,8 @@ function renderPublishers(){
  const groups=buildPublisherGroups();
  const major=groups.filter(g=>g.house).sort((x,y)=>y.items.length-x.items.length||x.name.localeCompare(y.name));
  const other=groups.filter(g=>!g.house).sort((x,y)=>x.name.localeCompare(y.name));
- const q=$('publisherSearch').value.trim().toLowerCase();
- const matches=g=>!q||(g.name+' '+(g.house?.imprints||[]).join(' ')+' '+(g.house?.match||[]).join(' ')).toLowerCase().includes(q);
- const shownMajor=major.filter(matches),shownOther=other.filter(matches);
- const shownEditions=[...shownMajor,...shownOther].reduce((n,g)=>n+g.items.length,0);
- status.textContent=q
-  ? (shownMajor.length+shownOther.length)+' publisher'+(shownMajor.length+shownOther.length===1?'':'s')+' · '+shownEditions+' catalog editions matching “'+$('publisherSearch').value.trim()+'”'
-  : major.length+' major mass-market houses · '+groups.length+' publishers in all · '+groups.reduce((total,g)=>total+g.items.length,0)+' catalog editions with known publishers';
+ const shownMajor=major,shownOther=other;
+ status.textContent=major.length+' major mass-market houses · '+groups.length+' publishers in all · '+groups.reduce((total,g)=>total+g.items.length,0)+' catalog editions with known publishers';
  list.replaceChildren();
  if(!shownMajor.length&&!shownOther.length){list.append(el('p','No publisher or imprint matches that name yet.','publishers-empty'));return}
  const section=(heading,shown)=>{
@@ -1950,7 +1943,6 @@ function renderPublishers(){
  section('Major Mass-Market Houses',shownMajor);
  section('Other Houses in the Catalog',shownOther);
 }
-$('publisherSearch').addEventListener('input',()=>{if(page==='publishers')renderPublishers()});
 $('backPublishers').onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate('?view=publishers')};
 function publisherCover(item){
  const photos=typeof firstEditionCovers==='function'?firstEditionCovers(item.edition.workId):[];
@@ -2114,20 +2106,19 @@ function renderHomeSpotlight(){
  prev.onclick=()=>{spotlightIndex--;renderHome()};
  const next=el('button','Next spotlight');next.type='button';
  next.onclick=()=>{spotlightIndex++;renderHome()};
- const all=routeLink('All spotlights','?view=spotlights');all.className='spotlight-author-link';
- controls.append(prev,el('span',(spotlightIndex+1)+' of '+spots.length+' · rotates daily','spotlight-position'),next,all);
+ controls.append(prev,next);
  target.append(controls);
  return spots[spotlightIndex].author;
 }
 
-function renderHome(){const spotlightAuthor=renderHomeSpotlight();const names=Object.keys(profiles),feature=$('homeFeature'),recent=$('homeRecent');feature.replaceChildren();recent.replaceChildren();if(!names.length){feature.hidden=true;recent.hidden=true;return};const day=Math.floor(Date.now()/86400000),daily=day%names.length;const pick=names[daily]===spotlightAuthor?names.length>1?names[(daily+1)%names.length]:null:names[daily];feature.hidden=!pick;if(pick){const info=profiles[pick];feature.append(el('h3','Featured Author'));const title=el('h2','');title.append(routeLink(pick,authorURL(pick)));feature.append(title);addAuthorPortrait(feature,pick);feature.append(el('p',info.years,'muted'),el('p',info.bio));}const others=names.slice().reverse().filter(n=>n!==pick&&n!==spotlightAuthor).slice(0,10);recent.hidden=!others.length;recent.append(el('h3','Recent Author Profiles'));for(const name of others){const line=el('div','','recent-author');
+function renderHome(){const spotlightAuthor=renderHomeSpotlight();const names=Object.keys(profiles),feature=$('homeFeature'),recent=$('homeRecent');feature.replaceChildren();recent.replaceChildren();if(!names.length){feature.hidden=true;$('homeFeatureHeading').hidden=true;recent.hidden=true;$('homeRecentHeading').hidden=true;return};const day=Math.floor(Date.now()/86400000),daily=day%names.length;const pick=names[daily]===spotlightAuthor?names.length>1?names[(daily+1)%names.length]:null:names[daily];feature.hidden=!pick;$('homeFeatureHeading').hidden=!pick;if(pick){const info=profiles[pick];const title=el('h2','');title.append(routeLink(pick,authorURL(pick)));feature.append(title);addAuthorPortrait(feature,pick);feature.append(el('p',info.years,'muted'),el('p',info.bio));}const others=names.slice().reverse().filter(n=>n!==pick&&n!==spotlightAuthor).slice(0,10);recent.hidden=!others.length;$('homeRecentHeading').hidden=!others.length;for(const name of others){const line=el('div','','recent-author');
   const link=routeLink(name,authorURL(name));
   link.replaceChildren(el('span',name));
   link.prepend(portraitPrint(name,true));
   line.append(link,el('span',profiles[name].years,'muted'));
   recent.append(line);
 }}
-function renderAuthors(){const target=$('authors');target.replaceChildren();let letter='',section=null;const q=$('authorSearch').value.trim().toLowerCase();for(const a of Object.keys(data).sort((x,y)=>surname(x).localeCompare(surname(y))||x.localeCompare(y))){const haystack=(a+' '+data[a].map(b=>b[2]||'').join(' ')+' '+(profiles[a]?.bio||'')+' '+(profiles[a]?.collector||'')).toLowerCase();if(q&&!haystack.includes(q))continue;const l=surname(a)[0].toUpperCase();if(l!==letter){letter=l;section=el('section','','directory-group');section.append(el('h3',l));target.append(section)}const line=el('div','','directory-author');line.append(routeLink(a,authorURL(a)),el('span',data[a].length+' works','muted'));section.append(line)}if(!target.childNodes.length)target.append(el('p','No matching authors.'))}
+function renderAuthors(){const target=$('authors');target.replaceChildren();let letter='',section=null;for(const a of Object.keys(data).sort((x,y)=>surname(x).localeCompare(surname(y))||x.localeCompare(y))){const l=surname(a)[0].toUpperCase();if(l!==letter){letter=l;section=el('section','','directory-group');section.append(el('h3',l));target.append(section)}const line=el('div','','directory-author');line.append(routeLink(a,authorURL(a)),el('span',data[a].length+' works','muted'));section.append(line)}if(!target.childNodes.length)target.append(el('p','No matching authors.'))}
 function compareBookOrder(x,y,order){const title=(a,b)=>a.b[1].localeCompare(b.b[1],undefined,{sensitivity:'base',ignorePunctuation:true});return order==='az'||order==='za'?(order==='az'?1:-1)*title(x,y)||x.b[0]-y.b[0]||x.a.localeCompare(y.a):(order==='desc'?-1:1)*(x.b[0]-y.b[0])||title(x,y)||x.a.localeCompare(y.a)}
 const catalogViewKey='novelography-catalog-view-v1';
 let catalogView='list';
@@ -2309,7 +2300,7 @@ for(let {a,b} of rows){
   (groups.get(a)||destination).append(r)
 }}$('bookShowMore').onclick=()=>{bookResultLimit+=bookResultBatch;render()};$('missing').onchange=()=>{bookResultLimit=bookResultBatch;render()};$('print').onclick=e=>{e.preventDefault();window.print()};$('export').onclick=()=>{if(!window.collectionOwner?.())return;let url=URL.createObjectURL(new Blob([JSON.stringify({version:1,owned:[...owned]},null,2)],{type:'application/json'}));let a=el('a','');a.href=url;a.download='novelography-collection.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};$('import').onclick=()=>{if(window.collectionOwner?.())$('file').click()};$('file').onchange=async()=>{const owner=window.collectionOwner?.(),file=$('file').files[0];try{if(!owner||!file)return;let d=JSON.parse(await file.text());if(window.collectionOwner?.()!==owner)return;if(d.version!==1||!Array.isArray(d.owned)||!d.owned.every(x=>typeof x==='string'))throw Error();owned=new Set([...owned,...d.owned].map(shelfId));save();render();alert('Collection merged successfully.')}catch(e){alert('Invalid backup file.')}finally{$('file').value=''}};
 $('collectionSignIn').onclick=()=>$('accountOpen').click();
-$('authorSearch').oninput=renderAuthors;$('sort').onchange=()=>{bookResultLimit=bookResultBatch;render()};$('category').onchange=render;
+$('sort').onchange=()=>{bookResultLimit=bookResultBatch;render()};$('category').onchange=render;
 for(const id of filterIds)$(id).onchange=()=>{if(id==='genre')refreshSubgenres('');updateBookFilters()};
 $('clearFilters').onclick=()=>{$('q').value='';for(const id of filterIds)$(id).value='';refreshSubgenres('');$('missing').checked=false;updateBookFilters(true)};
 applyRoute();</script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
