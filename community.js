@@ -95,7 +95,8 @@ function collectorCommunity(client, account) {
   function wantsList(parent, rows, remove) {
     rows=knownRows(rows);
     if(!rows.length){note(parent,'No wants listed.');return}
-    for(const row of rows){const line=bookLine(row.book_id);if(row.edition)line.querySelector('.community-book-text').append(node('div',row.edition,'muted'));if(remove)line.append(btn('Remove',()=>remove(row.book_id)));parent.append(line)}
+    const list=node('div','','community-list community-wants');parent.append(list);
+    for(const row of rows){const line=bookLine(row.book_id);if(row.edition)line.querySelector('.community-book-text').append(node('div',row.edition,'muted'));if(remove)line.append(btn('Remove',()=>remove(row.book_id)));list.append(line)}
   }
   function gallery(parent, rows, remove) {
     if(!rows.length){note(parent,'No collection photos yet.');return}
