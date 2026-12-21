@@ -61,3 +61,10 @@
 .community-list .community-book-text{font-size:14px;line-height:1.35;text-align:center}
 .community-list .community-book-text .muted{display:block}
 }
+
+/* Want lists share the bookshelf grid; private removal controls sit below each cover on desktop. */
+.community-wants .community-book-text .muted{display:block}
+@media(min-width:761px){
+.community-wants .community-book-line{flex-direction:column;align-items:stretch}
+.community-wants .community-book-line>button{align-self:center}
+}
