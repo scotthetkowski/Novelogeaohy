@@ -101,11 +101,27 @@ function collectorCommunity(client, account) {
     if(order==='az'||order==='za')return (order==='az'?1:-1)*t||dates||author||id;
     return missing||(order==='desc'?-1:1)*dates||t||author||id;
   }
+  // A single display preference applies to all catalog and collection views.
+  function updateCollectionViews(){
+    const grid=catalogView==='grid';
+    for(const list of root.querySelectorAll('.community-list'))list.classList.toggle('community-grid',grid);
+    for(const button of root.querySelectorAll('.community-view-controls button'))button.setAttribute('aria-pressed',String(button.dataset.view===(grid?'grid':'list')));
+  }
+  window.addEventListener('novelography-view-change',updateCollectionViews);
+  function collectionViewControls(parent,list){
+    const controls=node('div','','community-view-controls');
+    controls.setAttribute('role','group');controls.setAttribute('aria-label','Book display');
+    for(const mode of ['list','grid']){
+      const button=btn(mode==='list'?'List View':'Grid View',()=>setCatalogView(mode));
+      button.dataset.view=mode;controls.append(button);
+    }
+    parent.append(controls,list);updateCollectionViews();
+  }
   function showBooks(parent, ids) {
     const entries=knownIds(ids).map(id=>({id,...bookInfo(id)}));
     if(!entries.length){note(parent,'No works shared yet.');return}
     const order=bookSortControl(parent,'Sort Shared Bookshelf',sharedShelfOrder);
-    const list=node('div','','community-list');parent.append(list);
+    const list=node('div','','community-list');collectionViewControls(parent,list);
     let shown=0,sorted=[];const more=btn('Show More',draw);parent.append(more);
     function draw(){for(const entry of sorted.slice(shown,shown+60))list.append(bookLine(entry.id));shown+=60;more.hidden=shown>=sorted.length;}
     function reset(){sharedShelfOrder=order.value;sorted=entries.slice().sort((a,b)=>compareBooks(a,b,order.value));shown=0;list.replaceChildren();draw()}
@@ -115,7 +131,7 @@ function collectorCommunity(client, account) {
     const entries=knownRows(rows).map(row=>({id:row.book_id,...bookInfo(row.book_id),row}));
     if(!entries.length){note(parent,'No wants listed.');return}
     const order=bookSortControl(parent,remove?'Sort My Want List':'Sort Shared Want List',remove?privateWantOrder:sharedWantOrder);
-    const list=node('div','','community-list community-wants');parent.append(list);
+    const list=node('div','','community-list community-wants');collectionViewControls(parent,list);
     function draw(){
       if(remove)privateWantOrder=order.value;else sharedWantOrder=order.value;
       list.replaceChildren();
