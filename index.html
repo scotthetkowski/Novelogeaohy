@@ -2256,7 +2256,7 @@ for(let {a,b} of rows){
       const price=checkerPrice(record);
       const biblio=[record.pages?record.pages+' pp.':null,...checkerIdentifiers(record).map(x=>(x.kind==='isbn'?'ISBN ':'Catalog ')+x.value),price?'Cover price '+price.label:null].filter(Boolean).join(' · ');
       if(biblio)row.append(document.createTextNode(' · '+biblio));
-      if(record.points){const points=el('div','','edition-points');points.append(el('strong','First Printing Points:'),document.createTextNode(' '+record.points));info.append(points)}
+      if(record.points){const points=el('div','','edition-points');points.append(el('strong','Notes:'),document.createTextNode(' '+record.points));info.append(points)}
     }
     editionRow.append(info);
     editionRows.append(editionRow);
