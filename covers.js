@@ -10784,3 +10784,546 @@ Object.assign(bookCovers, {
 // McCammon paperback additions (merged with the hardcover entries above)
 bookCovers["Robert McCammon::Speaks the Nightbird"].push({"format": "paperback", "file": "robert-mccammon-speaks-the-nightbird-paperback.jpg", "source": "https://www.thriftbooks.com/w/speaks-the-nightbird-v2-evil-unveiled-matthew-corbett-12_robert-mccammon/259694/", "year": 2003, "label": "Mass Market"});
 bookCovers["Robert McCammon::The Five"].push({"format": "paperback", "file": "robert-mccammon-the-five-paperback.jpg", "source": "https://images.macmillan.com/folio-assets/macmillan_us_frontbookcovers_1000H/9780765370266.jpg", "year": 2013, "label": "Mass Market"});
+Object.assign(bookCovers, {
+ "Robert Bloch::The Scarf": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-the-scarf-hardcover.jpg",
+   "source": "https://www.jwkbooks.com/searchResults.php?action=browse&category_id=210&orderBy=author&recordsLength=25&p=7",
+   "year": 1947,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "robert-bloch-the-scarf-paperback.jpg",
+   "source": "https://www.jwkbooks.com/searchResults.php?action=browse&category_id=219&orderBy=author&recordsLength=25&p=3",
+   "year": 1948,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Spiderweb": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-spiderweb-paperback.jpg",
+   "source": "https://people.uncw.edu/smithms/D-mystery.html",
+   "year": 1954,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::The Kidnaper": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-the-kidnaper-paperback.jpg",
+   "source": "https://www.jwkbooks.com/searchResults.php?action=browse&category_id=219&orderBy=author&recordsLength=25&p=3",
+   "year": 1954,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::The Will to Kill": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-the-will-to-kill-paperback.jpg",
+   "source": "https://www.jwkbooks.com/searchResults.php?action=browse&category_id=219&orderBy=author&recordsLength=25&p=3",
+   "year": 1954,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Psycho": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-psycho-hardcover.jpg",
+   "source": "https://www.jwkbooks.com/searchResults.php?action=browse&category_id=233&orderBy=author&recordsLength=25&p=5",
+   "year": 1959,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::The Dead Beat": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-the-dead-beat-hardcover.jpg",
+   "source": "https://www.jwkbooks.com/searchResults.php?action=browse&category_id=214&orderBy=author&recordsLength=25&p=8",
+   "year": 1960,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::Firebug": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-firebug-paperback.jpg",
+   "source": "https://www.jwkbooks.com/searchResults.php?action=browse&category_id=214&orderBy=author&recordsLength=25&p=8",
+   "year": 1961,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Terror": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-terror-paperback.jpg",
+   "source": "https://www.robertbloch.net/novels.html",
+   "year": 1962,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::The Couch": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-the-couch-paperback.jpg",
+   "source": "https://www.robertbloch.net/novels.html",
+   "year": 1962,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::The Star Stalker": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-the-star-stalker-paperback.jpg",
+   "source": "https://www.blindhorsebooks.com/searchResults.php?action=browse&category_id=526&orderBy=author&recordsLength=25&view=list&p=5",
+   "year": 1968,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::The Todd Dossier": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-the-todd-dossier-hardcover.jpg",
+   "source": "https://www.robertbloch.net/the-todd-dossier.html",
+   "year": 1969,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::It's All in Your Mind": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-its-all-in-your-mind-paperback.jpg",
+   "source": "https://www.robertbloch.net/novels.html",
+   "year": 1971,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Sneak Preview": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-sneak-preview-paperback.jpg",
+   "source": "https://www.robertbloch.net/novels.html",
+   "year": 1971,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Night-World": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-night-world-hardcover.jpg",
+   "source": "https://www.robertbloch.net/night-world.html",
+   "year": 1972,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::American Gothic": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-american-gothic-hardcover.jpg",
+   "source": "https://www.robertbloch.net/novels.html",
+   "year": 1974,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::Strange Eons": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-strange-eons-hardcover.jpg",
+   "source": "https://www.robertbloch.net/novels.html",
+   "year": 1978,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::Psycho II": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-psycho-ii-hardcover.jpg",
+   "source": "https://www.robertbloch.net/psycho-ii.html",
+   "year": 1982,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::The Night of the Ripper": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-the-night-of-the-ripper-hardcover.jpg",
+   "source": "https://www.robertbloch.net/night-of-the-ripper.html",
+   "year": 1984,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::Lori": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-lori-hardcover.jpg",
+   "source": "https://www.robertbloch.net/novels.html",
+   "year": 1989,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::Psycho House": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-psycho-house-hardcover.jpg",
+   "source": "https://www.robertbloch.net/psycho-house.html",
+   "year": 1990,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::The Jekyll Legacy": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-the-jekyll-legacy-paperback.jpg",
+   "source": "https://www.robertbloch.net/novels.html",
+   "year": 1991,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Atoms and Evil": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-atoms-and-evil-paperback.jpg",
+   "source": "https://jwkbooks.cdn.bibliopolis.com/pictures/30310.jpg?width=1200&height=1600&fit=bounds&v=1681493500",
+   "year": 1962,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Blood Runs Cold": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-blood-runs-cold-hardcover.jpg",
+   "source": "https://www.robertbloch.net/uploads/1/4/5/4/145484317/blood-runs-cold-cover.png",
+   "year": 1961,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::Bogey Men": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-bogey-men-paperback.jpg",
+   "source": "https://www.dawtrina.com/books/covered/scans/b/bloch-bogeymen.jpg",
+   "year": 1963,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Chamber of Horrors": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-chamber-of-horrors-paperback.jpg",
+   "source": "https://www.robertbloch.net/uploads/1/4/5/4/145484317/chamber-cover.png",
+   "year": 1966,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Cold Chills": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-cold-chills-hardcover.jpg",
+   "source": "https://www.robertbloch.net/uploads/1/4/5/4/145484317/cold-chills-cover.png",
+   "year": 1977,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "robert-bloch-cold-chills-paperback.jpg",
+   "source": "https://openlibrary.org/isbn/0843905425",
+   "year": 1978,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Crimes and Punishments": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-crimes-and-punishments-hardcover.jpg",
+   "source": "https://jwkbooks.cdn.bibliopolis.com/pictures/35117_2.jpg?width=1200&height=1600&fit=bounds&v=1681493500",
+   "year": 2002,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::Dragons and Nightmares": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-dragons-and-nightmares-hardcover.jpg",
+   "source": "https://jwkbooks.cdn.bibliopolis.com/pictures/37176.jpg?width=1200&height=1600&fit=bounds&v=1681493500",
+   "year": 1969,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::Fear Today, Gone Tomorrow": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-fear-today-gone-tomorrow-paperback.jpg",
+   "source": "https://www.robertbloch.net/uploads/1/4/5/4/145484317/fear-today-cover.png",
+   "year": 1971,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Fear and Trembling": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-fear-and-trembling-paperback.jpg",
+   "source": "https://www.robertbloch.net/uploads/1/4/5/4/145484317/fear-and-trembling-cover.png",
+   "year": 1989,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Final Reckonings": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-final-reckonings-hardcover.jpg",
+   "source": "https://archive.org/download/finalreckonings01bloc/__ia_thumb.jpg",
+   "year": 1988,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::Flowers from the Moon and Other Lunacies": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-flowers-from-the-moon-and-other-lunacies-hardcover.jpg",
+   "source": "https://www.robertbloch.net/uploads/1/4/5/4/145484317/flowers-cover.png",
+   "year": 1998,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::Hell on Earth": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-hell-on-earth-hardcover.jpg",
+   "source": "https://jwkbooks.cdn.bibliopolis.com/pictures/35117_1.jpg?width=1200&height=1600&fit=bounds&v=1681493500",
+   "year": 2000,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::Horror-7": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-horror-7-paperback.jpg",
+   "source": "https://www.robertbloch.net/uploads/1/4/5/4/145484317/horror-7-cover.png",
+   "year": 1963,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::House of the Hatchet": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-house-of-the-hatchet-paperback.jpg",
+   "source": "https://openlibrary.org/isbn/058604373X",
+   "year": 1976,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Ladies' Day / This Crowded Earth": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-ladies-day-this-crowded-earth-paperback.jpg",
+   "source": "https://people.uncw.edu/smithms/Belmont/B60-080.jpg",
+   "year": 1968,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Last Rites": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-last-rites-hardcover.jpg",
+   "source": "https://archive.org/download/bitterends0003bloc/__ia_thumb.jpg",
+   "year": 1988,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::Midnight Pleasures": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-midnight-pleasures-hardcover.jpg",
+   "source": "https://www.robertbloch.net/uploads/1/4/5/4/145484317/midnight-pleasures-cover.png",
+   "year": 1987,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "robert-bloch-midnight-pleasures-paperback.jpg",
+   "source": "https://openlibrary.org/isbn/0812515757",
+   "year": 1991,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::More Nightmares": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-more-nightmares-paperback.jpg",
+   "source": "https://www.robertbloch.net/uploads/1/4/5/4/145484317/more-nightmares-cover-2.png",
+   "year": 1962,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Mysteries of the Worm": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-mysteries-of-the-worm-paperback.jpg",
+   "source": "https://openlibrary.org/isbn/0890838151",
+   "year": 1981,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Nightmares": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-nightmares-paperback.jpg",
+   "source": "https://www.blackgate.com/wp-content/uploads/2013/12/Nightmares-Robert-Bloch.jpg",
+   "year": 1961,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Out of the Mouths of Graves": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-out-of-the-mouths-of-graves-hardcover.jpg",
+   "source": "https://openlibrary.org/isbn/0892960434",
+   "year": 1979,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::Pleasant Dreams—Nightmares": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-pleasant-dreams-nightmares-hardcover.jpg",
+   "source": "https://jwkbooks.cdn.bibliopolis.com/pictures/33134.jpg?width=1200&height=1600&fit=bounds&v=1681493500",
+   "year": 1960,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "robert-bloch-pleasant-dreams-nightmares-paperback.jpg",
+   "source": "https://www.robertbloch.net/uploads/1/4/5/4/145484317/pleasant-1979.png",
+   "year": 1979,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Sea Kissed": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-sea-kissed-paperback.jpg",
+   "source": "https://www.robertbloch.net/uploads/1/4/5/4/145484317/sea-kissed-cover.png",
+   "year": 1945,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Skeleton in the Closet and Other Stories": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-skeleton-in-the-closet-and-other-stories-hardcover.jpg",
+   "source": "https://openlibrary.org/isbn/9781596061224",
+   "year": 2008,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::Such Stuff As Screams Are Made of": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-such-stuff-as-screams-are-made-of-paperback.jpg",
+   "source": "https://www.robertbloch.net/uploads/1/4/5/4/145484317/such-stuff-cover-2.png",
+   "year": 1979,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Tales in a Jugular Vein": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-tales-in-a-jugular-vein-paperback.jpg",
+   "source": "https://jwkbooks.cdn.bibliopolis.com/pictures/18334.jpg?width=1200&height=1600&fit=bounds&v=1417034500",
+   "year": 1965,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Terror in the Night and Other Stories": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-terror-in-the-night-and-other-stories-paperback.jpg",
+   "source": "https://jwkbooks.cdn.bibliopolis.com/pictures/7818_2.jpg?width=1200&height=1600&fit=bounds&v=1417034500",
+   "year": 1958,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::The Best of Robert Bloch": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-the-best-of-robert-bloch-paperback.jpg",
+   "source": "https://openlibrary.org/isbn/034525757X",
+   "year": 1977,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::The Devil with You!": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-the-devil-with-you-hardcover.jpg",
+   "source": "https://jwkbooks.cdn.bibliopolis.com/pictures/35117.jpg?width=1200&height=1600&fit=bounds&v=1681493500",
+   "year": 1999,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::The Fear Planet and Other Unusual Destinations": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-the-fear-planet-and-other-unusual-destinations-hardcover.jpg",
+   "source": "https://openlibrary.org/isbn/9781596060050",
+   "year": 2005,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::The King of Terrors": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-the-king-of-terrors-hardcover.jpg",
+   "source": "https://openlibrary.org/isbn/0892960299",
+   "year": 1977,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::The Living Demons": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-the-living-demons-paperback.jpg",
+   "source": "https://www.robertbloch.net/uploads/1/4/5/4/145484317/living-demons-cover.png",
+   "year": 1967,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::The Opener of the Way": [
+  {
+   "format": "hardcover",
+   "file": "robert-bloch-the-opener-of-the-way-hardcover.jpg",
+   "source": "https://www.robertbloch.net/uploads/1/4/5/4/145484317/opener-of-the-way-cover.png",
+   "year": 1945,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert Bloch::The Skull of the Marquis de Sade": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-the-skull-of-the-marquis-de-sade-paperback.jpg",
+   "source": "https://www.robertbloch.net/uploads/1/4/5/4/145484317/skull.png",
+   "year": 1965,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Twilight Zone: The Movie": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-twilight-zone-the-movie-paperback.jpg",
+   "source": "https://archive.org/download/twilightzonemovi0000bloc/__ia_thumb.jpg",
+   "year": 1983,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert Bloch::Yours Truly, Jack the Ripper": [
+  {
+   "format": "paperback",
+   "file": "robert-bloch-yours-truly-jack-the-ripper-paperback.jpg",
+   "source": "https://www.robertbloch.net/uploads/1/4/5/4/145484317/yours-1962.png",
+   "year": 1962,
+   "label": "Mass Market"
+  }
+ ]
+});

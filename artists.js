@@ -3627,3 +3627,159 @@ Object.assign(coverArtists,{"richard-laymon-madman-stan-and-other-stories-hardco
 Object.assign(coverArtists, {"richard-matheson-i-am-legend-paperback.jpg":[["Stanley Meltzoff","https://www.isfdb.org/cgi-bin/pl.cgi?117421","illustration"]],"richard-matheson-i-am-legend-hardcover.jpg":[["Jack Gaughan","https://www.abaa.org/book/1718318223","jacket illustration"]],"richard-matheson-hell-house-hardcover.jpg":[["Paula Silver","https://www.isfdb.org/cgi-bin/title.cgi?9536","jacket illustration"]],"richard-matheson-earthbound-hardcover.jpg":[["Darrell K. Sweet","https://www.isfdb.org/cgi-bin/title.cgi?16516","illustration"]],"richard-matheson-journal-of-the-gun-years-hardcover.jpg":[["Bob Silverman","https://www.isfdb.org/cgi-bin/title.cgi?9537","jacket illustration"]],"richard-matheson-the-gun-fight-hardcover.jpg":[["Bob Silverman","https://www.isfdb.org/cgi-bin/title.cgi?1074385","jacket illustration"]],"richard-matheson-shadow-on-the-sun-hardcover.jpg":[["Bob Silverman","https://www.isfdb.org/cgi-bin/title.cgi?7244","jacket illustration"]],"richard-matheson-7-steps-to-midnight-hardcover.jpg":[["Joe Curcio","https://www.isfdb.org/cgi-bin/title.cgi?16512","illustration"]],"richard-matheson-now-you-see-it-hardcover.jpg":[["Roger Loveless","https://www.isfdb.org/cgi-bin/ea.cgi?531","illustration"]],"richard-matheson-hunted-past-reason-hardcover.jpg":[["Gregory Manchess","https://www.isfdb.org/cgi-bin/ea.cgi?531","illustration"]],"richard-matheson-nightmare-at-20000-feet-hardcover.jpg":[["Gregory Manchess","https://www.isfdb.org/cgi-bin/ea.cgi?531","illustration"]],"richard-matheson-abu-and-the-7-marvels-hardcover.jpg":[["William Stout","https://www.gauntletpress.com/product/abu-and-the-7-marvels/","illustration"]],"richard-matheson-come-fygures-come-shadowes-hardcover.jpg":[["Michael Bayouth","https://www.isfdb.org/cgi-bin/ea.cgi?531","illustration"]],"richard-matheson-hunger-and-thirst-hardcover.jpg":[["Harry O. Morris","https://www.gauntletpress.com/product/hunger-and-thirst/","jacket illustration"]],"richard-matheson-camp-pleasant-hardcover.jpg":[["Harry O. Morris","https://www.cemeterydance.com/camp-pleasant.html","illustration"]],"richard-matheson-darker-places-hardcover.jpg":[["Harry O. Morris","https://www.isfdb.org/cgi-bin/ea.cgi?531","illustration"]],"richard-matheson-matheson-uncollected-volume-one-hardcover.jpg":[["Harry O. Morris","https://www.isfdb.org/cgi-bin/ea.cgi?531","illustration"]],"richard-matheson-matheson-uncollected-volume-two-hardcover.jpg":[["Harry O. Morris","https://www.isfdb.org/cgi-bin/ea.cgi?531","illustration"]],"richard-matheson-the-link-hardcover.jpg":[["Harry O. Morris","https://www.isfdb.org/cgi-bin/ea.cgi?531","illustration"]],"richard-matheson-woman-paperback.jpg":[["Harry O. Morris","https://www.isfdb.org/cgi-bin/ea.cgi?531","illustration"]],"richard-matheson-backteria-paperback.jpg":[["Harry O. Morris","https://www.isfdb.org/cgi-bin/ea.cgi?531","illustration"]],"richard-matheson-off-beat-hardcover.jpg":[["Gail Cross","https://www.isfdb.org/cgi-bin/ea.cgi?531","illustration"]],"richard-matheson-the-best-of-richard-matheson-paperback.jpg":[["Daniel Danger","https://www.isfdb.org/cgi-bin/ea.cgi?531","illustration"]],"richard-matheson-other-kingdoms-hardcover.jpg":[["Trevillion Images","https://www.isfdb.org/cgi-bin/ea.cgi?531","cover photograph"]],"richard-matheson-other-kingdoms-paperback.jpg":[["Trevillion Images","https://www.isfdb.org/cgi-bin/ea.cgi?531","cover photograph"]]});
 
 Object.assign(coverArtists, {"robert-mccammon-baal-hardcover.jpg": [["Tomislav Tikulin", "https://www.isfdb.org/cgi-bin/title.cgi?625", "illustration"]], "robert-mccammon-the-night-boat-paperback.jpg": [["John Alvin", "https://www.isfdb.org/cgi-bin/title.cgi?621", "illustration"]], "robert-mccammon-they-thirst-hardcover.jpg": [["Charles Lang", "https://www.isfdb.org/cgi-bin/title.cgi?620", "illustration"], ["Wendy Lang", "https://www.isfdb.org/cgi-bin/title.cgi?620", "illustration"]], "robert-mccammon-mystery-walk-hardcover.jpg": [["Sonja Lamut", "https://www.isfdb.org/cgi-bin/title.cgi?622", "illustration"], ["Nenad Jakesevic", "https://www.isfdb.org/cgi-bin/title.cgi?622", "illustration"]], "robert-mccammon-ushers-passing-hardcover.jpg": [["Wendell Minor", "https://www.isfdb.org/cgi-bin/title.cgi?619", "illustration"]], "robert-mccammon-stinger-hardcover.jpg": [["Les Edwards", "https://books.google.com/books?vid=ISBN9781596064911", "illustration"]], "robert-mccammon-the-wolfs-hour-hardcover.jpg": [["Vincent Chong", "https://www.publishersweekly.com/9781596063150", "illustration"]], "robert-mccammon-blue-world-paperback.jpg": [["Jim Warren", "https://books.google.com/books?vid=ISBN9780671695187", "illustration"]], "robert-mccammon-mine-hardcover.jpg": [["Tom Hallman", "https://locusmag.com/index/b311.htm", "illustration"]], "robert-mccammon-gone-south-paperback.jpg": [["Gerber Studio", "https://www.isfdb.org/cgi-bin/title.cgi?623", "illustration"]], "robert-mccammon-mister-slaughter-hardcover.jpg": [["Vincent Chong", "https://www.Publishersweekly.com/9781596062764", "illustration"]], "robert-mccammon-the-five-hardcover.jpg": [["Vincent Chong", "https://www.publishersweekly.com/9781596063419", "illustration"]], "robert-mccammon-the-hunter-from-the-woods-hardcover.jpg": [["Vincent Chong", "https://www.publishersweekly.com/9781596065369", "illustration"]], "robert-mccammon-i-travel-by-night-hardcover.jpg": [["Michael Whelan", "https://www.Publishersweekly.com/9781596065376", "illustration"]], "robert-mccammon-the-river-of-souls-hardcover.jpg": [["Vincent Chong", "https://www.publishersweekly.com/9781596066304", "illustration"]], "robert-mccammon-cardinal-black-hardcover.jpg": [["Vincent Chong", "https://www.biblio.com/book/cardinal-black-mccammon-robert/d/1241112239", "illustration"]], "robert-mccammon-the-king-of-shadows-hardcover.jpg": [["Vincent Chong", "https://www.robertmccammon.com/category/the-king-of-shadows/", "illustration"]], "robert-mccammon-seven-shades-of-evil-hardcover.jpg": [["Vincent Chong", "https://www.robertmccammon.com/category/seven-shades-of-evil/", "illustration"]], "robert-mccammon-leviathan-hardcover.jpg": [["Vincent Chong", "https://www.robertmccammon.com/category/leviathan/page/2/", "illustration"]]});
+Object.assign(coverArtists, {
+ "robert-bloch-psycho-hardcover.jpg": [
+  [
+   "Tony Palladino",
+   "https://www.isfdb.org/cgi-bin/title.cgi?10471+2",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-the-will-to-kill-paperback.jpg": [
+  [
+   "Rafael DeSoto",
+   "https://people.uncw.edu/smithms/mystery_singles.html",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-terror-paperback.jpg": [
+  [
+   "Jerry Podwil",
+   "https://www.isfdb.org/cgi-bin/publisher_one_author.cgi?81+152",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-the-star-stalker-paperback.jpg": [
+  [
+   "Mort Engel",
+   "https://www.blindhorsebooks.com/searchResults.php?action=browse&category_id=526&orderBy=author&recordsLength=25&view=list&p=5",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-firebug-paperback.jpg": [
+  [
+   "Leo and Diane Dillon",
+   "https://sf-encyclopedia.com/entry/bloch_robert",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-sneak-preview-paperback.jpg": [
+  [
+   "John Holmes",
+   "https://paperbackpalette.blogspot.com/2022/10/my-favorite-lovecraft-artist.html",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-strange-eons-hardcover.jpg": [
+  [
+   "Richard Powers",
+   "https://archive.org/stream/FantasyNewsletter04V01n04197809/Fantasy%20Newsletter%20%2304%20v01n04%20%5B1978-09%5D_djvu.txt",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-the-night-of-the-ripper-hardcover.jpg": [
+  [
+   "Vito DeVito",
+   "https://sf-encyclopedia.com/entry/bloch_robert",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-lori-hardcover.jpg": [
+  [
+   "Jim Thiesen",
+   "https://sf-encyclopedia.com/entry/bloch_robert",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-blood-runs-cold-hardcover.jpg": [
+  [
+   "Tony Palladino",
+   "https://www.isfdb.org/cgi-bin/title.cgi?62335",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-bogey-men-paperback.jpg": [
+  [
+   "John Schoenherr",
+   "https://www.isfdb.org/cgi-bin/ea.cgi?152",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-cold-chills-hardcover.jpg": [
+  [
+   "One Plus One Studio",
+   "https://www.isfdb.org/cgi-bin/title.cgi?62352",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-dragons-and-nightmares-hardcover.jpg": [
+  [
+   "David Prosser",
+   "https://www.isfdb.org/cgi-bin/title.cgi?67604",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-horror-7-paperback.jpg": [
+  [
+   "Robert Maguire",
+   "https://www.isfdb.org/cgi-bin/title.cgi?59529",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-house-of-the-hatchet-paperback.jpg": [
+  [
+   "Anthony Roberts",
+   "https://www.isfdb.org/cgi-bin/ea.cgi?152",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-mysteries-of-the-worm-paperback.jpg": [
+  [
+   "Tom Barber",
+   "https://www.isfdb.org/cgi-bin/ea.cgi?152",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-out-of-the-mouths-of-graves-hardcover.jpg": [
+  [
+   "Paul Stinson",
+   "https://www.isfdb.org/cgi-bin/ea.cgi?152",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-pleasant-dreams-nightmares-hardcover.jpg": [
+  [
+   "Gary Gore",
+   "https://www.isfdb.org/cgi-bin/ea.cgi?152",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-such-stuff-as-screams-are-made-of-paperback.jpg": [
+  [
+   "Howard Koslow",
+   "https://www.isfdb.org/cgi-bin/pl.cgi?33701",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-tales-in-a-jugular-vein-paperback.jpg": [
+  [
+   "Jack Gaughan",
+   "https://www.isfdb.org/cgi-bin/ea.cgi?152",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-the-opener-of-the-way-hardcover.jpg": [
+  [
+   "Ronald Clyne",
+   "https://www.isfdb.org/cgi-bin/title.cgi?59529",
+   "illustration"
+  ]
+ ],
+ "robert-bloch-the-skull-of-the-marquis-de-sade-paperback.jpg": [
+  [
+   "Martin Pickwick",
+   "https://www.isfdb.org/cgi-bin/title.cgi?65036",
+   "illustration"
+  ]
+ ]
+});
