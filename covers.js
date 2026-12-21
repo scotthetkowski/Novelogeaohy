@@ -10497,3 +10497,290 @@ Object.assign(bookCovers, {
 "Richard Matheson::The Best of Richard Matheson": [{"file":"richard-matheson-the-best-of-richard-matheson-paperback.jpg","format":"paperback","label":"Paperback","year":2017,"source":"https://pictures.abebooks.com/isbn/9780143130178-us.jpg","detail":"Penguin Classics trade paperback · Daniel Danger cover · no mass market exists"}],
 "Richard Matheson::The Shrinking Man": [{"file":"richard-matheson-the-shrinking-man-hardcover.jpg","format":"hardcover","label":"Hardcover","year":1979,"source":"https://pictures.abebooks.com/isbn/9780839825470-us.jpg","detail":"Gregg Press · binding · issued without a dust jacket"}]
 });
+
+Object.assign(bookCovers, {
+ "Robert McCammon::Baal": [
+  {
+   "format": "paperback",
+   "file": "robert-mccammon-baal-paperback.jpg",
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?625",
+   "year": 1978,
+   "label": "Mass Market"
+  },
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-baal-hardcover.jpg",
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?625",
+   "year": 2011,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::Bethany's Sin": [
+  {
+   "format": "paperback",
+   "file": "robert-mccammon-bethanys-sin-paperback.jpg",
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?624",
+   "year": 1980,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert McCammon::The Night Boat": [
+  {
+   "format": "paperback",
+   "file": "robert-mccammon-the-night-boat-paperback.jpg",
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?621",
+   "year": 1980,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert McCammon::They Thirst": [
+  {
+   "format": "paperback",
+   "file": "robert-mccammon-they-thirst-paperback.jpg",
+   "source": "https://en.wikipedia.org/wiki/They_Thirst",
+   "year": 1981,
+   "label": "Mass Market"
+  },
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-they-thirst-hardcover.jpg",
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?620",
+   "year": 1991,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::Mystery Walk": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-mystery-walk-hardcover.jpg",
+   "source": "https://en.wikipedia.org/wiki/Mystery_Walk_(novel)",
+   "year": 1983,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "robert-mccammon-mystery-walk-paperback.jpg",
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?622",
+   "year": 1984,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert McCammon::Usher's Passing": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-ushers-passing-hardcover.jpg",
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?619",
+   "year": 1984,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::Stinger": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-stinger-hardcover.jpg",
+   "source": "https://books.google.com/books?vid=ISBN9781596064911",
+   "year": 2015,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::The Wolf's Hour": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-the-wolfs-hour-hardcover.jpg",
+   "source": "https://www.publishersweekly.com/9781596063150",
+   "year": 2010,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::Blue World": [
+  {
+   "format": "paperback",
+   "file": "robert-mccammon-blue-world-paperback.jpg",
+   "source": "https://books.google.com/books?vid=ISBN9780671695187",
+   "year": 1990,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert McCammon::Mine": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-mine-hardcover.jpg",
+   "source": "https://en.wikipedia.org/wiki/Mine_(novel)",
+   "year": 1990,
+   "label": "Hardcover"
+  },
+  {
+   "format": "paperback",
+   "file": "robert-mccammon-mine-paperback.jpg",
+   "source": "https://locusmag.com/index/b311.htm",
+   "year": 1991,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert McCammon::Gone South": [
+  {
+   "format": "paperback",
+   "file": "robert-mccammon-gone-south-paperback.jpg",
+   "source": "https://www.isfdb.org/cgi-bin/title.cgi?623",
+   "year": 1993,
+   "label": "Mass Market"
+  }
+ ],
+ "Robert McCammon::Speaks the Nightbird": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-speaks-the-nightbird-hardcover.jpg",
+   "source": "https://www.Publishersweekly.com/9781880216620",
+   "year": 2002,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::The Queen of Bedlam": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-the-queen-of-bedlam-hardcover.jpg",
+   "source": "https://www.publishersweekly.com/9781416551119",
+   "year": 2007,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::Mister Slaughter": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-mister-slaughter-hardcover.jpg",
+   "source": "https://cdn11.bigcommerce.com/s-65f8qukrjx/images/stencil/500x659/products/6487/7706/1mister_slaughter_1__48016.1687451121.jpg",
+   "year": 2010,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::The Five": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-the-five-hardcover.jpg",
+   "source": "https://cdn11.bigcommerce.com/s-65f8qukrjx/images/stencil/500x659/products/6496/17131/McCammon_The_Five_cover__67471.1687451116.jpg",
+   "year": 2011,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::The Hunter from the Woods": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-the-hunter-from-the-woods-hardcover.jpg",
+   "source": "https://cdn11.bigcommerce.com/s-65f8qukrjx/images/stencil/500x659/products/6481/17125/McCammon_The_Hunter_from_the_Woods_cover__26650.1687451117.jpg",
+   "year": 2011,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::The Providence Rider": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-the-providence-rider-hardcover.jpg",
+   "source": "https://cdn11.bigcommerce.com/s-65f8qukrjx/images/stencil/500x659/products/6489/17128/McCammon_The_Providence_Rider_cover__20862.1687451124.jpg",
+   "year": 2012,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::I Travel by Night": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-i-travel-by-night-hardcover.jpg",
+   "source": "https://cdn11.bigcommerce.com/s-65f8qukrjx/images/stencil/500x659/products/6482/17127/McCammon_I_Travel_by_Night_cover__32635.1687451118.jpg",
+   "year": 2013,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::The River of Souls": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-the-river-of-souls-hardcover.jpg",
+   "source": "https://cdn11.bigcommerce.com/s-65f8qukrjx/images/stencil/500x659/products/6491/7712/the_river_of_souls_by_robert_mccammon_3__89278.1687451112.jpg",
+   "year": 2014,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::The Border": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-the-border-hardcover.jpg",
+   "source": "https://cdn11.bigcommerce.com/s-65f8qukrjx/images/stencil/500x659/products/6495/17130/McCammon_The_Border_cover__96818.1687451115.jpg",
+   "year": 2015,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::Freedom of the Mask": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-freedom-of-the-mask-hardcover.jpg",
+   "source": "https://cdn11.bigcommerce.com/s-65f8qukrjx/images/stencil/500x659/products/6479/7696/freedom_of_the_mask_design_500_739__46822.1687451115.jpg",
+   "year": 2016,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::I Travel by Night 2: Last Train from Perdition": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-i-travel-by-night-2-last-train-from-perdition-hardcover.jpg",
+   "source": "https://cdn11.bigcommerce.com/s-65f8qukrjx/images/stencil/500x659/products/6483/7700/last_train_from_perdition_by_robert_mccammon__83736.1687451119.jpg",
+   "year": 2016,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::The Listener": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-the-listener-hardcover.jpg",
+   "source": "https://www.cemeterydance.com/mm5/graphics/00000001/mccammon03THC.jpg",
+   "year": 2018,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::Cardinal Black": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-cardinal-black-hardcover.jpg",
+   "source": "https://www.cemeterydance.com/mm5/graphics/00000001/mccammon04.jpg",
+   "year": 2019,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::A Little Amber Book of Wicked Shots": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-a-little-amber-book-of-wicked-shots-hardcover.jpg",
+   "source": "https://www.robertmccammon.com/wordpress/wp-content/uploads/2020/04/Little-Amber-Book.png",
+   "year": 2020,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::The King of Shadows": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-the-king-of-shadows-hardcover.jpg",
+   "source": "https://www.robertmccammon.com/images/king_15_hc.jpg",
+   "year": 2022,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::Seven Shades of Evil": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-seven-shades-of-evil-hardcover.jpg",
+   "source": "https://www.robertmccammon.com/images/seven_10_hc.jpg",
+   "year": 2023,
+   "label": "Hardcover"
+  }
+ ],
+ "Robert McCammon::Leviathan": [
+  {
+   "format": "hardcover",
+   "file": "robert-mccammon-leviathan-hardcover.jpg",
+   "source": "https://www.robertmccammon.com/images/leviathan_10_hc.jpg",
+   "year": 2024,
+   "label": "Hardcover"
+  }
+ ]
+});
+
+// McCammon paperback additions (merged with the hardcover entries above)
+bookCovers["Robert McCammon::Speaks the Nightbird"].push({"format": "paperback", "file": "robert-mccammon-speaks-the-nightbird-paperback.jpg", "source": "https://www.thriftbooks.com/w/speaks-the-nightbird-v2-evil-unveiled-matthew-corbett-12_robert-mccammon/259694/", "year": 2003, "label": "Mass Market"});
+bookCovers["Robert McCammon::The Five"].push({"format": "paperback", "file": "robert-mccammon-the-five-paperback.jpg", "source": "https://images.macmillan.com/folio-assets/macmillan_us_frontbookcovers_1000H/9780765370266.jpg", "year": 2013, "label": "Mass Market"});
