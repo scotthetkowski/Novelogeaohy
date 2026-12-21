@@ -476,8 +476,9 @@ header p{font-size:calc(1rem / var(--type-scale, 1))}
 .spotlight-author-link{font-weight:700}
 #homeSpotlight{padding:0;border:0;background:transparent;box-shadow:none}
 #homeSpotlight > h3{margin:0 0 10px}
-.spotlight-controls{display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap}
-.spotlight-controls button{padding:8px 14px;font-size:0.875rem;cursor:pointer}
+.spotlight-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;align-items:stretch;margin-top:12px}
+.spotlight-controls button{width:100%;min-width:0;box-sizing:border-box;padding:8px 6px;font-size:0.875rem;cursor:pointer;text-align:center}
+.spotlight-controls button+button{border-left:0}
 .spotlight-position{font-size:0.8125rem;color:var(--bookshop-muted,#6b574a)}
 @media(max-width:600px){.spotlight-grid{grid-template-columns:1fr}.spotlight-media figure,.spotlight-entry{flex-basis:92px}.spotlight-media .portrait-print,.spotlight-entry img{width:92px}}
 @media(prefers-reduced-motion:reduce){.spotlight-entry img{transition:none}.spotlight-entry:hover img{transform:none}}
@@ -2102,8 +2103,7 @@ function renderHomeSpotlight(){
  prev.onclick=()=>{spotlightIndex--;renderHome()};
  const next=el('button','Next spotlight');next.type='button';
  next.onclick=()=>{spotlightIndex++;renderHome()};
- const all=routeLink('All spotlights','?view=spotlights');all.className='spotlight-author-link';
- controls.append(prev,el('span',(spotlightIndex+1)+' of '+spots.length+' · rotates daily','spotlight-position'),next,all);
+ controls.append(prev,next);
  target.append(controls);
  return spots[spotlightIndex].author;
 }
