@@ -30,7 +30,7 @@ function collectorCommunity(client, account) {
   function bookLabel(id) {const b=bookInfo(id);return b.title+(b.author?' — '+b.author:'');}
   // Use paperback-era artwork already cataloged for this work, not a generic book image.
   function bookThumbnail(id) {
-    const frame=node('span','','community-book-thumb');frame.setAttribute('aria-hidden','true');
+    const frame=routeLink('',bookURL(id));frame.classList.add('community-book-thumb');frame.setAttribute('aria-label','View '+bookInfo(id).title);
     const work=books.get(shelfId(id));
     const rank=photo=>photo.format==='paperback'?(/mass[\s-]*market/i.test(photo.label||'')?0:/trade/i.test(photo.label||'')?1:2):3;
     const covers=work&&typeof firstEditionCovers==='function'?firstEditionCovers(key(work.a,work.b)).slice().sort((a,b)=>rank(a)-rank(b)||a.year-b.year):[];
