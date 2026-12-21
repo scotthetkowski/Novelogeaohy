@@ -15,7 +15,7 @@ function collectorCommunity(client, account) {
   const columns = 'user_id,username,bio,favorite_authors,avatar,profile_public,shelf_public,wants_public,showcase_public';
   let revision = 0, filter = '', followingOnly = false, offset = 0, lastUser = null;
   const expanded = new Set();
-  const profileHref = name => '?view=collectors&collector='+encodeURIComponent(name);
+  const profileHref = name => '?view=directory&collector='+encodeURIComponent(name);
   const isPhoto = src => typeof src === 'string' && /^data:image\/jpeg;base64,[A-Za-z0-9+/]+=*$/.test(src);
   const node = (tag, text='', cls='') => el(tag,text,cls);
   const btn = (text, action) => {const b=node('button',text); b.type='button'; b.onclick=action; return b;};
@@ -67,14 +67,14 @@ function collectorCommunity(client, account) {
     group('Collected Formats',counts.length?counts:[['Unspecified',unique.length]].filter(x=>x[1]));
     block.append(grid);note(block,'Genres can overlap. Format counts reflect recorded format tags; untagged works are unspecified.');parent.append(block);
   }
-  let sharedShelfOrder='az', privateWantOrder='az', sharedWantOrder='az';
-  function bookSortControl(parent, label, value) {
-    const toolbar=node('label','Sort Books','community-shelf-sort');
+  let sharedShelfOrder='az', privateWantOrder='asc', sharedWantOrder='az';
+  function bookSortControl(parent, label, value, simple=false) {
+    const toolbar=simple?node('div','','bar'):node('label','Sort Books','community-shelf-sort');
     const order=node('select');order.setAttribute('aria-label',label);
     for(const [value,label] of [['asc','Oldest First'],['desc','Newest First'],['az','Title A–Z'],['za','Title Z–A']]){
       const option=node('option',label);option.value=value;order.append(option);
     }
-    order.value=value;toolbar.append(order);parent.append(toolbar);return order;
+    order.value=value;if(simple)order.className='want-list-sort';toolbar.append(order);parent.append(toolbar);return order;
   }
   function compareBooks(a,b,order) {
     const year=b=>Number.isFinite(Number(b.year))&&Number(b.year)>0?Number(b.year):null;
@@ -97,7 +97,7 @@ function collectorCommunity(client, account) {
   function wantsList(parent, rows, remove) {
     const entries=knownRows(rows).map(row=>({id:row.book_id,...bookInfo(row.book_id),row}));
     if(!entries.length){note(parent,'No wants listed.');return}
-    const order=bookSortControl(parent,remove?'Sort My Want List':'Sort Shared Want List',remove?privateWantOrder:sharedWantOrder);
+    const order=bookSortControl(parent,remove?'Sort My Want List':'Sort Shared Want List',remove?privateWantOrder:sharedWantOrder,Boolean(remove&&page==='wantlist'));
     const list=node('div','','community-list community-wants');parent.append(list);
     function draw(){
       if(remove)privateWantOrder=order.value;else sharedWantOrder=order.value;
@@ -210,7 +210,7 @@ function collectorCommunity(client, account) {
     }catch(error){if(revision===rev)loading.textContent='Collector tools could not be loaded. Refresh to retry.';}
   }
   async function directory(parent,user,rev) {
-    const panel=section('Collector Directory',parent);note(panel,'Find public collector profiles, share collections, and discover books. Private profiles do not appear here.');
+    const panel=node('section');parent.append(panel);note(panel,'Find public collector profiles, share collections, and discover books. Private profiles do not appear here.');
     const tools=node('div','','community-actions');const search=input('search',24,'Search Usernames');search.value=filter;search.setAttribute('aria-label','Search Collector Usernames');
     const form=node('form','','community-search');form.append(search);const find=node('button','Search');find.type='submit';form.append(find);form.onsubmit=e=>{e.preventDefault();filter=search.value.trim().toLowerCase();offset=0;void refresh()};tools.append(form);
     if(user){const toggle=btn(followingOnly?'Show All Collectors':'Show Following',()=>{followingOnly=!followingOnly;offset=0;void refresh()});tools.append(toggle)}panel.append(tools);
@@ -230,7 +230,7 @@ function collectorCommunity(client, account) {
     }catch(error){if(revision===rev){list.replaceChildren();note(list,'Collector directory unavailable. Refresh to retry.')}}
   }
   async function publicProfile(parent,handle,user,rev) {
-    parent.append(routeLink('All Collectors','?view=collectors'));const shell=node('section','','community-section');parent.append(shell);
+    parent.append(routeLink('Collector Directory','?view=directory'));const shell=node('section','','community-section');parent.append(shell);
     note(shell,'Loading profile…');
     try{
       if(!/^[a-z0-9_]{3,24}$/.test(handle))throw Error('Invalid username');
@@ -247,7 +247,6 @@ function collectorCommunity(client, account) {
     }catch(error){if(revision===rev){shell.replaceChildren();note(shell,'This profile could not be loaded. Return to the directory or refresh.')}}
   }
   async function privateWantPage(parent,user,rev) {
-    const back=routeLink('My Account','?view=collectors');back.className='back-link';parent.append(back);
     if(!user){
       if(window.collectionSession?.())note(parent,window.collectionLoading?.()?'Loading your want list…':'Use Retry Sync to restore your account.');
       else {note(parent,'Sign in to view your want list.');parent.append(btn('Sign In / Register',()=>$('accountOpen').click()));}
@@ -259,20 +258,19 @@ function collectorCommunity(client, account) {
       if(revision!==rev||account()?.id!==uid)return;
       const wants=knownRows(rows);
       loading.remove();
-      note(parent,wants.length+(wants.length===1?' wanted work':' wanted works'));
+      parent.append(node('div',wants.length+(wants.length===1?' wanted work':' wanted works'),'muted'));
       wantsList(parent,wants,id=>void mutate(rev,uid,async()=>{await get(client.from('collector_wants').delete().eq('user_id',uid).eq('book_id',id));window.collectionUpdateWanted?.(uid,id,false)},'Want removed.'));
     }catch(error){if(revision===rev){loading.textContent='Your want list could not be loaded.';parent.append(btn('Retry',()=>void refresh(true)))}}
   }
   async function refresh(keepMessage=false) {
-    const rev=++revision;if(page!=='collectors'&&page!=='wantlist'){root.replaceChildren();message.textContent='';return}
+    const rev=++revision;if(page!=='collectors'&&page!=='wantlist'&&page!=='directory'){root.replaceChildren();message.textContent='';return}
     const user=account(),uid=user?.id||null;
     if(uid!==lastUser){followingOnly=false;offset=0;expanded.clear();lastUser=uid}
     root.replaceChildren();if(!keepMessage)message.textContent='';
     if(page==='wantlist'){await privateWantPage(root,user,rev);return}
     const handle=new URLSearchParams(location.search).get('collector');
-    if(handle){await publicProfile(root,handle,user,rev);return}
+    if(page==='directory'){if(handle)await publicProfile(root,handle,user,rev);else await directory(root,user,rev);return}
     if(user)void privateTools(root,user,rev);else {const guestTools=collectorTools(root);if(window.collectionSession?.()){note(guestTools,window.collectionLoading?.()?'Loading your saved collection…':'Your account is signed in. Use Retry Sync to restore your collection.');}else {const controls=node('div','','community-actions');controls.append(btn('Sign In to Use Collector Tools',()=>$('accountOpen').click()));guestTools.append(controls);note(guestTools,'Join Novelography to save your bookshelf across devices, manage your want list, share photographs, and follow collectors. Browsing the catalog and public profiles is open to everyone.');}}
-    await directory(root,user,rev);
   }
   return refresh;
 }
