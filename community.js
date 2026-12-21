@@ -175,12 +175,11 @@ function collectorCommunity(client, account) {
     const shelfControls=node('div','','community-actions');shelfControls.append(routeLink('My Bookshelf','?view=bookshelf'));share.append(shelfControls);
     const loading=node('p','Loading your collection tools…','muted');holder.append(loading);
     try {
-      const [p,rawOwnedRows,snapshot,rawWants,photos,submissions]=await Promise.all([
+      const [p,rawOwnedRows,snapshot,rawWants,submissions]=await Promise.all([
         get(client.from('collector_profiles').select(columns).eq('user_id',uid).maybeSingle()),
         pages(()=>client.from('bookshelves').select('book_id,format').eq('user_id',uid).eq('owned',true).order('book_id')),
         get(client.from('shared_shelves').select('book_ids,format_counts,published_at').eq('user_id',uid).maybeSingle()),
         pages(()=>client.from('collector_wants').select('book_id,edition').eq('user_id',uid).order('book_id')),
-        get(client.from('collector_showcases').select('id,title,caption,photo').eq('user_id',uid).order('created_at',{ascending:false}).limit(30)),
         get(client.from('collector_contributions').select('id,kind,title,status,created_at').eq('user_id',uid).order('created_at',{ascending:false}).limit(100))
       ]);
       if(revision!==rev||account()?.id!==uid)return;
@@ -206,11 +205,10 @@ function collectorCommunity(client, account) {
       note(share,snapshot?'Last shared snapshot: '+snapshotCount+(snapshotCount===1?' work':' works')+(snapshot.published_at?' · '+new Date(snapshot.published_at).toLocaleDateString():'')+'. Updates are manual.':'No snapshot published.');
       if(p?.profile_public&&p.shelf_public){share.append(btn('Publish Current Bookshelf Snapshot',()=>{if(confirm('Publish all '+ownedRows.length+' currently owned catalog titles and format totals? Private notes and email will not be shared.'))void mutate(rev,uid,()=>get(client.rpc('publish_collector_shelf')),'Public bookshelf updated.')}))}
       const show=details(holder,'Collection Showcase');
+      const showActions=node('div','','community-actions');showActions.append(routeLink('My Showcase','?view=showcase'));show.append(showActions);
       note(show,p?.profile_public&&p.showcase_public?'Your showcase photos are publicly visible. Share only images you are comfortable making public.':'Photos remain private unless you enable showcase sharing in your profile.');
       const {f:sf,submit:ss}=guardedForm(show,'Add Photograph',async()=>{const photo=await photoData(file.files[0]);if(!photo)throw Error('Choose a photograph.');if(revision!==rev||account()?.id!==uid)return;await get(client.from('collector_showcases').insert({user_id:uid,title:stitle.value.trim(),caption:caption.value.trim(),photo}))},rev,uid);
       const stitle=label(sf,'Title',input('text',100,'e.g. Vintage paperback collection'));stitle.required=true;const caption=label(sf,'Caption (Optional)',area(500));const file=label(sf,'Your Own Photo',input('file',0));file.accept='image/jpeg,image/png,image/webp';file.required=true;sf.append(ss);
-      gallery(show,photos,id=>{if(confirm('Remove this photograph?'))void mutate(rev,uid,()=>get(client.from('collector_showcases').delete().eq('user_id',uid).eq('id',id)),'Photograph removed.')});
-      if(photos.length===30)note(show,'Showing your most recent 30 photos.');
       const contrib=details(holder,'Contribute to the Catalog');
       note(contrib,'Submit missing cover artwork, publication details, or corrections for editorial review. Nothing is automatically published.');
       const {f:cf,submit:cs}=guardedForm(contrib,'Submit for Review',async()=>{
@@ -302,13 +300,29 @@ function collectorCommunity(client, account) {
       }else note(editor,'Add books to your bookshelf to record collected formats.');
     }catch(error){if(revision===rev){loading.textContent='Collection statistics could not be loaded.';parent.append(btn('Retry',()=>void refresh(true)))}}
   }
+  async function privateShowcasePage(parent,user,rev) {
+    if(!user){
+      if(window.collectionSession?.())note(parent,window.collectionLoading?.()?'Loading your showcase…':'Use Retry Sync to restore your account.');
+      else {note(parent,'Sign in to view your collection showcase.');parent.append(btn('Sign In / Register',()=>$('accountOpen').click()));}
+      return;
+    }
+    const uid=user.id,loading=node('p','Loading your showcase…','muted');parent.append(loading);
+    try{
+      const photos=await get(client.from('collector_showcases').select('id,title,caption,photo').eq('user_id',uid).order('created_at',{ascending:false}).limit(30));
+      if(revision!==rev||account()?.id!==uid)return;
+      loading.remove();
+      gallery(parent,photos,id=>{if(confirm('Remove this photograph?'))void mutate(rev,uid,()=>get(client.from('collector_showcases').delete().eq('user_id',uid).eq('id',id)),'Photograph removed.')});
+      if(photos.length===30)note(parent,'Showing your most recent 30 photos.');
+    }catch(error){if(revision===rev){loading.textContent='Your showcase could not be loaded.';parent.append(btn('Retry',()=>void refresh(true)))}}
+  }
   async function refresh(keepMessage=false) {
-    const rev=++revision;if(page!=='collectors'&&page!=='wantlist'&&page!=='statistics'&&page!=='directory'){root.replaceChildren();message.textContent='';return}
+    const rev=++revision;if(page!=='collectors'&&page!=='wantlist'&&page!=='statistics'&&page!=='showcase'&&page!=='directory'){root.replaceChildren();message.textContent='';return}
     const user=account(),uid=user?.id||null;
     if(uid!==lastUser){followingOnly=false;offset=0;expanded.clear();lastUser=uid}
     root.replaceChildren();if(!keepMessage)message.textContent='';
     if(page==='wantlist'){await privateWantPage(root,user,rev);return}
     if(page==='statistics'){await privateStatisticsPage(root,user,rev);return}
+    if(page==='showcase'){await privateShowcasePage(root,user,rev);return}
     const handle=new URLSearchParams(location.search).get('collector');
     if(page==='directory'){if(handle)await publicProfile(root,handle,user,rev);else await directory(root,user,rev);return}
     if(user)void privateTools(root,user,rev);else {const guestTools=collectorTools(root);if(window.collectionSession?.()){note(guestTools,window.collectionLoading?.()?'Loading your saved collection…':'Your account is signed in. Use Retry Sync to restore your collection.');}else {const controls=node('div','','community-actions');controls.append(btn('Sign In to Use Collector Tools',()=>$('accountOpen').click()));guestTools.append(controls);note(guestTools,'Join Novelography to save your bookshelf across devices, manage your want list, share photographs, and follow collectors. Browsing the catalog and public profiles is open to everyone.');}}
