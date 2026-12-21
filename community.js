@@ -221,12 +221,12 @@ function collectorCommunity(client, account) {
       if(user&&followingOnly)query=query.in('user_id',followed);
       const rows=await get(query.order('username').range(offset,offset+35));if(revision!==rev)return;
       list.replaceChildren();if(!rows.length)note(list,'No matching public collectors.');
-      for(const p of rows){const card=node('div','','community-collector');const avatar=img(p.avatar,'','community-avatar');if(avatar)card.append(avatar);const info=node('div');info.append(p.shelf_public?routeLink('@'+p.username,profileHref(p.username)):node('strong','@'+p.username));if(p.bio)info.append(node('p',p.bio));const visibility=[p.shelf_public?'Public Bookshelf':'Private Bookshelf',p.wants_public?'Want List':null,p.showcase_public?'Showcase':null].filter(Boolean);if(visibility.length)info.append(node('span',visibility.join(' · '),'muted'));card.append(info);list.append(card)}
+      for(const p of rows){const card=node('div','','community-collector');const avatar=img(p.avatar,'','community-avatar');if(avatar)card.append(avatar);const info=node('div');info.append(routeLink('@'+p.username,profileHref(p.username)));if(p.bio)info.append(node('p',p.bio));const visibility=[p.shelf_public?'Public Bookshelf':'Private Bookshelf',p.wants_public?'Want List':null,p.showcase_public?'Showcase':null].filter(Boolean);if(visibility.length)info.append(node('span',visibility.join(' · '),'muted'));card.append(info);list.append(card)}
       const paging=node('div','','community-actions');if(offset>0)paging.append(btn('Previous',()=>{offset=Math.max(0,offset-36);void refresh()}));if(rows.length===36)paging.append(btn('Next',()=>{offset+=36;void refresh()}));panel.append(paging);
     }catch(error){if(revision===rev){list.replaceChildren();note(list,'Collector directory unavailable. Refresh to retry.')}}
   }
   async function publicProfile(parent,handle,user,rev) {
-    parent.append(routeLink('All Collectors','?view=collectors'));const shell=section('Collector Profile',parent);
+    parent.append(routeLink('All Collectors','?view=collectors'));const shell=node('section','','community-section');parent.append(shell);
     note(shell,'Loading profile…');
     try{
       if(!/^[a-z0-9_]{3,24}$/.test(handle))throw Error('Invalid username');
