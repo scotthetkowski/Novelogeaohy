@@ -1073,9 +1073,6 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 <section id="artistsPage" hidden>
 <h2>Cover Artists</h2>
 <p class="artists-intro">The painters behind the rack. Every cover below is a traced first edition from the catalog, grouped by its credited cover artist. Only traced credits are shown — where the artist is uncredited or untraced, the cover is honestly left out rather than guessed. Tap a cover to open that author's page.</p>
-<div class="artists-controls">
-<label>Search Artist<input id="artistSearch" type="search" placeholder="Start typing an artist name…" autocomplete="off" aria-describedby="artistsStatus"></label>
-</div>
 <p class="artists-status" id="artistsStatus" role="status"></p>
 <div id="artistsGallery"></div>
 </section>
@@ -1137,7 +1134,7 @@ const authorURL=name=>'?author='+encodeURIComponent(name);
 const bookURL=id=>'?view=books&book='+encodeURIComponent(shelfId(id));
 function themeHref(href){const url=new URL(href,location.href);if(document.documentElement.dataset.theme)url.searchParams.set('theme',document.documentElement.dataset.theme);else url.searchParams.set('theme','');url.searchParams.delete('font');return url.pathname+url.search+url.hash;}
 function routeLink(label,href){const link=el('a',label);link.href=themeHref(href);link.onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate(href)};return link}
-function applyRoute(){bookResultLimit=bookResultBatch;const params=new URLSearchParams(location.search);applyPreviewTheme('disaster');$('brandHome').href=themeHref('?view=home');for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);$('backAuthors').href=themeHref('?view=authors');$('backAccount').href=themeHref('?view=collectors');$('backWantAccount').href=themeHref('?view=collectors');$('backDirectory').href=themeHref('?view=directory');const author=params.get('author'),view=params.get('view');active=author&&Object.hasOwn(data,author)?author:null;page=active?'author':(params.has('q')||params.has('book'))?'books':['home','authors','books','bookshelf','wantlist','statistics','showcase','collectors','directory','forum','timeline','rack','checker','artists','publishers','publisher','spotlights'].includes(view)?view:'home';if(page==='collectors'&&params.has('collector'))page='directory';mine=page==='bookshelf';$('q').value=page==='books'?(params.get('q')||'').slice(0,200):'';$('artistSearch').value=page==='artists'?(params.get('artist')||''):'';$('category').value='all';$('missing').checked=false;for(const id of ['decade','genre','publisher','format','publicationType'])setFilterValue(id,page==='books'?params.get(id):'');refreshSubgenres(page==='books'?params.get('subgenre'):'');render()}
+function applyRoute(){bookResultLimit=bookResultBatch;const params=new URLSearchParams(location.search);applyPreviewTheme('disaster');$('brandHome').href=themeHref('?view=home');for(const link of $('siteNav').querySelectorAll('a'))link.href=themeHref('?view='+link.dataset.view);$('backAuthors').href=themeHref('?view=authors');$('backAccount').href=themeHref('?view=collectors');$('backWantAccount').href=themeHref('?view=collectors');$('backDirectory').href=themeHref('?view=directory');const author=params.get('author'),view=params.get('view');active=author&&Object.hasOwn(data,author)?author:null;page=active?'author':(params.has('q')||params.has('book'))?'books':['home','authors','books','bookshelf','wantlist','statistics','showcase','collectors','directory','forum','timeline','rack','checker','artists','publishers','publisher','spotlights'].includes(view)?view:'home';if(page==='collectors'&&params.has('collector'))page='directory';mine=page==='bookshelf';$('q').value=page==='books'?(params.get('q')||'').slice(0,200):'';$('category').value='all';$('missing').checked=false;for(const id of ['decade','genre','publisher','format','publicationType'])setFilterValue(id,page==='books'?params.get(id):'');refreshSubgenres(page==='books'?params.get('subgenre'):'');render()}
 function navigate(href){history.pushState({},'',themeHref(href));applyRoute();window.scrollTo(0,0)}
 window.addEventListener('popstate',applyRoute);
 $('brandHome').onclick=e=>{if(e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();navigate('?view=home')};
@@ -1830,11 +1827,12 @@ function renderArtists(){
  const gallery=$('artistsGallery'),status=$('artistsStatus');
  const groups=buildArtistGroups();
  const totalCovers=groups.reduce((n,g)=>n+g.items.length,0);
- const q=$('artistSearch').value.trim().toLowerCase();
+ const artistQuery=(new URLSearchParams(location.search).get('artist')||'').trim();
+ const q=artistQuery.toLowerCase();
  const shown=q?groups.filter(g=>g.artist.toLowerCase().includes(q)):groups;
  const shownCovers=shown.reduce((n,g)=>n+g.items.length,0);
  status.textContent=q
-  ? shown.length+' artist'+(shown.length===1?'':'s')+' · '+shownCovers+' credited cover'+(shownCovers===1?'':'s')+' matching “'+$('artistSearch').value.trim()+'”'
+  ? shown.length+' artist'+(shown.length===1?'':'s')+' · '+shownCovers+' credited cover'+(shownCovers===1?'':'s')+' matching “'+artistQuery+'”'
   : groups.length+' cover artists · '+totalCovers+' credited first-edition covers';
  gallery.replaceChildren();
  if(!shown.length){gallery.append(el('p','No credited cover artist matches that name yet.','artists-empty'));return}
@@ -1862,7 +1860,6 @@ function renderArtists(){
   gallery.append(section);
  }
 }
-$('artistSearch').addEventListener('input',()=>{if(page==='artists')renderArtists()});
 
 /* Publisher pages: curated house histories live in publishers.js; book lists
    are derived from catalog edition records so they can never drift. Raw
