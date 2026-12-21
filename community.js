@@ -253,7 +253,7 @@ function collectorCommunity(client, account) {
     }catch(error){if(revision===rev){list.replaceChildren();note(list,'Collector directory unavailable. Refresh to retry.')}}
   }
   async function publicProfile(parent,handle,user,rev) {
-    parent.append(routeLink('Collector Directory','?view=directory'));const shell=node('section','','community-section');parent.append(shell);
+    const shell=node('section','','community-section');parent.append(shell);
     note(shell,'Loading profile…');
     try{
       if(!/^[a-z0-9_]{3,24}$/.test(handle))throw Error('Invalid username');
