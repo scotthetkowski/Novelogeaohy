@@ -67,35 +67,49 @@ function collectorCommunity(client, account) {
     group('Collected Formats',counts.length?counts:[['Unspecified',unique.length]].filter(x=>x[1]));
     block.append(grid);note(block,'Genres can overlap. Format counts reflect recorded format tags; untagged works are unspecified.');parent.append(block);
   }
-  let sharedShelfOrder='az';
-  function showBooks(parent, ids) {
-    const entries=knownIds(ids).map(id=>({id,...bookInfo(id)}));
-    if(!entries.length){note(parent,'No works shared yet.');return}
+  let sharedShelfOrder='az', privateWantOrder='az', sharedWantOrder='az';
+  function bookSortControl(parent, label, value) {
     const toolbar=node('label','Sort Books','community-shelf-sort');
-    const order=node('select');order.setAttribute('aria-label','Sort Shared Bookshelf');
+    const order=node('select');order.setAttribute('aria-label',label);
     for(const [value,label] of [['asc','Oldest First'],['desc','Newest First'],['az','Title A–Z'],['za','Title Z–A']]){
       const option=node('option',label);option.value=value;order.append(option);
     }
-    order.value=sharedShelfOrder;toolbar.append(order);parent.append(toolbar);
+    order.value=value;toolbar.append(order);parent.append(toolbar);return order;
+  }
+  function compareBooks(a,b,order) {
+    const year=b=>Number.isFinite(Number(b.year))&&Number(b.year)>0?Number(b.year):null;
+    const ay=year(a),by=year(b),missing=(ay===null?1:0)-(by===null?1:0);
+    const dates=missing||(ay!==null&&by!==null?ay-by:0);
+    const t=a.title.localeCompare(b.title,undefined,{sensitivity:'base',ignorePunctuation:true}),author=a.author.localeCompare(b.author),id=a.id.localeCompare(b.id);
+    if(order==='az'||order==='za')return (order==='az'?1:-1)*t||dates||author||id;
+    return missing||(order==='desc'?-1:1)*dates||t||author||id;
+  }
+  function showBooks(parent, ids) {
+    const entries=knownIds(ids).map(id=>({id,...bookInfo(id)}));
+    if(!entries.length){note(parent,'No works shared yet.');return}
+    const order=bookSortControl(parent,'Sort Shared Bookshelf',sharedShelfOrder);
     const list=node('div','','community-list');parent.append(list);
     let shown=0,sorted=[];const more=btn('Show More',draw);parent.append(more);
-    const titleOrder=(a,b)=>a.title.localeCompare(b.title,undefined,{sensitivity:'base',ignorePunctuation:true});
-    const year=b=>Number.isFinite(Number(b.year))&&Number(b.year)>0?Number(b.year):null;
-    function compare(a,b){
-      const ay=year(a),by=year(b),missing=(ay===null?1:0)-(by===null?1:0);
-      const dates=missing||(ay!==null&&by!==null?ay-by:0);
-      const t=titleOrder(a,b),author=a.author.localeCompare(b.author),id=a.id.localeCompare(b.id);
-      if(order.value==='az'||order.value==='za')return (order.value==='az'?1:-1)*t||dates||author||id;
-      return missing||(order.value==='desc'?-1:1)*dates||t||author||id;
-    }
     function draw(){for(const entry of sorted.slice(shown,shown+60))list.append(bookLine(entry.id));shown+=60;more.hidden=shown>=sorted.length;}
-    function reset(){sharedShelfOrder=order.value;sorted=entries.slice().sort(compare);shown=0;list.replaceChildren();draw()}
+    function reset(){sharedShelfOrder=order.value;sorted=entries.slice().sort((a,b)=>compareBooks(a,b,order.value));shown=0;list.replaceChildren();draw()}
     order.onchange=reset;reset();
   }
   function wantsList(parent, rows, remove) {
-    rows=knownRows(rows);
-    if(!rows.length){note(parent,'No wants listed.');return}
-    for(const row of rows){const line=bookLine(row.book_id);if(row.edition)line.querySelector('.community-book-text').append(node('div',row.edition,'muted'));if(remove)line.append(btn('Remove',()=>remove(row.book_id)));parent.append(line)}
+    const entries=knownRows(rows).map(row=>({id:row.book_id,...bookInfo(row.book_id),row}));
+    if(!entries.length){note(parent,'No wants listed.');return}
+    const order=bookSortControl(parent,remove?'Sort My Want List':'Sort Shared Want List',remove?privateWantOrder:sharedWantOrder);
+    const list=node('div','','community-list community-wants');parent.append(list);
+    function draw(){
+      if(remove)privateWantOrder=order.value;else sharedWantOrder=order.value;
+      list.replaceChildren();
+      for(const {row} of entries.slice().sort((a,b)=>compareBooks(a,b,order.value))){
+        const line=bookLine(row.book_id);
+        if(row.edition)line.querySelector('.community-book-text').append(node('div',row.edition,'muted'));
+        if(remove)line.append(btn('Remove',()=>remove(row.book_id)));
+        list.append(line);
+      }
+    }
+    order.onchange=draw;draw();
   }
   function gallery(parent, rows, remove) {
     if(!rows.length){note(parent,'No collection photos yet.');return}
