@@ -560,7 +560,7 @@ img,video,table,input,select,textarea{max-width:100%}
 .book-filters label,.rack-controls label,.artists-controls label,.publishers-controls label{min-width:0}
 @media(max-width:600px){.artist-covers,.publisher-covers{grid-template-columns:repeat(auto-fill,minmax(min(100%,96px),1fr))}}
 @media(min-width:1101px){
- main{width:min(1280px,80%);max-width:1280px}
+ main{width:800px;max-width:100%;padding-inline:0}
  header{padding-inline:clamp(20px,3vw,48px)}
  .site-nav{flex-wrap:nowrap;justify-content:stretch;padding-inline:0;max-width:100%;width:100%}
  .site-nav .nav-links{display:contents}
@@ -763,10 +763,14 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 #homeFeatureHeading,#homeRecentHeading{font:bold calc(1.375rem / var(--type-scale, 1)) Fraunces,Georgia,"Times New Roman",serif;margin:18px 0 10px}
 #homeFeature,#homeRecent{margin-top:0;border:2px solid var(--bookshop-border,#a47b53);border-radius:12px}
 #homeRecent>.recent-author:first-child{border-top:0}
+@media(min-width:761px){
+  .community-list .community-book-text{display:flex;flex-direction:column;gap:3px;line-height:1.4}
+}
+@media(min-width:1101px){.collector-tools .community-form label{width:100%;max-width:none}}
 </style><link rel="stylesheet" href="./community.css?v=standard-1"><link rel="stylesheet" href="./forum.css?v=standard-1"><header><h1><a id="brandHome" href="?view=home" aria-label="Novelography home">novelography.</a></h1><p>rediscovering the golden age of fiction</p></header><nav class="site-nav" aria-label="Main navigation" id="siteNav"><button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation menu"><span class="nav-burger" aria-hidden="true"><span></span><span></span><span></span></span><span class="nav-current" id="navCurrent">Menu</span><span class="nav-chevron" aria-hidden="true">&#9662;</span></button><div class="nav-links" id="navLinks"><a href="?view=authors" data-view="authors">Authors</a><a href="?view=books" data-view="books">Books</a><a href="?view=spotlights" data-view="spotlights">Spotlights</a><a href="?view=artists" data-view="artists" aria-label="Cover Artists"><span class="nav-long">Cover Artists</span><span class="nav-short">Artists</span></a><a href="?view=publishers" data-view="publishers">Publishers</a><a href="?view=rack" data-view="rack" aria-label="Spinner Rack"><span class="nav-long">Spinner Rack</span><span class="nav-short">Rack</span></a><a href="?view=timeline" data-view="timeline" aria-label="Cover Price"><span class="nav-long">Cover Price</span><span class="nav-short">Cover Price</span></a><a href="?view=checker" data-view="checker" aria-label="First Editions"><span class="nav-long">First Editions</span><span class="nav-short">First Editions</span></a><a href="?view=directory" data-view="directory">Collector Directory</a><a href="?view=forum" data-view="forum">Forum</a><a href="?view=collectors" data-view="collectors">My Account</a></div></nav><script>
 (()=>{const nav=document.getElementById('siteNav');if(!nav)return;const fit=()=>{const v=window.visualViewport;const bottom=v?v.offsetTop+v.height:window.innerHeight;nav.style.setProperty('--nav-available-height',Math.max(0,bottom-nav.getBoundingClientRect().bottom-8)+'px')};new MutationObserver(fit).observe(nav,{attributes:true,attributeFilter:['class']});window.addEventListener('resize',fit);window.addEventListener('scroll',fit,{passive:true});if(window.visualViewport){window.visualViewport.addEventListener('resize',fit);window.visualViewport.addEventListener('scroll',fit)}fit()})();
 </script><style>
-#globalSearch{position:relative;max-width:600px;width:calc(100% - 40px);margin:12px auto 0;z-index:20}
+#globalSearch{position:relative;max-width:800px;width:calc(100% - 40px);margin:12px auto 0;z-index:20}
 #globalSearch input{width:100%;margin:0;padding:9px 12px;background:var(--bookshop-input);color:var(--bookshop-text);border:1px solid var(--bookshop-border);border-radius:3px}
 #globalSearchResults{position:absolute;top:100%;left:0;right:0;max-height:min(55vh,420px);overflow:auto;background:var(--bookshop-panel);border:1px solid var(--bookshop-border);box-shadow:0 4px 12px #0002;padding:8px}
 #globalSearchResults[hidden]{display:none}
@@ -1102,7 +1106,7 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 <div class="panel" id="authors"></div>
 </section>
 <section id="booksSearch" hidden>
-<h2>Books</h2>
+<h2>Book Filters</h2>
 <input id="q" type="hidden" value="">
 <p id="bookSearchQuery" class="muted" hidden></p>
 <div class="book-filters">
@@ -1127,7 +1131,7 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 </section><footer>A growing reference for collectors of classic paperback-era fiction and its overlooked authors. We work hard to keep Novelography as accurate as possible, but it may contain errors. Always verify edition details before buying or selling.</footer></main><dialog id="detail"><div id="info"></div><button onclick="document.getElementById('detail').close()">Close</button></dialog><script>
 </script><script src="./catalog.js?v=standard-1"></script>
 <script src="./covers.js?v=standard-1"></script><script src="./artists.js?v=standard-1"></script><script src="./publishers.js?v=standard-1"></script><script src="./spotlights.js?v=standard-1"></script><script>
-let owned=new Set();let mine=false;const collapsed=new Set(),revealMissing=new Set();const surname=a=>a.replace(/\s+(III|II|IV|Jr\.?|Sr\.?)$/i,'').split(' ').pop();const key=(a,b)=>a+'::'+b[1];function save(){if(window.collectionOwner?.())window.accountSave?.()}let active=null,page='home';const bookResultBatch=60;let bookResultLimit=bookResultBatch;const kind=b=>{const note=b[2]||'';if(/related novel by|estate-authorized sequel/i.test(note))return 'related';if(/(?:^|;\s*)[^.;()]*#\d|\btrilogy,\s*book\s+\d|^sequel to\b/i.test(note))return 'series';if(/nonfiction|memoir|screenplay|collection|essay|poem|^selected stories\b|^selection of \d+ stories\b|^ec comics adaptations\b|^two novellas\b|^illustrated publication of the story\b|^illustrated collaboration\b/i.test(note))return 'other';return 'standalone'};function sourceLink(url,label){const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}function isbnValid(isbn){const v=String(isbn||'').replace(/[^0-9X]/gi,'');if(v.length===10)return [...v].reduce((n,c,i)=>n+(c.toUpperCase()==='X'?10:Number(c))*(10-i),0)%11===0;if(v.length===13)return [...v].reduce((n,c,i)=>n+Number(c)*(i%2?3:1),0)%10===0;return false}const $=id=>document.getElementById(id);function el(tag,txt,cls){let e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;return e}
+let owned=new Set();let mine=false;const collapsed=new Set(),revealMissing=new Set();const surname=a=>a.replace(/\s+(III|II|IV|Jr\.?|Sr\.?)$/i,'').split(' ').pop();const key=(a,b)=>a+'::'+b[1];function save(){if(window.collectionOwner?.())window.accountSave?.()}let active=null,page='home';const bookResultBatch=60;let bookResultLimit=bookResultBatch;const clarkeSeriesTitles=new Set(["The Sands of Mars","Islands in the Sky","Earthlight","2001: A Space Odyssey","2010: Odyssey Two","2061: Odyssey Three","3001: The Final Odyssey","Rendezvous with Rama","Rama II","The Garden of Rama","Rama Revealed","Time's Eye","Sunstorm","Firstborn"]);const kind=(b,a)=>{if(a==='Arthur C. Clarke'&&clarkeSeriesTitles.has(b[1]))return 'series';const note=b[2]||'';if(/related novel by|estate-authorized sequel/i.test(note))return 'related';if(/(?:^|;\s*)[^.;()]*#\d|\btrilogy,\s*book\s+\d|^sequel to\b/i.test(note))return 'series';if(/nonfiction|memoir|screenplay|collection|essay|poem|^selected stories\b|^selection of \d+ stories\b|^ec comics adaptations\b|^two novellas\b|^illustrated publication of the story\b|^illustrated collaboration\b/i.test(note))return 'other';return 'standalone'};function sourceLink(url,label){const a=el('a',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}function isbnValid(isbn){const v=String(isbn||'').replace(/[^0-9X]/gi,'');if(v.length===10)return [...v].reduce((n,c,i)=>n+(c.toUpperCase()==='X'?10:Number(c))*(10-i),0)%11===0;if(v.length===13)return [...v].reduce((n,c,i)=>n+Number(c)*(i%2?3:1),0)%10===0;return false}const $=id=>document.getElementById(id);function el(tag,txt,cls){let e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;return e}
 const profiles=typeof authorProfiles!=='undefined'?authorProfiles:{};
 const allRows=Object.entries(data).flatMap(([a,bs])=>bs.map(b=>({a,b})));
 // Shelf IDs canonicalize through shelfId() aliases, so a renamed title still in
@@ -2158,14 +2162,14 @@ function render(){
  $('bookSearchQuery').hidden=!q&&!selectedBook;$('bookSearchQuery').textContent=selectedBook?selectedBook.b[1]+' · '+selectedBook.a:q?'Search: “'+$('q').value.trim()+'”':'';
  let rows=allRows.filter(({a,b})=>booksPage?true:mine?owned.has(shelfId(key(a,b))):a===active);
  if(booksPage){const f=Object.fromEntries(filterIds.map(id=>[id,$(id).value]));f.q=q;rows=rows.filter(row=>(!exactBookId||shelfId(key(row.a,row.b))===exactBookId)&&matchesBook(row,f))}
- if(authorPage){const cat=$('category').value;rows=rows.filter(({b})=>cat==='all'?true:kind(b)===cat);}
+ if(authorPage){const cat=$('category').value;rows=rows.filter(({a,b})=>cat==='all'?true:kind(b,a)===cat);}
  const scope=mine?allRows.filter(({a})=>data[a].some(b=>owned.has(shelfId(key(a,b))))):rows;
  const total=scope.length,have=scope.filter(({a,b})=>owned.has(shelfId(key(a,b)))).length;
  if(authorPage&&canCollect&&$('missing').checked)rows=rows.filter(({a,b})=>!owned.has(shelfId(key(a,b))));
  $('progress').hidden=!canCollect||!(mine||(authorPage&&have>0));$('progress').replaceChildren(el('div',have+' / '+total+' owned · '+(total?Math.round(have/total*100):0)+'% complete','muted'));
  const track=el('div','','progress'),fill=el('div','');fill.style.width=(total?have/total*100:0)+'%';track.append(fill);$('progress').append(track);
  const order=$('sort').value;const compareBooks=(x,y)=>compareBookOrder(x,y,order);rows.sort(compareBooks);
- $('heading').textContent=mine?'My Bookshelf':authorPage?active:'Book Results';
+ $('heading').textContent=mine?'My Bookshelf':authorPage?active:'Matching Works';
  const profile=$('authorProfile'),authorInfo=authorPage?profiles[active]:null;
  if(authorInfo){const dates=el('div',authorInfo.years+' · '+authorInfo.location,'author-dates');dates.style.cssText='font:700 0.875rem/1.55 "Source Sans 3",Arial,Helvetica,sans-serif;color:var(--bookshop-muted,#555e6b);margin-top:2px';$('heading').append(dates)}
  const expandedProfileSections=profile.dataset.author===active?new Set([...profile.querySelectorAll('details[open]')].map(d=>d.dataset.section)):new Set();
