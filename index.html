@@ -124,14 +124,14 @@ dialog,.edition-record,#collector textarea,#statistics{border-radius:0;border-co
 .recent-author,.directory-author{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:7px 0;border-top:1px solid #cbd4df}
 .directory-group{margin-bottom:18px}.directory-group:last-child{margin-bottom:0}.directory-group h3{font:bold calc(1.1875rem / var(--type-scale, 1)) Arial,Helvetica,sans-serif;margin:0 0 4px}
 .directory-author a,.recent-author a{font-weight:bold}
-.recent-author{align-items:center;gap:8px}
-.recent-author a{display:grid;grid-template-columns:40px 1fr;align-items:center;gap:12px}
-.recent-author a span:last-child{grid-column:2}
-.recent-author .portrait-print{width:40px;border-width:2px;margin:1px 0}
+.recent-author,.directory-author{align-items:center;gap:8px}
+.recent-author a,.directory-author a{display:grid;grid-template-columns:40px minmax(0,1fr);align-items:center;gap:12px}
+.recent-author a>span:last-child,.directory-author a>span:last-child{grid-column:2}
+.recent-author .portrait-print,.directory-author .portrait-print{width:40px;border-width:2px;margin:1px 0}
 .recent-author .muted{white-space:nowrap}
 @media(max-width:480px){
-  .recent-author a{grid-template-columns:32px 1fr;gap:8px}
-  .recent-author .portrait-print{width:32px}
+  .recent-author a,.directory-author a{grid-template-columns:32px minmax(0,1fr);gap:8px}
+  .recent-author .portrait-print,.directory-author .portrait-print{width:32px}
 }
 .book-filters{display:flex;flex-wrap:wrap;align-items:end;gap:10px;margin-bottom:14px}
 .book-filters label{font-size:0.75rem;font-weight:bold;display:flex;flex-direction:column;gap:4px;min-width:100px;max-width:100%}
@@ -647,7 +647,7 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
 .book-results-more{display:flex;align-items:center;justify-content:center;margin:16px 0 2px}
 .portrait-print.unavailable{gap:5px;font-size:0.8125rem;line-height:1.15;padding:3px}
 .portrait-print.unavailable::before{width:46%;flex-shrink:0}
-.recent-author .portrait-print.unavailable::before{width:78%}
+.recent-author .portrait-print.unavailable::before,.directory-author .portrait-print.unavailable::before{width:78%}
 @media(min-width:901px){
  .book-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end}
  .book-filters label{width:100%;min-width:0}
@@ -2119,7 +2119,7 @@ function renderHome(){const spotlightAuthor=renderHomeSpotlight();const names=Ob
   line.append(link,el('span',profiles[name].years,'muted'));
   recent.append(line);
 }}
-function renderAuthors(){const target=$('authors');target.replaceChildren();let letter='',section=null;for(const a of Object.keys(data).sort((x,y)=>surname(x).localeCompare(surname(y))||x.localeCompare(y))){const l=surname(a)[0].toUpperCase();if(l!==letter){letter=l;section=el('section','','directory-group');section.append(el('h3',l));target.append(section)}const line=el('div','','directory-author');line.append(routeLink(a,authorURL(a)),el('span',data[a].length+' works','muted'));section.append(line)}if(!target.childNodes.length)target.append(el('p','No matching authors.'))}
+function renderAuthors(){const target=$('authors');target.replaceChildren();let letter='',section=null;for(const a of Object.keys(data).sort((x,y)=>surname(x).localeCompare(surname(y))||x.localeCompare(y))){const l=surname(a)[0].toUpperCase();if(l!==letter){letter=l;section=el('section','','directory-group');section.append(el('h3',l));target.append(section)}const line=el('div','','directory-author');const link=routeLink(a,authorURL(a));link.replaceChildren(portraitPrint(a,true),el('span',a));line.append(link,el('span',data[a].length+' works','muted'));section.append(line)}if(!target.childNodes.length)target.append(el('p','No matching authors.'))}
 function compareBookOrder(x,y,order){const title=(a,b)=>a.b[1].localeCompare(b.b[1],undefined,{sensitivity:'base',ignorePunctuation:true});return order==='az'||order==='za'?(order==='az'?1:-1)*title(x,y)||x.b[0]-y.b[0]||x.a.localeCompare(y.a):(order==='desc'?-1:1)*(x.b[0]-y.b[0])||title(x,y)||x.a.localeCompare(y.a)}
 const catalogViewKey='novelography-catalog-view-v1';
 let catalogView='list';
