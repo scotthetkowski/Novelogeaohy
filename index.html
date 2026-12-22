@@ -777,11 +777,8 @@ header h1 #brandHome:focus-visible{outline-color:currentColor;outline-offset:4px
   .community-list .community-book-text{display:flex;flex-direction:column;gap:3px;line-height:1.4}
 }
 @media(min-width:1101px){.collector-tools .community-form label{width:100%;max-width:none}}
-/* Shared bookshelf grid: a single frame encloses cover and bibliographic text. */
-#communityPage .community-list.community-grid:not(.community-wants) .community-book-line{align-items:stretch}
-#communityPage .community-list.community-grid:not(.community-wants) .community-book-entry{box-sizing:border-box;background:var(--bookshop-bg,#f3ebdd);box-shadow:inset 0 0 0 1px var(--bookshop-rule,#ddcba9);padding:8px 0}
-#communityPage .community-list.community-grid:not(.community-wants) .community-book-thumb{border-color:transparent;background:transparent}
-#communityPage .community-list.community-grid:not(.community-wants) .community-book-text{padding:0 6px}
+/* Shared bookshelf grid: horizontal dividers instead of framed cards. */
+#communityPage .community-list.community-grid:not(.community-wants) .community-book-line{border-bottom:1px solid var(--bookshop-rule,#ddcba9);padding-bottom:10px}
 /* Shared bookshelf only: two columns, retaining the previous thumbnail dimensions. */
 @media (min-width:321px) and (max-width:560px){
  #communityPage .community-list.community-grid:not(.community-wants){grid-template-columns:repeat(2,minmax(0,1fr))}
